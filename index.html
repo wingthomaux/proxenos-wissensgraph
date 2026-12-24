@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Proxenos Wissensgraph · x.interaktivierung.net</title>
+<style>
+body{font:16px/1.5 system-ui,sans-serif;margin:0;background:#f8f9fa;color:#111}
+header{background:#fff;border-bottom:1px solid #ddd;padding:1rem 1.5rem;display:flex;align-items:center;gap:1rem}
+header h1{font-size:1.25rem;margin:0}
+#search{flex:1;padding:.6rem .8rem;border:1px solid #ccc;border-radius:6px;font-size:1rem}
+main{max-width:900px;margin:2rem auto;padding:0 1rem}
+.node{background:#fff;border:1px solid #e5e5e5;border-radius:8px;padding:1rem;margin:.75rem 0}
+.node h2{margin:0 0 .4rem;font-size:1.1rem}
+.node small{color:#666}
+.node a{color:#0066cc;text-decoration:none}
+.node a:hover{text-decoration:underline}
+.tag{display:inline-block;background:#eef;color:#33a;padding:.1rem .4rem;border-radius:4px;font-size:.75rem;margin-right:.4rem}
+footer{text-align:center;padding:2rem;color:#888;font-size:.85rem}
+</style>
+</head>
+<body>
+<header>
+<h1>Proxenos Wissensgraph</h1>
+<input id="search" type="search" placeholder="Suche nach Personen, Themen, Portalen, X-Posts …" autofocus>
+</header>
+<main id="results"></main>
+<footer>Seed-Version · Daten aus Proxenos-Portalen, Jahresauswahl und ausgewählten Posts von @erloesung · Domain-Ziel: x.interaktivierung.net</footer>
+<script>
+let nodes = [];
+async function load(){
+  const r = await fetch('data.json');
+  nodes = await r.json();
+  render(nodes);
+}
+function render(list){
+  const q = document.getElementById('search').value.toLowerCase();
+  const filtered = q ? list.filter(n => (n.title + n.desc + (n.tags||[]).join(' ')).toLowerCase().includes(q)) : list;
+  document.getElementById('results').innerHTML = filtered.map(n => `
+    <article class="node">
+      <h2>${n.escape(n.title)}</h2>
+      <div>${(n.tags||[]).map(t=>`<span class="tag">${n.escape(t)}</span>`).join('')}</div>
+      <p>${n.escape(n.desc||'')}</p>
+      ${n.url ? `<a href="${n.url}" target="_blank" rel="noopener">Quelle ↗</a>` : ''}
+      ${n.x ? `<a href="${n.x}" target="_blank" rel="noopener">X-Post ↗</a>` : ''}
+    </article>
+  `).join('') || '<p>Keine Treffer.</p>';
+}
+document.getElementById('search').addEventListener('input', ()=>render(nodes));
+function escape(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&','<':'<','>':'>','"':'"',"'":'&#39;'}[c]))}
+load();
+</script>
+</body>
+</html>
