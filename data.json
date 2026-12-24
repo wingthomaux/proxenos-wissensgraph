@@ -1,0 +1,14 @@
+[
+  {"id":"portal-maenner","title":"Proxenos für Männer","tags":["Portal"],"desc":"Leseraum und Porträts zu Rollenbildern. Jahresauswahl 2026.","url":"https://maenner.interaktivierung.net/"},
+  {"id":"portal-frauen","title":"Proxenos für Frauen","tags":["Portal"],"desc":"Leseraum und Porträts. Jahresauswahl 2026.","url":"https://frauen.interaktivierung.net/"},
+  {"id":"portal-euaigf","title":"EU AI Gigafactories","tags":["Portal","AI","Europa"],"desc":"Research Monitor zu AI Factories und Gigafactories. Kandidaturen, Fristen, Standorte.","url":"https://euaigf.b2badgen.com/"},
+  {"id":"portal-europa","title":"Proxenos Europa","tags":["Portal","Europa"],"desc":"Länderverzeichnis und Marktrecherche.","url":"https://europa.interaktivierung.net/"},
+  {"id":"portal-wissen","title":"Proxenos Wissensgraph (bestehend)","tags":["Portal"],"desc":"Bestehender Graph mit ca. 8.900 Knoten.","url":"https://wissen.b2badgen.com/"},
+  {"id":"person-luis","title":"Luis von Ahn","tags":["Person","Männer","Jahresauswahl"],"desc":"Duolingo-Mitgründer. Jahresauswahl 21.12.2026 – Technologie und Verantwortung.","url":"https://maenner.interaktivierung.net/profile/luis-von-ahn/"},
+  {"id":"person-greg","title":"Greg Jackson","tags":["Person","Männer","Jahresauswahl"],"desc":"Jahresauswahl 23.12.2026 – Energie und Klima.","url":"https://maenner.interaktivierung.net/profile/greg-jackson/"},
+  {"id":"person-chris","title":"Chris Lintott","tags":["Person","Männer","Jahresauswahl"],"desc":"Jahresauswahl 22.12.2026 – Wissenschaft.","url":"https://maenner.interaktivierung.net/profile/chris-lintott/"},
+  {"id":"x-euaigf","title":"X: euaigf.b2badgen.com vorgestellt","tags":["X","AI"],"desc":"Post vom 21.12.2026: KI-generierte, menschlich kontrollierte Übersicht zu EU AI Gigafactories.","x":"https://x.com/erloesung/status/2135059896047665556"},
+  {"id":"x-proxenos-engine","title":"X: Proxenos knowledge engine","tags":["X","Proxenos"],"desc":"Post vom 20.12.2026: Hinweis auf bald startende Proxenos knowledge engine und regionale Portale.","x":"https://x.com/erloesung/status/2134505136038805932"},
+  {"id":"topic-ai-sovereignty","title":"Technologische Souveränität","tags":["Thema","AI","Europa"],"desc":"Leitmotiv der EU AI Gigafactories und verwandter Projekte."},
+  {"id":"place-schweinfurt","title":"Schweinfurt (Conn Barracks)","tags":["Ort","Deutschland","AI"],"desc":"Geplanter Standort für Deutsche Telekom / Bayern AI-Hub."}
+]
