@@ -61,17 +61,17 @@ footer a:hover{color:#163243}
 <script>
 let nodes = [];
 const groups = [
-  {title:"Portals", filter: n => n.tags?.includes("Portal") && !n.tags?.includes("Wissen")},
-  {title:"Knowledge Hubs", filter: n => n.tags?.includes("Wissen")},
-  {title:"People · Year Selection", filter: n => n.tags?.includes("Jahresauswahl"), subgroup: n => n.tags?.includes("Männer") ? "Men" : n.tags?.includes("Frauen") ? "Women" : "Other"},
-  {title:"Topics", filter: n => n.tags?.includes("Thema")},
-  {title:"Places", filter: n => n.tags?.includes("Ort")},
-  {title:"Countries", filter: n => n.tags?.includes("Land")},
+  {title:"Portals", filter: n => n.tags?.includes("Portal") && !n.tags?.includes("Knowledge")},
+  {title:"Knowledge Hubs", filter: n => n.tags?.includes("Knowledge")},
+  {title:"People · Year Selection", filter: n => n.tags?.includes("YearSelection"), subgroup: n => n.tags?.includes("Men") ? "Men" : n.tags?.includes("Women") ? "Women" : "Other"},
+  {title:"Topics", filter: n => n.tags?.includes("Topic")},
+  {title:"Places", filter: n => n.tags?.includes("Place")},
+  {title:"Countries", filter: n => n.tags?.includes("Country")},
   {title:"X Posts", filter: n => n.tags?.includes("X")},
-  {title:"Further", filter: n => n.tags?.includes("Kontext")},
+  {title:"Further", filter: n => n.tags?.includes("Context")},
 ];
 async function load(){
-  const r = await fetch('/data.json');
+  const r = await fetch('/data-en.json');
   nodes = await r.json();
   render();
 }
