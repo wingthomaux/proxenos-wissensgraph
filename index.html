@@ -19,6 +19,8 @@ body{margin:0;color:#163243;background:#F5F3F0;font:1rem/1.6 Inter,system-ui,-ap
 main{max-width:1040px;margin:2rem auto;padding:0 5%}
 .group{margin:2.5rem 0}
 .group h2{font-size:1.35rem;margin:0 0 1rem;border-bottom:2px solid #D7B35F;padding-bottom:.3rem}
+.subgroup{margin:1.2rem 0 .8rem}
+.subgroup h3{font-size:1.05rem;margin:0 0 .6rem;color:#435b68;font-weight:600}
 .group-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:.75rem}
 .node{background:#fff;border:1px solid #d7dcdb;border-radius:.5rem;padding:.9rem 1rem}
 .node h3{margin:0 0 .3rem;font-size:1rem}
@@ -58,7 +60,7 @@ let nodes = [];
 const groups = [
   {title:"Portale", filter: n => n.tags?.includes("Portal") && !n.tags?.includes("Wissen")},
   {title:"Wissen-Hubs", filter: n => n.tags?.includes("Wissen")},
-  {title:"Personen · Jahresauswahl", filter: n => n.tags?.includes("Jahresauswahl")},
+  {title:"Personen · Jahresauswahl", filter: n => n.tags?.includes("Jahresauswahl"), subgroup: n => n.tags?.includes("Männer") ? "Männer" : n.tags?.includes("Frauen") ? "Frauen" : "Weitere"},
   {title:"Themen", filter: n => n.tags?.includes("Thema")},
   {title:"Orte", filter: n => n.tags?.includes("Ort")},
   {title:"Länder", filter: n => n.tags?.includes("Land")},
@@ -74,13 +76,26 @@ function render(){
   const q = document.getElementById('search').value.toLowerCase().trim();
   const root = document.getElementById('results');
   if(q){
-    const filtered = nodes.filter(n => (n.title + n.desc + (n.tags||[]).join(' ')).toLowerCase().includes(q));
+    const filtered = nodes.filter(n => (n.title + n.desc + (n.tags||[]).join(' ')).toLowerCase().includes(q))
+      .sort((a,b)=>a.title.localeCompare(b.title,'de'));
     root.innerHTML = `<div class="group"><h2>Suchergebnisse</h2><div class="group-grid">${filtered.map(card).join('') || '<p>Keine Treffer.</p>'}</div></div>`;
     return;
   }
   root.innerHTML = groups.map(g => {
-    const list = nodes.filter(g.filter);
+    let list = nodes.filter(g.filter);
     if(!list.length) return '';
+    list.sort((a,b)=>a.title.localeCompare(b.title,'de'));
+    if(g.subgroup){
+      const buckets = {};
+      list.forEach(n => {
+        const key = g.subgroup(n);
+        (buckets[key] ||= []).push(n);
+      });
+      const order = ["Männer","Frauen","Weitere"];
+      return `<section class="group"><h2>${g.title}</h2>${order.filter(k=>buckets[k]).map(k=>`
+        <div class="subgroup"><h3>${k}</h3><div class="group-grid">${buckets[k].map(card).join('')}</div></div>
+      `).join('')}</section>`;
+    }
     return `<section class="group"><h2>${g.title}</h2><div class="group-grid">${list.map(card).join('')}</div></section>`;
   }).join('');
 }
