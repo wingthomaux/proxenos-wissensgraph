@@ -7,10 +7,9 @@
     }
   ],
   "routes": [
-    {
-      "src": "/(.*)",
-      "dest": "/$1"
-    }
+    {"src": "/en/?$", "dest": "/en/index.html"},
+    {"src": "/en/stack/?$", "dest": "/en/stack.html"},
+    {"src": "/(.*)", "dest": "/$1"}
   ],
   "errorPages": {
     "404": "/404.html"
