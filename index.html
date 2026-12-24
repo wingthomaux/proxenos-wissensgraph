@@ -14,9 +14,10 @@ body{margin:0;color:#163243;background:#F5F3F0;font:1rem/1.6 Inter,system-ui,-ap
 .masthead{background:#fff;border-bottom:1px solid #d7dcdb;border-top:4px solid #D7B35F;padding:.7rem max(5%,calc((100% - 1040px)/2))}
 .brand{display:inline-flex;align-items:center;gap:.8rem;color:#163243;text-decoration:none;font-weight:700;line-height:1.25}
 .brand img{display:block;width:8rem;height:auto}
-.brand span{border-left:1px solid #d7dcdb;padding-left:.8rem;font-size:.95rem}
-.header-actions{margin-left:auto;display:flex;align-items:center}
+.header-actions{margin-left:auto;display:flex;align-items:center;gap:1rem}
 #search{font:inherit;background:#fff;border:1px solid #aebdc0;color:#163243;padding:.6rem .9rem;border-radius:.5rem;min-width:200px}
+.lang-switch{font-weight:600;color:#254a5d;text-decoration:none;padding:.4rem .7rem;border:1px solid #d7dcdb;border-radius:.4rem;font-size:.9rem}
+.lang-switch:hover{background:#f8f9fa}
 main{max-width:1040px;margin:2rem auto;padding:0 5%}
 .group{margin:2.5rem 0}
 .group h2{font-size:1.35rem;margin:0 0 1rem;border-bottom:2px solid #D7B35F;padding-bottom:.3rem}
@@ -42,6 +43,7 @@ footer a:hover{color:#163243}
     </a>
     <a href="/" style="color:#163243;text-decoration:none;font-weight:700;border-left:1px solid #d7dcdb;padding-left:.8rem;font-size:.95rem" aria-label="Proxenos X Startseite">X</a>
     <div class="header-actions">
+      <a class="lang-switch" href="/en/" hreflang="en">EN</a>
       <input id="search" type="search" placeholder="Suche …" autofocus>
     </div>
   </div>
