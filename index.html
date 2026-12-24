@@ -3,29 +3,45 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Proxenos Wissensgraph · x.interaktivierung.net</title>
+<title>Proxenos X · Wissensgraph</title>
 <style>
 body{font:16px/1.5 system-ui,sans-serif;margin:0;background:#f8f9fa;color:#111}
-header{background:#fff;border-bottom:1px solid #ddd;padding:1rem 1.5rem;display:flex;align-items:center;gap:1rem}
-header h1{font-size:1.25rem;margin:0}
-#search{flex:1;padding:.6rem .8rem;border:1px solid #ccc;border-radius:6px;font-size:1rem}
-main{max-width:900px;margin:2rem auto;padding:0 1rem}
+header.topbar{background:#fff;border-bottom:1px solid #ddd;padding:.75rem 1.25rem;display:flex;align-items:center;gap:1rem;position:sticky;top:0;z-index:10}
+.wordmark{font-weight:600;text-decoration:none;color:#111;display:flex;align-items:center;gap:.5rem;font-size:1.1rem}
+.wordmark span{color:#0066cc;font-weight:700}
+.header-actions{margin-left:auto;display:flex;align-items:center;gap:1rem}
+#search{padding:.5rem .75rem;border:1px solid #ccc;border-radius:6px;font-size:.95rem;min-width:220px}
+main{max-width:900px;margin:1.5rem auto;padding:0 1rem}
 .node{background:#fff;border:1px solid #e5e5e5;border-radius:8px;padding:1rem;margin:.75rem 0}
-.node h2{margin:0 0 .4rem;font-size:1.1rem}
-.node small{color:#666}
+.node h2{margin:0 0 .4rem;font-size:1.05rem}
 .node a{color:#0066cc;text-decoration:none}
 .node a:hover{text-decoration:underline}
 .tag{display:inline-block;background:#eef;color:#33a;padding:.1rem .4rem;border-radius:4px;font-size:.75rem;margin-right:.4rem}
-footer{text-align:center;padding:2rem;color:#888;font-size:.85rem}
+footer{border-top:1px solid #e5e5e5;padding:1.5rem 1rem;text-align:center;color:#555;font-size:.9rem;background:#fff;margin-top:2rem}
+footer nav.legal-links{margin-top:.5rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+footer a{color:#0066cc;text-decoration:none}
+footer a:hover{text-decoration:underline}
 </style>
 </head>
 <body>
-<header>
-<h1>Proxenos Wissensgraph</h1>
-<input id="search" type="search" placeholder="Suche nach Personen, Themen, Portalen, X-Posts …" autofocus>
+<header class="topbar">
+  <a class="wordmark" href="/" aria-label="Proxenos X – Startseite">
+    Proxenos <span>X</span>
+  </a>
+  <div class="header-actions">
+    <input id="search" type="search" placeholder="Suche …" autofocus>
+  </div>
 </header>
 <main id="results"></main>
-<footer>Seed-Version · Daten aus Proxenos-Portalen, Jahresauswahl und ausgewählten Posts von @erloesung · Domain-Ziel: x.interaktivierung.net</footer>
+<footer>
+  <p><strong>Proxenos X</strong> · Ein redaktioneller Wissensgraph von <a href="https://www.interaktivierung.net/" target="_blank" rel="noreferrer">interaktivierung.net</a></p>
+  <nav class="legal-links" aria-label="Weitere Angebote und rechtliche Informationen">
+    <a href="https://academy.interaktivierung.net/">Academy</a>
+    <a href="https://www.b2badgen.com/smarttech/" rel="noreferrer">Proxenos Media</a>
+    <a href="/impressum/">Impressum</a>
+    <a href="/datenschutz/">Datenschutz</a>
+  </nav>
+</footer>
 <script>
 let nodes = [];
 async function load(){
@@ -38,9 +54,9 @@ function render(list){
   const filtered = q ? list.filter(n => (n.title + n.desc + (n.tags||[]).join(' ')).toLowerCase().includes(q)) : list;
   document.getElementById('results').innerHTML = filtered.map(n => `
     <article class="node">
-      <h2>${n.escape(n.title)}</h2>
-      <div>${(n.tags||[]).map(t=>`<span class="tag">${n.escape(t)}</span>`).join('')}</div>
-      <p>${n.escape(n.desc||'')}</p>
+      <h2>${escape(n.title)}</h2>
+      <div>${(n.tags||[]).map(t=>`<span class="tag">${escape(t)}</span>`).join('')}</div>
+      <p>${escape(n.desc||'')}</p>
       ${n.url ? `<a href="${n.url}" target="_blank" rel="noopener">Quelle ↗</a>` : ''}
       ${n.x ? `<a href="${n.x}" target="_blank" rel="noopener">X-Post ↗</a>` : ''}
     </article>
