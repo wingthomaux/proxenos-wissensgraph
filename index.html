@@ -56,7 +56,8 @@ footer a:hover{color:#163243}
 <script>
 let nodes = [];
 const groups = [
-  {title:"Portale", filter: n => n.tags?.includes("Portal")},
+  {title:"Portale", filter: n => n.tags?.includes("Portal") && !n.tags?.includes("Wissen")},
+  {title:"Wissen-Hubs", filter: n => n.tags?.includes("Wissen")},
   {title:"Personen · Jahresauswahl", filter: n => n.tags?.includes("Jahresauswahl")},
   {title:"Themen", filter: n => n.tags?.includes("Thema")},
   {title:"Orte", filter: n => n.tags?.includes("Ort")},
