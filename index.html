@@ -4,32 +4,40 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Proxenos X · Wissensgraph</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-body{font:16px/1.5 system-ui,sans-serif;margin:0;background:#f8f9fa;color:#111}
-header.topbar{background:#fff;border-bottom:1px solid #ddd;padding:.75rem 1.25rem;display:flex;align-items:center;gap:1rem;position:sticky;top:0;z-index:10}
-.wordmark{font-weight:600;text-decoration:none;color:#111;display:flex;align-items:center;gap:.5rem;font-size:1.1rem}
-.wordmark span{color:#0066cc;font-weight:700}
-.header-actions{margin-left:auto;display:flex;align-items:center;gap:1rem}
-#search{padding:.5rem .75rem;border:1px solid #ccc;border-radius:6px;font-size:.95rem;min-width:220px}
-main{max-width:900px;margin:1.5rem auto;padding:0 1rem}
-.node{background:#fff;border:1px solid #e5e5e5;border-radius:8px;padding:1rem;margin:.75rem 0}
-.node h2{margin:0 0 .4rem;font-size:1.05rem}
-.node a{color:#0066cc;text-decoration:none}
-.node a:hover{text-decoration:underline}
-.tag{display:inline-block;background:#eef;color:#33a;padding:.1rem .4rem;border-radius:4px;font-size:.75rem;margin-right:.4rem}
-footer{border-top:1px solid #e5e5e5;padding:1.5rem 1rem;text-align:center;color:#555;font-size:.9rem;background:#fff;margin-top:2rem}
+*{box-sizing:border-box}
+body{margin:0;color:#163243;background:#F5F3F0;font:1rem/1.6 Inter,system-ui,-apple-system,Arial,sans-serif}
+.masthead{background:#fff;border-bottom:1px solid #d7dcdb;border-top:4px solid #D7B35F;padding:.7rem max(5%,calc((100% - 1040px)/2))}
+.brand{display:inline-flex;align-items:center;gap:.8rem;color:#163243;text-decoration:none;font-weight:700;line-height:1.25}
+.brand img{display:block;width:8rem;height:auto}
+.brand span{border-left:1px solid #d7dcdb;padding-left:.8rem;font-size:.95rem}
+.header-actions{margin-left:auto;display:flex;align-items:center}
+#search{font:inherit;background:#fff;border:1px solid #aebdc0;color:#163243;padding:.6rem .9rem;border-radius:.5rem;min-width:200px}
+main{max-width:1040px;margin:2rem auto;padding:0 5%}
+.node{background:#fff;border:1px solid #d7dcdb;border-radius:.5rem;padding:1rem 1.2rem;margin:.75rem 0}
+.node h2{margin:0 0 .35rem;font-size:1.05rem;letter-spacing:-.01em}
+.node a{color:#254a5d;text-decoration:underline;text-underline-offset:.2em}
+.node a:hover{color:#163243}
+.tag{display:inline-block;background:#eef4f6;color:#254a5d;padding:.1rem .45rem;border-radius:4px;font-size:.75rem;margin-right:.4rem}
+footer{border-top:1px solid #d7dcdb;padding:1.5rem 5%;text-align:center;color:#435b68;font-size:.9rem;background:#fff;margin-top:2rem}
 footer nav.legal-links{margin-top:.5rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
-footer a{color:#0066cc;text-decoration:none}
-footer a:hover{text-decoration:underline}
+footer a{color:#254a5d;text-decoration:underline;text-underline-offset:.2em}
+footer a:hover{color:#163243}
 </style>
 </head>
 <body>
-<header class="topbar">
-  <a class="wordmark" href="/" aria-label="Proxenos X – Startseite">
-    Proxenos <span>X</span>
-  </a>
-  <div class="header-actions">
-    <input id="search" type="search" placeholder="Suche …" autofocus>
+<header class="masthead">
+  <div style="display:flex;align-items:center;gap:1rem">
+    <a class="brand" href="/" aria-label="Proxenos X – Startseite">
+      <img src="https://wissen.b2badgen.com/proxenos-logo.png" alt="Proxenos" onerror="this.style.display='none'">
+      <span>X</span>
+    </a>
+    <div class="header-actions">
+      <input id="search" type="search" placeholder="Suche …" autofocus>
+    </div>
   </div>
 </header>
 <main id="results"></main>
