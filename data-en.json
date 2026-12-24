@@ -1,0 +1,1156 @@
+[
+  {
+    "id": "portal-maenner",
+    "title": "Proxenos for Men",
+    "tags": [
+      "Portal"
+    ],
+    "desc": "Reading room and portraits on role models. Year selection 2026.",
+    "url": "https://maenner.interaktivierung.net/"
+  },
+  {
+    "id": "portal-frauen",
+    "title": "Proxenos for Women",
+    "tags": [
+      "Portal"
+    ],
+    "desc": "Reading room and portraits. Year selection 2026.",
+    "url": "https://frauen.interaktivierung.net/"
+  },
+  {
+    "id": "portal-euaigf",
+    "title": "EU AI Gigafactories",
+    "tags": [
+      "Portal",
+      "AI",
+      "Europe"
+    ],
+    "desc": "Research monitor on AI Factories and Gigafactories.",
+    "url": "https://euaigf.b2badgen.com/"
+  },
+  {
+    "id": "portal-europa",
+    "title": "Proxenos Europe",
+    "tags": [
+      "Portal",
+      "Europe"
+    ],
+    "desc": "Country directory and market research.",
+    "url": "https://europa.interaktivierung.net/"
+  },
+  {
+    "id": "portal-wissen",
+    "title": "Proxenos Knowledge Graph (existing)",
+    "tags": [
+      "Portal"
+    ],
+    "desc": "Existing graph with approx. 8,900 nodes.",
+    "url": "https://wissen.b2badgen.com/"
+  },
+  {
+    "id": "portal-academy",
+    "title": "Proxenos Academy",
+    "tags": [
+      "Portal"
+    ],
+    "desc": "Marketing and Media for brand teams.",
+    "url": "https://academy.interaktivierung.net/"
+  },
+  {
+    "id": "portal-smarttech",
+    "title": "Proxenos Media · SmartTech",
+    "tags": [
+      "Portal"
+    ],
+    "desc": "Technology knowledge catalog.",
+    "url": "https://smarttech.b2badgen.com/"
+  },
+  {
+    "id": "portal-atlas",
+    "title": "Proxenos Interactive · Atlas",
+    "tags": [
+      "Portal"
+    ],
+    "desc": "Atlas and interactive content.",
+    "url": "https://atlas.b2badgen.com/"
+  },
+  {
+    "id": "portal-americas",
+    "title": "Proxenos Americas",
+    "tags": [
+      "Portal"
+    ],
+    "desc": "Regional portal Americas.",
+    "url": "https://americas.interaktivierung.net/"
+  },
+  {
+    "id": "portal-apac",
+    "title": "Proxenos APAC · Hong Kong",
+    "tags": [
+      "Portal"
+    ],
+    "desc": "Regional portal APAC.",
+    "url": "https://caleb.interaktivierung.net/"
+  },
+  {
+    "id": "portal-boomer",
+    "title": "Proxenos for Boomers",
+    "tags": [
+      "Portal"
+    ],
+    "desc": "Reading room for boomers.",
+    "url": "https://karl.interaktivierung.net/"
+  },
+  {
+    "id": "person-luis-von-ahn",
+    "title": "Luis Von Ahn",
+    "tags": [
+      "Person",
+      "Men",
+      "YearSelection"
+    ],
+    "desc": "Year selection 2026 profile.",
+    "url": "https://maenner.interaktivierung.net/profile/luis-von-ahn/"
+  },
+  {
+    "id": "person-greg-jackson",
+    "title": "Greg Jackson",
+    "tags": [
+      "Person",
+      "Men",
+      "YearSelection"
+    ],
+    "desc": "Year selection 2026 profile.",
+    "url": "https://maenner.interaktivierung.net/profile/greg-jackson/"
+  },
+  {
+    "id": "person-chris-lintott",
+    "title": "Chris Lintott",
+    "tags": [
+      "Person",
+      "Men",
+      "YearSelection"
+    ],
+    "desc": "Year selection 2026 profile.",
+    "url": "https://maenner.interaktivierung.net/profile/chris-lintott/"
+  },
+  {
+    "id": "person-benedict-cumberbatch",
+    "title": "Benedict Cumberbatch",
+    "tags": [
+      "Person",
+      "Men",
+      "YearSelection"
+    ],
+    "desc": "Year selection 2026 profile.",
+    "url": "https://maenner.interaktivierung.net/profile/benedict-cumberbatch/"
+  },
+  {
+    "id": "person-antonio-guterres",
+    "title": "Antonio Guterres",
+    "tags": [
+      "Person",
+      "Men",
+      "YearSelection"
+    ],
+    "desc": "Year selection 2026 profile.",
+    "url": "https://maenner.interaktivierung.net/profile/antonio-guterres/"
+  },
+  {
+    "id": "person-tim-latimer",
+    "title": "Tim Latimer",
+    "tags": [
+      "Person",
+      "Men",
+      "YearSelection"
+    ],
+    "desc": "Year selection 2026 profile.",
+    "url": "https://maenner.interaktivierung.net/profile/tim-latimer/"
+  },
+  {
+    "id": "person-tristan-buckmaster",
+    "title": "Tristan Buckmaster",
+    "tags": [
+      "Person",
+      "Men",
+      "YearSelection"
+    ],
+    "desc": "Year selection 2026 profile.",
+    "url": "https://maenner.interaktivierung.net/profile/tristan-buckmaster/"
+  },
+  {
+    "id": "person-santiago-gowland",
+    "title": "Santiago Gowland",
+    "tags": [
+      "Person",
+      "Men",
+      "YearSelection"
+    ],
+    "desc": "Year selection 2026 profile.",
+    "url": "https://maenner.interaktivierung.net/profile/santiago-gowland/"
+  },
+  {
+    "id": "person-lucas-chancel",
+    "title": "Lucas Chancel",
+    "tags": [
+      "Person",
+      "Men",
+      "YearSelection"
+    ],
+    "desc": "Year selection 2026 profile.",
+    "url": "https://maenner.interaktivierung.net/profile/lucas-chancel/"
+  },
+  {
+    "id": "person-michael-osterholm",
+    "title": "Michael Osterholm",
+    "tags": [
+      "Person",
+      "Men",
+      "YearSelection"
+    ],
+    "desc": "Year selection 2026 profile.",
+    "url": "https://maenner.interaktivierung.net/profile/michael-osterholm/"
+  },
+  {
+    "id": "person-joy-buolamwini",
+    "title": "Joy Buolamwini",
+    "tags": [
+      "Person",
+      "Women",
+      "YearSelection"
+    ],
+    "desc": "Year selection 2026 profile.",
+    "url": "https://frauen.interaktivierung.net/profile/joy-buolamwini/"
+  },
+  {
+    "id": "person-katalin-kariko",
+    "title": "Katalin Kariko",
+    "tags": [
+      "Person",
+      "Women",
+      "YearSelection"
+    ],
+    "desc": "Year selection 2026 profile.",
+    "url": "https://frauen.interaktivierung.net/profile/katalin-kariko/"
+  },
+  {
+    "id": "person-mary-robinson",
+    "title": "Mary Robinson",
+    "tags": [
+      "Person",
+      "Women",
+      "YearSelection"
+    ],
+    "desc": "Year selection 2026 profile.",
+    "url": "https://frauen.interaktivierung.net/profile/mary-robinson/"
+  },
+  {
+    "id": "person-samantha-burgess",
+    "title": "Samantha Burgess",
+    "tags": [
+      "Person",
+      "Women",
+      "YearSelection"
+    ],
+    "desc": "Year selection 2026 profile.",
+    "url": "https://frauen.interaktivierung.net/profile/samantha-burgess/"
+  },
+  {
+    "id": "person-laurence-tubiana",
+    "title": "Laurence Tubiana",
+    "tags": [
+      "Person",
+      "Women",
+      "YearSelection"
+    ],
+    "desc": "Year selection 2026 profile.",
+    "url": "https://frauen.interaktivierung.net/profile/laurence-tubiana/"
+  },
+  {
+    "id": "person-juliet-rothenberg",
+    "title": "Juliet Rothenberg",
+    "tags": [
+      "Person",
+      "Women",
+      "YearSelection"
+    ],
+    "desc": "Year selection 2026 profile.",
+    "url": "https://frauen.interaktivierung.net/profile/juliet-rothenberg/"
+  },
+  {
+    "id": "person-marie-roseline-belizaire",
+    "title": "Marie Roseline Belizaire",
+    "tags": [
+      "Person",
+      "Women",
+      "YearSelection"
+    ],
+    "desc": "Year selection 2026 profile.",
+    "url": "https://frauen.interaktivierung.net/profile/marie-roseline-belizaire/"
+  },
+  {
+    "id": "person-kirsten-schuijt",
+    "title": "Kirsten Schuijt",
+    "tags": [
+      "Person",
+      "Women",
+      "YearSelection"
+    ],
+    "desc": "Year selection 2026 profile.",
+    "url": "https://frauen.interaktivierung.net/profile/kirsten-schuijt/"
+  },
+  {
+    "id": "person-fiame-naomi-mataafa",
+    "title": "Fiame Naomi Mataafa",
+    "tags": [
+      "Person",
+      "Women",
+      "YearSelection"
+    ],
+    "desc": "Year selection 2026 profile.",
+    "url": "https://frauen.interaktivierung.net/profile/fiame-naomi-mataafa/"
+  },
+  {
+    "id": "person-tenzin-seldon",
+    "title": "Tenzin Seldon",
+    "tags": [
+      "Person",
+      "Women",
+      "YearSelection"
+    ],
+    "desc": "Year selection 2026 profile.",
+    "url": "https://frauen.interaktivierung.net/profile/tenzin-seldon/"
+  },
+  {
+    "id": "topic-ai-sovereignty",
+    "title": "Technological Sovereignty",
+    "tags": [
+      "Topic"
+    ],
+    "desc": "Topic from Proxenos context.",
+    "url": "https://euaigf.b2badgen.com/"
+  },
+  {
+    "id": "topic-lead-gen",
+    "title": "B2B Lead Generation",
+    "tags": [
+      "Topic"
+    ],
+    "desc": "Topic from Proxenos context.",
+    "url": "https://www.b2badgen.com/"
+  },
+  {
+    "id": "topic-knowledge-graph",
+    "title": "Knowledge Graph",
+    "tags": [
+      "Topic"
+    ],
+    "desc": "Topic from Proxenos context.",
+    "url": "https://wissen.b2badgen.com/"
+  },
+  {
+    "id": "topic-eurohpc",
+    "title": "EuroHPC",
+    "tags": [
+      "Topic"
+    ],
+    "desc": "Topic from Proxenos context.",
+    "url": "https://euaigf.b2badgen.com/"
+  },
+  {
+    "id": "topic-data-centers",
+    "title": "Data Centers",
+    "tags": [
+      "Topic"
+    ],
+    "desc": "Topic from Proxenos context.",
+    "url": "https://euaigf.b2badgen.com/"
+  },
+  {
+    "id": "topic-gender-roles",
+    "title": "Role Models",
+    "tags": [
+      "Topic"
+    ],
+    "desc": "Topic from Proxenos context.",
+    "url": "https://maenner.interaktivierung.net/"
+  },
+  {
+    "id": "topic-postmoderne",
+    "title": "Postmodern Society",
+    "tags": [
+      "Topic"
+    ],
+    "desc": "Topic from Proxenos context.",
+    "url": "https://maenner.interaktivierung.net/"
+  },
+  {
+    "id": "topic-truth-seeking",
+    "title": "Truth-seeking",
+    "tags": [
+      "Topic"
+    ],
+    "desc": "Topic from Proxenos context.",
+    "url": "https://www.interaktivierung.net/"
+  },
+  {
+    "id": "topic-scoring",
+    "title": "Scoring System 0-100",
+    "tags": [
+      "Topic"
+    ],
+    "desc": "Topic from Proxenos context.",
+    "url": "https://maenner.interaktivierung.net/jahresauswahl-2026/"
+  },
+  {
+    "id": "topic-jahresauswahl",
+    "title": "Year Selection 2026",
+    "tags": [
+      "Topic"
+    ],
+    "desc": "Topic from Proxenos context.",
+    "url": "https://maenner.interaktivierung.net/jahresauswahl-2026/"
+  },
+  {
+    "id": "place-schweinfurt",
+    "title": "Schweinfurt (Conn Barracks)",
+    "tags": [
+      "Place"
+    ],
+    "desc": "Location or reference site.",
+    "url": "https://euaigf.b2badgen.com/"
+  },
+  {
+    "id": "place-sines",
+    "title": "Sines (Portugal)",
+    "tags": [
+      "Place"
+    ],
+    "desc": "Location or reference site.",
+    "url": "https://euaigf.b2badgen.com/"
+  },
+  {
+    "id": "place-mora-la-nova",
+    "title": "Móra la Nova",
+    "tags": [
+      "Place"
+    ],
+    "desc": "Location or reference site.",
+    "url": "https://euaigf.b2badgen.com/"
+  },
+  {
+    "id": "place-augsburg",
+    "title": "Augsburg",
+    "tags": [
+      "Place"
+    ],
+    "desc": "Location or reference site.",
+    "url": "https://europa.interaktivierung.net/"
+  },
+  {
+    "id": "place-luxembourg",
+    "title": "Luxembourg",
+    "tags": [
+      "Place"
+    ],
+    "desc": "Location or reference site.",
+    "url": "https://europa.interaktivierung.net/"
+  },
+  {
+    "id": "place-berlin",
+    "title": "Berlin",
+    "tags": [
+      "Place"
+    ],
+    "desc": "Location or reference site.",
+    "url": "https://europa.interaktivierung.net/"
+  },
+  {
+    "id": "place-frankfurt",
+    "title": "Frankfurt",
+    "tags": [
+      "Place"
+    ],
+    "desc": "Location or reference site.",
+    "url": "https://euaigf.b2badgen.com/"
+  },
+  {
+    "id": "place-maritsa",
+    "title": "Maritsa (Bulgarien)",
+    "tags": [
+      "Place"
+    ],
+    "desc": "Location or reference site.",
+    "url": "https://euaigf.b2badgen.com/"
+  },
+  {
+    "id": "country-deutschland",
+    "title": "Deutschland",
+    "tags": [
+      "Country",
+      "Europe"
+    ],
+    "desc": "Country in the Proxenos Europe directory.",
+    "url": "https://europa.interaktivierung.net/"
+  },
+  {
+    "id": "country-frankreich",
+    "title": "Frankreich",
+    "tags": [
+      "Country",
+      "Europe"
+    ],
+    "desc": "Country in the Proxenos Europe directory.",
+    "url": "https://europa.interaktivierung.net/"
+  },
+  {
+    "id": "country-italien",
+    "title": "Italien",
+    "tags": [
+      "Country",
+      "Europe"
+    ],
+    "desc": "Country in the Proxenos Europe directory.",
+    "url": "https://europa.interaktivierung.net/"
+  },
+  {
+    "id": "country-spanien",
+    "title": "Spanien",
+    "tags": [
+      "Country",
+      "Europe"
+    ],
+    "desc": "Country in the Proxenos Europe directory.",
+    "url": "https://europa.interaktivierung.net/"
+  },
+  {
+    "id": "country-polen",
+    "title": "Polen",
+    "tags": [
+      "Country",
+      "Europe"
+    ],
+    "desc": "Country in the Proxenos Europe directory.",
+    "url": "https://europa.interaktivierung.net/"
+  },
+  {
+    "id": "country-niederlande",
+    "title": "Niederlande",
+    "tags": [
+      "Country",
+      "Europe"
+    ],
+    "desc": "Country in the Proxenos Europe directory.",
+    "url": "https://europa.interaktivierung.net/"
+  },
+  {
+    "id": "country-schweden",
+    "title": "Schweden",
+    "tags": [
+      "Country",
+      "Europe"
+    ],
+    "desc": "Country in the Proxenos Europe directory.",
+    "url": "https://europa.interaktivierung.net/"
+  },
+  {
+    "id": "country-finnland",
+    "title": "Finnland",
+    "tags": [
+      "Country",
+      "Europe"
+    ],
+    "desc": "Country in the Proxenos Europe directory.",
+    "url": "https://europa.interaktivierung.net/"
+  },
+  {
+    "id": "country-portugal",
+    "title": "Portugal",
+    "tags": [
+      "Country",
+      "Europe"
+    ],
+    "desc": "Country in the Proxenos Europe directory.",
+    "url": "https://europa.interaktivierung.net/"
+  },
+  {
+    "id": "country-griechenland",
+    "title": "Griechenland",
+    "tags": [
+      "Country",
+      "Europe"
+    ],
+    "desc": "Country in the Proxenos Europe directory.",
+    "url": "https://europa.interaktivierung.net/"
+  },
+  {
+    "id": "country-tschechien",
+    "title": "Tschechien",
+    "tags": [
+      "Country",
+      "Europe"
+    ],
+    "desc": "Country in the Proxenos Europe directory.",
+    "url": "https://europa.interaktivierung.net/"
+  },
+  {
+    "id": "country-oesterreich",
+    "title": "Österreich",
+    "tags": [
+      "Country",
+      "Europe"
+    ],
+    "desc": "Country in the Proxenos Europe directory.",
+    "url": "https://europa.interaktivierung.net/"
+  },
+  {
+    "id": "country-schweiz",
+    "title": "Schweiz",
+    "tags": [
+      "Country",
+      "Europe"
+    ],
+    "desc": "Country in the Proxenos Europe directory.",
+    "url": "https://europa.interaktivierung.net/"
+  },
+  {
+    "id": "country-belgien",
+    "title": "Belgien",
+    "tags": [
+      "Country",
+      "Europe"
+    ],
+    "desc": "Country in the Proxenos Europe directory.",
+    "url": "https://europa.interaktivierung.net/"
+  },
+  {
+    "id": "country-daenemark",
+    "title": "Dänemark",
+    "tags": [
+      "Country",
+      "Europe"
+    ],
+    "desc": "Country in the Proxenos Europe directory.",
+    "url": "https://europa.interaktivierung.net/"
+  },
+  {
+    "id": "x-euaigf",
+    "title": "X: euaigf.b2badgen.com vorgestellt",
+    "tags": [
+      "X"
+    ],
+    "desc": "Selected post by @erloesung.",
+    "x": "https://x.com/erloesung/status/2135059896047665556"
+  },
+  {
+    "id": "x-proxenos-engine",
+    "title": "X: Proxenos knowledge engine",
+    "tags": [
+      "X"
+    ],
+    "desc": "Selected post by @erloesung.",
+    "x": "https://x.com/erloesung/status/2134505136038805932"
+  },
+  {
+    "id": "x-tech-stack",
+    "title": "X: Tech-Stack für KI-Projekte",
+    "tags": [
+      "X"
+    ],
+    "desc": "Selected post by @erloesung.",
+    "x": "https://x.com/erloesung/status/2134315145245651210"
+  },
+  {
+    "id": "x-soeder",
+    "title": "X: Kommentar zu Söder / Schweinfurt",
+    "tags": [
+      "X"
+    ],
+    "desc": "Selected post by @erloesung.",
+    "x": "https://x.com/erloesung/status/2134956268250914904"
+  },
+  {
+    "id": "x-sales",
+    "title": "X: Sales Engineering",
+    "tags": [
+      "X"
+    ],
+    "desc": "Selected post by @erloesung.",
+    "x": "https://x.com/erloesung/status/2135857521378349520"
+  },
+  {
+    "id": "extra-5",
+    "title": "Reinhard Marx",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://grokipedia.com/page/Reinhard_Marx"
+  },
+  {
+    "id": "extra-6",
+    "title": "Soziallehre",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://grokipedia.com/page/Reinhard_Marx"
+  },
+  {
+    "id": "extra-7",
+    "title": "Synodaler Weg",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://grokipedia.com/page/Reinhard_Marx"
+  },
+  {
+    "id": "extra-8",
+    "title": "Deutsche Telekom",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://euaigf.b2badgen.com/"
+  },
+  {
+    "id": "extra-9",
+    "title": "Schwarz-Gruppe",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://euaigf.b2badgen.com/"
+  },
+  {
+    "id": "extra-10",
+    "title": "Ionos",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://euaigf.b2badgen.com/"
+  },
+  {
+    "id": "extra-11",
+    "title": "Hochtief",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://euaigf.b2badgen.com/"
+  },
+  {
+    "id": "extra-12",
+    "title": "PPC Griechenland",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://euaigf.b2badgen.com/"
+  },
+  {
+    "id": "extra-13",
+    "title": "SETT Spanien",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://euaigf.b2badgen.com/"
+  },
+  {
+    "id": "extra-14",
+    "title": "Telefónica",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://euaigf.b2badgen.com/"
+  },
+  {
+    "id": "extra-15",
+    "title": "Start Campus",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://euaigf.b2badgen.com/"
+  },
+  {
+    "id": "extra-16",
+    "title": "Hermes Data Center",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://euaigf.b2badgen.com/"
+  },
+  {
+    "id": "extra-17",
+    "title": "Titan Maritsa",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://euaigf.b2badgen.com/"
+  },
+  {
+    "id": "extra-18",
+    "title": "LUMI-AI",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://euaigf.b2badgen.com/"
+  },
+  {
+    "id": "extra-19",
+    "title": "HammerHAI",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://euaigf.b2badgen.com/"
+  },
+  {
+    "id": "extra-20",
+    "title": "IT4LIA",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://euaigf.b2badgen.com/"
+  },
+  {
+    "id": "extra-21",
+    "title": "Grokipedia",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://grokipedia.com/"
+  },
+  {
+    "id": "extra-22",
+    "title": "SmartTech Catalog",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://smarttech.b2badgen.com/"
+  },
+  {
+    "id": "extra-23",
+    "title": "B2B Media Group",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://www.b2badgen.com/"
+  },
+  {
+    "id": "extra-24",
+    "title": "Thomas Wingenfeld",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://www.interaktivierung.net/"
+  },
+  {
+    "id": "extra-25",
+    "title": "@erloesung",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://x.com/erloesung"
+  },
+  {
+    "id": "extra-26",
+    "title": "interaktivierung.net",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://www.interaktivierung.net/"
+  },
+  {
+    "id": "extra-27",
+    "title": "Proxenos Skills by Design",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://www.interaktivierung.net/"
+  },
+  {
+    "id": "extra-30",
+    "title": "Academy Migration",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://academy.interaktivierung.net/"
+  },
+  {
+    "id": "extra-31",
+    "title": "Proxenos.com",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://proxenos.com/"
+  },
+  {
+    "id": "extra-32",
+    "title": "kommerziell",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://proxenos.com/"
+  },
+  {
+    "id": "extra-33",
+    "title": "Männer-Welten",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://maenner.interaktivierung.net/"
+  },
+  {
+    "id": "extra-34",
+    "title": "Frauen-Welten",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://frauen.interaktivierung.net/"
+  },
+  {
+    "id": "extra-35",
+    "title": "Boomer Karl",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://karl.interaktivierung.net/"
+  },
+  {
+    "id": "extra-36",
+    "title": "Americas Portal",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://americas.interaktivierung.net/"
+  },
+  {
+    "id": "extra-37",
+    "title": "APAC Caleb",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://caleb.interaktivierung.net/"
+  },
+  {
+    "id": "extra-38",
+    "title": "Europa Portal",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://europa.interaktivierung.net/"
+  },
+  {
+    "id": "extra-39",
+    "title": "Wissensgraph Verbindungen",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://wissen.b2badgen.com/"
+  },
+  {
+    "id": "extra-40",
+    "title": "Lesetipp",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://wissen.b2badgen.com/"
+  },
+  {
+    "id": "extra-41",
+    "title": "Abschnitt",
+    "tags": [
+      "Context"
+    ],
+    "desc": "Supplementary node from project and world knowledge.",
+    "url": "https://wissen.b2badgen.com/"
+  },
+  {
+    "id": "wissen-maenner",
+    "title": "Proxenos für Männer (Wissen)",
+    "tags": [
+      "Knowledge",
+      "Portal"
+    ],
+    "desc": "Porträts und Fallstudien zu Rollenbildern.",
+    "url": "https://wissen.b2badgen.com/k/0/"
+  },
+  {
+    "id": "wissen-academy",
+    "title": "Proxenos Academy (Wissen)",
+    "tags": [
+      "Knowledge",
+      "Portal"
+    ],
+    "desc": "Lernwege und Praxisfälle für Marketing und Media.",
+    "url": "https://wissen.b2badgen.com/k/1/"
+  },
+  {
+    "id": "wissen-apac",
+    "title": "Proxenos APAC · Hongkong (Wissen)",
+    "tags": [
+      "Knowledge",
+      "Portal"
+    ],
+    "desc": "Marktrecherche und Vertrieb in Hongkong.",
+    "url": "https://wissen.b2badgen.com/k/3/"
+  },
+  {
+    "id": "wissen-physik",
+    "title": "Physik und Religionen (Wissen)",
+    "tags": [
+      "Knowledge",
+      "Portal"
+    ],
+    "desc": "Messungen, Weltbilder und religiöse Traditionen.",
+    "url": "https://wissen.b2badgen.com/k/6/"
+  },
+  {
+    "id": "wissen-frauen",
+    "title": "Proxenos für Frauen (Wissen)",
+    "tags": [
+      "Knowledge",
+      "Portal"
+    ],
+    "desc": "Personen und Begriffe aus Frauen-Welten.",
+    "url": "https://wissen.b2badgen.com/k/14/"
+  },
+  {
+    "id": "wissen-euaigf",
+    "title": "EU AI Factories (Wissen)",
+    "tags": [
+      "Knowledge",
+      "Portal"
+    ],
+    "desc": "Kandidaturen, Standorte und Konsortien.",
+    "url": "https://wissen.b2badgen.com/k/15/"
+  },
+  {
+    "id": "wissen-atlas",
+    "title": "Proxenos Interactive · Atlas (Wissen)",
+    "tags": [
+      "Knowledge",
+      "Portal"
+    ],
+    "desc": "Fallstudien zu digitalen Geschäftsmodellen.",
+    "url": "https://wissen.b2badgen.com/k/17/"
+  },
+  {
+    "id": "wissen-smarttech",
+    "title": "Proxenos Media · SmartTech (Wissen)",
+    "tags": [
+      "Knowledge",
+      "Portal"
+    ],
+    "desc": "Anbieter, Fachartikel und Regionen.",
+    "url": "https://wissen.b2badgen.com/k/741/"
+  },
+  {
+    "id": "wissen-americas",
+    "title": "Proxenos Americas (Wissen)",
+    "tags": [
+      "Knowledge",
+      "Portal"
+    ],
+    "desc": "Regionalportal für die Americas.",
+    "url": "https://wissen.b2badgen.com/k/16902/"
+  },
+  {
+    "id": "wissen-grokipedia",
+    "title": "Grokipedia · externe Quellen (Wissen)",
+    "tags": [
+      "Knowledge",
+      "Portal"
+    ],
+    "desc": "Externe Recherchequellen.",
+    "url": "https://wissen.b2badgen.com/k/15778/"
+  },
+  {
+    "id": "stack-page",
+    "title": "Technischer Stack und Vorgehen",
+    "tags": [
+      "Topic",
+      "Meta"
+    ],
+    "desc": "Kurze Beschreibung des Stacks und der redaktionellen Arbeitsweise von Proxenos X.",
+    "url": "https://x.interaktivierung.net/stack.html"
+  },
+  {
+    "id": "oracle-skydance",
+    "title": "Oracle und Skydance",
+    "tags": [
+      "Topic",
+      "Medien",
+      "Technologie"
+    ],
+    "desc": "Zusammenspiel von Cloud-Infrastruktur, KI und Medienkonzern nach den Zusammenschlüssen mit Paramount und Warner Bros. Discovery.",
+    "url": "https://atlas.b2badgen.com/interaktivierung/p/oracle-inkl-paramount-global.html"
+  },
+  {
+    "id": "skydance-corp",
+    "title": "Skydance Corporation",
+    "tags": [
+      "Unternehmen",
+      "Medien"
+    ],
+    "desc": "Medienkonzern nach Zusammenschluss mit Paramount Global (2025) und Übernahme von Warner Bros. Discovery (2026).",
+    "url": "https://wissen.b2badgen.com/k/12594/"
+  },
+  {
+    "id": "oracle-cloud",
+    "title": "Oracle Cloud Infrastructure",
+    "tags": [
+      "Technologie",
+      "Cloud",
+      "AI"
+    ],
+    "desc": "Cloud- und KI-Infrastruktur von Oracle. Relevant für die Geschäftsbeziehung mit Skydance.",
+    "url": "https://www.oracle.com/cloud/"
+  },
+  {
+    "id": "larry-ellison",
+    "title": "Larry Ellison",
+    "tags": [
+      "Person"
+    ],
+    "desc": "Gründer und CTO von Oracle. Personelle Verbindung zur Familie Ellison und Skydance.",
+    "url": "https://www.oracle.com/corporate/executives/larry-ellison/"
+  },
+  {
+    "id": "david-ellison",
+    "title": "David Ellison",
+    "tags": [
+      "Person"
+    ],
+    "desc": "Chairman und CEO von Skydance Corporation.",
+    "url": "https://wissen.b2badgen.com/k/6099/"
+  }
+]
