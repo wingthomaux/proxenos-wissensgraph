@@ -17,11 +17,14 @@ body{margin:0;color:#163243;background:#F5F3F0;font:1rem/1.6 Inter,system-ui,-ap
 .header-actions{margin-left:auto;display:flex;align-items:center}
 #search{font:inherit;background:#fff;border:1px solid #aebdc0;color:#163243;padding:.6rem .9rem;border-radius:.5rem;min-width:200px}
 main{max-width:1040px;margin:2rem auto;padding:0 5%}
-.node{background:#fff;border:1px solid #d7dcdb;border-radius:.5rem;padding:1rem 1.2rem;margin:.75rem 0}
-.node h2{margin:0 0 .35rem;font-size:1.05rem;letter-spacing:-.01em}
+.group{margin:2.5rem 0}
+.group h2{font-size:1.35rem;margin:0 0 1rem;border-bottom:2px solid #D7B35F;padding-bottom:.3rem}
+.group-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:.75rem}
+.node{background:#fff;border:1px solid #d7dcdb;border-radius:.5rem;padding:.9rem 1rem}
+.node h3{margin:0 0 .3rem;font-size:1rem}
 .node a{color:#254a5d;text-decoration:underline;text-underline-offset:.2em}
 .node a:hover{color:#163243}
-.tag{display:inline-block;background:#eef4f6;color:#254a5d;padding:.1rem .45rem;border-radius:4px;font-size:.75rem;margin-right:.4rem}
+.tag{display:inline-block;background:#eef4f6;color:#254a5d;padding:.05rem .4rem;border-radius:4px;font-size:.7rem;margin-right:.3rem}
 footer{border-top:1px solid #d7dcdb;padding:1.5rem 5%;text-align:center;color:#435b68;font-size:.9rem;background:#fff;margin-top:2rem}
 footer nav.legal-links{margin-top:.5rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
 footer a{color:#254a5d;text-decoration:underline;text-underline-offset:.2em}
@@ -52,25 +55,44 @@ footer a:hover{color:#163243}
 </footer>
 <script>
 let nodes = [];
+const groups = [
+  {title:"Portale", filter: n => n.tags?.includes("Portal")},
+  {title:"Personen · Jahresauswahl", filter: n => n.tags?.includes("Jahresauswahl")},
+  {title:"Themen", filter: n => n.tags?.includes("Thema")},
+  {title:"Orte", filter: n => n.tags?.includes("Ort")},
+  {title:"Länder", filter: n => n.tags?.includes("Land")},
+  {title:"X-Posts", filter: n => n.tags?.includes("X")},
+  {title:"Weiteres", filter: n => n.tags?.includes("Kontext")},
+];
 async function load(){
   const r = await fetch('data.json');
   nodes = await r.json();
-  render(nodes);
+  render();
 }
-function render(list){
-  const q = document.getElementById('search').value.toLowerCase();
-  const filtered = q ? list.filter(n => (n.title + n.desc + (n.tags||[]).join(' ')).toLowerCase().includes(q)) : list;
-  document.getElementById('results').innerHTML = filtered.map(n => `
-    <article class="node">
-      <h2>${escape(n.title)}</h2>
-      <div>${(n.tags||[]).map(t=>`<span class="tag">${escape(t)}</span>`).join('')}</div>
-      <p>${escape(n.desc||'')}</p>
-      ${n.url ? `<a href="${n.url}" target="_blank" rel="noopener">Quelle ↗</a>` : ''}
-      ${n.x ? `<a href="${n.x}" target="_blank" rel="noopener">X-Post ↗</a>` : ''}
-    </article>
-  `).join('') || '<p>Keine Treffer.</p>';
+function render(){
+  const q = document.getElementById('search').value.toLowerCase().trim();
+  const root = document.getElementById('results');
+  if(q){
+    const filtered = nodes.filter(n => (n.title + n.desc + (n.tags||[]).join(' ')).toLowerCase().includes(q));
+    root.innerHTML = `<div class="group"><h2>Suchergebnisse</h2><div class="group-grid">${filtered.map(card).join('') || '<p>Keine Treffer.</p>'}</div></div>`;
+    return;
+  }
+  root.innerHTML = groups.map(g => {
+    const list = nodes.filter(g.filter);
+    if(!list.length) return '';
+    return `<section class="group"><h2>${g.title}</h2><div class="group-grid">${list.map(card).join('')}</div></section>`;
+  }).join('');
 }
-document.getElementById('search').addEventListener('input', ()=>render(nodes));
+function card(n){
+  return `<article class="node">
+    <h3>${escape(n.title)}</h3>
+    <div>${(n.tags||[]).map(t=>`<span class="tag">${escape(t)}</span>`).join('')}</div>
+    <p style="margin:.4rem 0 .6rem;font-size:.9rem;color:#435b68">${escape(n.desc||'')}</p>
+    ${n.url ? `<a href="${n.url}" target="_blank" rel="noopener">Quelle ↗</a>` : ''}
+    ${n.x ? `<a href="${n.x}" target="_blank" rel="noopener">X-Post ↗</a>` : ''}
+  </article>`;
+}
+document.getElementById('search').addEventListener('input', render);
 function escape(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&','<':'<','>':'>','"':'"',"'":'&#39;'}[c]))}
 load();
 </script>
