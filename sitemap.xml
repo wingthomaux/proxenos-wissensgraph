@@ -2449,6 +2449,542 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://x.interaktivierung.net/k/vercel</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/vercel"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/vercel"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/cloudflare</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/cloudflare"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/cloudflare"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/github</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/github"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/github"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/microsoft</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/microsoft"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/microsoft"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/openai</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/openai"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/openai"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/anthropic</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/anthropic"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/anthropic"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/spacex</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/spacex"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/spacex"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/google</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/google"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/google"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/meta</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/meta"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/meta"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/zapier</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/zapier"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/zapier"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/shopify</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/shopify"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/shopify"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/atlassian</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/atlassian"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/atlassian"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/figma</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/figma"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/figma"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/elevenlabs</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/elevenlabs"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/elevenlabs"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/n8n</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/n8n"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/n8n"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/onesignal</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/onesignal"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/onesignal"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/logto</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/logto"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/logto"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/adops-online</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/adops-online"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/adops-online"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/althaller-communication</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/althaller-communication"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/althaller-communication"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/eu-frontier-anbieter-index</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/eu-frontier-anbieter-index"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/eu-frontier-anbieter-index"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/guillermo-rauch</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/guillermo-rauch"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/guillermo-rauch"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/jeanne-dewitt-grosser</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/jeanne-dewitt-grosser"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/jeanne-dewitt-grosser"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/matthew-prince</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/matthew-prince"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/matthew-prince"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/michelle-zatlyn</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/michelle-zatlyn"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/michelle-zatlyn"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/thomas-seifert</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/thomas-seifert"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/thomas-seifert"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/dane-knecht</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/dane-knecht"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/dane-knecht"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/kyle-daigle</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/kyle-daigle"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/kyle-daigle"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/vladimir-fedorov</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/vladimir-fedorov"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/vladimir-fedorov"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/richard-paik</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/richard-paik"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/richard-paik"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/satya-nadella</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/satya-nadella"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/satya-nadella"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/amy-hood</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/amy-hood"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/amy-hood"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/brad-smith</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/brad-smith"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/brad-smith"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/sam-altman</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/sam-altman"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/sam-altman"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/greg-brockman</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/greg-brockman"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/greg-brockman"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/sarah-friar</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/sarah-friar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/sarah-friar"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/dario-amodei</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/dario-amodei"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/dario-amodei"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/daniela-amodei</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/daniela-amodei"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/daniela-amodei"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/krishna-rao</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/krishna-rao"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/krishna-rao"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/elon-musk</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/elon-musk"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/elon-musk"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/gwynne-shotwell</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/gwynne-shotwell"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/gwynne-shotwell"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/bret-johnsen</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/bret-johnsen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/bret-johnsen"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/sundar-pichai</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/sundar-pichai"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/sundar-pichai"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/anat-ashkenazi</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/anat-ashkenazi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/anat-ashkenazi"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/ruth-porat</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/ruth-porat"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/ruth-porat"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/mark-zuckerberg</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/mark-zuckerberg"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/mark-zuckerberg"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/susan-li</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/susan-li"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/susan-li"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/javier-olivan</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/javier-olivan"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/javier-olivan"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/andrew-bosworth</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/andrew-bosworth"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/andrew-bosworth"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/dina-powell-mccormick</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/dina-powell-mccormick"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/dina-powell-mccormick"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/wade-foster</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/wade-foster"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/wade-foster"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/bryan-helmig</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/bryan-helmig"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/bryan-helmig"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/tobias-lutke</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/tobias-lutke"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/tobias-lutke"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/harley-finkelstein</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/harley-finkelstein"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/harley-finkelstein"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/jeff-hoffmeister</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/jeff-hoffmeister"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/jeff-hoffmeister"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/jessica-hertz</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/jessica-hertz"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/jessica-hertz"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/mike-cannon-brookes</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/mike-cannon-brookes"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/mike-cannon-brookes"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/james-chuong</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/james-chuong"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/james-chuong"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/dylan-field</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/dylan-field"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/dylan-field"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/praveer-melwani</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/praveer-melwani"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/praveer-melwani"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/kris-rasmussen</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/kris-rasmussen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/kris-rasmussen"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/mati-staniszewski</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/mati-staniszewski"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/mati-staniszewski"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/piotr-dabkowski</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/piotr-dabkowski"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/piotr-dabkowski"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/ethan-tandowsky</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/ethan-tandowsky"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/ethan-tandowsky"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/jan-oberhauser</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/jan-oberhauser"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/jan-oberhauser"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/george-deglin</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/george-deglin"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/george-deglin"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/jonathan-tillotson</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/jonathan-tillotson"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/jonathan-tillotson"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/jacqueline-althaller</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/jacqueline-althaller"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/jacqueline-althaller"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://x.interaktivierung.net/en/k/portal-maenner</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/portal-maenner"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/portal-maenner"/>
@@ -4844,6 +5380,542 @@
     <loc>https://x.interaktivierung.net/en/k/reinhard-k-sprenger</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/reinhard-k-sprenger"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/reinhard-k-sprenger"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/vercel</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/vercel"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/vercel"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/cloudflare</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/cloudflare"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/cloudflare"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/github</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/github"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/github"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/microsoft</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/microsoft"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/microsoft"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/openai</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/openai"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/openai"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/anthropic</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/anthropic"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/anthropic"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/spacex</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/spacex"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/spacex"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/google</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/google"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/google"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/meta</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/meta"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/meta"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/zapier</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/zapier"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/zapier"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/shopify</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/shopify"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/shopify"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/atlassian</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/atlassian"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/atlassian"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/figma</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/figma"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/figma"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/elevenlabs</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/elevenlabs"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/elevenlabs"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/n8n</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/n8n"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/n8n"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/onesignal</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/onesignal"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/onesignal"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/logto</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/logto"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/logto"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/adops-online</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/adops-online"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/adops-online"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/althaller-communication</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/althaller-communication"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/althaller-communication"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/eu-frontier-anbieter-index</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/eu-frontier-anbieter-index"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/eu-frontier-anbieter-index"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/guillermo-rauch</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/guillermo-rauch"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/guillermo-rauch"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/jeanne-dewitt-grosser</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/jeanne-dewitt-grosser"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/jeanne-dewitt-grosser"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/matthew-prince</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/matthew-prince"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/matthew-prince"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/michelle-zatlyn</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/michelle-zatlyn"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/michelle-zatlyn"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/thomas-seifert</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/thomas-seifert"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/thomas-seifert"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/dane-knecht</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/dane-knecht"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/dane-knecht"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/kyle-daigle</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/kyle-daigle"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/kyle-daigle"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/vladimir-fedorov</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/vladimir-fedorov"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/vladimir-fedorov"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/richard-paik</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/richard-paik"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/richard-paik"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/satya-nadella</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/satya-nadella"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/satya-nadella"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/amy-hood</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/amy-hood"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/amy-hood"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/brad-smith</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/brad-smith"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/brad-smith"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/sam-altman</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/sam-altman"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/sam-altman"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/greg-brockman</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/greg-brockman"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/greg-brockman"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/sarah-friar</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/sarah-friar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/sarah-friar"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/dario-amodei</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/dario-amodei"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/dario-amodei"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/daniela-amodei</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/daniela-amodei"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/daniela-amodei"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/krishna-rao</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/krishna-rao"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/krishna-rao"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/elon-musk</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/elon-musk"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/elon-musk"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/gwynne-shotwell</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/gwynne-shotwell"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/gwynne-shotwell"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/bret-johnsen</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/bret-johnsen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/bret-johnsen"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/sundar-pichai</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/sundar-pichai"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/sundar-pichai"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/anat-ashkenazi</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/anat-ashkenazi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/anat-ashkenazi"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/ruth-porat</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/ruth-porat"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/ruth-porat"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/mark-zuckerberg</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/mark-zuckerberg"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/mark-zuckerberg"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/susan-li</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/susan-li"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/susan-li"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/javier-olivan</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/javier-olivan"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/javier-olivan"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/andrew-bosworth</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/andrew-bosworth"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/andrew-bosworth"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/dina-powell-mccormick</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/dina-powell-mccormick"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/dina-powell-mccormick"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/wade-foster</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/wade-foster"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/wade-foster"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/bryan-helmig</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/bryan-helmig"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/bryan-helmig"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/tobias-lutke</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/tobias-lutke"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/tobias-lutke"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/harley-finkelstein</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/harley-finkelstein"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/harley-finkelstein"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/jeff-hoffmeister</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/jeff-hoffmeister"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/jeff-hoffmeister"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/jessica-hertz</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/jessica-hertz"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/jessica-hertz"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/mike-cannon-brookes</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/mike-cannon-brookes"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/mike-cannon-brookes"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/james-chuong</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/james-chuong"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/james-chuong"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/dylan-field</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/dylan-field"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/dylan-field"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/praveer-melwani</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/praveer-melwani"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/praveer-melwani"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/kris-rasmussen</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/kris-rasmussen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/kris-rasmussen"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/mati-staniszewski</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/mati-staniszewski"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/mati-staniszewski"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/piotr-dabkowski</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/piotr-dabkowski"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/piotr-dabkowski"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/ethan-tandowsky</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/ethan-tandowsky"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/ethan-tandowsky"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/jan-oberhauser</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/jan-oberhauser"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/jan-oberhauser"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/george-deglin</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/george-deglin"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/george-deglin"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/jonathan-tillotson</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/jonathan-tillotson"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/jonathan-tillotson"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/jacqueline-althaller</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/jacqueline-althaller"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/jacqueline-althaller"/>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
