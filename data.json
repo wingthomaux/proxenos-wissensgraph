@@ -2262,5 +2262,20 @@
       "LAE",
       "Digital"
     ]
+  },
+  {
+    "id": "zdnet",
+    "title": "ZDNET",
+    "desc": "Internationales Technologie- und Business-Medium mit starkem Fokus auf IT-Entscheider, digitale Transformation und B2B-Themen. Relevant als Entscheidermedium für Führungskräfte in Technologie, IT und digitaler Wirtschaft.",
+    "url": "https://www.zdnet.com/",
+    "tags": [
+      "Thema",
+      "Medien",
+      "DACH",
+      "Business",
+      "Technologie",
+      "Entscheider",
+      "Premium-Medien"
+    ]
   }
 ]
