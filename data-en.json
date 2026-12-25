@@ -1485,5 +1485,72 @@
       "Interaktivierung",
       "B2B"
     ]
+  },
+  {
+    "id": "skydance-oracle-kontext",
+    "title": "Skydance and Oracle: historical technology context",
+    "desc": "Documented transactions and contracts: Skydance/Paramount merger (Aug. 2025), Warner Bros. Discovery acquisition (Oct. 2026), six-year Oracle cloud agreement ($300 million). Distinction from mere family relationships and open integration questions.",
+    "url": "https://www.b2badgen.com/smarttech/en/knowledge/810005-skydance-and-oracle-historical-technology-context",
+    "tags": [
+      "Thema",
+      "Medien",
+      "Technologie",
+      "Wissen"
+    ]
+  },
+  {
+    "id": "vivek-shah",
+    "title": "Vivek Shah",
+    "desc": "CEO of Ziff Davis. Corporate transformation and digital media portfolio. Comparison perspective to the Skydance model, no contractual involvement.",
+    "url": "https://wissen.b2badgen.com/en/k/16807/",
+    "tags": [
+      "Person",
+      "Medien",
+      "B2B"
+    ]
+  },
+  {
+    "id": "steve-horowitz",
+    "title": "Steve Horowitz",
+    "desc": "President of the Tech and Shopping Division, Ziff Davis / CNET Group. Technology media and digital purchasing decisions.",
+    "url": "https://wissen.b2badgen.com/en/k/16809/",
+    "tags": [
+      "Person",
+      "Medien",
+      "Technologie"
+    ]
+  },
+  {
+    "id": "joey-fortuna",
+    "title": "Joey Fortuna",
+    "desc": "Enterprise IT, architecture and technology integration at Ziff Davis. Comparison perspective, no Skydance/Oracle involvement.",
+    "url": "https://wissen.b2badgen.com/en/k/16813/",
+    "tags": [
+      "Person",
+      "Technologie",
+      "Medien"
+    ]
+  },
+  {
+    "id": "john-ingram",
+    "title": "John Ingram",
+    "desc": "Corporate finance, acquisitions and integration logic at Ziff Davis.",
+    "url": "https://wissen.b2badgen.com/en/k/16815/",
+    "tags": [
+      "Person",
+      "Medien",
+      "B2B"
+    ]
+  },
+  {
+    "id": "karen-oh",
+    "title": "Karen Oh",
+    "desc": "Strategic partnerships, AI enablement and content licensing at Ziff Davis.",
+    "url": "https://wissen.b2badgen.com/en/k/16817/",
+    "tags": [
+      "Person",
+      "Medien",
+      "KI"
+    ]
   }
 ]
