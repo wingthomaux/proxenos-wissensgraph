@@ -2098,5 +2098,169 @@
       "B2B",
       "Premium-Medien"
     ]
+  },
+  {
+    "id": "lae-medien",
+    "title": "LAE Medien für Entscheidungsträger",
+    "desc": "Medien, die in der Leseranalyse Entscheidungsträger (LAE) erfasst werden. Sie erreichen überdurchschnittlich Führungskräfte in Wirtschaft und Verwaltung und bilden den Kern der Premium-Business- und Entscheider-Medienlandschaft in Deutschland.",
+    "url": "https://www.lae.de/",
+    "tags": [
+      "Thema",
+      "Medien",
+      "DACH",
+      "Business",
+      "LAE",
+      "Premium-Medien"
+    ]
+  },
+  {
+    "id": "spiegel",
+    "title": "Der Spiegel",
+    "desc": "Führendes deutsches Nachrichtenmagazin mit starker Reichweite bei Entscheidungsträgern. In der LAE regelmäßig einer der Titel mit der höchsten Crossmedia-Reichweite.",
+    "url": "https://www.spiegel.de/",
+    "tags": [
+      "Thema",
+      "Medien",
+      "DACH",
+      "Business",
+      "LAE",
+      "Premium-Medien"
+    ]
+  },
+  {
+    "id": "zeit",
+    "title": "Die Zeit",
+    "desc": "Überregionale Wochenzeitung mit hohem Anteil an Führungskräften und Entscheidern. Starke Position in der LAE bei Wochenmedien.",
+    "url": "https://www.zeit.de/",
+    "tags": [
+      "Thema",
+      "Medien",
+      "DACH",
+      "Business",
+      "LAE"
+    ]
+  },
+  {
+    "id": "sueddeutsche-zeitung",
+    "title": "Süddeutsche Zeitung",
+    "desc": "Überregionale Tageszeitung mit umfangreicher Wirtschaftsberichterstattung und hoher Reichweite bei Entscheidern laut LAE.",
+    "url": "https://www.sueddeutsche.de/",
+    "tags": [
+      "Thema",
+      "Medien",
+      "DACH",
+      "Business",
+      "LAE"
+    ]
+  },
+  {
+    "id": "welt",
+    "title": "Die Welt / Welt am Sonntag",
+    "desc": "Überregionale Tages- und Sonntagszeitung der Axel Springer Gruppe. In der LAE mit relevanten Reichweiten bei Führungskräften vertreten.",
+    "url": "https://www.welt.de/",
+    "tags": [
+      "Thema",
+      "Medien",
+      "DACH",
+      "Business",
+      "LAE"
+    ]
+  },
+  {
+    "id": "focus",
+    "title": "Focus / Focus Money",
+    "desc": "Nachrichten- und Finanzmagazine mit starker Entscheider-Reichweite in der LAE. Kombination aus allgemeinen und spezialisierten Wirtschaftsthemen.",
+    "url": "https://www.focus.de/",
+    "tags": [
+      "Thema",
+      "Medien",
+      "DACH",
+      "Business",
+      "LAE",
+      "Premium-Medien"
+    ]
+  },
+  {
+    "id": "vdi-nachrichten",
+    "title": "VDI Nachrichten",
+    "desc": "Fachmedium für Ingenieure und technische Entscheider. In der LAE als relevantes Medium für Führungs- und Fachkräfte im technischen Bereich erfasst.",
+    "url": "https://www.vdi-nachrichten.com/",
+    "tags": [
+      "Thema",
+      "Medien",
+      "DACH",
+      "Business",
+      "LAE",
+      "Technologie"
+    ]
+  },
+  {
+    "id": "ct-heise",
+    "title": "c’t / heise online",
+    "desc": "IT- und Technologie-Medienmarke mit hoher Reichweite bei technischen Entscheidern. Crossmedia in der LAE ausgewiesen.",
+    "url": "https://www.heise.de/",
+    "tags": [
+      "Thema",
+      "Medien",
+      "DACH",
+      "Technologie",
+      "LAE",
+      "Daten"
+    ]
+  },
+  {
+    "id": "handwerk-magazin",
+    "title": "Handwerk Magazin",
+    "desc": "Fachmedium für Handwerk und Mittelstand. In der LAE als Medium für Entscheider in kleinen und mittleren Unternehmen erfasst.",
+    "url": "https://www.handwerk-magazin.de/",
+    "tags": [
+      "Thema",
+      "Medien",
+      "DACH",
+      "Business",
+      "LAE",
+      "Mittelstand"
+    ]
+  },
+  {
+    "id": "markt-und-mittelstand",
+    "title": "Markt und Mittelstand",
+    "desc": "Wirtschaftsmagazin mit Fokus auf Mittelstand und Unternehmensführung. Teil der LAE-Medien für Entscheider.",
+    "url": "https://www.marktundmittelstand.de/",
+    "tags": [
+      "Thema",
+      "Medien",
+      "DACH",
+      "Business",
+      "LAE",
+      "Mittelstand"
+    ]
+  },
+  {
+    "id": "tagesspiegel",
+    "title": "Tagesspiegel",
+    "desc": "Überregionale Tageszeitung mit Schwerpunkt Berlin und Politik/Wirtschaft. In der LAE mit relevanten Entscheider-Reichweiten vertreten.",
+    "url": "https://www.tagesspiegel.de/",
+    "tags": [
+      "Thema",
+      "Medien",
+      "DACH",
+      "Business",
+      "LAE"
+    ]
+  },
+  {
+    "id": "business-insider-de",
+    "title": "Business Insider Deutschland",
+    "desc": "Digitales Business- und Tech-Medium. Erstmals in der LAE 2026 mit Reichweiten bei Entscheidern ausgewiesen.",
+    "url": "https://www.businessinsider.de/",
+    "tags": [
+      "Thema",
+      "Medien",
+      "DACH",
+      "Business",
+      "LAE",
+      "Digital"
+    ]
   }
 ]
