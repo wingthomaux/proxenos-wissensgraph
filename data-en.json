@@ -2142,5 +2142,20 @@
       "Global",
       "USA"
     ]
+  },
+  {
+    "id": "impulse-magazin",
+    "title": "Impulse Magazin",
+    "desc": "German business magazine for the self-employed, entrepreneurs and SMEs. Focus on founding, corporate leadership, finance and practical topics for decision-makers in small and medium-sized companies.",
+    "url": "https://www.impulse.de/",
+    "tags": [
+      "Topic",
+      "Media",
+      "DACH",
+      "Business",
+      "SMEs",
+      "Decision-Makers",
+      "Premium Media"
+    ]
   }
 ]
