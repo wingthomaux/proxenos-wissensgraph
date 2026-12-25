@@ -361,7 +361,8 @@
     "id": "topic-data-centers",
     "title": "Datacenter",
     "tags": [
-      "Thema"
+      "Thema",
+      "Energie"
     ],
     "desc": "Thema aus Proxenos-Kontext.",
     "url": "https://euaigf.b2badgen.com/"
@@ -1234,7 +1235,7 @@
     "id": "energiewende-deutschland",
     "title": "Energiewende Deutschland",
     "desc": "Langfristiger Umbau der deutschen Energieversorgung hin zu erneuerbaren Energien, Dezentralisierung und Netzausbau. Prägt Politik und Versorgerstrategie.",
-    "url": "https://www.bundesnetzagentur.de/",
+    "url": "https://www.bundesnetzagentur.de/DE/Home/home_node.html",
     "tags": [
       "Energie",
       "Deutschland",
@@ -1440,7 +1441,8 @@
       "Portal",
       "Wissen",
       "Technologie",
-      "B2B"
+      "B2B",
+      "Energie"
     ]
   },
   {
@@ -2809,5 +2811,198 @@
     ],
     "desc": "Online-Whiteboard für visuelle Zusammenarbeit von Teams. Bending Spoons vereinbarte die Übernahme im September 2026 und schloss sie am 26. Oktober 2026 ab.",
     "url": "https://miro.com/"
+  },
+  {
+    "id": "energie-smarttech",
+    "title": "Energie und SmartTech",
+    "tags": [
+      "Thema",
+      "Energie",
+      "Technologie",
+      "Wissen",
+      "Deutschland"
+    ],
+    "desc": "Einstieg in den Energie-Cluster des Wissensgraphs. Er bündelt öffentliche Themen der Energiewende wie kommunale Wärmeplanung, Wärmepumpe, Photovoltaik, Mieterstrom, Smart-Meter-Rollout, dynamische Stromtarife, Fernwärme, Ladeinfrastruktur und Speicher und verbindet sie mit den bestehenden Versorger-Knoten (N-ERGIE, E.ON, EnBW, RWE, Thüga) und der Energiewende Deutschland. Im SmartTech-Katalog ist die Energiewirtschaft eine eigene Branche mit Funktionen wie Energiewirtschaftliche IT, Energieprognose und Kommunaler Vertrieb.",
+    "url": "https://www.b2badgen.com/smarttech/branchen/energie"
+  },
+  {
+    "id": "kommunale-waermeplanung",
+    "title": "Kommunale Wärmeplanung",
+    "tags": [
+      "Thema",
+      "Energie",
+      "Deutschland",
+      "Politik"
+    ],
+    "desc": "Strategische Planung, mit der Kommunen festlegen, wie ihr Gebiet bis 2045 treibhausgasneutral mit Wärme versorgt werden soll, etwa über Wärmenetze oder dezentrale Lösungen wie die Wärmepumpe. Grundlage ist das Wärmeplanungsgesetz, in Kraft seit 1. Januar 2024. Gemeindegebiete mit mehr als 100.000 Einwohnern müssen ihren Wärmeplan bis zum 30. Juni 2026 vorlegen, kleinere Gemeinden bis zum 30. Juni 2028. Die Pläne geben Stadtwerken, Fernwärmebetreibern und Gebäudeeigentümern Orientierung.",
+    "url": "https://www.bmwsb.bund.de/SharedDocs/faqs/DE/kwp/kwp.html"
+  },
+  {
+    "id": "gebaeudemodernisierungsgesetz",
+    "title": "Gebäudeenergiegesetz und Gebäudemodernisierungsgesetz",
+    "tags": [
+      "Thema",
+      "Energie",
+      "Deutschland",
+      "Politik"
+    ],
+    "desc": "Das Gebäudeenergiegesetz (GEG) regelt die energetischen Anforderungen an Gebäude in Deutschland. Bundestag und Bundesrat haben am 10. Juli 2026 das Gebäudemodernisierungsgesetz (GModG) beschlossen, dessen erste Regelungen am 29. Juli 2026 in Kraft getreten sind. Es ändert das GEG, führt unter anderem eine stufenweise steigende Bio-Treppe für neue Gas- und Ölheizungen ein und setzt Vorgaben der EU-Gebäuderichtlinie um. Es steht im Zusammenhang mit Wärmepumpen, Photovoltaik und der kommunalen Wärmeplanung.",
+    "url": "https://www.gmodg.bund.de/GModG/DE/Home/home_node.html"
+  },
+  {
+    "id": "waermepumpe",
+    "title": "Wärmepumpe",
+    "tags": [
+      "Thema",
+      "Energie",
+      "Technologie",
+      "Deutschland"
+    ],
+    "desc": "Heizsystem, das Umweltwärme aus Luft, Erdreich oder Grundwasser mit elektrischer Energie auf ein nutzbares Temperaturniveau bringt. Wärmepumpen sind eine zentrale dezentrale Option der Wärmewende und werden häufig mit Photovoltaik und Speichern kombiniert. Als steuerbare Verbrauchseinrichtungen sind sie mit dem Smart-Meter-Rollout, dynamischen Stromtarifen und dem Lastmanagement verbunden.",
+    "url": "https://de.wikipedia.org/wiki/W%C3%A4rmepumpe"
+  },
+  {
+    "id": "photovoltaik",
+    "title": "Photovoltaik",
+    "tags": [
+      "Thema",
+      "Energie",
+      "Technologie",
+      "Deutschland"
+    ],
+    "desc": "Direkte Umwandlung von Sonnenlicht in elektrischen Strom mit Solarzellen, auf Dächern, an Fassaden oder auf Freiflächen. Photovoltaik ist eine tragende Säule der Energiewende in Deutschland und Grundlage von Mieterstrom, Eigenverbrauch mit Batteriespeichern und der dezentralen Einspeisung in Verteilnetze.",
+    "url": "https://de.wikipedia.org/wiki/Photovoltaik"
+  },
+  {
+    "id": "mieterstrom",
+    "title": "Mieterstrom",
+    "tags": [
+      "Thema",
+      "Energie",
+      "Deutschland",
+      "Versorger"
+    ],
+    "desc": "Modell, bei dem Strom aus einer Anlage auf oder an einem Wohngebäude, meist Photovoltaik, ohne Netzdurchleitung an die Bewohnerinnen und Bewohner geliefert wird. Mieterstrom verbindet Photovoltaik, Wohnungswirtschaft und Stadtwerke und stellt besondere Anforderungen an Messung und Abrechnung. Der SmartTech-Katalog führt „Mieterstrom und Abrechnung“ als Lösungsthema der Energiewirtschaft.",
+    "url": "https://de.wikipedia.org/wiki/Mieterstrom"
+  },
+  {
+    "id": "smart-meter-rollout",
+    "title": "Smart-Meter-Rollout",
+    "tags": [
+      "Thema",
+      "Energie",
+      "Technologie",
+      "Deutschland"
+    ],
+    "desc": "Einbau intelligenter Messsysteme, die einen digitalen Stromzähler mit einem Smart-Meter-Gateway verbinden und Verbrauchs- und Einspeisedaten sicher übertragen. Rechtsgrundlage ist das Messstellenbetriebsgesetz, neu gefasst durch das Gesetz zum Neustart der Digitalisierung der Energiewende (GNDEW) von 2023. Die Bundesnetzagentur überwacht den Rollout: Zum 30. Juni 2026 waren 26,1 Prozent der Pflichteinbaufälle (Verbrauch 6.000 bis 100.000 kWh sowie steuerbare Verbrauchseinrichtungen nach § 14a EnWG) ausgestattet. Intelligente Messsysteme sind Voraussetzung für dynamische Stromtarife.",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/NetzzugangMesswesen/Mess-undZaehlwesen/iMSys/start.html"
+  },
+  {
+    "id": "dynamische-stromtarife",
+    "title": "Dynamische Stromtarife",
+    "tags": [
+      "Thema",
+      "Energie",
+      "Deutschland"
+    ],
+    "desc": "Stromtarife, deren Arbeitspreis sich am Börsenstrompreis orientiert und sich mehrfach täglich ändern kann. Rechtsgrundlagen sind § 3 Nr. 95 und § 41a EnWG; seit 2025 müssen alle Stromlieferanten dynamische Tarife anbieten. Voraussetzung ist ein intelligentes Messsystem. Dynamische Tarife schaffen Anreize, den Verbrauch von Wärmepumpen, Ladevorgängen oder Speichern in Zeiten niedriger Börsenpreise zu verlagern.",
+    "url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/DynStromtarife/start.html"
+  },
+  {
+    "id": "fernwaerme-netzverdichtung",
+    "title": "Fernwärme und Netzverdichtung",
+    "tags": [
+      "Thema",
+      "Energie",
+      "Deutschland",
+      "Versorger"
+    ],
+    "desc": "Fernwärme versorgt Gebäude über Leitungsnetze mit Wärme aus Heizkraftwerken, Heizwerken, erneuerbaren Quellen oder unvermeidbarer Abwärme. Netzverdichtung bedeutet, in bestehenden Netzgebieten weitere Gebäude anzuschließen. Laut Bundesbauministerium sind in Ostdeutschland rund 30 Prozent der Haushalte an ein Fernwärmenetz angeschlossen, in Westdeutschland knapp 10 Prozent. Die kommunale Wärmeplanung zeigt, wo Wärmenetze ausgebaut oder verdichtet werden sollen; Stadtwerke sind häufig Betreiber.",
+    "url": "https://de.wikipedia.org/wiki/Fernw%C3%A4rme"
+  },
+  {
+    "id": "ladeinfrastruktur",
+    "title": "Ladeinfrastruktur",
+    "tags": [
+      "Thema",
+      "Energie",
+      "Technologie",
+      "Mobilität",
+      "Deutschland"
+    ],
+    "desc": "Öffentliche und private Ladepunkte für Elektrofahrzeuge, von der Wallbox im Wohngebäude bis zum Schnellladepark. Ladeinfrastruktur verbindet Mobilität und Stromnetz und betrifft Netzanschlüsse, Lastmanagement und Abrechnung. Ladepunkte können als steuerbare Verbrauchseinrichtungen in das Energiemanagement, dynamische Stromtarife und den Smart-Meter-Rollout eingebunden werden.",
+    "url": "https://de.wikipedia.org/wiki/Ladestation_(Elektrofahrzeug)"
+  },
+  {
+    "id": "batterie-grossspeicher",
+    "title": "Batteriespeicher und Großspeicher",
+    "tags": [
+      "Thema",
+      "Energie",
+      "Technologie",
+      "Deutschland"
+    ],
+    "desc": "Batteriespeicher nehmen Strom auf und geben ihn zeitversetzt wieder ab, vom Heimspeicher an Photovoltaikanlagen bis zu Großbatteriespeichern, die Netzdienstleistungen erbringen und zur Netzstabilität beitragen. Speicher gleichen schwankende Einspeisung aus erneuerbaren Energien aus und werden mit Photovoltaik, dynamischen Tarifen und Energiemanagement kombiniert. Auch Wärmespeicher an Heizkraftwerken unterstützen Fernwärmenetze.",
+    "url": "https://de.wikipedia.org/wiki/Batterie-Speicherkraftwerk"
+  },
+  {
+    "id": "energiemanagement-lastspitzen",
+    "title": "Energiemanagement und Lastspitzen",
+    "tags": [
+      "Thema",
+      "Energie",
+      "Technologie",
+      "Wissen",
+      "Deutschland"
+    ],
+    "desc": "Systematische Erfassung und Steuerung von Energieerzeugung und -verbrauch in Gebäuden, Betrieben und Quartieren. Ziel ist es, Verbrauch, Eigenverbrauch aus Photovoltaik, Speicher und Lastspitzen aufeinander abzustimmen, etwa durch zeitversetztes Laden oder den Betrieb von Wärmepumpen. Energiemanagement nutzt Daten aus intelligenten Messsystemen; im SmartTech-Katalog gehören Energiedaten und Energieprognose zu den Funktionen der Energiewirtschaft.",
+    "url": "https://www.b2badgen.com/smarttech/funktionen/energiewirtschaftliche-it"
+  },
+  {
+    "id": "stadtwerke",
+    "title": "Stadtwerke",
+    "tags": [
+      "Thema",
+      "Energie",
+      "Deutschland",
+      "Versorger"
+    ],
+    "desc": "Kommunale Unternehmen, die Städte und Gemeinden mit Strom, Gas, Wärme, Wasser und häufig auch Nahverkehr oder Telekommunikation versorgen. Stadtwerke betreiben Verteilnetze und Fernwärmenetze, setzen die kommunale Wärmeplanung mit um und sind oft grundzuständige Messstellenbetreiber beim Smart-Meter-Rollout. Im Wissensgraph stehen bereits die N-ERGIE, die Städtischen Werke Nürnberg und der Stadtwerke-Verbund Thüga.",
+    "url": "https://de.wikipedia.org/wiki/Stadtwerke"
+  },
+  {
+    "id": "bundesnetzagentur",
+    "title": "Bundesnetzagentur",
+    "tags": [
+      "Thema",
+      "Energie",
+      "Deutschland",
+      "Politik"
+    ],
+    "desc": "Bundesbehörde mit Sitz in Bonn, die unter anderem die Strom- und Gasnetze reguliert. Sie überwacht den Smart-Meter-Rollout und veröffentlicht dessen Einbauquoten, informiert Verbraucherinnen und Verbraucher über dynamische Stromtarife und stellt mit der Plattform SMARD Daten zum Strommarkt bereit.",
+    "url": "https://www.bundesnetzagentur.de/DE/Home/home_node.html"
+  },
+  {
+    "id": "dena",
+    "title": "Deutsche Energie-Agentur (dena)",
+    "tags": [
+      "Thema",
+      "Energie",
+      "Deutschland"
+    ],
+    "desc": "Kompetenzzentrum für angewandte Energiewende mit Sitz in Berlin. Die dena arbeitet zu Energieeffizienz, Gebäuden, erneuerbaren Energien und Energiesystemen und veröffentlicht Studien und Fachinformationen für Politik, Wirtschaft und Kommunen.",
+    "url": "https://www.dena.de/"
+  },
+  {
+    "id": "bdew",
+    "title": "BDEW Bundesverband der Energie- und Wasserwirtschaft",
+    "tags": [
+      "Thema",
+      "Energie",
+      "Deutschland",
+      "Versorger"
+    ],
+    "desc": "Branchenverband der Unternehmen der Energie- und Wasserwirtschaft in Deutschland mit Sitz in Berlin. Der BDEW vertritt Strom-, Gas-, Fernwärme- und Wasserversorger, darunter viele Stadtwerke, und veröffentlicht Statistiken und Anwendungshilfen, etwa zum Gebäudemodernisierungsgesetz.",
+    "url": "https://www.bdew.de/"
   }
 ]

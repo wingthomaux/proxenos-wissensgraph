@@ -361,7 +361,8 @@
     "id": "topic-data-centers",
     "title": "Data Centers",
     "tags": [
-      "Topic"
+      "Topic",
+      "Energy"
     ],
     "desc": "Topic from Proxenos context.",
     "url": "https://euaigf.b2badgen.com/"
@@ -1234,7 +1235,7 @@
     "id": "energiewende-deutschland",
     "title": "German Energy Transition",
     "desc": "Long-term transformation of Germany's energy supply toward renewables, decentralization and grid expansion. Shapes policy and utility strategy.",
-    "url": "https://www.bundesnetzagentur.de/",
+    "url": "https://www.bundesnetzagentur.de/DE/Home/home_node.html",
     "tags": [
       "Energy",
       "Deutschland",
@@ -1438,7 +1439,8 @@
       "Portal",
       "Knowledge",
       "Technology",
-      "B2B"
+      "B2B",
+      "Energy"
     ],
     "desc": "Open technology knowledge catalog with taxonomy and scoring. Observed publications and normalized providers for investment decisions.",
     "url": "https://smarttech.b2badgen.com/"
@@ -2809,5 +2811,198 @@
     ],
     "desc": "Online whiteboard for visual team collaboration. Bending Spoons agreed to acquire it in September 2026 and closed the deal on October 26, 2026.",
     "url": "https://miro.com/"
+  },
+  {
+    "id": "energie-smarttech",
+    "title": "Energy and SmartTech",
+    "tags": [
+      "Topic",
+      "Energy",
+      "Technology",
+      "Knowledge",
+      "Deutschland"
+    ],
+    "desc": "Entry point to the energy cluster of the knowledge graph. It brings together public topics of the energy transition such as municipal heat planning, heat pumps, photovoltaics, tenant electricity, the smart meter rollout, dynamic electricity tariffs, district heating, charging infrastructure and storage, and connects them with the existing utility nodes (N-ERGIE, E.ON, EnBW, RWE, Thüga) and the German Energy Transition. In the SmartTech catalog, the energy industry is a separate sector with functions such as utility IT, energy forecasting and municipal sales.",
+    "url": "https://www.b2badgen.com/smarttech/en/industries/energy"
+  },
+  {
+    "id": "kommunale-waermeplanung",
+    "title": "Municipal Heat Planning",
+    "tags": [
+      "Topic",
+      "Energy",
+      "Deutschland",
+      "Politics"
+    ],
+    "desc": "Strategic planning through which municipalities determine how their area is to be supplied with greenhouse-gas-neutral heat by 2045, for example via heating networks or decentralized solutions such as heat pumps. It is based on the Heat Planning Act (Wärmeplanungsgesetz), in force since 1 January 2024. Municipalities with more than 100,000 inhabitants must submit their heat plan by 30 June 2026, smaller municipalities by 30 June 2028. The plans guide municipal utilities, district heating operators and building owners.",
+    "url": "https://www.bmwsb.bund.de/SharedDocs/faqs/DE/kwp/kwp.html"
+  },
+  {
+    "id": "gebaeudemodernisierungsgesetz",
+    "title": "Buildings Energy Act and Building Modernization Act",
+    "tags": [
+      "Topic",
+      "Energy",
+      "Deutschland",
+      "Politics"
+    ],
+    "desc": "The Buildings Energy Act (Gebäudeenergiegesetz, GEG) governs energy requirements for buildings in Germany. On 10 July 2026 the Bundestag and Bundesrat adopted the Building Modernization Act (Gebäudemodernisierungsgesetz, GModG), whose first provisions took effect on 29 July 2026. It amends the GEG, introduces among other things a gradually rising share of biogenic fuels for new gas and oil heating systems, and implements requirements of the EU Energy Performance of Buildings Directive. It is linked to heat pumps, photovoltaics and municipal heat planning.",
+    "url": "https://www.gmodg.bund.de/GModG/DE/Home/home_node.html"
+  },
+  {
+    "id": "waermepumpe",
+    "title": "Heat Pump",
+    "tags": [
+      "Topic",
+      "Energy",
+      "Technology",
+      "Deutschland"
+    ],
+    "desc": "Heating system that uses electrical energy to raise ambient heat from air, ground or groundwater to a usable temperature level. Heat pumps are a key decentralized option in the heating transition and are often combined with photovoltaics and storage. As controllable consumption devices they are linked to the smart meter rollout, dynamic electricity tariffs and load management.",
+    "url": "https://en.wikipedia.org/wiki/Heat_pump"
+  },
+  {
+    "id": "photovoltaik",
+    "title": "Photovoltaics",
+    "tags": [
+      "Topic",
+      "Energy",
+      "Technology",
+      "Deutschland"
+    ],
+    "desc": "Direct conversion of sunlight into electricity using solar cells, on roofs, facades or open land. Photovoltaics are a mainstay of the energy transition in Germany and the basis for tenant electricity, self-consumption with battery storage and decentralized feed-in to distribution grids.",
+    "url": "https://en.wikipedia.org/wiki/Photovoltaics"
+  },
+  {
+    "id": "mieterstrom",
+    "title": "Tenant Electricity (Mieterstrom)",
+    "tags": [
+      "Topic",
+      "Energy",
+      "Deutschland",
+      "Utilities"
+    ],
+    "desc": "Model in which electricity from an installation on or at a residential building, usually photovoltaics, is supplied to the residents without passing through the public grid. Tenant electricity links photovoltaics, the housing sector and municipal utilities and places specific demands on metering and billing. The SmartTech catalog lists “tenant electricity and billing” as a solution topic in the energy sector.",
+    "url": "https://de.wikipedia.org/wiki/Mieterstrom"
+  },
+  {
+    "id": "smart-meter-rollout",
+    "title": "Smart Meter Rollout",
+    "tags": [
+      "Topic",
+      "Energy",
+      "Technology",
+      "Deutschland"
+    ],
+    "desc": "Installation of intelligent metering systems that combine a digital electricity meter with a smart meter gateway and securely transmit consumption and feed-in data. The legal basis is the Metering Point Operation Act, recast by the Act on the Restart of the Digitalization of the Energy Transition (GNDEW) of 2023. The Bundesnetzagentur monitors the rollout: as of 30 June 2026, 26.1 percent of mandatory installation cases (consumption of 6,000 to 100,000 kWh as well as controllable consumption devices under Section 14a EnWG) were equipped. Intelligent metering systems are a prerequisite for dynamic electricity tariffs.",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/NetzzugangMesswesen/Mess-undZaehlwesen/iMSys/start.html"
+  },
+  {
+    "id": "dynamische-stromtarife",
+    "title": "Dynamic Electricity Tariffs",
+    "tags": [
+      "Topic",
+      "Energy",
+      "Deutschland"
+    ],
+    "desc": "Electricity tariffs whose energy price follows the exchange price of electricity and can change several times a day. The legal basis is Section 3 No. 95 and Section 41a of the Energy Industry Act (EnWG); since 2025 all electricity suppliers must offer dynamic tariffs. An intelligent metering system is required. Dynamic tariffs create incentives to shift the consumption of heat pumps, charging sessions or storage to times of low exchange prices.",
+    "url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/DynStromtarife/start.html"
+  },
+  {
+    "id": "fernwaerme-netzverdichtung",
+    "title": "District Heating and Network Densification",
+    "tags": [
+      "Topic",
+      "Energy",
+      "Deutschland",
+      "Utilities"
+    ],
+    "desc": "District heating supplies buildings via pipe networks with heat from combined heat and power plants, heating plants, renewable sources or unavoidable waste heat. Network densification means connecting additional buildings within existing network areas. According to the Federal Ministry for Housing, about 30 percent of households in eastern Germany are connected to a district heating network, compared with just under 10 percent in western Germany. Municipal heat planning shows where heating networks are to be expanded or densified; municipal utilities are often the operators.",
+    "url": "https://en.wikipedia.org/wiki/District_heating"
+  },
+  {
+    "id": "ladeinfrastruktur",
+    "title": "Charging Infrastructure",
+    "tags": [
+      "Topic",
+      "Energy",
+      "Technology",
+      "Mobility",
+      "Deutschland"
+    ],
+    "desc": "Public and private charging points for electric vehicles, from wall boxes in residential buildings to fast-charging parks. Charging infrastructure links mobility and the power grid and involves grid connections, load management and billing. Charging points can be integrated as controllable consumption devices into energy management, dynamic electricity tariffs and the smart meter rollout.",
+    "url": "https://en.wikipedia.org/wiki/Charging_station"
+  },
+  {
+    "id": "batterie-grossspeicher",
+    "title": "Battery Storage and Large-Scale Storage",
+    "tags": [
+      "Topic",
+      "Energy",
+      "Technology",
+      "Deutschland"
+    ],
+    "desc": "Battery storage systems absorb electricity and release it later, ranging from home storage paired with photovoltaic systems to large-scale battery storage that provides grid services and supports grid stability. Storage balances fluctuating feed-in from renewable energy and is combined with photovoltaics, dynamic tariffs and energy management. Heat storage at combined heat and power plants also supports district heating networks.",
+    "url": "https://en.wikipedia.org/wiki/Battery_energy_storage_system"
+  },
+  {
+    "id": "energiemanagement-lastspitzen",
+    "title": "Energy Management and Peak Loads",
+    "tags": [
+      "Topic",
+      "Energy",
+      "Technology",
+      "Knowledge",
+      "Deutschland"
+    ],
+    "desc": "Systematic recording and control of energy generation and consumption in buildings, businesses and neighborhoods. The aim is to coordinate consumption, self-consumption from photovoltaics, storage and peak loads, for example by shifting charging times or heat pump operation. Energy management uses data from intelligent metering systems; in the SmartTech catalog, energy data and energy forecasting are among the functions of the energy sector.",
+    "url": "https://www.b2badgen.com/smarttech/en/functions/energiewirtschaftliche-it"
+  },
+  {
+    "id": "stadtwerke",
+    "title": "Stadtwerke (Municipal Utilities)",
+    "tags": [
+      "Topic",
+      "Energy",
+      "Deutschland",
+      "Utilities"
+    ],
+    "desc": "Municipal companies that supply cities and municipalities with electricity, gas, heat and water, and often also local transport or telecommunications. Stadtwerke operate distribution and district heating networks, help implement municipal heat planning and are often the default metering point operators in the smart meter rollout. The knowledge graph already includes N-ERGIE, Städtische Werke Nürnberg and the municipal utility network Thüga.",
+    "url": "https://de.wikipedia.org/wiki/Stadtwerke"
+  },
+  {
+    "id": "bundesnetzagentur",
+    "title": "Bundesnetzagentur (Federal Network Agency)",
+    "tags": [
+      "Topic",
+      "Energy",
+      "Deutschland",
+      "Politics"
+    ],
+    "desc": "Federal authority based in Bonn that regulates, among other things, the electricity and gas networks. It monitors the smart meter rollout and publishes its installation rates, informs consumers about dynamic electricity tariffs and provides electricity market data through the SMARD platform.",
+    "url": "https://www.bundesnetzagentur.de/DE/Home/home_node.html"
+  },
+  {
+    "id": "dena",
+    "title": "German Energy Agency (dena)",
+    "tags": [
+      "Topic",
+      "Energy",
+      "Deutschland"
+    ],
+    "desc": "Center of expertise for the applied energy transition, based in Berlin. dena works on energy efficiency, buildings, renewable energy and energy systems and publishes studies and specialist information for policymakers, business and municipalities.",
+    "url": "https://www.dena.de/"
+  },
+  {
+    "id": "bdew",
+    "title": "BDEW German Association of Energy and Water Industries",
+    "tags": [
+      "Topic",
+      "Energy",
+      "Deutschland",
+      "Utilities"
+    ],
+    "desc": "Industry association of energy and water companies in Germany, based in Berlin. BDEW represents electricity, gas, district heating and water suppliers, including many municipal utilities, and publishes statistics and guidance, for example on the Building Modernization Act.",
+    "url": "https://www.bdew.de/"
   }
 ]

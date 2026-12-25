@@ -2,6 +2,21 @@
 
 Fortschrittslog der täglichen Erweiterung des öffentlichen Wissensgraphs x.interaktivierung.net und der verknüpften Portale. Neueste Einträge oben.
 
+## 2026-12-25 – Energie-Cluster
+
+### Hinzugefügt (DE und EN, gleiche IDs)
+- Hub: **Energie und SmartTech** (`energie-smarttech`), verweist auf die Branchenseite Energie des SmartTech-Katalogs (DE `/branchen/energie`, EN `/en/industries/energy`).
+- Themen: **Kommunale Wärmeplanung** (`kommunale-waermeplanung`, Wärmeplanungsgesetz, Fristen 30. Juni 2026 bzw. 30. Juni 2028), **Gebäudeenergiegesetz und Gebäudemodernisierungsgesetz** (`gebaeudemodernisierungsgesetz`, GModG seit 29. Juli 2026 in Kraft), **Wärmepumpe** (`waermepumpe`), **Photovoltaik** (`photovoltaik`), **Mieterstrom** (`mieterstrom`), **Smart-Meter-Rollout** (`smart-meter-rollout`, GNDEW), **Dynamische Stromtarife** (`dynamische-stromtarife`), **Fernwärme und Netzverdichtung** (`fernwaerme-netzverdichtung`), **Ladeinfrastruktur** (`ladeinfrastruktur`), **Batteriespeicher und Großspeicher** (`batterie-grossspeicher`), **Energiemanagement und Lastspitzen** (`energiemanagement-lastspitzen`, Quelle: SmartTech-Funktion Energiewirtschaftliche IT), **Stadtwerke** (`stadtwerke`).
+- Organisationen: **Bundesnetzagentur** (`bundesnetzagentur`), **Deutsche Energie-Agentur (dena)** (`dena`), **BDEW** (`bdew`).
+- Alle Beschreibungen neutral und öffentlich, ohne Preise, Pakete oder Angebotsdetails. Tags nach bestehender Konvention (Energie, Thema, Technologie, Versorger, Politik, Deutschland; EN Energy, Topic, Technology, Utilities, Politics).
+
+### Verknüpfungen und Reparaturen
+- Verbindungen entstehen über gemeinsame Tags. `smarttech-katalog` hat den Tag „Energie“ (EN „Energy“) erhalten und ist dadurch mit dem Hub und `energiemanagement-lastspitzen` verbunden.
+- `topic-data-centers` hat den Tag „Energie“ (EN „Energy“) erhalten und ist dadurch mit dem Energie-Cluster verbunden.
+- `energiewende-deutschland`: Quelle von `https://www.bundesnetzagentur.de/` auf `https://www.bundesnetzagentur.de/DE/Home/home_node.html` umgestellt (DE und EN). Die Startadresse antwortet inzwischen mit einer Weiterleitung (302) auf diese Seite.
+- Knotenseiten und Sitemap mit `python3 scripts/build-nodes.py --lastmod 2026-12-25` neu erzeugt.
+- Bestand vorher: 253 Knoten. Bestand nachher: 269 Knoten (DE und EN). Sitemap: 544 URLs.
+
 ## 2026-12-25 – Bending Spoons mit Führung und Produkten
 
 ### Hinzugefügt (DE und EN, gleiche IDs)
