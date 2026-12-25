@@ -2277,5 +2277,21 @@
       "Entscheider",
       "Premium-Medien"
     ]
+  },
+  {
+    "id": "bloomberg",
+    "title": "Bloomberg",
+    "desc": "Globales Premium-Business- und Finanzmedium mit Fokus auf Wirtschaft, Märkte, Unternehmen und Entscheider. Starke Relevanz für Führungskräfte, Investoren und B2B-Themen weltweit und im DACH-Raum.",
+    "url": "https://www.bloomberg.com/",
+    "tags": [
+      "Thema",
+      "Medien",
+      "DACH",
+      "Business",
+      "Finanz",
+      "Entscheider",
+      "Premium-Medien",
+      "Global"
+    ]
   }
 ]
