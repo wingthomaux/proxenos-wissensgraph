@@ -2,6 +2,22 @@
 
 Fortschrittslog der täglichen Erweiterung des öffentlichen Wissensgraphs x.interaktivierung.net und der verknüpften Portale. Neueste Einträge oben.
 
+## 2026-12-25 – Vertrieb, Marketing, Energieversorger und Medienunternehmen
+
+### Hinzugefügt (DE und EN, gleiche IDs)
+- Themen: **Sales Engineering (Vertriebsingenieur)** (`sales-engineering`), **Model Context Protocol (MCP)** (`model-context-protocol`), **KI-Sprachagenten** (`ki-sprachagenten`), **Direktvertrieb** (`direktvertrieb`), **Grundversorgung und Grundversorger** (`grundversorgung-energie`, § 36 EnWG), **Vergleichsportale** (`vergleichsportale`), **Affiliate-Marketing** (`affiliate-marketing`), **Location-based Marketing** (`location-based-marketing`).
+- Unternehmen und Organisationen: **Vattenfall** (`vattenfall`), **CHECK24** (`check24`), **idealo** (`idealo`), **Axel Springer SE** (`axel-springer`), **Statista** (`statista`), **Ranger Marketing & Vertriebs GmbH** (`ranger`), **Sovendus** (`sovendus`), **Mediaplus Group** (`mediaplus`), **E-world energy & water** (`eworld`), **M-net** (`m-net`), **Lechwerke (LEW)** (`lechwerke`), **Stadtwerke München (SWM)** (`swm`), **Tradedoubler** (`tradedoubler`), **Twilio** (`twilio`), **Omterra** (`omterra`), **Location Based Marketing Association (LBMA)** (`lbma`).
+- Personen: **Martin Sinner (idealo)** (`martin-sinner`, Quelle Wikipedia „Idealo“, da der gleichnamige Wikipedia-Artikel einen Tennisspieler beschreibt), **Edgar K. Geffroy** (`edgar-geffroy`), **Reinhard K. Sprenger** (`reinhard-k-sprenger`).
+- `omterra` aufgenommen, nachdem offizielle Quellen den Markenwechsel bestätigt haben: omterra.com („Siemens Energy and Siemens Gamesa are now Omterra“) und die Pressemitteilung von Siemens Energy vom 14. Juli 2026. Die Beschreibung hält fest, dass die börsennotierte Gesellschaft vorerst Siemens Energy AG heißt.
+- Alle Beschreibungen sind allgemeine, neutrale enzyklopädische Texte mit öffentlicher Quelle (offizielle Website oder Wikipedia), ohne interne Angaben.
+
+### Verknüpfungen
+- Verbindungen entstehen über gemeinsame Tags; bestehende Tags wurden wiederverwendet, Tags bestehender Knoten wurden nicht verändert.
+- `omterra` trägt die Tags Energie/Energy und Technologie und ist dadurch mit `energie-smarttech` und weiteren Energie-Knoten verbunden.
+- Lücken: `topic-lead-gen`, `x-sales`, `portal-academy` und `place-augsburg` haben nur einen sehr allgemeinen bzw. eigenen Tag und erscheinen daher nicht unter den Verbindungen der neuen Knoten. `martin-sinner` ist als Person nicht direkt mit `idealo` verbunden. `grundversorgung-energie` wird auf der Seite `stadtwerke` angezeigt, zeigt `stadtwerke` selbst aber nicht unter seinen acht Verbindungen.
+- Knotenseiten und Sitemap mit `python3 scripts/build-nodes.py --lastmod 2026-12-25` neu erzeugt.
+- Bestand vorher: 273 Knoten. Bestand nachher: 300 Knoten (DE und EN). Sitemap: 606 URLs.
+
 ## 2026-12-25 – Solarpotenzialkataster, DOOH, Regionalverlage und Ströer
 
 ### Hinzugefügt (DE und EN, gleiche IDs)
