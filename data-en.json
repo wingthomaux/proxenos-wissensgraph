@@ -2198,5 +2198,19 @@
       "Logic",
       "Decision-Makers"
     ]
+  },
+  {
+    "id": "goedel-escher-bach",
+    "title": "Gödel, Escher, Bach",
+    "desc": "Douglas Hofstadter's book on formal systems, self-reference, recursion and consciousness. Links mathematics (Gödel), art (Escher) and music (Bach) and shapes thinking about complex systems, meaning and decision-making.",
+    "url": "https://en.wikipedia.org/wiki/G%C3%B6del,_Escher,_Bach",
+    "tags": [
+      "Topic",
+      "Philosophy",
+      "Mathematics",
+      "Systems",
+      "Thinking",
+      "Decision-Makers"
+    ]
   }
 ]
