@@ -2293,5 +2293,21 @@
       "Premium-Medien",
       "Global"
     ]
+  },
+  {
+    "id": "fox-business",
+    "title": "Fox Business",
+    "desc": "US-amerikanisches Business- und Finanzmedium mit Fokus auf Wirtschaft, Märkte, Unternehmen und Entscheider. Starke Relevanz für Führungskräfte und Investoren im amerikanischen und globalen Kontext.",
+    "url": "https://www.foxbusiness.com/",
+    "tags": [
+      "Thema",
+      "Medien",
+      "Business",
+      "Finanz",
+      "Entscheider",
+      "Premium-Medien",
+      "Global",
+      "USA"
+    ]
   }
 ]
