@@ -1728,5 +1728,53 @@
       "Interaktivierung",
       "Wissen"
     ]
+  },
+  {
+    "id": "marc-laplante",
+    "title": "Marc Laplante",
+    "desc": "Strategische Leitung eines Intent-Data-Unternehmens. Verbindet B2B-Medien-Erfahrung mit der Übersetzung von Kaufsignalen in aktivierbare Programme.",
+    "url": "https://maenner.interaktivierung.net/profile/marc-laplante/",
+    "tags": [
+      "Person",
+      "Männer",
+      "B2B",
+      "Intent"
+    ]
+  },
+  {
+    "id": "ajay-subherwal",
+    "title": "Ajay Subherwal",
+    "desc": "Leitung Revenue EMEA und APAC. Verantwortet den internationalen Ausbau von Intent-basierten Programmen und regionaler Activation.",
+    "url": "https://maenner.interaktivierung.net/profile/ajay-subherwal/",
+    "tags": [
+      "Person",
+      "Männer",
+      "B2B",
+      "Intent"
+    ]
+  },
+  {
+    "id": "devon-wellbrock",
+    "title": "Devon Wellbrock",
+    "desc": "General Manager für Enterprise Demand Generation. Entwickelt AI-gestützte Programme, die Intent-Signale in Pipeline übersetzen.",
+    "url": "https://frauen.interaktivierung.net/profile/devon-wellbrock/",
+    "tags": [
+      "Person",
+      "Frauen",
+      "B2B",
+      "Intent"
+    ]
+  },
+  {
+    "id": "jenny-gustafson",
+    "title": "Jenny Gustafson",
+    "desc": "Leitung Customer Operations. Verantwortet die operative Umsetzung und Nachvollziehbarkeit von Intent-basierten Kampagnen.",
+    "url": "https://frauen.interaktivierung.net/profile/jenny-gustafson/",
+    "tags": [
+      "Person",
+      "Frauen",
+      "B2B",
+      "Intent"
+    ]
   }
 ]
