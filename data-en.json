@@ -2185,5 +2185,18 @@
       "Lean",
       "Decision-Makers"
     ]
+  },
+  {
+    "id": "wittgenstein",
+    "title": "Wittgenstein",
+    "desc": "Ludwig Wittgenstein – philosopher of language, logic and the limits of what can be said. Works such as the Tractatus and Philosophical Investigations influence thinking about clarity, meaning and decision-making in complex systems.",
+    "url": "https://en.wikipedia.org/wiki/Ludwig_Wittgenstein",
+    "tags": [
+      "Topic",
+      "Philosophy",
+      "Thinking",
+      "Logic",
+      "Decision-Makers"
+    ]
   }
 ]
