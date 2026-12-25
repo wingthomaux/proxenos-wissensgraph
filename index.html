@@ -11,7 +11,8 @@
 <style>
 *{box-sizing:border-box}
 body{margin:0;color:#163243;background:#F5F3F0;font:1rem/1.6 Inter,system-ui,-apple-system,Arial,sans-serif}
-.banner{width:100%;height:120px;background:#163243 url('/banner.jpg') center/cover no-repeat;border-bottom:1px solid #D7B35F}
+.banner{width:100%;height:80px;background:#163243 url('/banner.jpg') center bottom/cover no-repeat;border-bottom:1px solid #D7B35F}
+@media(max-width:600px){.banner{height:56px}}
 
 .masthead{background:#fff;border-bottom:1px solid #d7dcdb;border-top:4px solid #D7B35F;padding:.7rem max(5%,calc((100% - 1040px)/2))}
 .brand{display:inline-flex;align-items:center;gap:.8rem;color:#163243;text-decoration:none;font-weight:700;line-height:1.25}
