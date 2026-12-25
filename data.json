@@ -2324,5 +2324,19 @@
       "Entscheider",
       "Premium-Medien"
     ]
+  },
+  {
+    "id": "mandelbrot-fraktale-finanzen",
+    "title": "Fraktale und Finanzen (Mandelbrot)",
+    "desc": "Benoît Mandelbrots Anwendung der fraktalen Geometrie auf Finanzmärkte. Er zeigt, dass Preisbewegungen nicht normalverteilt sind, sondern von Extremereignissen und selbstähnlichen Mustern geprägt werden – relevant für Risikomodelle, Volatilität und Entscheider im Finanz- und Asset-Management.",
+    "url": "https://en.wikipedia.org/wiki/Benoit_Mandelbrot",
+    "tags": [
+      "Thema",
+      "Finanzen",
+      "Risiko",
+      "Mathematik",
+      "Entscheider",
+      "Theorie"
+    ]
   }
 ]
