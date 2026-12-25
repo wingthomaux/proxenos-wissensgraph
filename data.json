@@ -2309,5 +2309,20 @@
       "Global",
       "USA"
     ]
+  },
+  {
+    "id": "impulse-magazin",
+    "title": "Impulse Magazin",
+    "desc": "Deutsches Business-Magazin für Selbstständige, Unternehmer und den Mittelstand. Fokus auf Gründung, Unternehmensführung, Finanzen und praxisnahe Themen für Entscheider in kleinen und mittleren Unternehmen.",
+    "url": "https://www.impulse.de/",
+    "tags": [
+      "Thema",
+      "Medien",
+      "DACH",
+      "Business",
+      "Mittelstand",
+      "Entscheider",
+      "Premium-Medien"
+    ]
   }
 ]
