@@ -1836,5 +1836,44 @@
       "Daten",
       "Medien"
     ]
+  },
+  {
+    "id": "rusmir-nefic",
+    "title": "Rusmir Nefic",
+    "desc": "Gründer und CEO einer deutschsprachigen Business-News-Plattform für die DACH-Region. Verbindet internationale Marktsignale mit regionaler Einordnung und Zugang zu Entscheidungsträgern.",
+    "url": "https://maenner.interaktivierung.net/profile/rusmir-nefic/",
+    "tags": [
+      "Person",
+      "Männer",
+      "Medien",
+      "DACH",
+      "B2B"
+    ]
+  },
+  {
+    "id": "alexander-schuetz",
+    "title": "Alexander Schütz",
+    "desc": "Investor und Mitgründer einer DACH-Business-News-Plattform. Bringt Erfahrung aus dem Asset Management in den Aufbau regionaler Wirtschaftsmedien ein.",
+    "url": "https://maenner.interaktivierung.net/profile/alexander-schuetz/",
+    "tags": [
+      "Person",
+      "Männer",
+      "Medien",
+      "DACH",
+      "B2B"
+    ]
+  },
+  {
+    "id": "benjamin-lakatos",
+    "title": "Benjamin Lakatos",
+    "desc": "Investor und Mitgründer einer DACH-Business-News-Plattform. Verbindet Erfahrung aus dem Energiesektor mit dem Aufbau regionaler Medienangebote.",
+    "url": "https://maenner.interaktivierung.net/profile/benjamin-lakatos/",
+    "tags": [
+      "Person",
+      "Männer",
+      "Medien",
+      "DACH",
+      "Energie"
+    ]
   }
 ]
