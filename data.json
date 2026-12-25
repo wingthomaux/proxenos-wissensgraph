@@ -2352,5 +2352,18 @@
       "Lean",
       "Entscheider"
     ]
+  },
+  {
+    "id": "wittgenstein",
+    "title": "Wittgenstein",
+    "desc": "Ludwig Wittgenstein – Philosoph der Sprache, Logik und Grenzen des Sagbaren. Werke wie der Tractatus und die Philosophischen Untersuchungen beeinflussen Denken über Klarheit, Bedeutung und Entscheidung in komplexen Systemen.",
+    "url": "https://de.wikipedia.org/wiki/Ludwig_Wittgenstein",
+    "tags": [
+      "Thema",
+      "Philosophie",
+      "Denken",
+      "Logik",
+      "Entscheider"
+    ]
   }
 ]
