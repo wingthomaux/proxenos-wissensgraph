@@ -2379,5 +2379,71 @@
       "Denken",
       "Entscheider"
     ]
+  },
+  {
+    "id": "cnbc",
+    "title": "CNBC",
+    "tags": [
+      "Thema",
+      "Medien",
+      "Business",
+      "Finanz",
+      "Entscheider",
+      "Premium-Medien",
+      "Global",
+      "USA"
+    ],
+    "desc": "US-amerikanischer Wirtschaftsnachrichtensender und Finanzportal (CNBC.com), heute Teil der Versant Media Group. Berichtet live über Unternehmen und Finanzmärkte; mehrere Themenknoten zu Premium-Business-Medien verweisen auf CNBC, die geplante deutschsprachige Plattform ist als CNBC DACH erfasst.",
+    "url": "https://www.cnbc.com/"
+  },
+  {
+    "id": "daniel-kahneman",
+    "title": "Daniel Kahneman",
+    "tags": [
+      "Thema",
+      "Denken",
+      "Finanzen",
+      "Entscheider"
+    ],
+    "desc": "Daniel Kahneman (1934–2024) war ein israelisch-amerikanischer Psychologe und erhielt 2002 den Wirtschaftsnobelpreis für die mit Amos Tversky entwickelte Prospect Theory. Sein Buch „Schnelles Denken, langsames Denken“ (2011) unterscheidet das schnelle, intuitive System 1 vom langsamen, prüfenden System 2 und ist grundlegend für Behavioral Finance, verwandt mit dem Knoten zu Mandelbrots fraktaler Sicht auf Finanzmärkte.",
+    "url": "https://de.wikipedia.org/wiki/Daniel_Kahneman"
+  },
+  {
+    "id": "nassim-nicholas-taleb",
+    "title": "Nassim Nicholas Taleb",
+    "tags": [
+      "Thema",
+      "Finanzen",
+      "Risiko",
+      "Denken",
+      "Entscheider"
+    ],
+    "desc": "Nassim Nicholas Taleb ist Essayist und Forscher zu Statistik, Zufall und Ungewissheit sowie früherer Finanzmathematiker und Optionshändler. Seine Bücher „Der Schwarze Schwan“ (2007) und „Antifragilität“ (2012) behandeln seltene Extremereignisse und Systeme, die von Unordnung profitieren, und ergänzen den Knoten zu Mandelbrots fraktalen Finanzmärkten.",
+    "url": "https://de.wikipedia.org/wiki/Nassim_Nicholas_Taleb"
+  },
+  {
+    "id": "peter-drucker",
+    "title": "Peter F. Drucker",
+    "tags": [
+      "Thema",
+      "Business",
+      "Management",
+      "Entscheider"
+    ],
+    "desc": "Peter F. Drucker (1909–2005) war ein österreichisch-amerikanischer Managementdenker und gilt als Pionier der modernen Managementlehre. Er prägte unter anderem das Konzept „Management by Objectives“ und steht in einer Linie mit praxisnahen Führungsansätzen wie dem Toyota-Prinzip.",
+    "url": "https://de.wikipedia.org/wiki/Peter_Drucker"
+  },
+  {
+    "id": "systemdenken-peter-senge",
+    "title": "Systemdenken (Peter Senge)",
+    "tags": [
+      "Thema",
+      "Systeme",
+      "Management",
+      "Denken",
+      "Entscheider"
+    ],
+    "desc": "Peter M. Senge, Systemwissenschaftler an der MIT Sloan School of Management, beschreibt in „Die fünfte Disziplin“ (1990) die lernende Organisation. Systemdenken ist dort die Disziplin, die Rückkopplungen und Zusammenhänge statt einzelner Ereignisse betrachtet, und knüpft an Knoten zu komplexen Systemen wie „Gödel, Escher, Bach“ an.",
+    "url": "https://de.wikipedia.org/wiki/Peter_M._Senge"
   }
 ]

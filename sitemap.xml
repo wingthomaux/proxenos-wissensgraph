@@ -3,29 +3,33 @@
   <url>
     <loc>https://x.interaktivierung.net/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en"/>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
-    <loc>https://x.interaktivierung.net/en/</loc>
+    <loc>https://x.interaktivierung.net/en</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en"/>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
-    <loc>https://x.interaktivierung.net/stack.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/stack.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/stack.html"/>
+    <loc>https://x.interaktivierung.net/stack</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/stack"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/stack"/>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
-    <loc>https://x.interaktivierung.net/en/stack.html</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/stack.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/stack.html"/>
+    <loc>https://x.interaktivierung.net/en/stack</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/stack"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/stack"/>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <lastmod>2026-12-25</lastmod>
   </url>
 </urlset>
