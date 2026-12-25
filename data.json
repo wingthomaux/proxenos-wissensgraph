@@ -2365,5 +2365,19 @@
       "Logik",
       "Entscheider"
     ]
+  },
+  {
+    "id": "goedel-escher-bach",
+    "title": "Gödel, Escher, Bach",
+    "desc": "Douglas Hofstadters Buch über formale Systeme, Selbstreferenz, Rekursion und Bewusstsein. Verknüpft Mathematik (Gödel), Kunst (Escher) und Musik (Bach) und prägt Denken über komplexe Systeme, Bedeutung und Entscheidung.",
+    "url": "https://en.wikipedia.org/wiki/G%C3%B6del,_Escher,_Bach",
+    "tags": [
+      "Thema",
+      "Philosophie",
+      "Mathematik",
+      "Systeme",
+      "Denken",
+      "Entscheider"
+    ]
   }
 ]
