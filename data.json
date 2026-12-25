@@ -4166,5 +4166,212 @@
     ],
     "desc": "Geschäftsführende Gesellschafterin der Münchner B2B-Agentur Althaller Communication – Gesellschaft für Marktkommunikation mbH.",
     "url": "https://althallercommunication.de/impressum/"
+  },
+  {
+    "id": "techdogs",
+    "title": "TechDogs",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Medien",
+      "B2B",
+      "Marketing"
+    ],
+    "desc": "TechDogs ist eine Online-Plattform für Inhalte, Reviews und Einordnungen zu B2B-Technologie mit Artikeln, Reports, Whitepapern, Videos, Events und Webinaren. Für Technologieanbieter bietet sie Content-Syndication, Custom Content, Display-Werbung sowie Lead- und Demand-Generation.",
+    "url": "https://www.techdogs.com/"
+  },
+  {
+    "id": "databyte",
+    "title": "databyte GmbH",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Daten",
+      "B2B",
+      "Deutschland"
+    ],
+    "desc": "databyte GmbH ist ein Anbieter von B2B-Sales-Intelligence mit Sitz in Lübeck. Das 1998 mit der digitalen Aufbereitung von Handelsregisterdaten gestartete Unternehmen betreibt eine Wirtschaftsdatenbank für Marketing und Vertrieb im deutschsprachigen Raum.",
+    "url": "https://www.databyte.de/"
+  },
+  {
+    "id": "data-unplugged",
+    "title": "data:unplugged (Datenbusiness GmbH)",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Events",
+      "B2B",
+      "Deutschland"
+    ],
+    "desc": "data:unplugged ist ein Daten- und KI-Festival in Münster, veranstaltet von der Datenbusiness GmbH. Die Datenbusiness GmbH verbindet Online- und Offline-Angebote rund um Daten und KI und produziert mit dem Datenbusiness Podcast einen der größeren Data- und AI-Podcasts im deutschsprachigen Raum.",
+    "url": "https://www.data-unplugged.de/"
+  },
+  {
+    "id": "capaneo",
+    "title": "Capaneo GmbH",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Daten",
+      "B2B",
+      "Marketing",
+      "Deutschland"
+    ],
+    "desc": "Capaneo GmbH ist ein Datenunternehmen für Marketing und Vertrieb mit Sitz in Leinfelden-Echterdingen bei Stuttgart. Das Unternehmen geht auf die 1947 gegründete Schober-Gruppe zurück und firmierte bis zum 30. November 2025 als Schober Information Group Deutschland GmbH. Es führt Daten aus verschiedenen Quellen zusammen, bereinigt und reichert sie an und bietet mit udo eine Datenplattform mit KI-Agenten an.",
+    "url": "https://capaneo.de/"
+  },
+  {
+    "id": "leads-lab",
+    "title": "Leads Lab",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Marketing",
+      "B2B"
+    ],
+    "desc": "Leads Lab ist eine französische Agentur für die Generierung qualifizierter Leads im B2C- und B2B-Bereich. Sie entwickelt und steuert digitale Akquise-Kampagnen und nutzt dafür unter anderem eigene Mediamarken und First-Party-Daten.",
+    "url": "https://leadslab.fr/"
+  },
+  {
+    "id": "scalantec",
+    "title": "Scalantec (GTM World Tour)",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "B2B",
+      "Marketing",
+      "Events"
+    ],
+    "desc": "Scalantec ist ein Anbieter für automatisierte B2B-Leadgenerierung und Go-to-Market-Systeme, die auf dem CRM der Kunden aufsetzen. Das Unternehmen veranstaltet die GTM World Tour, eine Eventreihe für GTM-Verantwortliche, die 2026 mit Stationen in Europa und den USA sowie Zusatzterminen in Tokio und Bangkok stattfand.",
+    "url": "https://www.scalantec.com/"
+  },
+  {
+    "id": "project-networks",
+    "title": "project networks GmbH",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Events",
+      "B2B",
+      "Deutschland"
+    ],
+    "desc": "project networks GmbH ist ein Veranstalter von Fachkongressen und Strategiegipfeln mit Sitz in Berlin. Die Veranstaltungen bringen Entscheider aus Unternehmen zusammen und kombinieren Vorträge und Workshops mit zeitlich begrenzten Einzelgesprächen zwischen Teilnehmern und Anbietern.",
+    "url": "https://www.project-networks.com/"
+  },
+  {
+    "id": "b2b-marketing-exchange",
+    "title": "B2B Marketing Exchange (B2BMX)",
+    "tags": [
+      "Thema",
+      "Events",
+      "B2B",
+      "Marketing",
+      "Medien"
+    ],
+    "desc": "B2B Marketing Exchange (B2BMX) ist eine Fachkonferenz für B2B-Marketing, die von Advertising Week ausgerichtet wird und in Carlsbad, Kalifornien, stattfindet. Sie verbindet Vorträge, praxisorientierte Workshops und Networking für Marketingverantwortliche; die nächste Ausgabe ist für Februar 2027 angekündigt. Advertising Week gehört seit 2022 zum Veranstaltungskonzern Emerald (EmeraldX).",
+    "url": "https://b2bmarketing.exchange/"
+  },
+  {
+    "id": "possible-europe",
+    "title": "POSSIBLE Europe",
+    "tags": [
+      "Thema",
+      "Events",
+      "Marketing",
+      "Medien",
+      "Europa"
+    ],
+    "desc": "POSSIBLE ist eine Konferenz für Marketingverantwortliche, deren Hauptausgabe in Miami stattfindet und die zur Hyve Group gehört. Mit POSSIBLE Europe ist für Oktober 2027 eine europäische Ausgabe in Lissabon angekündigt.",
+    "url": "https://possibleevent.com/"
+  },
+  {
+    "id": "pavilion",
+    "title": "Pavilion",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Events",
+      "B2B",
+      "Business"
+    ],
+    "desc": "Pavilion ist eine internationale Peer-Community für Führungskräfte aus Vertrieb, Marketing, Customer Success und Revenue Operations. Mitglieder tauschen sich in kleinen Gruppen, bei Mentorengesprächen und lokalen Treffen aus und nutzen Weiterbildungsangebote für ihre Go-to-Market-Laufbahn.",
+    "url": "https://www.joinpavilion.com/"
+  },
+  {
+    "id": "curated-media",
+    "title": "Curated.Media",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Medien",
+      "Marketing",
+      "Technologie"
+    ],
+    "desc": "Curated.Media ist eine Self-Service-Plattform für programmatische Media-Kuration. Sie ermöglicht es, kuratierte programmatische Deals für Display- und Native-Werbung zusammenzustellen und Publisher-Inventar gezielt zu bündeln.",
+    "url": "https://www.curated.media/"
+  },
+  {
+    "id": "idr",
+    "title": "IDR (Insights Driven Research)",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Daten",
+      "B2B",
+      "Business"
+    ],
+    "desc": "IDR (Insights Driven Research) ist ein internationales Expertennetzwerk, das Führungskräften und Research-Teams Zugang zu Fachexperten vermittelt. Zum Angebot gehören Experteninterviews, Umfragen, Advisory Boards und individuelle Studien.",
+    "url": "https://idr.co/"
+  },
+  {
+    "id": "omnicom-media-germany",
+    "title": "Omnicom Media Group Germany / OMD",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Medien",
+      "Marketing",
+      "Deutschland"
+    ],
+    "desc": "Omnicom Media Group Germany ist die deutsche Mediaagentur-Gruppe von Omnicom mit Standorten in Düsseldorf und Hamburg. Zu ihr gehören die Mediaagenturen OMD Germany, PHD Germany und Hearts & Science Germany, die Mediaplanung und -einkauf für Werbekunden übernehmen.",
+    "url": "https://omnicommedia.com/germany/"
+  },
+  {
+    "id": "vogel-communications-group",
+    "title": "Vogel Communications Group",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Medien",
+      "B2B",
+      "Deutschland",
+      "DACH"
+    ],
+    "desc": "Die Vogel Communications Group ist ein B2B-Medien- und Kommunikationsunternehmen mit Sitz in Würzburg. Zur Gruppe gehören Fachmedien, Agentur- und Marketingleistungen sowie Events; weltweit arbeiten mehr als 920 Mitarbeiterinnen und Mitarbeiter für die Unternehmensgruppe.",
+    "url": "https://www.vogel.de/"
+  },
+  {
+    "id": "data-demand",
+    "title": "Data Demand",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "B2B",
+      "Marketing",
+      "Medien"
+    ],
+    "desc": "Data Demand ist ein internationaler Anbieter für B2B-Leadgenerierung und Content-Syndication. Das Unternehmen betreibt redaktionelle Medienangebote zu Technologie, KI und Marketing sowie Research- und Advisory-Plattformen und erreicht damit Entscheider in verschiedenen Märkten.",
+    "url": "https://www.datademand.com/"
+  },
+  {
+    "id": "nlighten",
+    "title": "nLighten",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Energie"
+    ],
+    "desc": "nLighten ist ein Betreiber von Edge-Rechenzentren in Europa. Die Plattform umfasst mehr als 30 Edge-Rechenzentren in sieben europäischen Ländern und bietet Colocation, Konnektivität und Infrastruktur für Unternehmen, Cloud-Anbieter und KI-Anwendungen nahe an Nutzern und Datenquellen.",
+    "url": "https://www.nlighten.com/"
   }
 ]

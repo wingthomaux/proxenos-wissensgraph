@@ -4166,5 +4166,212 @@
     ],
     "desc": "Managing shareholder of the Munich B2B agency Althaller Communication – Gesellschaft für Marktkommunikation mbH.",
     "url": "https://althallercommunication.de/impressum/"
+  },
+  {
+    "id": "techdogs",
+    "title": "TechDogs",
+    "tags": [
+      "Topic",
+      "Company",
+      "Media",
+      "B2B",
+      "Marketing"
+    ],
+    "desc": "TechDogs is an online platform for content, reviews and insights on B2B technology, offering articles, reports, white papers, videos, events and webinars. For technology vendors it provides content syndication, custom content, display advertising as well as lead and demand generation.",
+    "url": "https://www.techdogs.com/"
+  },
+  {
+    "id": "databyte",
+    "title": "databyte GmbH",
+    "tags": [
+      "Topic",
+      "Company",
+      "Data",
+      "B2B",
+      "Deutschland"
+    ],
+    "desc": "databyte GmbH is a B2B sales intelligence provider based in Lübeck, Germany. Founded in 1998 with the digital preparation of commercial register data, the company operates a business database for marketing and sales in the German-speaking market.",
+    "url": "https://www.databyte.de/"
+  },
+  {
+    "id": "data-unplugged",
+    "title": "data:unplugged (Datenbusiness GmbH)",
+    "tags": [
+      "Topic",
+      "Company",
+      "Events",
+      "B2B",
+      "Deutschland"
+    ],
+    "desc": "data:unplugged is a data and AI festival in Münster, Germany, organized by Datenbusiness GmbH. Datenbusiness GmbH combines online and offline offerings around data and AI and produces the Datenbusiness Podcast, one of the larger data and AI podcasts in the German-speaking world.",
+    "url": "https://www.data-unplugged.de/"
+  },
+  {
+    "id": "capaneo",
+    "title": "Capaneo GmbH",
+    "tags": [
+      "Topic",
+      "Company",
+      "Data",
+      "B2B",
+      "Marketing",
+      "Deutschland"
+    ],
+    "desc": "Capaneo GmbH is a data company for marketing and sales based in Leinfelden-Echterdingen near Stuttgart, Germany. The company traces back to the Schober group founded in 1947 and operated as Schober Information Group Deutschland GmbH until 30 November 2025. It combines data from various sources, cleanses and enriches it, and offers udo, a data platform with AI agents.",
+    "url": "https://capaneo.de/"
+  },
+  {
+    "id": "leads-lab",
+    "title": "Leads Lab",
+    "tags": [
+      "Topic",
+      "Company",
+      "Marketing",
+      "B2B"
+    ],
+    "desc": "Leads Lab is a French agency specializing in qualified lead generation for B2C and B2B markets. It designs and runs digital acquisition campaigns, drawing among other things on its own media brands and first-party data.",
+    "url": "https://leadslab.fr/"
+  },
+  {
+    "id": "scalantec",
+    "title": "Scalantec (GTM World Tour)",
+    "tags": [
+      "Topic",
+      "Company",
+      "B2B",
+      "Marketing",
+      "Events"
+    ],
+    "desc": "Scalantec is a provider of automated B2B lead generation and go-to-market systems built on clients' CRM platforms. The company organizes the GTM World Tour, an event series for GTM professionals held in 2026 with stops in Europe and the United States and additional dates in Tokyo and Bangkok.",
+    "url": "https://www.scalantec.com/"
+  },
+  {
+    "id": "project-networks",
+    "title": "project networks GmbH",
+    "tags": [
+      "Topic",
+      "Company",
+      "Events",
+      "B2B",
+      "Deutschland"
+    ],
+    "desc": "project networks GmbH is an organizer of specialist congresses and strategy summits based in Berlin. Its events bring together decision-makers from companies and combine talks and workshops with time-boxed one-on-one meetings between participants and providers.",
+    "url": "https://www.project-networks.com/"
+  },
+  {
+    "id": "b2b-marketing-exchange",
+    "title": "B2B Marketing Exchange (B2BMX)",
+    "tags": [
+      "Topic",
+      "Events",
+      "B2B",
+      "Marketing",
+      "Media"
+    ],
+    "desc": "B2B Marketing Exchange (B2BMX) is a conference for B2B marketing organized by Advertising Week and held in Carlsbad, California. It combines talks, hands-on workshops and networking for marketing leaders; the next edition is scheduled for February 2027. Advertising Week has been part of the events company Emerald (EmeraldX) since 2022.",
+    "url": "https://b2bmarketing.exchange/"
+  },
+  {
+    "id": "possible-europe",
+    "title": "POSSIBLE Europe",
+    "tags": [
+      "Topic",
+      "Events",
+      "Marketing",
+      "Media",
+      "Europe"
+    ],
+    "desc": "POSSIBLE is a conference for marketing leaders whose main edition takes place in Miami and which belongs to Hyve Group. A European edition, POSSIBLE Europe, has been announced for Lisbon in October 2027.",
+    "url": "https://possibleevent.com/"
+  },
+  {
+    "id": "pavilion",
+    "title": "Pavilion",
+    "tags": [
+      "Topic",
+      "Company",
+      "Events",
+      "B2B",
+      "Business"
+    ],
+    "desc": "Pavilion is an international peer community for leaders in sales, marketing, customer success and revenue operations. Members exchange ideas in small groups, mentoring calls and local gatherings and use training programs for their go-to-market careers.",
+    "url": "https://www.joinpavilion.com/"
+  },
+  {
+    "id": "curated-media",
+    "title": "Curated.Media",
+    "tags": [
+      "Topic",
+      "Company",
+      "Media",
+      "Marketing",
+      "Technology"
+    ],
+    "desc": "Curated.Media is a self-service platform for programmatic media curation. It allows users to assemble curated programmatic deals for display and native advertising and to bundle publisher inventory in a targeted way.",
+    "url": "https://www.curated.media/"
+  },
+  {
+    "id": "idr",
+    "title": "IDR (Insights Driven Research)",
+    "tags": [
+      "Topic",
+      "Company",
+      "Data",
+      "B2B",
+      "Business"
+    ],
+    "desc": "IDR (Insights Driven Research) is an international expert network that connects executives and research teams with industry experts. Its services include expert interviews, surveys, advisory boards and custom reports.",
+    "url": "https://idr.co/"
+  },
+  {
+    "id": "omnicom-media-germany",
+    "title": "Omnicom Media Group Germany / OMD",
+    "tags": [
+      "Topic",
+      "Company",
+      "Media",
+      "Marketing",
+      "Deutschland"
+    ],
+    "desc": "Omnicom Media Group Germany is the German media agency group of Omnicom, with offices in Düsseldorf and Hamburg. It includes the media agencies OMD Germany, PHD Germany and Hearts & Science Germany, which handle media planning and buying for advertisers.",
+    "url": "https://omnicommedia.com/germany/"
+  },
+  {
+    "id": "vogel-communications-group",
+    "title": "Vogel Communications Group",
+    "tags": [
+      "Topic",
+      "Company",
+      "Media",
+      "B2B",
+      "Deutschland",
+      "DACH"
+    ],
+    "desc": "Vogel Communications Group is a B2B media and communications company based in Würzburg, Germany. The group comprises trade media, agency and marketing services as well as events, and employs more than 920 people worldwide.",
+    "url": "https://www.vogel.de/"
+  },
+  {
+    "id": "data-demand",
+    "title": "Data Demand",
+    "tags": [
+      "Topic",
+      "Company",
+      "B2B",
+      "Marketing",
+      "Media"
+    ],
+    "desc": "Data Demand is an international provider of B2B lead generation and content syndication. The company operates editorial media properties covering technology, AI and marketing as well as research and advisory platforms, reaching decision-makers in various markets.",
+    "url": "https://www.datademand.com/"
+  },
+  {
+    "id": "nlighten",
+    "title": "nLighten",
+    "tags": [
+      "Topic",
+      "Company",
+      "Energy"
+    ],
+    "desc": "nLighten is an operator of edge data centers in Europe. Its platform comprises more than 30 edge data centers in seven European countries and provides colocation, connectivity and infrastructure for businesses, cloud providers and AI applications close to users and data sources.",
+    "url": "https://www.nlighten.com/"
   }
 ]

@@ -2,6 +2,26 @@
 
 Fortschrittslog der täglichen Erweiterung des öffentlichen Wissensgraphs x.interaktivierung.net und der verknüpften Portale. Neueste Einträge oben.
 
+## 2026-12-25 – B2B-Unternehmen, Datenanbieter, Events und Medien
+
+### Hinzugefügt (DE und EN, gleiche IDs)
+- B2B-Marketing, Leadgenerierung und Daten: **TechDogs** (`techdogs`), **databyte GmbH** (`databyte`), **Capaneo GmbH** (`capaneo`, bis November 2025 Schober Information Group Deutschland GmbH), **Leads Lab** (`leads-lab`), **Scalantec (GTM World Tour)** (`scalantec`, ein gemeinsamer Knoten für Scalantec und die Eventreihe GTM World Tour), **IDR (Insights Driven Research)** (`idr`), **Data Demand** (`data-demand`).
+- Events und Netzwerke: **data:unplugged (Datenbusiness GmbH)** (`data-unplugged`), **project networks GmbH** (`project-networks`), **B2B Marketing Exchange (B2BMX)** (`b2b-marketing-exchange`, ausgerichtet von Advertising Week, Teil von Emerald), **POSSIBLE Europe** (`possible-europe`, europäische Ausgabe ab Oktober 2027 in Lissabon), **Pavilion** (`pavilion`).
+- Medien und Mediaagenturen: **Curated.Media** (`curated-media`), **Omnicom Media Group Germany / OMD** (`omnicom-media-germany`, ein gemeinsamer Knoten für die Gruppe und OMD Germany), **Vogel Communications Group** (`vogel-communications-group`).
+- Infrastruktur: **nLighten** (`nlighten`, Edge-Rechenzentren in Europa).
+- Alle 16 sind als öffentliche Organisationen mit neutraler enzyklopädischer Beschreibung und offizieller Website angelegt. Keine Führungspersonen ergänzt.
+- Bereits vorhanden und nicht verändert: `extra-23` (B2B Media Group).
+
+### Verknüpfungen
+- Verbindungen entstehen über gemeinsame Tags; bestehende Tags wurden nicht verändert.
+- Events (`events-executive-netzwerke`): sichtbar bei `scalantec`, `project-networks`, `b2b-marketing-exchange`, `possible-europe`, `pavilion`, `data-unplugged`.
+- Daten (`daten-tools-entscheider`): sichtbar bei `databyte`, `capaneo`, `idr`, `data-unplugged`.
+- Rechenzentren (`topic-data-centers`): sichtbar bei `nlighten`.
+- Mediaagenturen und programmatische Werbung: `curated-media` und `omnicom-media-germany` sind mit `mediaplus` verbunden; `vogel-communications-group` mit `axel-springer`, `cnbc-dach` und `regionalverlage-lokalmedien`.
+- `topic-lead-gen` trägt nur den allgemeinen Tag Thema und erscheint daher nicht unter den Verbindungen; Leadgenerierungs-Anbieter sind stattdessen mit verwandten Marketing- und Datenknoten verbunden.
+- Knotenseiten und Sitemap mit `python3 scripts/build-nodes.py --lastmod 2026-12-25` neu erzeugt.
+- Bestand vorher: 367 Knoten. Bestand nachher: 383 Knoten (DE und EN). Sitemap: 772 URLs.
+
 ## 2026-12-25 – Stack-Unternehmen mit C-Level
 
 ### Quellen
