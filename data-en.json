@@ -1404,5 +1404,99 @@
       "Natur",
       "Biodiversität"
     ]
+  },
+  {
+    "id": "interaktivierung-welt",
+    "title": "The Interaktivierung of the World",
+    "desc": "Essay on the shift of human agency through AI agents. From ZX81 to autonomous systems like MacroHard. Core text on the human-technology relationship.",
+    "url": "https://www.interaktivierung.net/2026/06/die-interaktivierung-der-welt.html",
+    "tags": [
+      "Thema",
+      "KI",
+      "Wissen",
+      "Interaktivierung"
+    ]
+  },
+  {
+    "id": "b2b-adgen-framework",
+    "title": "B2B AdGen Framework",
+    "desc": "Account-Based Native Advertising framework using AI ecosystems for high-quality B2B leads. Connects targeting, signals and sales.",
+    "url": "https://www.interaktivierung.net/2026/02/b2b-ad-gen.html",
+    "tags": [
+      "Thema",
+      "B2B",
+      "Marketing",
+      "Wissen"
+    ]
+  },
+  {
+    "id": "smarttech-katalog",
+    "title": "SmartTech Catalog",
+    "desc": "Open technology knowledge catalog with taxonomy and scoring. Observed publications and normalized providers for investment decisions.",
+    "url": "https://smarttech.b2badgen.com/",
+    "tags": [
+      "Portal",
+      "Wissen",
+      "Technologie",
+      "B2B"
+    ]
+  },
+  {
+    "id": "soofi",
+    "title": "SOOFI",
+    "desc": "Sovereign Open Source Foundation Models. German competence project for sovereign foundation model capability, funded by the BMWK.",
+    "url": "https://www.b2badgen.com/2026/08/soofi-als-souverane-basisschicht-fur.html",
+    "tags": [
+      "Thema",
+      "KI",
+      "Souveränität",
+      "Deutschland"
+    ]
+  },
+  {
+    "id": "denny-vrandecic",
+    "title": "Denny Vrandečić",
+    "desc": "Computer scientist, co-founder of Wikidata and Semantic MediaWiki. Relevant for structured knowledge and verifiable statements.",
+    "url": "https://maenner.interaktivierung.net/",
+    "tags": [
+      "Person",
+      "Männer",
+      "Wissen",
+      "Technologie"
+    ]
+  },
+  {
+    "id": "jordanbad",
+    "title": "Jordanbad Biberach",
+    "desc": "Historic Kneipp and thermal bath. Examined in the Atlas as an example of Interaktivierung, AI and healing.",
+    "url": "https://atlas.b2badgen.com/interaktivierung/2026/11/interaktivierung-ki-und-heilung.html",
+    "tags": [
+      "Ort",
+      "Wissen",
+      "Gesundheit"
+    ]
+  },
+  {
+    "id": "lucius-pablo-france",
+    "title": "Lucius, Pablo and France",
+    "desc": "Literary perspectives from the work of Thomas Wingenfeld. Skeptical source reading, creative inquiry and openness to open questions. Present in the Men’s reading room.",
+    "url": "https://maenner.interaktivierung.net/",
+    "tags": [
+      "Thema",
+      "Literatur",
+      "Männer",
+      "Kontext"
+    ]
+  },
+  {
+    "id": "zukunft-medien-werbung",
+    "title": "Future of Media and Advertising",
+    "desc": "Reflection on AI crawlers, publishing systems and the need for own systems rather than just goals. Related to the MVFP congress.",
+    "url": "https://www.interaktivierung.net/2026/02/zukunft-der-medien-zukunft-der-werbung.html",
+    "tags": [
+      "Thema",
+      "Medien",
+      "Wissen"
+    ]
   }
 ]
