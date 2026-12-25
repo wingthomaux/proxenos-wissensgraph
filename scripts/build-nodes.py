@@ -172,9 +172,11 @@ def page_shell(lang, cfg, title, description, canonical, alt_de, alt_en, body, j
 <link rel="alternate" hreflang="en" href="{e(alt_en)}">
 <link rel="alternate" hreflang="x-default" href="{e(alt_de)}">
 <link rel="icon" href="/favicon.ico" type="image/x-icon">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+@font-face{{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url('/assets/fonts/inter-latin-400-normal.woff2') format('woff2')}}
+@font-face{{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url('/assets/fonts/inter-latin-600-normal.woff2') format('woff2')}}
+@font-face{{font-family:Inter;font-style:normal;font-weight:700;font-display:swap;src:url('/assets/fonts/inter-latin-700-normal.woff2') format('woff2')}}
+</style>
 <style>
 {CSS}
 </style>

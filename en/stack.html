@@ -5,9 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Technical Stack · Proxenos X</title>
 <link rel="icon" href="/favicon.ico" type="image/x-icon">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url('/assets/fonts/inter-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url('/assets/fonts/inter-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:700;font-display:swap;src:url('/assets/fonts/inter-latin-700-normal.woff2') format('woff2')}
+</style>
 <style>
 *{box-sizing:border-box}
 .banner{width:100%;height:80px;background:#163243 url('/banner.jpg') center bottom/cover no-repeat;border-bottom:1px solid #D7B35F}
@@ -48,7 +50,8 @@ footer a{color:#254a5d}
   <ul>
     <li><strong>Hosting</strong>: Static site on Vercel, domain via Cloudflare.</li>
     <li><strong>Source code</strong>: Public GitHub repository. Every change is deployed via commit.</li>
-    <li><strong>Data</strong>: A single <code>data.json</code> with the nodes. No database, no backend.</li>
+    <li><strong>Data</strong>: Two files with the nodes, <code>data.json</code> (DE) and <code>data-en.json</code> (EN). No database, no backend.</li>
+    <li><strong>Node pages</strong>: Every node has its own static page (<code>/k/&lt;id&gt;</code>, EN <code>/en/k/&lt;id&gt;</code>) with structured data (JSON-LD), canonical and hreflang. A script in the repository (<code>scripts/build-nodes.py</code>) generates them together with the overview pages and <code>sitemap.xml</code>. There is no build step on the server; the generated files are committed.</li>
     <li><strong>Frontend</strong>: Pure HTML/CSS/JS. Search and grouping run in the browser.</li>
     <li><strong>Legal</strong>: Imprint and privacy policy link to the existing pages on atlas.b2badgen.com.</li>
   </ul>
@@ -66,7 +69,8 @@ footer a{color:#254a5d}
 
   <h2>Approach at Proxenos X</h2>
   <ul>
-    <li>Content is editorially curated and maintained in <code>data.json</code>.</li>
+    <li>The graph is extended and maintained regularly (daily), bilingually with consistent tags, natural cross-links and sitemap upkeep.</li>
+    <li>Content is editorially curated and maintained in <code>data.json</code> and <code>data-en.json</code>.</li>
     <li>New nodes receive tags (Portal, Topic, Place, …) that control grouping.</li>
     <li>Internal or technical details that should not be public are not included.</li>
     <li>Changes go through GitHub commits and are deployed automatically.</li>

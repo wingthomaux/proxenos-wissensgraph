@@ -5,9 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Technischer Stack · Proxenos X</title>
 <link rel="icon" href="/favicon.ico" type="image/x-icon">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url('/assets/fonts/inter-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url('/assets/fonts/inter-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:700;font-display:swap;src:url('/assets/fonts/inter-latin-700-normal.woff2') format('woff2')}
+</style>
 <style>
 *{box-sizing:border-box}
 .banner{width:100%;height:80px;background:#163243 url('/banner.jpg') center bottom/cover no-repeat;border-bottom:1px solid #D7B35F}
@@ -48,7 +50,8 @@ footer a{color:#254a5d}
   <ul>
     <li><strong>Hosting</strong>: Statische Site auf Vercel, Domain über Cloudflare.</li>
     <li><strong>Quellcode</strong>: Öffentliches GitHub-Repository. Jede Änderung wird per Commit deployed.</li>
-    <li><strong>Daten</strong>: Eine einzelne <code>data.json</code> mit den Knoten. Keine Datenbank, kein Backend.</li>
+    <li><strong>Daten</strong>: Zwei Dateien mit den Knoten, <code>data.json</code> (DE) und <code>data-en.json</code> (EN). Keine Datenbank, kein Backend.</li>
+    <li><strong>Knotenseiten</strong>: Jeder Knoten hat eine eigene statische Seite (<code>/k/&lt;id&gt;</code>, EN <code>/en/k/&lt;id&gt;</code>) mit strukturierten Daten (JSON-LD), Canonical und hreflang. Ein Skript im Repository (<code>scripts/build-nodes.py</code>) erzeugt sie zusammen mit den Übersichtsseiten und der <code>sitemap.xml</code>. Auf dem Server gibt es keinen Build-Schritt; die erzeugten Dateien werden mit committed.</li>
     <li><strong>Frontend</strong>: Reines HTML/CSS/JS. Suche und Gruppierung laufen im Browser.</li>
     <li><strong>Rechtliches</strong>: Impressum und Datenschutz verlinken auf die bestehenden Seiten von atlas.b2badgen.com.</li>
   </ul>
@@ -66,7 +69,8 @@ footer a{color:#254a5d}
 
   <h2>Vorgehen bei Proxenos X</h2>
   <ul>
-    <li>Inhalte werden redaktionell zusammengestellt und in <code>data.json</code> gepflegt.</li>
+    <li>Der Graph wird regelmäßig (täglich) erweitert und gepflegt, zweisprachig mit konsistenten Tags, natürlichen Querverweisen und gepflegter Sitemap.</li>
+    <li>Inhalte werden redaktionell zusammengestellt und in <code>data.json</code> und <code>data-en.json</code> gepflegt.</li>
     <li>Neue Knoten bekommen Tags (Portal, Thema, Ort, …), die die Gruppierung steuern.</li>
     <li>Interne oder technische Details, die nicht öffentlich sein sollen, werden nicht aufgenommen.</li>
     <li>Änderungen gehen über GitHub-Commits und werden automatisch ausgerollt.</li>
