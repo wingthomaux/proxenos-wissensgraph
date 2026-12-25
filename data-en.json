@@ -1931,5 +1931,169 @@
       "B2B",
       "Premium Media"
     ]
+  },
+  {
+    "id": "lae-medien",
+    "title": "LAE Media for Decision-Makers",
+    "desc": "Media covered in the Leseranalyse Entscheidungsträger (LAE). They reach an above-average share of executives in business and administration and form the core of the premium business and decision-maker media landscape in Germany.",
+    "url": "https://www.lae.de/",
+    "tags": [
+      "Topic",
+      "Media",
+      "DACH",
+      "Business",
+      "LAE",
+      "Premium Media"
+    ]
+  },
+  {
+    "id": "spiegel",
+    "title": "Der Spiegel",
+    "desc": "Leading German news magazine with strong reach among decision-makers. Regularly one of the titles with the highest cross-media reach in the LAE.",
+    "url": "https://www.spiegel.de/",
+    "tags": [
+      "Topic",
+      "Media",
+      "DACH",
+      "Business",
+      "LAE",
+      "Premium Media"
+    ]
+  },
+  {
+    "id": "zeit",
+    "title": "Die Zeit",
+    "desc": "National weekly newspaper with a high share of executives and decision-makers. Strong position in the LAE among weekly media.",
+    "url": "https://www.zeit.de/",
+    "tags": [
+      "Topic",
+      "Media",
+      "DACH",
+      "Business",
+      "LAE"
+    ]
+  },
+  {
+    "id": "sueddeutsche-zeitung",
+    "title": "Süddeutsche Zeitung",
+    "desc": "National daily newspaper with extensive business reporting and high reach among decision-makers according to the LAE.",
+    "url": "https://www.sueddeutsche.de/",
+    "tags": [
+      "Topic",
+      "Media",
+      "DACH",
+      "Business",
+      "LAE"
+    ]
+  },
+  {
+    "id": "welt",
+    "title": "Die Welt / Welt am Sonntag",
+    "desc": "National daily and Sunday newspaper of the Axel Springer group. Represented in the LAE with relevant reach among executives.",
+    "url": "https://www.welt.de/",
+    "tags": [
+      "Topic",
+      "Media",
+      "DACH",
+      "Business",
+      "LAE"
+    ]
+  },
+  {
+    "id": "focus",
+    "title": "Focus / Focus Money",
+    "desc": "News and finance magazines with strong decision-maker reach in the LAE. Combination of general and specialized business topics.",
+    "url": "https://www.focus.de/",
+    "tags": [
+      "Topic",
+      "Media",
+      "DACH",
+      "Business",
+      "LAE",
+      "Premium Media"
+    ]
+  },
+  {
+    "id": "vdi-nachrichten",
+    "title": "VDI Nachrichten",
+    "desc": "Trade medium for engineers and technical decision-makers. Covered in the LAE as a relevant medium for leadership and specialist staff in the technical field.",
+    "url": "https://www.vdi-nachrichten.com/",
+    "tags": [
+      "Topic",
+      "Media",
+      "DACH",
+      "Business",
+      "LAE",
+      "Technology"
+    ]
+  },
+  {
+    "id": "ct-heise",
+    "title": "c’t / heise online",
+    "desc": "IT and technology media brand with high reach among technical decision-makers. Cross-media coverage in the LAE.",
+    "url": "https://www.heise.de/",
+    "tags": [
+      "Topic",
+      "Media",
+      "DACH",
+      "Technology",
+      "LAE",
+      "Data"
+    ]
+  },
+  {
+    "id": "handwerk-magazin",
+    "title": "Handwerk Magazin",
+    "desc": "Trade medium for crafts and SMEs. Covered in the LAE as a medium for decision-makers in small and medium-sized companies.",
+    "url": "https://www.handwerk-magazin.de/",
+    "tags": [
+      "Topic",
+      "Media",
+      "DACH",
+      "Business",
+      "LAE",
+      "SMEs"
+    ]
+  },
+  {
+    "id": "markt-und-mittelstand",
+    "title": "Markt und Mittelstand",
+    "desc": "Business magazine focused on SMEs and corporate leadership. Part of the LAE media for decision-makers.",
+    "url": "https://www.marktundmittelstand.de/",
+    "tags": [
+      "Topic",
+      "Media",
+      "DACH",
+      "Business",
+      "LAE",
+      "SMEs"
+    ]
+  },
+  {
+    "id": "tagesspiegel",
+    "title": "Tagesspiegel",
+    "desc": "National daily newspaper with a focus on Berlin and politics/business. Represented in the LAE with relevant decision-maker reach.",
+    "url": "https://www.tagesspiegel.de/",
+    "tags": [
+      "Topic",
+      "Media",
+      "DACH",
+      "Business",
+      "LAE"
+    ]
+  },
+  {
+    "id": "business-insider-de",
+    "title": "Business Insider Germany",
+    "desc": "Digital business and tech medium. First covered in the LAE 2026 with reach among decision-makers.",
+    "url": "https://www.businessinsider.de/",
+    "tags": [
+      "Topic",
+      "Media",
+      "DACH",
+      "Business",
+      "LAE",
+      "Digital"
+    ]
   }
 ]
