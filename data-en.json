@@ -3383,5 +3383,788 @@
     ],
     "desc": "German consultant, speaker and author of management literature on leadership and motivation. His books, including \"Mythos Motivation\", have sold more than two million copies.",
     "url": "https://de.wikipedia.org/wiki/Reinhard_K._Sprenger"
+  },
+  {
+    "id": "vercel",
+    "title": "Vercel",
+    "tags": [
+      "Topic",
+      "Company",
+      "Technology",
+      "Business",
+      "Cloud"
+    ],
+    "desc": "Vercel Inc. is a US cloud company for web development and hosting, founded in 2015 by Guillermo Rauch as ZEIT and renamed Vercel in April 2020. It runs a platform for deploying web applications and develops the open-source framework Next.js as well as tools for AI applications such as the AI SDK. The static knowledge graph x.interaktivierung.net is also hosted on Vercel.",
+    "url": "https://vercel.com/"
+  },
+  {
+    "id": "cloudflare",
+    "title": "Cloudflare",
+    "tags": [
+      "Topic",
+      "Company",
+      "Technology",
+      "Business",
+      "Cloud"
+    ],
+    "desc": "Cloudflare, Inc. is a US technology company headquartered in San Francisco, founded in 2009 by Matthew Prince, Lee Holloway and Michelle Zatlyn and listed on the New York Stock Exchange (NET) since 2019. Its services include content delivery, DDoS protection, DNS, domain registration, email services and the edge computing platform Workers. For the knowledge graph x.interaktivierung.net, the domain runs through Cloudflare.",
+    "url": "https://www.cloudflare.com/"
+  },
+  {
+    "id": "github",
+    "title": "GitHub",
+    "tags": [
+      "Topic",
+      "Company",
+      "Technology",
+      "Business"
+    ],
+    "desc": "GitHub is a developer platform for version control with Git, code review and collaboration, launched in 2008 and headquartered in San Francisco. GitHub, Inc. has been a subsidiary of Microsoft since 2018. The platform includes GitHub Copilot and GitHub Actions, among other products. The source code of the knowledge graph x.interaktivierung.net is kept in a public GitHub repository.",
+    "url": "https://github.com/"
+  },
+  {
+    "id": "microsoft",
+    "title": "Microsoft",
+    "tags": [
+      "Topic",
+      "Company",
+      "Technology",
+      "Business",
+      "Cloud",
+      "KI"
+    ],
+    "desc": "Microsoft Corporation is a US technology corporation headquartered in Redmond, Washington, founded in 1975 by Bill Gates and Paul Allen. Its products include the Windows operating systems, Microsoft 365, the Azure cloud platform and AI services. Microsoft acquired GitHub in 2018 and has owned LinkedIn since 2016. Windows 11 is also mentioned as an operating system for local AI work environments.",
+    "url": "https://www.microsoft.com/"
+  },
+  {
+    "id": "openai",
+    "title": "OpenAI",
+    "tags": [
+      "Topic",
+      "Company",
+      "Technology",
+      "Business",
+      "KI"
+    ],
+    "desc": "OpenAI is a US AI company founded in San Francisco in 2015. It develops the GPT language models and the ChatGPT chatbot as well as the AI coding assistant Codex. In 2025 the corporate structure was reorganized; the nonprofit OpenAI Foundation controls the public benefit corporation OpenAI Group.",
+    "url": "https://openai.com/"
+  },
+  {
+    "id": "anthropic",
+    "title": "Anthropic",
+    "tags": [
+      "Topic",
+      "Company",
+      "Technology",
+      "Business",
+      "KI"
+    ],
+    "desc": "Anthropic is a US AI company headquartered in San Francisco, founded in January 2021 by Dario Amodei, Daniela Amodei and other former OpenAI employees. It develops the Claude models and introduced the Model Context Protocol (MCP) in November 2024. Anthropic is organized as a public benefit corporation and has been publicly listed since November 2026.",
+    "url": "https://www.anthropic.com/"
+  },
+  {
+    "id": "spacex",
+    "title": "SpaceX",
+    "tags": [
+      "Topic",
+      "Company",
+      "Technology",
+      "Business",
+      "KI"
+    ],
+    "desc": "Space Exploration Technologies Corp. (SpaceX) is a US spaceflight and technology company, founded in 2002 by Elon Musk and publicly listed since June 2026. Besides launch vehicles and the Starlink satellite internet service, SpaceX has owned the AI company xAI since February 2026; xAI develops the Grok models and has operated as SpaceX Super Intelligence (SpaceXSI) since October 2026.",
+    "url": "https://www.spacex.com/"
+  },
+  {
+    "id": "google",
+    "title": "Google (Alphabet)",
+    "tags": [
+      "Topic",
+      "Company",
+      "Technology",
+      "Business",
+      "KI",
+      "Cloud"
+    ],
+    "desc": "Google LLC is a US technology company headquartered in Mountain View, California, founded in 1998 by Larry Page and Sergey Brin and a subsidiary of the holding company Alphabet Inc. since 2015. Google operates the search engine of the same name, Android, Google Cloud and the Gemini models; Google AI Studio is Google's development environment for Gemini models.",
+    "url": "https://about.google/"
+  },
+  {
+    "id": "meta",
+    "title": "Meta Platforms",
+    "tags": [
+      "Topic",
+      "Company",
+      "Technology",
+      "Business",
+      "KI"
+    ],
+    "desc": "Meta Platforms, Inc. is a US technology corporation headquartered in Menlo Park, California, founded in 2004 by Mark Zuckerberg as Facebook and renamed Meta in 2021. The company owns Facebook, Instagram, WhatsApp and Threads. Meta develops the Llama models and offers AI assistants under the Meta AI brand.",
+    "url": "https://www.meta.com/about/"
+  },
+  {
+    "id": "zapier",
+    "title": "Zapier",
+    "tags": [
+      "Topic",
+      "Company",
+      "Technology",
+      "Business",
+      "B2B"
+    ],
+    "desc": "Zapier is a US software company founded in 2011 by Wade Foster, Bryan Helmig and Mike Knoop. Its platform connects web applications through interfaces and automates workflows between them without programming; it also offers Zapier Tables and tools for AI automation.",
+    "url": "https://zapier.com/"
+  },
+  {
+    "id": "shopify",
+    "title": "Shopify",
+    "tags": [
+      "Topic",
+      "Company",
+      "Technology",
+      "Business",
+      "B2B"
+    ],
+    "desc": "Shopify Inc. is a Canadian e-commerce company headquartered in Ottawa, founded in 2006 by Tobias Lütke, Daniel Weinand and Scott Lake. Its platform lets merchants build online stores and sell online as well as in physical shops, including payment processing and connections to marketplaces.",
+    "url": "https://www.shopify.com/"
+  },
+  {
+    "id": "atlassian",
+    "title": "Atlassian",
+    "tags": [
+      "Topic",
+      "Company",
+      "Technology",
+      "Business",
+      "B2B"
+    ],
+    "desc": "Atlassian Corporation is a software company for team collaboration, founded in Sydney in 2002 by Mike Cannon-Brookes and Scott Farquhar. Its products include Jira for project management, Confluence for documentation and structured knowledge, as well as Trello and Jira Service Management.",
+    "url": "https://www.atlassian.com/"
+  },
+  {
+    "id": "figma",
+    "title": "Figma",
+    "tags": [
+      "Topic",
+      "Company",
+      "Technology",
+      "Business",
+      "B2B"
+    ],
+    "desc": "Figma, Inc. is a US software company headquartered in San Francisco, founded in 2012 by Dylan Field and Evan Wallace. Its browser-based platform is used for collaborative design of user interfaces, prototypes and whiteboards; Figma has been publicly listed since 2025.",
+    "url": "https://www.figma.com/"
+  },
+  {
+    "id": "elevenlabs",
+    "title": "ElevenLabs",
+    "tags": [
+      "Topic",
+      "Company",
+      "Technology",
+      "Business",
+      "KI"
+    ],
+    "desc": "ElevenLabs is an AI company for voice and audio technology, founded in London in 2022 by Piotr Dąbkowski and Mati Staniszewski and incorporated in the US. It develops models for speech synthesis, voice cloning and dubbing as well as ElevenLabs Agents for conversational voice agents.",
+    "url": "https://elevenlabs.io/"
+  },
+  {
+    "id": "n8n",
+    "title": "n8n",
+    "tags": [
+      "Topic",
+      "Company",
+      "Technology",
+      "Business",
+      "B2B",
+      "Deutschland"
+    ],
+    "desc": "n8n is a workflow automation platform by n8n GmbH in Berlin, founded by Jan Oberhauser and first released in 2019. A visual, node-based editor lets users connect applications, services and AI models into workflows; n8n can be self-hosted or used as a cloud service.",
+    "url": "https://n8n.io/"
+  },
+  {
+    "id": "onesignal",
+    "title": "OneSignal",
+    "tags": [
+      "Topic",
+      "Company",
+      "Technology",
+      "Business",
+      "Marketing",
+      "B2B"
+    ],
+    "desc": "OneSignal is a US software company from San Francisco that offers a platform for customer messaging via push notifications, in-app messages, email and SMS. Companies and app developers use it to address users across channels in a personalized way.",
+    "url": "https://onesignal.com/"
+  },
+  {
+    "id": "logto",
+    "title": "Logto",
+    "tags": [
+      "Topic",
+      "Company",
+      "Technology",
+      "Business",
+      "Tools"
+    ],
+    "desc": "Logto is an open-source platform for identity and access management, developed by the company Silverhand. It provides sign-in, registration and user management for applications and is offered as open-source software as well as a cloud service.",
+    "url": "https://logto.io/"
+  },
+  {
+    "id": "adops-online",
+    "title": "ADOPS.online",
+    "tags": [
+      "Topic",
+      "Company",
+      "Technology",
+      "Business",
+      "Marketing",
+      "KI",
+      "Deutschland"
+    ],
+    "desc": "ADOPS.online is a B2B SaaS platform for AI-assisted automation of advertising operations and marketing campaigns. It connects advertising and marketing platforms, standardizes campaign workflows, monitors execution and keeps critical actions behind approvals. RODE solutions GmbH i.G. in Berlin is named as the provider.",
+    "url": "https://adops.online/"
+  },
+  {
+    "id": "althaller-communication",
+    "title": "Althaller Communication",
+    "tags": [
+      "Topic",
+      "Company",
+      "Technology",
+      "Business",
+      "Marketing",
+      "Deutschland"
+    ],
+    "desc": "Althaller Communication – Gesellschaft für Marktkommunikation mbH is a B2B agency for PR, social media and content marketing based in Munich. With AlthallerAssist it offers a browser-based AI assistant for B2B communication and social media strategy.",
+    "url": "https://althallercommunication.de/"
+  },
+  {
+    "id": "eu-frontier-anbieter-index",
+    "title": "EU Frontier Provider Index",
+    "tags": [
+      "Topic",
+      "KI",
+      "Technology",
+      "Europe",
+      "Knowledge"
+    ],
+    "desc": "Directory in the Interaktivierungs-Atlas listing 1403 provider profiles that EU Frontier (EU Frontier Tech Map), a map of European frontier tech ecosystems, classifies as companies and that were reachable on October 29, 2026. The index can be searched by name, technology and location and is a source-based research index, not a recommendation.",
+    "url": "https://atlas.b2badgen.com/anbieter/eu-frontier/"
+  },
+  {
+    "id": "guillermo-rauch",
+    "title": "Guillermo Rauch",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Founder and CEO of Vercel, which he founded in 2015 as ZEIT. He is also the creator of the Socket.IO library and the Next.js web framework.",
+    "url": "https://vercel.com/about"
+  },
+  {
+    "id": "jeanne-dewitt-grosser",
+    "title": "Jeanne DeWitt Grosser",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Chief Operating Officer (COO) of Vercel since March 2025, responsible for go-to-market. Previously she was Chief Business Officer at Stripe and worked at Google.",
+    "url": "https://vercel.com/blog/jeanne-dewitt-grosser-joins-vercel-as-coo"
+  },
+  {
+    "id": "matthew-prince",
+    "title": "Matthew Prince",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Co-founder and CEO of Cloudflare and co-chair of its board of directors. He founded the company in 2009 together with Lee Holloway and Michelle Zatlyn.",
+    "url": "https://en.wikipedia.org/wiki/Cloudflare"
+  },
+  {
+    "id": "michelle-zatlyn",
+    "title": "Michelle Zatlyn",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Co-founder and President of Cloudflare and co-chair of its board of directors. She served as the company's Chief Operating Officer from 2016 until February 2025.",
+    "url": "https://cloudflare.net/governance/leadership/default.aspx"
+  },
+  {
+    "id": "thomas-seifert",
+    "title": "Thomas Seifert",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Chief Financial Officer (CFO) of Cloudflare since June 2017.",
+    "url": "https://cloudflare.net/governance/leadership/default.aspx"
+  },
+  {
+    "id": "dane-knecht",
+    "title": "Dane Knecht",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Chief Technology Officer (CTO) of Cloudflare.",
+    "url": "https://en.wikipedia.org/wiki/Cloudflare"
+  },
+  {
+    "id": "kyle-daigle",
+    "title": "Kyle Daigle",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Chief Operating Officer (COO) and Chief Marketing Officer (CMO) of GitHub. Since CEO Thomas Dohmke left at the end of 2025, GitHub's leadership page lists no CEO.",
+    "url": "https://github.com/about/leadership"
+  },
+  {
+    "id": "vladimir-fedorov",
+    "title": "Vladimir Fedorov",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Chief Technology Officer (CTO) of GitHub.",
+    "url": "https://github.com/about/leadership"
+  },
+  {
+    "id": "richard-paik",
+    "title": "Richard Paik",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Chief Financial Officer (CFO) of GitHub.",
+    "url": "https://github.com/about/leadership"
+  },
+  {
+    "id": "satya-nadella",
+    "title": "Satya Nadella",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Chairman and CEO of Microsoft since 2014, when he succeeded Steve Ballmer. Previously he led Microsoft's cloud and enterprise business.",
+    "url": "https://en.wikipedia.org/wiki/Satya_Nadella"
+  },
+  {
+    "id": "amy-hood",
+    "title": "Amy Hood",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Executive Vice President and Chief Financial Officer (CFO) of Microsoft.",
+    "url": "https://en.wikipedia.org/wiki/Microsoft"
+  },
+  {
+    "id": "brad-smith",
+    "title": "Brad Smith",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Vice Chair and President of Microsoft. His responsibilities include legal affairs, corporate affairs and work with governments.",
+    "url": "https://en.wikipedia.org/wiki/Brad_Smith_(American_lawyer)"
+  },
+  {
+    "id": "sam-altman",
+    "title": "Sam Altman",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Co-founder and CEO of OpenAI. He was previously president of the startup accelerator Y Combinator.",
+    "url": "https://en.wikipedia.org/wiki/Sam_Altman"
+  },
+  {
+    "id": "greg-brockman",
+    "title": "Greg Brockman",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Co-founder and President of OpenAI and CEO of Applications. He was previously Chief Technology Officer of OpenAI and before that chief technology officer at Stripe.",
+    "url": "https://en.wikipedia.org/wiki/Greg_Brockman"
+  },
+  {
+    "id": "sarah-friar",
+    "title": "Sarah Friar",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Chief Financial Officer (CFO) of OpenAI. Previously she was CEO of Nextdoor and CFO of Square (Block).",
+    "url": "https://en.wikipedia.org/wiki/Sarah_Friar"
+  },
+  {
+    "id": "dario-amodei",
+    "title": "Dario Amodei",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Co-founder and CEO of Anthropic, which he co-founded in January 2021. Previously he was Vice President of Research at OpenAI, among other roles.",
+    "url": "https://www.anthropic.com/company"
+  },
+  {
+    "id": "daniela-amodei",
+    "title": "Daniela Amodei",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Co-founder, President and chair of the board of directors of Anthropic.",
+    "url": "https://www.anthropic.com/company"
+  },
+  {
+    "id": "krishna-rao",
+    "title": "Krishna Rao",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Chief Financial Officer (CFO) of Anthropic since April 2024. Previously he was CFO of Fanatics Commerce and Cedar and worked at Airbnb.",
+    "url": "https://www.anthropic.com/company"
+  },
+  {
+    "id": "elon-musk",
+    "title": "Elon Musk",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Founder, CEO, Chief Technical Officer and chairman of the board of SpaceX. In 2023 he also founded the AI company xAI, which has belonged to SpaceX since February 2026 and develops the Grok models.",
+    "url": "https://www.spacex.com/"
+  },
+  {
+    "id": "gwynne-shotwell",
+    "title": "Gwynne Shotwell",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "President and Chief Operating Officer (COO) of SpaceX since 2008 and a member of its board of directors.",
+    "url": "https://www.spacex.com/"
+  },
+  {
+    "id": "bret-johnsen",
+    "title": "Bret Johnsen",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Chief Financial Officer (CFO) of SpaceX since 2011.",
+    "url": "https://www.spacex.com/"
+  },
+  {
+    "id": "sundar-pichai",
+    "title": "Sundar Pichai",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "CEO of Google and of its parent company Alphabet.",
+    "url": "https://about.google/"
+  },
+  {
+    "id": "anat-ashkenazi",
+    "title": "Anat Ashkenazi",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Senior Vice President and Chief Financial Officer (CFO) of Alphabet and Google since July 2024. Previously she was CFO of the pharmaceutical company Eli Lilly.",
+    "url": "https://en.wikipedia.org/wiki/Alphabet_Inc."
+  },
+  {
+    "id": "ruth-porat",
+    "title": "Ruth Porat",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "President and Chief Investment Officer of Alphabet and Google. From 2015 to July 2024 she was Chief Financial Officer of Alphabet and Google.",
+    "url": "https://en.wikipedia.org/wiki/Alphabet_Inc."
+  },
+  {
+    "id": "mark-zuckerberg",
+    "title": "Mark Zuckerberg",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Founder, chairman and CEO of Meta Platforms, which he co-founded in 2004 as Facebook.",
+    "url": "https://www.meta.com/about/leadership/"
+  },
+  {
+    "id": "susan-li",
+    "title": "Susan Li",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Chief Financial Officer (CFO) of Meta Platforms.",
+    "url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "id": "javier-olivan",
+    "title": "Javier Oliván",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Chief Operating Officer (COO) of Meta Platforms.",
+    "url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "id": "andrew-bosworth",
+    "title": "Andrew Bosworth",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Chief Technology Officer (CTO) of Meta Platforms.",
+    "url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "id": "dina-powell-mccormick",
+    "title": "Dina Powell McCormick",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "President and Vice Chairman of Meta Platforms since January 2026. Previously she worked at Goldman Sachs and BDT & MSD Partners, among others.",
+    "url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+  },
+  {
+    "id": "wade-foster",
+    "title": "Wade Foster",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Co-founder and CEO of Zapier, which he founded in 2011 together with Bryan Helmig and Mike Knoop.",
+    "url": "https://zapier.com/about"
+  },
+  {
+    "id": "bryan-helmig",
+    "title": "Bryan Helmig",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Co-founder and Chief Technology Officer (CTO) of Zapier.",
+    "url": "https://zapier.com/about"
+  },
+  {
+    "id": "tobias-lutke",
+    "title": "Tobias Lütke",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Co-founder and CEO of Shopify and chair of its board of directors. He founded the company in 2006 together with Daniel Weinand and Scott Lake.",
+    "url": "https://en.wikipedia.org/wiki/Shopify"
+  },
+  {
+    "id": "harley-finkelstein",
+    "title": "Harley Finkelstein",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "President of Shopify.",
+    "url": "https://en.wikipedia.org/wiki/Shopify"
+  },
+  {
+    "id": "jeff-hoffmeister",
+    "title": "Jeff Hoffmeister",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Chief Financial Officer (CFO) of Shopify.",
+    "url": "https://en.wikipedia.org/wiki/Shopify"
+  },
+  {
+    "id": "jessica-hertz",
+    "title": "Jessica Hertz",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Chief Operating Officer (COO) of Shopify since October 2025. Previously she had been the company's General Counsel since 2021.",
+    "url": "https://en.wikipedia.org/wiki/Shopify"
+  },
+  {
+    "id": "mike-cannon-brookes",
+    "title": "Mike Cannon-Brookes",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Co-founder and CEO of Atlassian, which he founded in Sydney in 2002 together with Scott Farquhar.",
+    "url": "https://www.atlassian.com/company/people"
+  },
+  {
+    "id": "james-chuong",
+    "title": "James Chuong",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Chief Financial Officer (CFO) of Atlassian since March 2026. Previously he was CFO of LinkedIn.",
+    "url": "https://www.atlassian.com/company/people"
+  },
+  {
+    "id": "dylan-field",
+    "title": "Dylan Field",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Co-founder, CEO and President of Figma and chair of its board of directors. He founded the company in 2012 together with Evan Wallace.",
+    "url": "https://www.figma.com/"
+  },
+  {
+    "id": "praveer-melwani",
+    "title": "Praveer Melwani",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Chief Financial Officer (CFO) of Figma since March 2022 and Treasurer.",
+    "url": "https://www.figma.com/"
+  },
+  {
+    "id": "kris-rasmussen",
+    "title": "Kris Rasmussen",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Chief Technology Officer (CTO) of Figma since March 2022.",
+    "url": "https://www.figma.com/"
+  },
+  {
+    "id": "mati-staniszewski",
+    "title": "Mati Staniszewski",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Co-founder and CEO of ElevenLabs, which he founded in London in 2022 together with Piotr Dąbkowski. Previously he was a deployment strategist at Palantir.",
+    "url": "https://elevenlabs.io/about"
+  },
+  {
+    "id": "piotr-dabkowski",
+    "title": "Piotr Dąbkowski",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Co-founder and Chief Technology Officer (CTO) of ElevenLabs. Previously he was a machine learning engineer at Google.",
+    "url": "https://en.wikipedia.org/wiki/ElevenLabs"
+  },
+  {
+    "id": "ethan-tandowsky",
+    "title": "Ethan Tandowsky",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Chief Financial Officer (CFO) of ElevenLabs since September 2026. Previously he was CFO of the payments company Adyen.",
+    "url": "https://elevenlabs.io/blog/cfo"
+  },
+  {
+    "id": "jan-oberhauser",
+    "title": "Jan Oberhauser",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Founder and CEO of n8n, the workflow automation platform of n8n GmbH in Berlin, where he is managing director.",
+    "url": "https://n8n.io/impressum/"
+  },
+  {
+    "id": "george-deglin",
+    "title": "George Deglin",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Founder and CEO of OneSignal.",
+    "url": "https://onesignal.com/about"
+  },
+  {
+    "id": "jonathan-tillotson",
+    "title": "Jonathan Tillotson",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Chief Financial Officer (CFO) of OneSignal.",
+    "url": "https://onesignal.com/about"
+  },
+  {
+    "id": "jacqueline-althaller",
+    "title": "Jacqueline Althaller",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Managing shareholder of the Munich B2B agency Althaller Communication – Gesellschaft für Marktkommunikation mbH.",
+    "url": "https://althallercommunication.de/impressum/"
   }
 ]

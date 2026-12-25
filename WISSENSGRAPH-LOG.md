@@ -2,6 +2,39 @@
 
 Fortschrittslog der täglichen Erweiterung des öffentlichen Wissensgraphs x.interaktivierung.net und der verknüpften Portale. Neueste Einträge oben.
 
+## 2026-12-25 – Stack-Unternehmen mit C-Level
+
+### Quellen
+- Stack-Seite `/stack`: Vercel (Hosting), Cloudflare (Domain), GitHub (Quellcode); Impressum und Datenschutz verweisen auf atlas.b2badgen.com, kein eigener Anbieter.
+- Atlas-Artikel „Tech Stack für KI-Projekte (Stand Dezember 2026)“: Shopify, Windows 11 (Microsoft), Codex (OpenAI), Grok (SpaceX), Claude (Anthropic), Meta AI, Gemini (Google AI Studio), GitHub, Cloudflare, MCP, Zapier, ADOPS.online, AlthallerAssist (Althaller Communication), Confluence und Jira (Atlassian), ElevenLabs, Figma, Logto, n8n, OneSignal sowie der EU Frontier Anbieter-Index.
+
+### Hinzugefügt (DE und EN, gleiche IDs)
+- Unternehmen (19): **Vercel** (`vercel`), **Cloudflare** (`cloudflare`), **GitHub** (`github`), **Microsoft** (`microsoft`, Eigentümer von GitHub, Windows 11), **OpenAI** (`openai`), **Anthropic** (`anthropic`), **SpaceX** (`spacex`, seit Februar 2026 Eigentümer von xAI/Grok, heute SpaceXSI), **Google (Alphabet)** (`google`), **Meta Platforms** (`meta`), **Zapier** (`zapier`), **Shopify** (`shopify`), **Atlassian** (`atlassian`), **Figma** (`figma`), **ElevenLabs** (`elevenlabs`), **n8n** (`n8n`), **OneSignal** (`onesignal`), **Logto** (`logto`), **ADOPS.online** (`adops-online`), **Althaller Communication** (`althaller-communication`).
+- Thema: **EU Frontier Anbieter-Index** (`eu-frontier-anbieter-index`). Die 1403 Einzelprofile des Index wurden nicht übernommen.
+- Führung (47), Tags Person, Entscheider, Business (EN Person, Decision-Makers, Business):
+  - Vercel: Guillermo Rauch (Gründer, CEO), Jeanne DeWitt Grosser (COO).
+  - Cloudflare: Matthew Prince (Mitgründer, CEO), Michelle Zatlyn (Mitgründerin, President), Thomas Seifert (CFO), Dane Knecht (CTO).
+  - GitHub: Kyle Daigle (COO und CMO), Vladimir Fedorov (CTO), Richard Paik (CFO). GitHub führt seit dem Ausscheiden von Thomas Dohmke Ende 2025 keinen CEO.
+  - Microsoft: Satya Nadella (Vorsitzender und CEO), Amy Hood (CFO), Brad Smith (Vice Chair und President).
+  - OpenAI: Sam Altman (Mitgründer, CEO), Greg Brockman (Mitgründer, President), Sarah Friar (CFO).
+  - Anthropic: Dario Amodei (Mitgründer, CEO), Daniela Amodei (Mitgründerin, President und Verwaltungsratsvorsitzende), Krishna Rao (CFO).
+  - SpaceX: Elon Musk (CEO, CTO, Verwaltungsratsvorsitzender), Gwynne Shotwell (President und COO), Bret Johnsen (CFO).
+  - Google/Alphabet: Sundar Pichai (CEO), Anat Ashkenazi (CFO), Ruth Porat (President und CIO).
+  - Meta: Mark Zuckerberg (Gründer, CEO), Susan Li (CFO), Javier Oliván (COO), Andrew Bosworth (CTO), Dina Powell McCormick (President und Vice Chairman).
+  - Zapier: Wade Foster (Mitgründer, CEO), Bryan Helmig (Mitgründer, CTO).
+  - Shopify: Tobias Lütke (Mitgründer, CEO), Harley Finkelstein (President), Jeff Hoffmeister (CFO), Jessica Hertz (COO).
+  - Atlassian: Mike Cannon-Brookes (Mitgründer, CEO), James Chuong (CFO).
+  - Figma: Dylan Field (Mitgründer, CEO und President), Praveer Melwani (CFO), Kris Rasmussen (CTO).
+  - ElevenLabs: Mati Staniszewski (Mitgründer, CEO), Piotr Dąbkowski (Mitgründer, CTO), Ethan Tandowsky (CFO).
+  - n8n: Jan Oberhauser (Gründer, CEO und Geschäftsführer).
+  - OneSignal: George Deglin (Gründer, CEO), Jonathan Tillotson (CFO).
+  - Althaller Communication: Jacqueline Althaller (geschäftsführende Gesellschafterin).
+- Bewusst nicht aufgenommen: Jay Parikh (Microsoft EVP CoreAI, auf der GitHub-Führungsseite, aber kein GitHub-C-Level), Mike Knoop (Zapier-Mitgründer, aktuelle Rolle nicht belegt), Vercel-CTO und -CFO (aktuelle Besetzung nicht sicher belegt), Microsoft-CTO, Anthropic-CTO, OpenAI-CTO (nicht ausreichend belegt), die beiden Bereichs-CTOs von Atlassian, Führung von Logto und ADOPS.online (keine belastbare öffentliche Quelle), Oracle, Skydance und Xbox aus der Seitenleiste des Atlas-Blogs (nicht Teil des Stacks; Oracle und Skydance sind bereits erfasst), Markus Schell (nur als Zitat genannt).
+- Bereits vorhanden und nicht verändert: `model-context-protocol`, `tech-stack-ki`, `stack-page`, `oracle-cloud`, `twilio`.
+- Rollen geprüft gegen Führungsseiten (GitHub, Atlassian, OneSignal), SEC-Unterlagen 2026 (Cloudflare, Shopify, Figma, Microsoft, Alphabet, Meta, SpaceX, Anthropic), Impressen (n8n, Althaller Communication) und Wikipedia, Stand Dezember 2026.
+- Knotenseiten und Sitemap mit `python3 scripts/build-nodes.py --lastmod 2026-12-25` neu erzeugt.
+- Bestand vorher: 300 Knoten. Bestand nachher: 367 Knoten (DE und EN). Sitemap: 740 URLs.
+
 ## 2026-12-25 – Vertrieb, Marketing, Energieversorger und Medienunternehmen
 
 ### Hinzugefügt (DE und EN, gleiche IDs)
