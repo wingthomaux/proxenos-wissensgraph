@@ -10,6 +10,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
+.banner{width:100%;height:80px;background:#163243 url('/banner.jpg') center bottom/cover no-repeat;border-bottom:1px solid #D7B35F}
+@media(max-width:600px){.banner{height:56px}}
 body{margin:0;color:#163243;background:#F5F3F0;font:1rem/1.6 Inter,system-ui,-apple-system,Arial,sans-serif}
 .masthead{background:#fff;border-bottom:1px solid #d7dcdb;border-top:4px solid #D7B35F;padding:.7rem max(5%,calc((100% - 1040px)/2))}
 .brand{display:inline-flex;align-items:center;gap:.8rem;color:#163243;text-decoration:none;font-weight:700;line-height:1.25}
@@ -36,6 +38,7 @@ footer a:hover{color:#163243}
 </style>
 </head>
 <body>
+<div class="banner"></div>
 <header class="masthead">
   <div style="display:flex;align-items:center;gap:1rem">
     <a class="brand" href="https://www.b2badgen.com/smarttech/" aria-label="Proxenos Media">
