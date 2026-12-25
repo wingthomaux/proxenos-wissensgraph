@@ -1498,5 +1498,86 @@
       "Medien",
       "Wissen"
     ]
+  },
+  {
+    "id": "interaktivierungs-atlas",
+    "title": "Interaktivierungs-Atlas",
+    "desc": "Proxenos Interactive dokumentiert Rückkanäle und Systemwirkungen seit 1995. 367 Beiträge und 228 Kerndossiers, geordnet nach Mechanismen.",
+    "url": "https://atlas.b2badgen.com/",
+    "tags": [
+      "Portal",
+      "Wissen",
+      "Interaktivierung"
+    ]
+  },
+  {
+    "id": "gta-vi-fahndung",
+    "title": "GTA VI: Reaktive Fahndung",
+    "desc": "Dokumentierte Vorschau einer reaktiven Spielwelt. Spielhandlungen verändern die Fahndung (Beschreibung von Figur, Fahrzeug, Kleidung).",
+    "url": "https://atlas.b2badgen.com/artikel/gta-vi-reaktive-fahndung/",
+    "tags": [
+      "Thema",
+      "Interaktivierung",
+      "Games"
+    ]
+  },
+  {
+    "id": "messen-interpretieren",
+    "title": "Was messbar ist und was interpretiert werden muss",
+    "desc": "Von Ziff Davis zur „zweiten Tasse“. Spannung zwischen präzisen Signalen und menschlicher Übergabe in B2B-Systemen.",
+    "url": "https://atlas.b2badgen.com/interaktivierung/2026/12/what-can-be-measured-what-must-be.html",
+    "tags": [
+      "Thema",
+      "B2B",
+      "Interaktivierung",
+      "Wissen"
+    ]
+  },
+  {
+    "id": "tech-stack-ki",
+    "title": "Tech Stack für KI-Projekte",
+    "desc": "Fragen vor der Entwicklung: Produkt oder Plattform, modularer Monolith oder Wrapper. Kommunikations-Ebenen und Tools (Stand Dezember 2026).",
+    "url": "https://atlas.b2badgen.com/interaktivierung/p/tech-stack-fur-ki-projekte-stand.html",
+    "tags": [
+      "Thema",
+      "KI",
+      "Wissen"
+    ]
+  },
+  {
+    "id": "ki-maenner-frauen",
+    "title": "KI, Männer, Frauen",
+    "desc": "Atlas-Text zur Verschiebung von Rollen und Profilen. Verbindung der Lesesäle mit digitalen Systemen, die Handlungen nicht vergessen.",
+    "url": "https://atlas.b2badgen.com/interaktivierung/2026/12/ki.html",
+    "tags": [
+      "Thema",
+      "KI",
+      "Männer",
+      "Frauen",
+      "Interaktivierung"
+    ]
+  },
+  {
+    "id": "blablacar-zen",
+    "title": "BlaBlaCar Zen",
+    "desc": "Demand-driven Matching. Flexible Route und Priorisierung. Beispiel für reaktive Allokation im Atlas.",
+    "url": "https://atlas.b2badgen.com/en/articles/blablacar-zen/",
+    "tags": [
+      "Thema",
+      "Interaktivierung",
+      "Mobilität"
+    ]
+  },
+  {
+    "id": "trade-desk-koa",
+    "title": "The Trade Desk: Koa",
+    "desc": "Historische Grenze menschlicher Aktivierung. Datengetriebene Planung mit Freigabe durch Media Buyer.",
+    "url": "https://atlas.b2badgen.com/en/articles/trade-desk-koa-next-wave/",
+    "tags": [
+      "Thema",
+      "Medien",
+      "Interaktivierung",
+      "B2B"
+    ]
   }
 ]
