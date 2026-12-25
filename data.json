@@ -1646,5 +1646,87 @@
       "Medien",
       "KI"
     ]
+  },
+  {
+    "id": "traditionelle-akquise",
+    "title": "Traditionelle Kundenakquise verliert Effizienz",
+    "desc": "Steigende Medienkosten, fragmentierte Abschlussprozesse und unvollständige Attribution schwächen die Verbindung zwischen Sichtbarkeit und realisierten Verträgen. Strukturierte Inhalte und Intent-Signale können diese Lücke verkleinern.",
+    "url": "https://www.interaktivierung.net/2026/02/b2b-ad-gen.html",
+    "tags": [
+      "Thema",
+      "B2B",
+      "Marketing",
+      "Wissen"
+    ]
+  },
+  {
+    "id": "ai-sichtbarkeit-geo",
+    "title": "AI-Sichtbarkeit und strukturierte Inhalte",
+    "desc": "Ohne nutzbare, strukturierte Inhalte riskieren Marken, in klassischer Suche und in AI-Antworten nicht aufzutauchen. Ein Wissensgraph verbindet Expertise mit nachvollziehbaren Objekten.",
+    "url": "https://smarttech.b2badgen.com/",
+    "tags": [
+      "Thema",
+      "KI",
+      "Wissen",
+      "B2B"
+    ]
+  },
+  {
+    "id": "closed-loop-signale",
+    "title": "Von Intent-Signalen zur persönlichen Übergabe",
+    "desc": "Scoring relevanter Haushalte und Accounts, native Kampagnen und die Übergabe an unabhängige kommerzielle Agenten bilden eine nachvollziehbare Kette. Die Messung endet nicht beim Klick, sondern beim Abschluss.",
+    "url": "https://x.interaktivierung.net/",
+    "tags": [
+      "Thema",
+      "B2B",
+      "Interaktivierung",
+      "Wissen"
+    ]
+  },
+  {
+    "id": "wissensgraph-signale",
+    "title": "Wissensgraph als Grundlage für Sichtbarkeit und Signale",
+    "desc": "Strukturierte Publikationen und Anbieter bilden die Basis für AI-gestützte Inhalte und präzise Kampagnen. Der Graph macht Zusammenhänge für Menschen und Systeme nachvollziehbar.",
+    "url": "https://smarttech.b2badgen.com/",
+    "tags": [
+      "Thema",
+      "Wissen",
+      "Technologie",
+      "B2B"
+    ]
+  },
+  {
+    "id": "unabhaengige-agenten",
+    "title": "Unabhängige kommerzielle Agenten und digitale Verträge",
+    "desc": "Persönliche Beratung bleibt der entscheidende Schritt zwischen qualifiziertem Interesse und unterschriebenem Vertrag. Digitale Abläufe machen den Abschluss nachvollziehbar und abrechenbar.",
+    "url": "https://maenner.interaktivierung.net/",
+    "tags": [
+      "Thema",
+      "B2B",
+      "Interaktivierung"
+    ]
+  },
+  {
+    "id": "academy-kompetenz",
+    "title": "Academy als Kompetenzschicht",
+    "desc": "Rollenspezifisches Lernen und Workshops ergänzen die Plattform. Teams und Agenten entwickeln die Fähigkeit, Intent-Signale und strukturierte Inhalte in konkrete Beratung zu übersetzen.",
+    "url": "https://academy.interaktivierung.net/",
+    "tags": [
+      "Thema",
+      "Wissen",
+      "Akademie"
+    ]
+  },
+  {
+    "id": "messen-vs-interpretieren",
+    "title": "Was messbar ist und was interpretiert werden muss",
+    "desc": "Klicks und Downloads erzeugen Signale. Die Übergabe an einen Menschen und die Entscheidung zum Vertrag erfordern Interpretation. Gute Systeme halten beide Ebenen auseinander.",
+    "url": "https://atlas.b2badgen.com/interaktivierung/2026/12/what-can-be-measured-what-must-be.html",
+    "tags": [
+      "Thema",
+      "B2B",
+      "Interaktivierung",
+      "Wissen"
+    ]
   }
 ]
