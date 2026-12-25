@@ -1634,5 +1634,40 @@
       "Interaktivierung",
       "Wissen"
     ]
+  },
+  {
+    "id": "premium-business-medien",
+    "title": "Premium business media and decision-makers",
+    "desc": "Broadcasters with strong reach among C-level, institutional investors and advisors provide context and visibility. Premium subscriptions with data tools and exclusive content complement classic reporting.",
+    "url": "",
+    "tags": []
+  },
+  {
+    "id": "daten-tools-entscheider",
+    "title": "Data tools and research for investors and decision-makers",
+    "desc": "Stock screeners, portfolio tracking and AI-supported research functions help interpret market and company information. They deliver signals that go beyond pure news.",
+    "url": "",
+    "tags": []
+  },
+  {
+    "id": "events-executive-netzwerke",
+    "title": "Events and executive networks in business media",
+    "desc": "Live events, partnerships with exchanges and tailored formats create direct access to decision-makers. They complement digital reach with personal encounters.",
+    "url": "",
+    "tags": []
+  },
+  {
+    "id": "branded-content-b2b",
+    "title": "Branded content and agency services at business media",
+    "desc": "In-house agencies develop content series, sponsored stories and advisory offers for brands that want to reach decision-makers. The focus is on credible embedding in editorial environments.",
+    "url": "",
+    "tags": []
+  },
+  {
+    "id": "cnbc-alpha-tools",
+    "title": "AI-supported research tools in premium subscriptions",
+    "desc": "From 2027 new subscriptions will replace previous premium offerings. AI functions are intended to bundle research, screening and portfolio analysis and make them usable for decision-makers.",
+    "url": "",
+    "tags": []
   }
 ]
