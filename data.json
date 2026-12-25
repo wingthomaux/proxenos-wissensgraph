@@ -1274,5 +1274,135 @@
       "Deutschland",
       "Thema"
     ]
+  },
+  {
+    "id": "tristan-buckmaster",
+    "title": "Tristan Buckmaster",
+    "desc": "Mathematiker (NYU). 2026 öffentlich gegen OpenAI zur Autorschaft bei der Navier-Stokes-Problematik. In Nature’s 10 genannt. Teil der Jahresauswahl 2026.",
+    "url": "https://maenner.interaktivierung.net/jahresauswahl-2026/2026-12-24/",
+    "tags": [
+      "Person",
+      "Männer",
+      "Jahresauswahl",
+      "Wissenschaft",
+      "KI"
+    ]
+  },
+  {
+    "id": "samantha-burgess",
+    "title": "Samantha Burgess",
+    "desc": "Strategic Lead Climate beim Copernicus Climate Change Service. 2026 klare Kommunikation von Klimadaten während extremer Hitzeperioden in Europa. Nature’s 10.",
+    "url": "https://frauen.interaktivierung.net/jahresauswahl-2026/2026-12-24/",
+    "tags": [
+      "Person",
+      "Frauen",
+      "Jahresauswahl",
+      "Klima",
+      "Wissenschaft"
+    ]
+  },
+  {
+    "id": "antonio-guterres",
+    "title": "António Guterres",
+    "desc": "UN-Generalsekretär. 2026 starke Positionen zu Klimagerechtigkeit und internationaler Zusammenarbeit. Teil der Jahresauswahl.",
+    "url": "https://maenner.interaktivierung.net/jahresauswahl-2026/2026-12-25/",
+    "tags": [
+      "Person",
+      "Männer",
+      "Jahresauswahl",
+      "Politik",
+      "Klima"
+    ]
+  },
+  {
+    "id": "laurence-tubiana",
+    "title": "Laurence Tubiana",
+    "desc": "Französische Klimadiplomatin und CEO der European Climate Foundation. Zentrale Figur der Pariser Abkommen und aktueller Klimapolitik.",
+    "url": "https://frauen.interaktivierung.net/jahresauswahl-2026/2026-12-25/",
+    "tags": [
+      "Person",
+      "Frauen",
+      "Jahresauswahl",
+      "Klima",
+      "Politik"
+    ]
+  },
+  {
+    "id": "tim-latimer",
+    "title": "Tim Latimer",
+    "desc": "CEO von Fervo Energy. Treibt geothermische Energie als grundlastfähige erneuerbare Quelle voran. Jahresauswahl 2026.",
+    "url": "https://maenner.interaktivierung.net/jahresauswahl-2026/2026-12-26/",
+    "tags": [
+      "Person",
+      "Männer",
+      "Jahresauswahl",
+      "Energie",
+      "Innovation"
+    ]
+  },
+  {
+    "id": "juliet-rothenberg",
+    "title": "Juliet Rothenberg",
+    "desc": "Unternehmerin im Bereich erneuerbare Energien und Innovation. Teil der Jahresauswahl 2026.",
+    "url": "https://frauen.interaktivierung.net/jahresauswahl-2026/2026-12-26/",
+    "tags": [
+      "Person",
+      "Frauen",
+      "Jahresauswahl",
+      "Energie",
+      "Innovation"
+    ]
+  },
+  {
+    "id": "michael-osterholm",
+    "title": "Michael Osterholm",
+    "desc": "Epidemiologe und Wissenschaftskommunikator. 2026 relevante Stimme zu öffentlicher Gesundheit und evidenzbasierter Kommunikation.",
+    "url": "https://maenner.interaktivierung.net/jahresauswahl-2026/2026-12-27/",
+    "tags": [
+      "Person",
+      "Männer",
+      "Jahresauswahl",
+      "Gesundheit",
+      "Wissenschaft"
+    ]
+  },
+  {
+    "id": "marie-roseline-belizaire",
+    "title": "Marie Roseline Belizaire",
+    "desc": "Öffentliche Gesundheitsexpertin. Teil der Jahresauswahl 2026 zu Wissenschaftskommunikation und Gesundheit.",
+    "url": "https://frauen.interaktivierung.net/jahresauswahl-2026/2026-12-27/",
+    "tags": [
+      "Person",
+      "Frauen",
+      "Jahresauswahl",
+      "Gesundheit",
+      "Wissenschaft"
+    ]
+  },
+  {
+    "id": "santiago-gowland",
+    "title": "Santiago Gowland",
+    "desc": "CEO von The Nature Conservancy. Fokus auf Biodiversität und naturbasierte Lösungen. Jahresauswahl 2026.",
+    "url": "https://maenner.interaktivierung.net/jahresauswahl-2026/2026-12-28/",
+    "tags": [
+      "Person",
+      "Männer",
+      "Jahresauswahl",
+      "Natur",
+      "Biodiversität"
+    ]
+  },
+  {
+    "id": "kirsten-schuijt",
+    "title": "Kirsten Schuijt",
+    "desc": "Generaldirektorin des WWF International. Zentrale Stimme für Biodiversität und Naturschutz. Jahresauswahl 2026.",
+    "url": "https://frauen.interaktivierung.net/jahresauswahl-2026/2026-12-28/",
+    "tags": [
+      "Person",
+      "Frauen",
+      "Jahresauswahl",
+      "Natur",
+      "Biodiversität"
+    ]
   }
 ]
