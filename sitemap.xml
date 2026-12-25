@@ -2201,6 +2201,38 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://x.interaktivierung.net/k/solarpotenzialkataster</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/solarpotenzialkataster"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/solarpotenzialkataster"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/dooh</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/dooh"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/dooh"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/regionalverlage-lokalmedien</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/regionalverlage-lokalmedien"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/regionalverlage-lokalmedien"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/stroeer</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/stroeer"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/stroeer"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://x.interaktivierung.net/en/k/portal-maenner</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/portal-maenner"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/portal-maenner"/>
@@ -4348,6 +4380,38 @@
     <loc>https://x.interaktivierung.net/en/k/bdew</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/bdew"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/bdew"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/solarpotenzialkataster</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/solarpotenzialkataster"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/solarpotenzialkataster"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/dooh</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/dooh"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/dooh"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/regionalverlage-lokalmedien</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/regionalverlage-lokalmedien"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/regionalverlage-lokalmedien"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/stroeer</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/stroeer"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/stroeer"/>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
