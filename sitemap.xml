@@ -2073,6 +2073,134 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://x.interaktivierung.net/k/energie-smarttech</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/energie-smarttech"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/energie-smarttech"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/kommunale-waermeplanung</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/kommunale-waermeplanung"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/kommunale-waermeplanung"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/gebaeudemodernisierungsgesetz</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/gebaeudemodernisierungsgesetz"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/gebaeudemodernisierungsgesetz"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/waermepumpe</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/waermepumpe"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/waermepumpe"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/photovoltaik</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/photovoltaik"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/photovoltaik"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/mieterstrom</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/mieterstrom"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/mieterstrom"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/smart-meter-rollout</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/smart-meter-rollout"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/smart-meter-rollout"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/dynamische-stromtarife</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/dynamische-stromtarife"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/dynamische-stromtarife"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/fernwaerme-netzverdichtung</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/fernwaerme-netzverdichtung"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/fernwaerme-netzverdichtung"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/ladeinfrastruktur</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/ladeinfrastruktur"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/ladeinfrastruktur"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/batterie-grossspeicher</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/batterie-grossspeicher"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/batterie-grossspeicher"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/energiemanagement-lastspitzen</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/energiemanagement-lastspitzen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/energiemanagement-lastspitzen"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/stadtwerke</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/stadtwerke"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/stadtwerke"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/bundesnetzagentur</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/bundesnetzagentur"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/bundesnetzagentur"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/dena</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/dena"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/dena"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/bdew</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/bdew"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/bdew"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://x.interaktivierung.net/en/k/portal-maenner</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/portal-maenner"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/portal-maenner"/>
@@ -4092,6 +4220,134 @@
     <loc>https://x.interaktivierung.net/en/k/miro</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/miro"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/miro"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/energie-smarttech</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/energie-smarttech"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/energie-smarttech"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/kommunale-waermeplanung</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/kommunale-waermeplanung"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/kommunale-waermeplanung"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/gebaeudemodernisierungsgesetz</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/gebaeudemodernisierungsgesetz"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/gebaeudemodernisierungsgesetz"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/waermepumpe</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/waermepumpe"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/waermepumpe"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/photovoltaik</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/photovoltaik"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/photovoltaik"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/mieterstrom</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/mieterstrom"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/mieterstrom"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/smart-meter-rollout</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/smart-meter-rollout"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/smart-meter-rollout"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/dynamische-stromtarife</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/dynamische-stromtarife"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/dynamische-stromtarife"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/fernwaerme-netzverdichtung</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/fernwaerme-netzverdichtung"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/fernwaerme-netzverdichtung"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/ladeinfrastruktur</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/ladeinfrastruktur"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/ladeinfrastruktur"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/batterie-grossspeicher</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/batterie-grossspeicher"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/batterie-grossspeicher"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/energiemanagement-lastspitzen</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/energiemanagement-lastspitzen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/energiemanagement-lastspitzen"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/stadtwerke</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/stadtwerke"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/stadtwerke"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/bundesnetzagentur</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/bundesnetzagentur"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/bundesnetzagentur"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/dena</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/dena"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/dena"/>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/bdew</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/bdew"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/bdew"/>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
