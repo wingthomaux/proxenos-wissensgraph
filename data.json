@@ -1840,92 +1840,144 @@
   {
     "id": "rusmir-nefic",
     "title": "Rusmir Nefic",
-    "desc": "Gründer und CEO einer deutschsprachigen Business-News-Plattform für die DACH-Region. Verbindet internationale Marktsignale mit regionaler Einordnung und Zugang zu Entscheidungsträgern.",
+    "desc": "Gründer und CEO einer deutschsprachigen Business-News-Plattform für die DACH-Region. Verbindet Premium-Business-Medien, Executive-Netzwerke und den Zugang zu Entscheidungsträgern mit regionaler Einordnung internationaler Marktsignale.",
     "url": "https://maenner.interaktivierung.net/profile/rusmir-nefic/",
     "tags": [
       "Person",
       "Männer",
       "Medien",
       "DACH",
-      "B2B"
+      "B2B",
+      "Events",
+      "Premium-Medien"
     ]
   },
   {
     "id": "alexander-schuetz",
     "title": "Alexander Schütz",
-    "desc": "Investor und Mitgründer einer DACH-Business-News-Plattform. Bringt Erfahrung aus dem Asset Management in den Aufbau regionaler Wirtschaftsmedien ein.",
+    "desc": "Investor und Mitgründer einer DACH-Business-News-Plattform. Bringt Asset-Management-Erfahrung in den Aufbau von Premium-Wirtschaftsmedien und Kapitalmarkt-orientierten Executive-Netzwerken ein.",
     "url": "https://maenner.interaktivierung.net/profile/alexander-schuetz/",
     "tags": [
       "Person",
       "Männer",
       "Medien",
       "DACH",
-      "B2B"
+      "B2B",
+      "Premium-Medien"
     ]
   },
   {
     "id": "benjamin-lakatos",
     "title": "Benjamin Lakatos",
-    "desc": "Investor und Mitgründer einer DACH-Business-News-Plattform. Verbindet Erfahrung aus dem Energiesektor mit dem Aufbau regionaler Medienangebote.",
+    "desc": "Investor und Mitgründer einer DACH-Business-News-Plattform. Verbindet Energie-Sektor-Erfahrung mit der Finanzierung und strategischen Positionierung regionaler Business-Medien und Events.",
     "url": "https://maenner.interaktivierung.net/profile/benjamin-lakatos/",
     "tags": [
       "Person",
       "Männer",
       "Medien",
       "DACH",
-      "Energie"
+      "Energie",
+      "Events"
     ]
   },
   {
     "id": "martin-fleischhacker",
     "title": "Martin Fleischhacker",
-    "desc": "CFO und Mitglied der Geschäftsleitung einer deutschsprachigen Business-News-Plattform. Bringt Erfahrung aus der Transformation traditioneller Medienhäuser in den Aufbau der DACH-Plattform ein.",
+    "desc": "CFO und Mitglied der Geschäftsleitung. Bringt Transformations-Erfahrung aus traditionellen Medien in den Aufbau einer multi-plattform Business-News-Plattform mit Fokus auf nachhaltige Geschäftsmodelle und Executive-Reichweite ein.",
     "url": "https://maenner.interaktivierung.net/profile/martin-fleischhacker/",
     "tags": [
       "Person",
       "Männer",
       "Medien",
       "DACH",
-      "B2B"
+      "B2B",
+      "Premium-Medien"
     ]
   },
   {
     "id": "michael-radner",
     "title": "Michael Radner",
-    "desc": "Verantwortlich für die Partnerschaft mit dem globalen Business-News-Netzwerk und die Vernetzung von Wirtschafts- und Medienakteuren in der DACH-Region.",
+    "desc": "Managing Director mit Fokus auf Partnerschaften. Pflegt die Verbindung zum globalen Netzwerk und baut Executive-Kontakte sowie Event-Formate für Entscheidungsträger in der DACH-Region auf.",
     "url": "https://maenner.interaktivierung.net/profile/michael-radner/",
     "tags": [
       "Person",
       "Männer",
       "Medien",
       "DACH",
-      "B2B"
+      "B2B",
+      "Events"
     ]
   },
   {
     "id": "jelisaveta-lazarevic",
     "title": "Jelisaveta Lazarević",
-    "desc": "Leitet die Produktentwicklung einer deutschsprachigen Business-News-Plattform. Fokus auf digitale Angebote, Watchlists und Nutzererfahrung für Entscheider.",
+    "desc": "Leitet die Produktentwicklung einer deutschsprachigen Business-News-Plattform. Fokus auf digitale Tools, Daten-Integrationen und Nutzererlebnis für Entscheider und Investoren.",
     "url": "https://frauen.interaktivierung.net/profile/jelisaveta-lazarevic/",
     "tags": [
       "Person",
       "Frauen",
       "Medien",
       "DACH",
-      "B2B"
+      "B2B",
+      "Daten",
+      "Tools"
     ]
   },
   {
     "id": "selma-stern",
     "title": "Selma Stern",
-    "desc": "Berät bei Unternehmensstrategie und strategischen Initiativen einer DACH-Business-News-Plattform. Verbindet Marktkenntnis mit langfristiger Positionierung.",
+    "desc": "Berät bei Unternehmensstrategie und Positionierung einer DACH-Business-News-Plattform. Verbindet mediale Reichweite mit strategischen Executive-Netzwerken und Markenaufbau.",
     "url": "https://frauen.interaktivierung.net/profile/selma-stern/",
     "tags": [
       "Person",
       "Frauen",
       "Medien",
       "DACH",
-      "B2B"
+      "B2B",
+      "Events"
+    ]
+  },
+  {
+    "id": "tim-hoefinghoff",
+    "title": "Tim Höfinghoff",
+    "desc": "Baut die Redaktion in Zürich auf. Verantwortet regionale Wirtschafts- und Finanzberichterstattung sowie die Einbindung lokaler Entscheidungsträger in Premium-Business-Medien-Formate.",
+    "url": "https://maenner.interaktivierung.net/profile/tim-hoefinghoff/",
+    "tags": [
+      "Person",
+      "Männer",
+      "Medien",
+      "DACH",
+      "B2B",
+      "Redaktion"
+    ]
+  },
+  {
+    "id": "filip-komnenovic",
+    "title": "Filip Komnenović",
+    "desc": "Entwickelt die Technologie hinter der Business-News-Plattform. Fokus auf digitale Infrastruktur, Daten-Tools und skalierbare Multi-Plattform-Ausspielung für Entscheider.",
+    "url": "https://maenner.interaktivierung.net/profile/filip-komnenovic/",
+    "tags": [
+      "Person",
+      "Männer",
+      "Medien",
+      "DACH",
+      "Technologie",
+      "Daten",
+      "Tools"
+    ]
+  },
+  {
+    "id": "marie-hoffmann",
+    "title": "Marie Hoffmann",
+    "desc": "Baut das Team einer deutschsprachigen Business-News-Plattform auf. Verantwortlich für Recruiting und Organisationsentwicklung im Kontext von Premium-Medien und Executive-Netzwerken.",
+    "url": "https://frauen.interaktivierung.net/profile/marie-hoffmann/",
+    "tags": [
+      "Person",
+      "Frauen",
+      "Medien",
+      "DACH",
+      "B2B",
+      "Team"
     ]
   }
 ]
