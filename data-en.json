@@ -2171,5 +2171,19 @@
       "Decision-Makers",
       "Theory"
     ]
+  },
+  {
+    "id": "toyota-prinzip",
+    "title": "Toyota Principle",
+    "desc": "The Toyota Production System (TPS) and Toyota Way principles: Lean Production, Just-in-Time, Kaizen, Jidoka, continuous improvement and respect for people. Shapes modern corporate leadership, operations and decision-making processes worldwide.",
+    "url": "https://en.wikipedia.org/wiki/Toyota_Production_System",
+    "tags": [
+      "Topic",
+      "Business",
+      "Operations",
+      "Management",
+      "Lean",
+      "Decision-Makers"
+    ]
   }
 ]
