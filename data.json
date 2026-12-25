@@ -2338,5 +2338,19 @@
       "Entscheider",
       "Theorie"
     ]
+  },
+  {
+    "id": "toyota-prinzip",
+    "title": "Toyota-Prinzip",
+    "desc": "Das Toyota Production System (TPS) und die Toyota Way-Prinzipien: Lean Production, Just-in-Time, Kaizen, Jidoka, kontinuierliche Verbesserung und Respekt für Menschen. Prägt moderne Unternehmensführung, Operations und Entscheidungsprozesse weltweit.",
+    "url": "https://en.wikipedia.org/wiki/Toyota_Production_System",
+    "tags": [
+      "Thema",
+      "Business",
+      "Operations",
+      "Management",
+      "Lean",
+      "Entscheider"
+    ]
   }
 ]
