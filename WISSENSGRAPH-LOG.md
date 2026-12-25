@@ -2,6 +2,15 @@
 
 Fortschrittslog der täglichen Erweiterung des öffentlichen Wissensgraphs x.interaktivierung.net und der verknüpften Portale. Neueste Einträge oben.
 
+## 2026-12-25 – Bending Spoons mit Führung und Produkten
+
+### Hinzugefügt (DE und EN, gleiche IDs)
+- Unternehmen: **Bending Spoons** (`bending-spoons`), italienisches Technologieunternehmen aus Mailand, seit 1. Juli 2026 an der Nasdaq (BSP).
+- Führung: **Luca Ferrari** (`luca-ferrari`, Mitgründer, CEO und Vorstandsvorsitzender), **Francesco Patarnello** (`francesco-patarnello`, Mitgründer, stellvertretender Vorstandsvorsitzender, Head of Business Acquisitions), **Matteo Danieli** (`matteo-danieli`, Mitgründer, Verwaltungsrat, VP of Product), **Francesco Mancone** (`francesco-mancone`, CTO), **Davide Giorgio Andrea Scarpazza** (`davide-scarpazza`, Co-CFO), **Enrico Martinelli** (`enrico-martinelli`, Co-CFO), **Ignacio José Pereira** (`ignacio-jose-pereira`, General Counsel). Alle mit den Tags Person und Entscheider.
+- Produkte und Marken (24): `evernote`, `remini`, `splice`, `filmic-pro`, `alight-motion`, `humamy`, `meetup`, `clime`, `itranslate`, `robokiller`, `streamyard`, `issuu`, `wetransfer`, `loomly`, `brightcove`, `komoot`, `harvest`, `mileiq`, `vimeo`, `aol`, `eventbrite`, `tractive`, `airtable`, `miro`.
+- Bewusst nicht aufgenommen: Mailchimp (Übernahme im November 2026 vereinbart, Abschluss für Anfang 2027 erwartet), Luca Querella (Mitgründer und Aktionär, keine operative Führungsrolle belegt), Tomasz Greber (Mitgründer, keine aktuelle Führungsrolle belegt), Playond und Immuni (eingestellt), DoubleTake und Firstlight (als FiLMiC-Apps im Knoten `filmic-pro` erwähnt).
+- Bestand vorher: 221 Knoten. Bestand nachher: 253 Knoten (DE und EN).
+
 ## 2026-12-25 – Eigene Knotenseiten auf x
 
 ### Neu

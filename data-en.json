@@ -2447,5 +2447,367 @@
     ],
     "desc": "Peter M. Senge, a systems scientist at the MIT Sloan School of Management, describes the learning organization in “The Fifth Discipline” (1990). Systems thinking is the discipline that looks at feedback loops and interconnections rather than single events, and connects to nodes on complex systems such as “Gödel, Escher, Bach”.",
     "url": "https://en.wikipedia.org/wiki/Peter_Senge"
+  },
+  {
+    "id": "bending-spoons",
+    "title": "Bending Spoons",
+    "tags": [
+      "Topic",
+      "Company",
+      "Technology",
+      "Business",
+      "Europe"
+    ],
+    "desc": "Bending Spoons S.p.A. is an Italian technology company headquartered in Milan, founded in Copenhagen in 2013. It acquires established digital products and brands such as Evernote, Vimeo, AOL, WeTransfer and Eventbrite, rebuilds them and keeps them for the long term; it has been listed on Nasdaq (BSP) since July 1, 2026. The acquisition of Mailchimp agreed in November 2026 is expected to close in early 2027.",
+    "url": "https://www.bendingspoons.com/"
+  },
+  {
+    "id": "luca-ferrari",
+    "title": "Luca Ferrari",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Co-founder, CEO and chair of the board of Bending Spoons. He founded the company in 2013 together with Francesco Patarnello, Matteo Danieli and other co-founders and has led it ever since.",
+    "url": "https://www.bendingspoons.com/"
+  },
+  {
+    "id": "francesco-patarnello",
+    "title": "Francesco Patarnello",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Co-founder of Bending Spoons, vice chair of the board and head of business acquisitions. He is responsible for the acquisitions through which the company expands its portfolio of digital products.",
+    "url": "https://www.bendingspoons.com/"
+  },
+  {
+    "id": "matteo-danieli",
+    "title": "Matteo Danieli",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Co-founder of Bending Spoons and member of the board of directors, working in the product function since the company was founded in 2013. He previously served as chief product officer and is now VP of Product.",
+    "url": "https://www.bendingspoons.com/"
+  },
+  {
+    "id": "francesco-mancone",
+    "title": "Francesco Mancone",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Chief technology officer (CTO) of Bending Spoons since November 2023. He joined the company in 2019 and previously worked there in data science, marketing and software engineering.",
+    "url": "https://www.bendingspoons.com/"
+  },
+  {
+    "id": "davide-scarpazza",
+    "title": "Davide Giorgio Andrea Scarpazza",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Co-chief financial officer (co-CFO) of Bending Spoons, with the company since 2016 and responsible for financing and tax. He shares financial leadership with Enrico Martinelli.",
+    "url": "https://www.bendingspoons.com/"
+  },
+  {
+    "id": "enrico-martinelli",
+    "title": "Enrico Martinelli",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "Co-chief financial officer (co-CFO) of Bending Spoons since September 2025, responsible for accounting and financial reporting. He has been with the company since 2015 and previously worked in AI, data science and software engineering.",
+    "url": "https://www.bendingspoons.com/"
+  },
+  {
+    "id": "ignacio-jose-pereira",
+    "title": "Ignacio José Pereira",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "General counsel of Bending Spoons since December 2022. He joined the company as legal counsel in 2019 and is one of its executive officers.",
+    "url": "https://www.bendingspoons.com/"
+  },
+  {
+    "id": "evernote",
+    "title": "Evernote",
+    "tags": [
+      "Topic",
+      "Technology",
+      "Business"
+    ],
+    "desc": "Note-taking and task app for individuals and teams. Bending Spoons agreed to acquire it in 2022 and closed the deal in January 2023.",
+    "url": "https://evernote.com/"
+  },
+  {
+    "id": "remini",
+    "title": "Remini",
+    "tags": [
+      "Topic",
+      "Technology",
+      "Business"
+    ],
+    "desc": "AI app for enhancing and editing photos. Bending Spoons acquired Remini in 2021.",
+    "url": "https://remini.ai/"
+  },
+  {
+    "id": "splice",
+    "title": "Splice (video editor)",
+    "tags": [
+      "Topic",
+      "Technology",
+      "Business"
+    ],
+    "desc": "Mobile video editing app, not to be confused with the music platform Splice. Bending Spoons acquired the app from GoPro in 2018.",
+    "url": "https://spliceapp.com/"
+  },
+  {
+    "id": "filmic-pro",
+    "title": "FiLMiC Pro",
+    "tags": [
+      "Topic",
+      "Technology",
+      "Business"
+    ],
+    "desc": "Professional smartphone camera app by FiLMiC, which also makes DoubleTake and Firstlight. Bending Spoons acquired FiLMiC in September 2022.",
+    "url": "https://www.filmicpro.com/"
+  },
+  {
+    "id": "alight-motion",
+    "title": "Alight Motion",
+    "tags": [
+      "Topic",
+      "Technology",
+      "Business"
+    ],
+    "desc": "Mobile app for motion design, animation and video editing by Alight Creative. Bending Spoons acquired it in 2023.",
+    "url": "https://alightmotion.com/"
+  },
+  {
+    "id": "humamy",
+    "title": "Humamy",
+    "tags": [
+      "Topic",
+      "Business"
+    ],
+    "desc": "Italian delivery service for vegetarian ready meals. Bending Spoons acquired Humamy S.r.l. in May 2023; its registered office is at the Milan address of Bending Spoons.",
+    "url": "https://www.humamy.com/"
+  },
+  {
+    "id": "meetup",
+    "title": "Meetup",
+    "tags": [
+      "Topic",
+      "Technology",
+      "Business"
+    ],
+    "desc": "Platform for organizing groups and meetings in person or online. Bending Spoons acquired Meetup in January 2024.",
+    "url": "https://www.meetup.com/"
+  },
+  {
+    "id": "clime",
+    "title": "Clime",
+    "tags": [
+      "Topic",
+      "Technology",
+      "Business"
+    ],
+    "desc": "Weather app with rain radar, originating from Mosaic Group. Bending Spoons acquired the Mosaic apps in January 2024; Clime Weather Service, LLC is part of Bending Spoons.",
+    "url": "https://climeradar.com/"
+  },
+  {
+    "id": "itranslate",
+    "title": "iTranslate",
+    "tags": [
+      "Topic",
+      "Technology",
+      "Business"
+    ],
+    "desc": "Translation app from the Mosaic Group portfolio. Bending Spoons acquired the Mosaic apps in January 2024; on the App Store it is offered by Mosaic S.r.l.",
+    "url": "https://itranslate.com/"
+  },
+  {
+    "id": "robokiller",
+    "title": "RoboKiller",
+    "tags": [
+      "Topic",
+      "Technology",
+      "Business"
+    ],
+    "desc": "App for blocking spam calls from the Mosaic Group portfolio. Bending Spoons acquired the Mosaic apps in January 2024.",
+    "url": "https://www.robokiller.com/"
+  },
+  {
+    "id": "streamyard",
+    "title": "StreamYard",
+    "tags": [
+      "Topic",
+      "Technology",
+      "Business",
+      "B2B"
+    ],
+    "desc": "Browser-based studio for live streams and recordings, formerly part of Hopin. Bending Spoons acquired StreamYard in 2024 through its purchase of Hopin.",
+    "url": "https://streamyard.com/"
+  },
+  {
+    "id": "issuu",
+    "title": "Issuu",
+    "tags": [
+      "Topic",
+      "Technology",
+      "Business"
+    ],
+    "desc": "Platform for digitally publishing magazines, catalogs and brochures. Bending Spoons announced the acquisition in July 2024.",
+    "url": "https://issuu.com/"
+  },
+  {
+    "id": "wetransfer",
+    "title": "WeTransfer",
+    "tags": [
+      "Topic",
+      "Technology",
+      "Business"
+    ],
+    "desc": "Dutch service for sending large files. Bending Spoons agreed to acquire it in July 2024.",
+    "url": "https://wetransfer.com/"
+  },
+  {
+    "id": "loomly",
+    "title": "Loomly",
+    "tags": [
+      "Topic",
+      "Technology",
+      "Business",
+      "B2B"
+    ],
+    "desc": "Software for planning and managing social media content. Bending Spoons acquired Loomly in 2025.",
+    "url": "https://www.loomly.com/"
+  },
+  {
+    "id": "brightcove",
+    "title": "Brightcove",
+    "tags": [
+      "Topic",
+      "Technology",
+      "Business",
+      "B2B"
+    ],
+    "desc": "US provider of video hosting, management and streaming, mainly for businesses. Bending Spoons agreed to acquire it in November 2024 and closed the deal in February 2025.",
+    "url": "https://www.brightcove.com/"
+  },
+  {
+    "id": "komoot",
+    "title": "komoot",
+    "tags": [
+      "Topic",
+      "Technology",
+      "Business",
+      "Deutschland"
+    ],
+    "desc": "German app for planning hiking, cycling and touring routes. Bending Spoons acquired komoot in March 2025.",
+    "url": "https://www.komoot.com/"
+  },
+  {
+    "id": "harvest",
+    "title": "Harvest",
+    "tags": [
+      "Topic",
+      "Technology",
+      "Business",
+      "B2B"
+    ],
+    "desc": "Time tracking and invoicing software by Iridesco. Bending Spoons acquired Harvest in June 2025.",
+    "url": "https://www.getharvest.com/"
+  },
+  {
+    "id": "mileiq",
+    "title": "MileIQ",
+    "tags": [
+      "Topic",
+      "Technology",
+      "Business"
+    ],
+    "desc": "App that automatically logs miles driven, for example for tax purposes. Bending Spoons acquired MileIQ in July 2025.",
+    "url": "https://www.mileiq.com/"
+  },
+  {
+    "id": "vimeo",
+    "title": "Vimeo",
+    "tags": [
+      "Topic",
+      "Technology",
+      "Business"
+    ],
+    "desc": "Video platform for hosting, showcasing and monetizing videos. Bending Spoons acquired Vimeo in 2025 for about $1.38 billion.",
+    "url": "https://vimeo.com/"
+  },
+  {
+    "id": "aol",
+    "title": "AOL",
+    "tags": [
+      "Topic",
+      "Technology",
+      "Business",
+      "Media"
+    ],
+    "desc": "US internet brand with an email service, news offerings and advertising business, previously part of Yahoo. Bending Spoons announced the acquisition in October 2025 and completed it in January 2026.",
+    "url": "https://www.aol.com/"
+  },
+  {
+    "id": "eventbrite",
+    "title": "Eventbrite",
+    "tags": [
+      "Topic",
+      "Technology",
+      "Business",
+      "Events"
+    ],
+    "desc": "Platform for ticket sales and event management. Bending Spoons announced the acquisition in December 2025 and closed it on March 10, 2026.",
+    "url": "https://www.eventbrite.com/"
+  },
+  {
+    "id": "tractive",
+    "title": "Tractive",
+    "tags": [
+      "Topic",
+      "Technology",
+      "Business"
+    ],
+    "desc": "Austrian provider of GPS trackers and health monitoring for dogs and cats. Bending Spoons announced the acquisition in April 2026 and closed it on May 18, 2026.",
+    "url": "https://tractive.com/"
+  },
+  {
+    "id": "airtable",
+    "title": "Airtable",
+    "tags": [
+      "Topic",
+      "Technology",
+      "Business",
+      "B2B"
+    ],
+    "desc": "Cloud platform combining spreadsheets and databases for teams and businesses. Bending Spoons acquired Airtable in 2026 for about $1.285 billion; it was the first purchase after the IPO.",
+    "url": "https://www.airtable.com/"
+  },
+  {
+    "id": "miro",
+    "title": "Miro",
+    "tags": [
+      "Topic",
+      "Technology",
+      "Business",
+      "B2B"
+    ],
+    "desc": "Online whiteboard for visual team collaboration. Bending Spoons agreed to acquire it in September 2026 and closed the deal on October 26, 2026.",
+    "url": "https://miro.com/"
   }
 ]
