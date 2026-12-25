@@ -1669,5 +1669,44 @@
     "desc": "From 2027 new subscriptions will replace previous premium offerings. AI functions are intended to bundle research, screening and portfolio analysis and make them usable for decision-makers.",
     "url": "",
     "tags": []
+  },
+  {
+    "id": "rusmir-nefic",
+    "title": "Rusmir Nefic",
+    "desc": "Founder and CEO of a German-language business news platform for the DACH region. Connects international market signals with regional interpretation and access to decision-makers.",
+    "url": "https://maenner.interaktivierung.net/profile/rusmir-nefic/",
+    "tags": [
+      "Person",
+      "Männer",
+      "Medien",
+      "DACH",
+      "B2B"
+    ]
+  },
+  {
+    "id": "alexander-schuetz",
+    "title": "Alexander Schütz",
+    "desc": "Investor and co-founder of a DACH business news platform. Brings asset management experience into the development of regional economic media.",
+    "url": "https://maenner.interaktivierung.net/profile/alexander-schuetz/",
+    "tags": [
+      "Person",
+      "Männer",
+      "Medien",
+      "DACH",
+      "B2B"
+    ]
+  },
+  {
+    "id": "benjamin-lakatos",
+    "title": "Benjamin Lakatos",
+    "desc": "Investor and co-founder of a DACH business news platform. Combines experience from the energy sector with the development of regional media offerings.",
+    "url": "https://maenner.interaktivierung.net/profile/benjamin-lakatos/",
+    "tags": [
+      "Person",
+      "Männer",
+      "Medien",
+      "DACH",
+      "B2B"
+    ]
   }
 ]
