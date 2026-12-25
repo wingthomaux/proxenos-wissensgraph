@@ -1152,5 +1152,127 @@
     ],
     "desc": "Chairman und CEO von Skydance Corporation.",
     "url": "https://wissen.b2badgen.com/k/6099/"
+  },
+  {
+    "id": "n-ergie",
+    "title": "N-ERGIE",
+    "desc": "Regional energy supplier headquartered in Nuremberg. Supplies large parts of northern Bavaria with electricity, gas, district heating and drinking water. Municipally influenced (Städtische Werke Nürnberg + Thüga).",
+    "url": "https://www.n-ergie.de/",
+    "tags": [
+      "Energie",
+      "Deutschland",
+      "Bayern",
+      "Nürnberg",
+      "Versorger",
+      "Thema"
+    ]
+  },
+  {
+    "id": "eon",
+    "title": "E.ON",
+    "desc": "Largest German energy supplier by revenue (Essen). Operates distribution grids and supplies end customers in several European countries.",
+    "url": "https://www.eon.de/",
+    "tags": [
+      "Energie",
+      "Deutschland",
+      "Versorger",
+      "Thema"
+    ]
+  },
+  {
+    "id": "enbw",
+    "title": "EnBW",
+    "desc": "Integrated energy group from Karlsruhe. Generation, grids and sales. Strong focus on Baden-Württemberg and renewable energy.",
+    "url": "https://www.enbw.com/",
+    "tags": [
+      "Energie",
+      "Deutschland",
+      "Versorger",
+      "Thema"
+    ]
+  },
+  {
+    "id": "rwe",
+    "title": "RWE",
+    "desc": "Essen-based energy company focused on power generation (wind, solar, gas) and trading. No longer a classic end-customer supplier.",
+    "url": "https://www.rwe.com/",
+    "tags": [
+      "Energie",
+      "Deutschland",
+      "Versorger",
+      "Thema"
+    ]
+  },
+  {
+    "id": "cnbc-dach",
+    "title": "CNBC DACH",
+    "desc": "Planned German-language business and financial news platform from CNBC. Launch planned for early 2027, editorial hubs in Frankfurt, Zurich and Vienna.",
+    "url": "https://www.cnbcdach.com/",
+    "tags": [
+      "Medien",
+      "Deutschland",
+      "DACH",
+      "Business",
+      "Thema"
+    ]
+  },
+  {
+    "id": "ziff-davis",
+    "title": "Ziff Davis / CNET Group",
+    "desc": "US media company with strong tech brands (CNET, PCMag, ZDNet, Mashable). Historically relevant for the German IT media market and B2B lead generation.",
+    "url": "https://www.ziffdavis.com/",
+    "tags": [
+      "Medien",
+      "Tech",
+      "B2B",
+      "Thema"
+    ]
+  },
+  {
+    "id": "energiewende-deutschland",
+    "title": "German Energy Transition",
+    "desc": "Long-term transformation of Germany's energy supply toward renewables, decentralization and grid expansion. Shapes policy and utility strategy.",
+    "url": "https://www.bundesnetzagentur.de/",
+    "tags": [
+      "Energie",
+      "Deutschland",
+      "Thema",
+      "Politik"
+    ]
+  },
+  {
+    "id": "stadtwerke-nuernberg",
+    "title": "Städtische Werke Nürnberg",
+    "desc": "Majority owner of N-ERGIE. Municipal company of the city of Nuremberg with a stake in the regional energy supply.",
+    "url": "https://www.stwn.de/",
+    "tags": [
+      "Energie",
+      "Nürnberg",
+      "Bayern",
+      "Thema"
+    ]
+  },
+  {
+    "id": "thuega",
+    "title": "Thüga",
+    "desc": "Alliance of municipal energy suppliers. Minority stake in N-ERGIE and network for municipal utilities in Germany.",
+    "url": "https://www.thuega.de/",
+    "tags": [
+      "Energie",
+      "Deutschland",
+      "Thema"
+    ]
+  },
+  {
+    "id": "bayern-energie",
+    "title": "Energy Supply Bavaria",
+    "desc": "Regional and supra-regional suppliers shape Bavaria's energy market. N-ERGIE covers large parts of Middle Franconia; Bayernwerk (E.ON) and municipal utilities are also active.",
+    "url": "https://www.bayernwerk.de/",
+    "tags": [
+      "Energie",
+      "Bayern",
+      "Deutschland",
+      "Thema"
+    ]
   }
 ]
