@@ -1498,7 +1498,8 @@
     "tags": [
       "Topic",
       "Media",
-      "Knowledge"
+      "Knowledge",
+      "Marketing"
     ],
     "desc": "Reflection on AI crawlers, publishing systems and the need for one's own systems rather than mere targets. Related to the MVFP congress.",
     "url": "https://www.interaktivierung.net/2026/02/zukunft-der-medien-zukunft-der-werbung.html"
@@ -1581,7 +1582,8 @@
       "Topic",
       "Media",
       "Interaktivierung",
-      "B2B"
+      "B2B",
+      "Marketing"
     ]
   },
   {
@@ -3004,5 +3006,55 @@
     ],
     "desc": "Industry association of energy and water companies in Germany, based in Berlin. BDEW represents electricity, gas, district heating and water suppliers, including many municipal utilities, and publishes statistics and guidance, for example on the Building Modernization Act.",
     "url": "https://www.bdew.de/"
+  },
+  {
+    "id": "solarpotenzialkataster",
+    "title": "Solar Potential Cadastres",
+    "tags": [
+      "Topic",
+      "Energy",
+      "Technology",
+      "Deutschland"
+    ],
+    "desc": "Digital maps, also called solar cadastres or solar atlases, that use georeferenced data to show which roof and open areas are suitable for photovoltaics or solar thermal energy, usually rated by orientation, tilt and solar irradiation. Cities, districts and federal states usually make such cadastres publicly available online. They serve building owners, municipalities and municipal utilities as a planning basis and complement photovoltaics and municipal heat planning.",
+    "url": "https://de.wikipedia.org/wiki/Solarkataster"
+  },
+  {
+    "id": "dooh",
+    "title": "Digital Out of Home (DOOH)",
+    "tags": [
+      "Topic",
+      "Media",
+      "Marketing",
+      "Technology"
+    ],
+    "desc": "Digital outdoor advertising: advertising in public or semi-public spaces such as streets, squares, railway stations, airports and shopping centers, shown on digital screens instead of printed posters. Content can be controlled centrally and adapted by time or location. DOOH is the digital part of out-of-home advertising and is increasingly booked programmatically and combined with other media channels.",
+    "url": "https://en.wikipedia.org/wiki/Out-of-home_advertising"
+  },
+  {
+    "id": "regionalverlage-lokalmedien",
+    "title": "Regional Publishers and Local Media",
+    "tags": [
+      "Topic",
+      "Media",
+      "DACH",
+      "Deutschland",
+      "Knowledge"
+    ],
+    "desc": "Publishers and media outlets that cover local and regional topics such as municipal politics, business, culture, sport and community life, as printed regional newspapers, e-papers or local online portals. They are an important source of information for their region and reach readers within their distribution area. They also cover municipal topics and municipal utilities; the German association of digital publishers and newspaper publishers (BDZV) represents newspaper publishers in Germany.",
+    "url": "https://www.bdzv.de/"
+  },
+  {
+    "id": "stroeer",
+    "title": "Ströer SE & Co. KGaA",
+    "tags": [
+      "Topic",
+      "Company",
+      "Media",
+      "Marketing",
+      "Deutschland"
+    ],
+    "desc": "Advertising marketer headquartered in Cologne, listed in the MDAX of the German stock exchange. Ströer is mainly active in outdoor advertising, including digital out of home (DOOH), as well as online advertising and dialogue marketing, and also operates the high-reach online portal t-online.de.",
+    "url": "https://www.stroeer.de/"
   }
 ]

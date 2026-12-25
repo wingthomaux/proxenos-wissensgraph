@@ -1500,7 +1500,8 @@
     "tags": [
       "Thema",
       "Medien",
-      "Wissen"
+      "Wissen",
+      "Marketing"
     ]
   },
   {
@@ -1581,7 +1582,8 @@
       "Thema",
       "Medien",
       "Interaktivierung",
-      "B2B"
+      "B2B",
+      "Marketing"
     ]
   },
   {
@@ -3004,5 +3006,55 @@
     ],
     "desc": "Branchenverband der Unternehmen der Energie- und Wasserwirtschaft in Deutschland mit Sitz in Berlin. Der BDEW vertritt Strom-, Gas-, Fernwärme- und Wasserversorger, darunter viele Stadtwerke, und veröffentlicht Statistiken und Anwendungshilfen, etwa zum Gebäudemodernisierungsgesetz.",
     "url": "https://www.bdew.de/"
+  },
+  {
+    "id": "solarpotenzialkataster",
+    "title": "Solarpotenzialkataster",
+    "tags": [
+      "Thema",
+      "Energie",
+      "Technologie",
+      "Deutschland"
+    ],
+    "desc": "Digitale Karten, auch Solarkataster oder Solaratlas genannt, die auf Grundlage georeferenzierter Daten zeigen, welche Dach- und Freiflächen sich für Photovoltaik oder Solarthermie eignen, meist bewertet nach Ausrichtung, Neigung und Einstrahlung. Städte, Landkreise und Bundesländer stellen solche Kataster in der Regel öffentlich im Internet bereit. Sie dienen Gebäudeeigentümern, Kommunen und Stadtwerken als Planungsgrundlage und ergänzen Photovoltaik und kommunale Wärmeplanung.",
+    "url": "https://de.wikipedia.org/wiki/Solarkataster"
+  },
+  {
+    "id": "dooh",
+    "title": "Digital Out of Home (DOOH)",
+    "tags": [
+      "Thema",
+      "Medien",
+      "Marketing",
+      "Technologie"
+    ],
+    "desc": "Digitale Außenwerbung: Werbung im öffentlichen oder halböffentlichen Raum, etwa auf Straßen, Plätzen, in Bahnhöfen, Flughäfen und Einkaufszentren, die auf digitalen Bildschirmen statt auf gedruckten Plakaten ausgespielt wird. Inhalte lassen sich zentral steuern und zeitlich oder nach Standort anpassen. DOOH ist der digitale Teil der Außenwerbung (Out-of-Home) und wird zunehmend programmatisch gebucht und mit anderen Medienkanälen kombiniert.",
+    "url": "https://de.wikipedia.org/wiki/Au%C3%9Fenwerbung"
+  },
+  {
+    "id": "regionalverlage-lokalmedien",
+    "title": "Regionalverlage und Lokalmedien",
+    "tags": [
+      "Thema",
+      "Medien",
+      "DACH",
+      "Deutschland",
+      "Wissen"
+    ],
+    "desc": "Verlage und Medien, die über lokale und regionale Themen berichten, etwa Kommunalpolitik, Wirtschaft, Kultur, Sport und Vereinsleben, als gedruckte Regionalzeitung, E-Paper oder lokales Online-Portal. Sie sind eine wichtige Informationsquelle für ihre Region und erreichen Leserinnen und Leser in ihrem Verbreitungsgebiet. Sie berichten auch über kommunale Themen und Stadtwerke; der Bundesverband Digitalpublisher und Zeitungsverleger (BDZV) vertritt die Zeitungsverlage in Deutschland.",
+    "url": "https://www.bdzv.de/"
+  },
+  {
+    "id": "stroeer",
+    "title": "Ströer SE & Co. KGaA",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Medien",
+      "Marketing",
+      "Deutschland"
+    ],
+    "desc": "Werbevermarkter mit Sitz in Köln, im MDAX der Deutschen Börse notiert. Ströer ist vor allem in der Außenwerbung einschließlich Digital Out of Home (DOOH) tätig, daneben in Online-Werbung und Dialogmarketing, und betreibt mit t-online.de auch ein reichweitenstarkes Online-Portal.",
+    "url": "https://www.stroeer.de/"
   }
 ]

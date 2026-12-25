@@ -2,6 +2,22 @@
 
 Fortschrittslog der täglichen Erweiterung des öffentlichen Wissensgraphs x.interaktivierung.net und der verknüpften Portale. Neueste Einträge oben.
 
+## 2026-12-25 – Solarpotenzialkataster, DOOH, Regionalverlage und Ströer
+
+### Hinzugefügt (DE und EN, gleiche IDs)
+- **Solarpotenzialkataster** (`solarpotenzialkataster`): digitale Solarkataster von Städten und Ländern, Quelle Wikipedia „Solarkataster“.
+- **Digital Out of Home (DOOH)** (`dooh`): digitale Außenwerbung, Quelle Wikipedia „Außenwerbung“ (EN „Out-of-home advertising“).
+- **Regionalverlage und Lokalmedien** (`regionalverlage-lokalmedien`), Quelle BDZV.
+- **Ströer SE & Co. KGaA** (`stroeer`): Außenwerbe- und DOOH-Vermarkter mit Sitz in Köln, Quelle https://www.stroeer.de/.
+- Alle Beschreibungen neutral und öffentlich, ohne Partner-, Preis- oder Angebotsdetails.
+
+### Verknüpfungen
+- Verbindungen entstehen über gemeinsame Tags. `zukunft-medien-werbung` und `trade-desk-koa` haben den Tag „Marketing“ erhalten, damit `dooh` und `stroeer` mit ihnen verbunden sind. `dooh` und `stroeer` sind über „Marketing“ miteinander verbunden.
+- `regionalverlage-lokalmedien` hat den Tag „Wissen“ (EN „Knowledge“) erhalten und ist dadurch mit `premium-business-medien` und `zukunft-medien-werbung` verbunden.
+- `solarpotenzialkataster` ist über „Energie“, „Technologie“ und „Deutschland“ mit `photovoltaik` verbunden. `kommunale-waermeplanung` und `stadtwerke` werden in der Beschreibung genannt, erscheinen aber nicht unter den acht angezeigten Verbindungen.
+- Knotenseiten und Sitemap mit `python3 scripts/build-nodes.py --lastmod 2026-12-25` neu erzeugt.
+- Bestand vorher: 269 Knoten. Bestand nachher: 273 Knoten (DE und EN). Sitemap: 552 URLs.
+
 ## 2026-12-25 – Energie-Cluster
 
 ### Hinzugefügt (DE und EN, gleiche IDs)
