@@ -1776,5 +1776,65 @@
       "B2B",
       "Intent"
     ]
+  },
+  {
+    "id": "premium-business-medien",
+    "title": "Premium-Business-Medien und Entscheidungsträger",
+    "desc": "Sender mit starker Reichweite bei C-Level, institutionellen Investoren und Beratern bieten Kontext und Sichtbarkeit. Premium-Abos mit Daten-Tools und exklusiven Inhalten ergänzen die klassische Berichterstattung.",
+    "url": "https://www.cnbc.com/",
+    "tags": [
+      "Thema",
+      "Medien",
+      "B2B",
+      "Wissen"
+    ]
+  },
+  {
+    "id": "daten-tools-entscheider",
+    "title": "Daten-Tools und Research für Investoren und Entscheider",
+    "desc": "Stock Screener, Portfolio-Tracking und AI-gestützte Research-Funktionen helfen bei der Einordnung von Markt- und Unternehmensinformationen. Sie liefern Signale, die über reine Nachrichten hinausgehen.",
+    "url": "https://www.cnbc.com/",
+    "tags": [
+      "Thema",
+      "Daten",
+      "B2B",
+      "KI"
+    ]
+  },
+  {
+    "id": "events-executive-netzwerke",
+    "title": "Events und Executive-Netzwerke in Business-Medien",
+    "desc": "Live-Events, Partnerschaften mit Börsen und maßgeschneiderte Formate schaffen direkten Zugang zu Entscheidungsträgern. Sie ergänzen digitale Reichweite durch persönliche Begegnung.",
+    "url": "https://www.cnbcevents.com/",
+    "tags": [
+      "Thema",
+      "Events",
+      "B2B",
+      "Medien"
+    ]
+  },
+  {
+    "id": "branded-content-b2b",
+    "title": "Branded Content und Agenturleistungen bei Business-Medien",
+    "desc": "Inhouse-Agenturen entwickeln Content-Serien, Sponsored Stories und Beratungsangebote für Marken, die Entscheidungsträger erreichen wollen. Der Fokus liegt auf glaubwürdiger Einbettung in redaktionelle Umfelder.",
+    "url": "https://www.cnbc.com/",
+    "tags": [
+      "Thema",
+      "Content",
+      "B2B",
+      "Medien"
+    ]
+  },
+  {
+    "id": "cnbc-alpha-tools",
+    "title": "AI-gestützte Research-Tools in Premium-Abos",
+    "desc": "Ab 2027 ersetzen neue Abos die bisherigen Premium-Angebote. AI-Funktionen sollen Research, Screening und Portfolio-Analyse bündeln und für Entscheider nutzbar machen.",
+    "url": "https://www.cnbc.com/",
+    "tags": [
+      "Thema",
+      "KI",
+      "Daten",
+      "Medien"
+    ]
   }
 ]
