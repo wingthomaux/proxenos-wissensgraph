@@ -3056,5 +3056,332 @@
     ],
     "desc": "Werbevermarkter mit Sitz in Köln, im MDAX der Deutschen Börse notiert. Ströer ist vor allem in der Außenwerbung einschließlich Digital Out of Home (DOOH) tätig, daneben in Online-Werbung und Dialogmarketing, und betreibt mit t-online.de auch ein reichweitenstarkes Online-Portal.",
     "url": "https://www.stroeer.de/"
+  },
+  {
+    "id": "sales-engineering",
+    "title": "Sales Engineering (Vertriebsingenieur)",
+    "tags": [
+      "Thema",
+      "B2B",
+      "Wissen"
+    ],
+    "desc": "Vertriebsform, bei der technisches Fachwissen und Verkaufskompetenz zusammenkommen. Sales Engineers, im Deutschen oft Vertriebsingenieure, beraten Kunden zu technisch erklärungsbedürftigen Produkten und Lösungen, verbinden technische, wirtschaftliche und kaufmännische Anforderungen und sind das Bindeglied zwischen Kunden und eigenem Unternehmen. Das Berufsbild ist vor allem im Industriegütergeschäft verbreitet und wird zunehmend auch im Software- und Technologievertrieb verwendet.",
+    "url": "https://de.wikipedia.org/wiki/Vertriebsingenieur"
+  },
+  {
+    "id": "model-context-protocol",
+    "title": "Model Context Protocol (MCP)",
+    "tags": [
+      "Thema",
+      "KI",
+      "Technologie",
+      "Wissen"
+    ],
+    "desc": "Offener Standard, den Anthropic im November 2024 vorgestellt hat, um die Anbindung von KI-Systemen wie großen Sprachmodellen an externe Werkzeuge, Datenquellen und Systeme zu vereinheitlichen. MCP legt eine gemeinsame Schnittstelle fest, über die KI-Anwendungen Dateien lesen, Funktionen ausführen und Kontext abrufen können. Der Standard wurde von weiteren großen KI-Anbietern übernommen.",
+    "url": "https://modelcontextprotocol.io/"
+  },
+  {
+    "id": "ki-sprachagenten",
+    "title": "KI-Sprachagenten",
+    "tags": [
+      "Thema",
+      "KI",
+      "Technologie",
+      "Wissen"
+    ],
+    "desc": "Softwaresysteme, mit denen Menschen per gesprochener Sprache mit Computern interagieren. Sie erkennen Spracheingaben, verarbeiten sie und antworten mit synthetischer Sprache. Sprachschnittstellen finden sich etwa in Smartphones, Fahrzeugen, Haushalten und im Kundenservice; mit großen Sprachmodellen entstehen dialogfähige Sprachagenten, die auch am Telefon eingesetzt werden.",
+    "url": "https://en.wikipedia.org/wiki/Voice_user_interface"
+  },
+  {
+    "id": "direktvertrieb",
+    "title": "Direktvertrieb",
+    "tags": [
+      "Thema",
+      "B2B",
+      "Marketing",
+      "Wissen"
+    ],
+    "desc": "Persönlicher Verkauf von Waren und Dienstleistungen an Verbraucher außerhalb ständiger Geschäftsräume, etwa in der Wohnung oder am Arbeitsplatz, nach persönlicher Beratung oder Vorführung durch einen Vertriebspartner. Dazu zählen auch digitale Formen mit gleichzeitigem Sicht- und Hörkontakt wie Online-Partys oder Live-Shopping. Der Direktvertrieb über selbständige Berater unterscheidet sich vom Direktverkauf, bei dem Unternehmen ohne Zwischenhändler verkaufen.",
+    "url": "https://de.wikipedia.org/wiki/Direktvertrieb"
+  },
+  {
+    "id": "grundversorgung-energie",
+    "title": "Grundversorgung und Grundversorger",
+    "tags": [
+      "Thema",
+      "Energie",
+      "Deutschland",
+      "Versorger",
+      "Politik"
+    ],
+    "desc": "Grundversorger ist nach § 36 Energiewirtschaftsgesetz das Energieversorgungsunternehmen, das in einem Netzgebiet der allgemeinen Versorgung die Mehrzahl der Haushaltskunden beliefert. Welcher Lieferant dies ist, wird alle drei Jahre zum 1. Juli festgestellt. Haushaltskunden, die keinen Liefervertrag abgeschlossen haben, werden vom Grundversorger zu dessen allgemeinen Preisen und Bedingungen beliefert.",
+    "url": "https://de.wikipedia.org/wiki/Grundversorger"
+  },
+  {
+    "id": "vergleichsportale",
+    "title": "Vergleichsportale",
+    "tags": [
+      "Thema",
+      "B2B",
+      "Marketing",
+      "Medien"
+    ],
+    "desc": "Websites, auf denen Verbraucher zu einem gesuchten Produkt oder Tarif Angebote mehrerer Anbieter auf einer Seite finden und vergleichen können. Preisvergleichsportale sind vor allem im Onlinehandel verbreitet; Vergleichsportale gibt es auch für Strom- und Gastarife, Versicherungen, Kredite und Telekommunikation. Sie finanzieren sich meist über Provisionen oder Werbeerlöse.",
+    "url": "https://de.wikipedia.org/wiki/Vergleichsportal"
+  },
+  {
+    "id": "affiliate-marketing",
+    "title": "Affiliate-Marketing",
+    "tags": [
+      "Thema",
+      "B2B",
+      "Marketing",
+      "Wissen"
+    ],
+    "desc": "Internetgestützte Vertriebsform, bei der ein Anbieter (Merchant oder Advertiser) seinen Vertriebspartnern (Affiliates oder Publisher) Provisionen zahlt, meist für vermittelte Verkäufe oder Leads. Der Anbieter stellt Werbemittel bereit, die Affiliates auf Websites oder über andere Kanäle einsetzen. Affiliate-Netzwerke vermitteln zwischen Anbietern und Publishern und übernehmen Tracking und Abrechnung.",
+    "url": "https://de.wikipedia.org/wiki/Affiliate-Marketing"
+  },
+  {
+    "id": "location-based-marketing",
+    "title": "Location-based Marketing",
+    "tags": [
+      "Thema",
+      "Marketing",
+      "Medien",
+      "Technologie"
+    ],
+    "desc": "Marketing, das den Standort von Nutzern einbezieht, um ortsbezogene Informationen oder Werbung auszuspielen. Grundlage sind standortbezogene Dienste (Location-based Services), die mit positionsabhängigen Daten arbeiten, etwa über GPS, Mobilfunk oder WLAN. Location-based Advertising verbindet mobile Werbung mit solchen Standortdaten und richtet Anzeigen auf den Ort aus, an dem Nutzer ein Medium nutzen.",
+    "url": "https://en.wikipedia.org/wiki/Location-based_advertising"
+  },
+  {
+    "id": "vattenfall",
+    "title": "Vattenfall",
+    "tags": [
+      "Energie",
+      "Deutschland",
+      "Versorger",
+      "Thema"
+    ],
+    "desc": "Schwedischer Energiekonzern im Eigentum des schwedischen Staates mit Sitz in Solna bei Stockholm. Vattenfall erzeugt Strom und Wärme und beliefert Kunden in mehreren europäischen Ländern. In Deutschland ist Vattenfall unter anderem als Strom- und Gasanbieter sowie als Betreiber von Wärmenetzen tätig.",
+    "url": "https://www.vattenfall.de/"
+  },
+  {
+    "id": "check24",
+    "title": "CHECK24",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Marketing",
+      "B2B"
+    ],
+    "desc": "Deutsches Vergleichsportal mit Sitz in München, gegründet 1999. CHECK24 vergleicht Angebote unter anderem für Versicherungen, Strom- und Gastarife, Kredite, Reisen, Telekommunikation und Finanzprodukte und vermittelt Vertragsabschlüsse online oder telefonisch.",
+    "url": "https://de.wikipedia.org/wiki/Check24"
+  },
+  {
+    "id": "idealo",
+    "title": "idealo",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Marketing",
+      "B2B"
+    ],
+    "desc": "Deutsches Preisvergleichsportal mit Sitz in Berlin, im Jahr 2000 unter anderem von Martin Sinner gegründet. idealo vergleicht Angebote von Onlineshops für Verbraucher. Seit 2006 gehört die Mehrheit an idealo zu Axel Springer.",
+    "url": "https://de.wikipedia.org/wiki/Idealo"
+  },
+  {
+    "id": "axel-springer",
+    "title": "Axel Springer SE",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Medien",
+      "DACH",
+      "Business"
+    ],
+    "desc": "Internationales Medien- und Technologieunternehmen mit Sitz in Berlin, 1946 von Axel Springer in Hamburg gegründet. Zum Portfolio gehören unter anderem BILD und WELT sowie digitale Angebote; die Mehrheit an idealo liegt seit 2006 bei Axel Springer. Die Welt gehört zu den überregionalen Zeitungen mit Reichweite bei Entscheidern.",
+    "url": "https://www.axelspringer.com/de/"
+  },
+  {
+    "id": "statista",
+    "title": "Statista",
+    "tags": [
+      "Thema",
+      "Daten",
+      "Unternehmen",
+      "B2B"
+    ],
+    "desc": "Deutsche Online-Plattform für Statistik mit Sitz in Hamburg. Statista macht Daten von Markt- und Meinungsforschungsinstituten sowie aus Wirtschaft und amtlicher Statistik zugänglich und stellt zusätzlich selbst erhobene Daten bereit. Mit Statista+ bietet das Unternehmen Marktforschung, Data-Science-Dienstleistungen und Beratung an.",
+    "url": "https://de.statista.com/"
+  },
+  {
+    "id": "ranger",
+    "title": "Ranger Marketing & Vertriebs GmbH",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Marketing",
+      "Deutschland"
+    ],
+    "desc": "Direktvertriebsunternehmen, das Verbraucher persönlich berät, unter anderem an der Haustür, und Teil der Ströer SE & Co. KGaA ist. Ranger arbeitet für Auftraggeber aus Bereichen wie Energie und Telekommunikation und verbindet persönliche Beratung mit digitalen Prozessen.",
+    "url": "https://www.ranger.de/"
+  },
+  {
+    "id": "sovendus",
+    "title": "Sovendus",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Marketing",
+      "B2B"
+    ],
+    "desc": "Unternehmen für Checkout-Marketing und Markenpartnerschaften mit Sitz in Karlsruhe. Sovendus blendet nach einem Online-Kauf Dankeschön-Angebote und Gutscheine von Partnern ein und verbindet so Onlineshops mit werbenden Marken und Medien.",
+    "url": "https://web.sovendus.com/"
+  },
+  {
+    "id": "mediaplus",
+    "title": "Mediaplus Group",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Medien",
+      "Marketing"
+    ],
+    "desc": "Partnergeführte Mediaagenturgruppe der Serviceplan Group mit Sitz im House of Communication in München. Die Mediaplus Group plant und steuert Media-Kampagnen für Werbekunden und setzt dabei auf datengetriebene und KI-gestützte Verfahren zur Zielgruppenansprache.",
+    "url": "https://www.house-of-communication.com/de/de/brands/mediaplus.html"
+  },
+  {
+    "id": "eworld",
+    "title": "E-world energy & water",
+    "tags": [
+      "Thema",
+      "Energie",
+      "Events",
+      "Deutschland"
+    ],
+    "desc": "Internationale Fachmesse der Energie- und Wasserwirtschaft in Essen, erstmals 2001 veranstaltet. Die E-world bringt Energieversorger, Stadtwerke, Technologieanbieter und Dienstleister zusammen und gilt als eine der führenden Energiemessen Europas. Die nächste Ausgabe findet vom 16. bis 18. Februar 2027 statt.",
+    "url": "https://e-world-essen.com/"
+  },
+  {
+    "id": "m-net",
+    "title": "M-net",
+    "tags": [
+      "Thema",
+      "Technologie",
+      "Bayern",
+      "Deutschland"
+    ],
+    "desc": "Regionaler Telekommunikationsanbieter mit Sitz in München. M-net betreibt eigene Glasfaser- und Breitbandnetze in Bayern und bietet Internet-, Telefon- und Fernsehdienste für Privat- und Geschäftskunden an. Das Unternehmen gehört mehrheitlich den Stadtwerken München.",
+    "url": "https://de.wikipedia.org/wiki/M-net"
+  },
+  {
+    "id": "lechwerke",
+    "title": "Lechwerke (LEW)",
+    "tags": [
+      "Energie",
+      "Bayern",
+      "Deutschland",
+      "Versorger",
+      "Thema"
+    ],
+    "desc": "Regionaler Energieversorger mit Sitz in Augsburg. Die Lechwerke erzeugen Strom, unter anderem aus Wasserkraft, betreiben Verteilnetze und beliefern Kunden in Bayerisch-Schwaben mit Strom, Gas und Energielösungen. Mehrheitsaktionär ist E.ON.",
+    "url": "https://www.lew.de/"
+  },
+  {
+    "id": "swm",
+    "title": "Stadtwerke München (SWM)",
+    "tags": [
+      "Energie",
+      "Deutschland",
+      "Versorger",
+      "Thema",
+      "Bayern"
+    ],
+    "desc": "Kommunales Versorgungs- und Dienstleistungsunternehmen der Landeshauptstadt München. Die SWM versorgen München mit Strom, Erdgas, Fernwärme und Trinkwasser, betreiben den öffentlichen Nahverkehr mit U-Bahn, Bus und Tram sowie Bäder und bauen erneuerbare Energien aus.",
+    "url": "https://www.swm.de/"
+  },
+  {
+    "id": "tradedoubler",
+    "title": "Tradedoubler",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Marketing",
+      "B2B"
+    ],
+    "desc": "Internationales Affiliate- und Partner-Marketing-Netzwerk mit Sitz in Stockholm, 1999 gegründet und an der Nasdaq Stockholm notiert. Tradedoubler verbindet Werbetreibende mit Publishern und Partnern und bietet Technologie und Dienstleistungen für performancebasiertes Marketing.",
+    "url": "https://de.wikipedia.org/wiki/Tradedoubler"
+  },
+  {
+    "id": "twilio",
+    "title": "Twilio",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Technologie",
+      "KI",
+      "Cloud"
+    ],
+    "desc": "US-amerikanisches Cloud-Kommunikationsunternehmen mit Sitz in San Francisco, 2008 gegründet und an der New Yorker Börse notiert. Twilio bietet Programmierschnittstellen für SMS, Sprache, E-Mail und Messaging, über die Unternehmen Kommunikation in ihre Anwendungen einbinden, sowie Lösungen für konversationelle KI.",
+    "url": "https://www.twilio.com/"
+  },
+  {
+    "id": "omterra",
+    "title": "Omterra",
+    "tags": [
+      "Thema",
+      "Energie",
+      "Technologie",
+      "Deutschland"
+    ],
+    "desc": "Neue Marke von Siemens Energy und Siemens Gamesa. Siemens Energy kündigte am 14. Juli 2026 den Wechsel zu einer eigenständigen Marke an, nachdem die Lizenz zur Nutzung der Marke Siemens zeitlich begrenzt war. Unter Omterra werden die Bereiche Kraftwerkstechnik, Windenergie und Stromübertragung zusammengeführt; Menschen, Produkte, Dienstleistungen und Verträge bleiben gleich, und die börsennotierte Gesellschaft heißt vorerst weiterhin Siemens Energy AG.",
+    "url": "https://www.omterra.com/global/en/home/company/siemens-energy-siemens-gamesa.html"
+  },
+  {
+    "id": "lbma",
+    "title": "Location Based Marketing Association (LBMA)",
+    "tags": [
+      "Thema",
+      "Marketing",
+      "Events",
+      "Medien"
+    ],
+    "desc": "Internationaler Verband, der eine Fachcommunity rund um standortbezogene Werbung, Marketing und Services fördert. Die LBMA hat ihren Hauptsitz in Toronto und ein Büro in Erding bei München; sie veranstaltet unter anderem die Konferenz LOCA.",
+    "url": "https://thelbma.org/"
+  },
+  {
+    "id": "martin-sinner",
+    "title": "Martin Sinner (idealo)",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business"
+    ],
+    "desc": "Deutscher Unternehmer und Mitgründer des Preisvergleichsportals idealo, das er im Jahr 2000 in Berlin mit aufbaute. Er gehörte viele Jahre der Geschäftsführung an; im März 2025 wurde sein Rücktritt aus der Geschäftsführung verkündet. Nicht zu verwechseln mit dem gleichnamigen ehemaligen Tennisspieler.",
+    "url": "https://de.wikipedia.org/wiki/Idealo"
+  },
+  {
+    "id": "edgar-geffroy",
+    "title": "Edgar K. Geffroy",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Marketing"
+    ],
+    "desc": "Deutscher Autor von Wirtschaftsbüchern, Wirtschaftsredner und Unternehmensberater (1954–2025). Geffroy prägte den Begriff „Clienting“ für eine kundenorientierte Haltung im Vertrieb und veröffentlichte zahlreiche Bücher zu Vertrieb und Kundenbeziehung.",
+    "url": "https://de.wikipedia.org/wiki/Edgar_K._Geffroy"
+  },
+  {
+    "id": "reinhard-k-sprenger",
+    "title": "Reinhard K. Sprenger",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Management"
+    ],
+    "desc": "Deutscher Berater, Redner und Autor von Managementliteratur zu Führung und Motivation. Seine Schriften, darunter „Mythos Motivation“, wurden über zwei Millionen Mal verkauft.",
+    "url": "https://de.wikipedia.org/wiki/Reinhard_K._Sprenger"
   }
 ]

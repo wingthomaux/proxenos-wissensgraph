@@ -3056,5 +3056,332 @@
     ],
     "desc": "Advertising marketer headquartered in Cologne, listed in the MDAX of the German stock exchange. Ströer is mainly active in outdoor advertising, including digital out of home (DOOH), as well as online advertising and dialogue marketing, and also operates the high-reach online portal t-online.de.",
     "url": "https://www.stroeer.de/"
+  },
+  {
+    "id": "sales-engineering",
+    "title": "Sales Engineering",
+    "tags": [
+      "Topic",
+      "B2B",
+      "Knowledge"
+    ],
+    "desc": "A sales approach that combines technical expertise with selling skills. Sales engineers advise customers on technically complex products and solutions, bring together technical, economic and commercial requirements, and act as the link between customers and their own company. The role is widespread in industrial goods markets and is increasingly used in software and technology sales as well.",
+    "url": "https://de.wikipedia.org/wiki/Vertriebsingenieur"
+  },
+  {
+    "id": "model-context-protocol",
+    "title": "Model Context Protocol (MCP)",
+    "tags": [
+      "Topic",
+      "KI",
+      "Technology",
+      "Knowledge"
+    ],
+    "desc": "Open standard introduced by Anthropic in November 2024 to unify how AI systems such as large language models connect to external tools, data sources and systems. MCP defines a common interface through which AI applications can read files, execute functions and retrieve context. The standard has been adopted by other major AI providers.",
+    "url": "https://modelcontextprotocol.io/"
+  },
+  {
+    "id": "ki-sprachagenten",
+    "title": "AI Voice Agents",
+    "tags": [
+      "Topic",
+      "KI",
+      "Technology",
+      "Knowledge"
+    ],
+    "desc": "Software systems that let people interact with computers through spoken language. They recognise speech input, process it and reply with synthetic speech. Voice interfaces are found in smartphones, cars, homes and customer service; with large language models, conversational voice agents have emerged that are also used on the phone.",
+    "url": "https://en.wikipedia.org/wiki/Voice_user_interface"
+  },
+  {
+    "id": "direktvertrieb",
+    "title": "Direct Selling",
+    "tags": [
+      "Topic",
+      "B2B",
+      "Marketing",
+      "Knowledge"
+    ],
+    "desc": "Personal sale of goods and services to consumers outside permanent business premises, for example at home or at the workplace, following personal advice or a demonstration by a sales partner. It also includes digital formats with simultaneous visual and audio contact, such as online parties or live shopping. Direct selling through independent consultants differs from direct sales, in which companies sell without intermediaries.",
+    "url": "https://de.wikipedia.org/wiki/Direktvertrieb"
+  },
+  {
+    "id": "grundversorgung-energie",
+    "title": "Basic Supply and Default Suppliers in Energy",
+    "tags": [
+      "Topic",
+      "Energy",
+      "Deutschland",
+      "Utilities",
+      "Politics"
+    ],
+    "desc": "Under Section 36 of the German Energy Industry Act (EnWG), the default supplier is the energy supply company that supplies the majority of household customers in a network area of general supply. Which supplier this is, is determined every three years on 1 July. Household customers who have not concluded a supply contract are supplied by the default supplier at its general prices and conditions.",
+    "url": "https://de.wikipedia.org/wiki/Grundversorger"
+  },
+  {
+    "id": "vergleichsportale",
+    "title": "Comparison Portals",
+    "tags": [
+      "Topic",
+      "B2B",
+      "Marketing",
+      "Media"
+    ],
+    "desc": "Websites on which consumers can find and compare offers from several providers for a product or tariff on a single page. Price comparison portals are particularly common in online retail; comparison portals also exist for electricity and gas tariffs, insurance, loans and telecommunications. They are usually financed through commissions or advertising revenue.",
+    "url": "https://de.wikipedia.org/wiki/Vergleichsportal"
+  },
+  {
+    "id": "affiliate-marketing",
+    "title": "Affiliate Marketing",
+    "tags": [
+      "Topic",
+      "B2B",
+      "Marketing",
+      "Knowledge"
+    ],
+    "desc": "Internet-based form of distribution in which a merchant (or advertiser) pays commissions to its sales partners (affiliates or publishers), usually for referred sales or leads. The merchant provides advertising materials that affiliates place on websites or use through other channels. Affiliate networks mediate between merchants and publishers and handle tracking and billing.",
+    "url": "https://de.wikipedia.org/wiki/Affiliate-Marketing"
+  },
+  {
+    "id": "location-based-marketing",
+    "title": "Location-based Marketing",
+    "tags": [
+      "Topic",
+      "Marketing",
+      "Media",
+      "Technology"
+    ],
+    "desc": "Marketing that uses users' location to deliver place-specific information or advertising. It is based on location-based services, which work with position-dependent data, for example via GPS, mobile networks or Wi-Fi. Location-based advertising combines mobile advertising with such location data and targets ads to the place where users access a medium.",
+    "url": "https://en.wikipedia.org/wiki/Location-based_advertising"
+  },
+  {
+    "id": "vattenfall",
+    "title": "Vattenfall",
+    "tags": [
+      "Energy",
+      "Deutschland",
+      "Utilities",
+      "Topic"
+    ],
+    "desc": "Swedish energy group owned by the Swedish state, headquartered in Solna near Stockholm. Vattenfall generates electricity and heat and supplies customers in several European countries. In Germany, Vattenfall operates among other things as an electricity and gas supplier and as an operator of heating networks.",
+    "url": "https://www.vattenfall.de/"
+  },
+  {
+    "id": "check24",
+    "title": "CHECK24",
+    "tags": [
+      "Topic",
+      "Company",
+      "Marketing",
+      "B2B"
+    ],
+    "desc": "German comparison portal headquartered in Munich, founded in 1999. CHECK24 compares offers including insurance, electricity and gas tariffs, loans, travel, telecommunications and financial products, and arranges contracts online or by phone.",
+    "url": "https://de.wikipedia.org/wiki/Check24"
+  },
+  {
+    "id": "idealo",
+    "title": "idealo",
+    "tags": [
+      "Topic",
+      "Company",
+      "Marketing",
+      "B2B"
+    ],
+    "desc": "German price comparison portal headquartered in Berlin, founded in 2000 by Martin Sinner and others. idealo compares offers from online shops for consumers. Since 2006, the majority stake in idealo has belonged to Axel Springer.",
+    "url": "https://de.wikipedia.org/wiki/Idealo"
+  },
+  {
+    "id": "axel-springer",
+    "title": "Axel Springer SE",
+    "tags": [
+      "Topic",
+      "Company",
+      "Media",
+      "DACH",
+      "Business"
+    ],
+    "desc": "International media and technology company headquartered in Berlin, founded in 1946 by Axel Springer in Hamburg. Its portfolio includes BILD and WELT as well as digital offerings; the majority stake in idealo has belonged to Axel Springer since 2006. Die Welt is one of the national newspapers with reach among decision-makers.",
+    "url": "https://www.axelspringer.com/de/"
+  },
+  {
+    "id": "statista",
+    "title": "Statista",
+    "tags": [
+      "Topic",
+      "Data",
+      "Company",
+      "B2B"
+    ],
+    "desc": "German online statistics platform headquartered in Hamburg. Statista provides access to data from market and opinion research institutes as well as from business and official statistics, and additionally offers data it collects itself. With Statista+, the company offers market research, data science services and consulting.",
+    "url": "https://de.statista.com/"
+  },
+  {
+    "id": "ranger",
+    "title": "Ranger Marketing & Vertriebs GmbH",
+    "tags": [
+      "Topic",
+      "Company",
+      "Marketing",
+      "Deutschland"
+    ],
+    "desc": "Direct sales company that advises consumers in person, including at the doorstep, and is part of Ströer SE & Co. KGaA. Ranger works for clients in sectors such as energy and telecommunications and combines personal advice with digital processes.",
+    "url": "https://www.ranger.de/"
+  },
+  {
+    "id": "sovendus",
+    "title": "Sovendus",
+    "tags": [
+      "Topic",
+      "Company",
+      "Marketing",
+      "B2B"
+    ],
+    "desc": "Checkout marketing and brand partnership company headquartered in Karlsruhe. After an online purchase, Sovendus displays thank-you offers and vouchers from partners, connecting online shops with advertising brands and media.",
+    "url": "https://web.sovendus.com/"
+  },
+  {
+    "id": "mediaplus",
+    "title": "Mediaplus Group",
+    "tags": [
+      "Topic",
+      "Company",
+      "Media",
+      "Marketing"
+    ],
+    "desc": "Partner-managed media agency group of Serviceplan Group, based in the House of Communication in Munich. The Mediaplus Group plans and manages media campaigns for advertisers and relies on data-driven and AI-supported methods for addressing target groups.",
+    "url": "https://www.house-of-communication.com/de/de/brands/mediaplus.html"
+  },
+  {
+    "id": "eworld",
+    "title": "E-world energy & water",
+    "tags": [
+      "Topic",
+      "Energy",
+      "Events",
+      "Deutschland"
+    ],
+    "desc": "International trade fair for the energy and water industry in Essen, first held in 2001. E-world brings together energy suppliers, municipal utilities, technology providers and service companies and is regarded as one of Europe's leading energy trade fairs. The next edition takes place from 16 to 18 February 2027.",
+    "url": "https://e-world-essen.com/"
+  },
+  {
+    "id": "m-net",
+    "title": "M-net",
+    "tags": [
+      "Topic",
+      "Technology",
+      "Bayern",
+      "Deutschland"
+    ],
+    "desc": "Regional telecommunications provider headquartered in Munich. M-net operates its own fibre and broadband networks in Bavaria and offers internet, telephone and television services for private and business customers. The company is majority-owned by Stadtwerke München.",
+    "url": "https://de.wikipedia.org/wiki/M-net"
+  },
+  {
+    "id": "lechwerke",
+    "title": "Lechwerke (LEW)",
+    "tags": [
+      "Energy",
+      "Bayern",
+      "Deutschland",
+      "Utilities",
+      "Topic"
+    ],
+    "desc": "Regional energy supplier headquartered in Augsburg. Lechwerke generates electricity, including from hydropower, operates distribution grids and supplies customers in Bavarian Swabia with electricity, gas and energy solutions. The majority shareholder is E.ON.",
+    "url": "https://www.lew.de/"
+  },
+  {
+    "id": "swm",
+    "title": "Stadtwerke München (SWM)",
+    "tags": [
+      "Energy",
+      "Deutschland",
+      "Utilities",
+      "Topic",
+      "Bayern"
+    ],
+    "desc": "Municipal utility and service company of the state capital Munich. SWM supplies Munich with electricity, natural gas, district heating and drinking water, operates public transport with underground, bus and tram as well as public pools, and expands renewable energies.",
+    "url": "https://www.swm.de/"
+  },
+  {
+    "id": "tradedoubler",
+    "title": "Tradedoubler",
+    "tags": [
+      "Topic",
+      "Company",
+      "Marketing",
+      "B2B"
+    ],
+    "desc": "International affiliate and partner marketing network headquartered in Stockholm, founded in 1999 and listed on Nasdaq Stockholm. Tradedoubler connects advertisers with publishers and partners and provides technology and services for performance-based marketing.",
+    "url": "https://de.wikipedia.org/wiki/Tradedoubler"
+  },
+  {
+    "id": "twilio",
+    "title": "Twilio",
+    "tags": [
+      "Topic",
+      "Company",
+      "Technology",
+      "KI",
+      "Cloud"
+    ],
+    "desc": "US cloud communications company headquartered in San Francisco, founded in 2008 and listed on the New York Stock Exchange. Twilio offers application programming interfaces for SMS, voice, email and messaging that companies use to embed communication in their applications, as well as conversational AI solutions.",
+    "url": "https://www.twilio.com/"
+  },
+  {
+    "id": "omterra",
+    "title": "Omterra",
+    "tags": [
+      "Topic",
+      "Energy",
+      "Technology",
+      "Deutschland"
+    ],
+    "desc": "New brand of Siemens Energy and Siemens Gamesa. On 14 July 2026, Siemens Energy announced the transition to an independent brand, as the licence to use the Siemens brand was limited in time. Omterra brings together power plant technology, wind energy and power transmission; people, products, services and contracts stay the same, and the listed company remains Siemens Energy AG for now.",
+    "url": "https://www.omterra.com/global/en/home/company/siemens-energy-siemens-gamesa.html"
+  },
+  {
+    "id": "lbma",
+    "title": "Location Based Marketing Association (LBMA)",
+    "tags": [
+      "Topic",
+      "Marketing",
+      "Events",
+      "Media"
+    ],
+    "desc": "International association that fosters a professional community around location-based advertising, marketing and services. The LBMA is headquartered in Toronto and has an office in Erding near Munich; its events include the LOCA conference.",
+    "url": "https://thelbma.org/"
+  },
+  {
+    "id": "martin-sinner",
+    "title": "Martin Sinner (idealo)",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business"
+    ],
+    "desc": "German entrepreneur and co-founder of the price comparison portal idealo, which he helped build in Berlin in 2000. He was part of its management for many years; in March 2025 his departure from the management was announced. Not to be confused with the former tennis player of the same name.",
+    "url": "https://de.wikipedia.org/wiki/Idealo"
+  },
+  {
+    "id": "edgar-geffroy",
+    "title": "Edgar K. Geffroy",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business",
+      "Marketing"
+    ],
+    "desc": "German business author, business speaker and management consultant (1954–2025). Geffroy coined the term \"Clienting\" for a customer-oriented attitude in sales and published numerous books on sales and customer relationships.",
+    "url": "https://de.wikipedia.org/wiki/Edgar_K._Geffroy"
+  },
+  {
+    "id": "reinhard-k-sprenger",
+    "title": "Reinhard K. Sprenger",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business",
+      "Management"
+    ],
+    "desc": "German consultant, speaker and author of management literature on leadership and motivation. His books, including \"Mythos Motivation\", have sold more than two million copies.",
+    "url": "https://de.wikipedia.org/wiki/Reinhard_K._Sprenger"
   }
 ]
