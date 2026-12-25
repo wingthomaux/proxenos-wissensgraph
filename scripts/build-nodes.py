@@ -1,0 +1,422 @@
+#!/usr/bin/env python3
+"""Generate static node pages for x.interaktivierung.net.
+
+Reads data.json (DE) and data-en.json (EN) and writes:
+  k/<id>.html        -> served at /k/<id>        (DE node page)
+  k/index.html       -> served at /k            (DE overview of all nodes)
+  en/k/<id>.html     -> served at /en/k/<id>    (EN node page)
+  en/k/index.html    -> served at /en/k         (EN overview of all nodes)
+  sitemap.xml        -> all pages incl. node pages
+
+Usage (from the repository root):
+  python3 scripts/build-nodes.py
+  python3 scripts/build-nodes.py --lastmod 2026-12-25
+
+Python standard library only. Pages of ids that no longer exist are removed.
+"""
+import argparse
+import datetime
+import html
+import json
+import os
+import re
+import sys
+import unicodedata
+from collections import Counter
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BASE = "https://x.interaktivierung.net"
+
+LANGS = {
+    "de": {
+        "data": "data.json", "dir": "k", "prefix": "/k", "home": "/", "other_home": "/en",
+        "locale": "de", "other_locale": "en", "switch_label": "EN", "switch_href_other": True,
+        "site_title": "Proxenos X · Wissensgraph",
+        "overview_title": "Alle Knoten",
+        "overview_desc": "Übersicht aller Knoten des Wissensgraphs Proxenos X, gruppiert nach Tags.",
+        "overview_intro": "Alle Knoten des Wissensgraphs als statische Seiten, gruppiert nach Tags. Ein Knoten kann unter mehreren Tags erscheinen.",
+        "source": "Quelle ↗", "xpost": "X-Post ↗", "node_link": "Zum Knoten →",
+        "connections": "Verbindungen", "no_connections": "Keine verwandten Knoten gefunden.",
+        "back": "← Zur Übersicht", "all_nodes": "Alle Knoten", "tags_label": "Tags",
+        "stack": "/stack", "stack_label": "Stack",
+        "footer": '<strong>Proxenos X</strong> · Ein redaktioneller Wissensgraph von <a href="https://www.interaktivierung.net/" target="_blank" rel="noreferrer">interaktivierung.net</a>',
+        "legal": [("https://academy.interaktivierung.net/", "Academy"), ("https://www.b2badgen.com/smarttech/", "Proxenos Media"),
+                  ("https://atlas.b2badgen.com/impressum/", "Impressum"), ("https://atlas.b2badgen.com/datenschutz/", "Datenschutz")],
+        "person_tags": {"Person"}, "org_tags": {"Portal", "Medien", "Unternehmen", "Versorger"},
+        "home_anchor": "/",
+    },
+    "en": {
+        "data": "data-en.json", "dir": os.path.join("en", "k"), "prefix": "/en/k", "home": "/en", "other_home": "/",
+        "locale": "en", "other_locale": "de", "switch_label": "DE",
+        "site_title": "Proxenos X · Knowledge Graph",
+        "overview_title": "All Nodes",
+        "overview_desc": "Overview of all nodes of the Proxenos X knowledge graph, grouped by tag.",
+        "overview_intro": "All nodes of the knowledge graph as static pages, grouped by tag. A node may appear under several tags.",
+        "source": "Source ↗", "xpost": "X Post ↗", "node_link": "View node →",
+        "connections": "Connections", "no_connections": "No related nodes found.",
+        "back": "← Back to overview", "all_nodes": "All nodes", "tags_label": "Tags",
+        "stack": "/en/stack", "stack_label": "Stack",
+        "footer": '<strong>Proxenos X</strong> · An editorial knowledge graph by <a href="https://www.interaktivierung.net/" target="_blank" rel="noreferrer">interaktivierung.net</a>',
+        "legal": [("https://academy.interaktivierung.net/", "Academy"), ("https://www.b2badgen.com/smarttech/", "Proxenos Media"),
+                  ("https://atlas.b2badgen.com/impressum/", "Imprint"), ("https://atlas.b2badgen.com/datenschutz/", "Privacy")],
+        "person_tags": {"Person"}, "org_tags": {"Portal", "Media", "Company", "Utilities"},
+        "home_anchor": "/en",
+    },
+}
+
+CSS = """*{box-sizing:border-box}
+body{margin:0;color:#163243;background:#F5F3F0;font:1rem/1.6 Inter,system-ui,-apple-system,Arial,sans-serif}
+.banner{width:100%;height:80px;background:#163243 url('/banner.jpg') center bottom/cover no-repeat;border-bottom:1px solid #D7B35F}
+@media(max-width:600px){.banner{height:56px}}
+.masthead{background:#fff;border-bottom:1px solid #d7dcdb;border-top:4px solid #D7B35F;padding:.7rem max(5%,calc((100% - 1040px)/2))}
+.brand{display:inline-flex;align-items:center;gap:.8rem;color:#163243;text-decoration:none;font-weight:700;line-height:1.25}
+.brand img{display:block;width:8rem;height:auto}
+.header-actions{margin-left:auto;display:flex;align-items:center;gap:1rem}
+.lang-switch{font-weight:600;color:#254a5d;text-decoration:none;padding:.4rem .7rem;border:1px solid #d7dcdb;border-radius:.4rem;font-size:.9rem}
+.lang-switch:hover{background:#f8f9fa}
+main{max-width:1040px;margin:2rem auto;padding:0 5%}
+a{color:#254a5d;text-decoration:underline;text-underline-offset:.2em}
+a:hover{color:#163243}
+.crumb{font-size:.9rem;color:#435b68;margin:0 0 1rem}
+article.node-page{background:#fff;border:1px solid #d7dcdb;border-radius:.5rem;padding:1.4rem 1.6rem}
+article.node-page h1{font-size:1.8rem;margin:0 0 .6rem;letter-spacing:-.02em}
+.lead{font-size:1.05rem;margin:.6rem 0 1rem}
+.links{display:flex;gap:1.2rem;flex-wrap:wrap;margin:.6rem 0}
+.links a.primary{font-weight:600}
+.tag{display:inline-block;background:#eef4f6;color:#254a5d;padding:.05rem .45rem;border-radius:4px;font-size:.75rem;margin:.1rem .3rem .1rem 0;text-decoration:none}
+a.tag:hover{background:#dfe9ed}
+h2{font-size:1.25rem;margin:2rem 0 .8rem;border-bottom:2px solid #D7B35F;padding-bottom:.3rem}
+.group-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:.75rem}
+.node{background:#fff;border:1px solid #d7dcdb;border-radius:.5rem;padding:.9rem 1rem}
+.node h3{margin:0 0 .3rem;font-size:1rem}
+.node p{margin:.4rem 0 0;font-size:.9rem;color:#435b68}
+.tag-nav{display:flex;flex-wrap:wrap;gap:.3rem;margin:1rem 0 0}
+.tag-nav a{font-size:.85rem}
+footer{border-top:1px solid #d7dcdb;padding:1.5rem 5%;text-align:center;color:#435b68;font-size:.9rem;background:#fff;margin-top:2rem}
+footer nav.legal-links{margin-top:.5rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}"""
+
+e = html.escape
+
+
+def tag_anchor(tag):
+    s = tag.replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("Ä", "Ae").replace("Ö", "Oe").replace("Ü", "Ue").replace("ß", "ss")
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode("ascii").lower()
+    s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+    return "tag-" + (s or "x")
+
+
+def meta_desc(text, limit=160):
+    text = " ".join((text or "").split())
+    if len(text) <= limit:
+        return text
+    cut = text[:limit - 1]
+    if " " in cut:
+        cut = cut[:cut.rfind(" ")]
+    return cut.rstrip(",;:.") + "…"
+
+
+def load(path):
+    with open(os.path.join(ROOT, path), encoding="utf-8") as f:
+        data = json.load(f)
+    ids = [n["id"] for n in data]
+    dup = [i for i, c in Counter(ids).items() if c > 1]
+    if dup:
+        sys.exit(f"{path}: duplicate ids {dup}")
+    for n in data:
+        if not re.fullmatch(r"[A-Za-z0-9._-]+", n["id"]):
+            sys.exit(f"{path}: unsafe id {n['id']!r}")
+    return data
+
+
+def source_of(n):
+    return n.get("url") or n.get("x") or ""
+
+
+def related(node, nodes, freq, limit=8):
+    tags = set(node.get("tags") or [])
+    scored = []
+    for other in nodes:
+        if other["id"] == node["id"]:
+            continue
+        shared = tags & set(other.get("tags") or [])
+        if not shared:
+            continue
+        score = sum(1.0 / freq[t] for t in shared)
+        scored.append((-score, -len(shared), other["title"].lower(), other))
+    scored.sort(key=lambda x: (x[0], x[1], x[2]))
+    return [x[3] for x in scored[:limit]]
+
+
+def entity_type(node, cfg):
+    tags = set(node.get("tags") or [])
+    if tags & cfg["person_tags"]:
+        return "Person"
+    if tags & cfg["org_tags"]:
+        return "Organization"
+    return "DefinedTerm"
+
+
+def page_shell(lang, cfg, title, description, canonical, alt_de, alt_en, body, jsonld, switch_href):
+    ld = json.dumps(jsonld, ensure_ascii=False, indent=1).replace("</", "<\\/")
+    legal = "".join(f'\n    <a href="{e(u)}">{e(t)}</a>' for u, t in cfg["legal"])
+    home_label = "Proxenos X Startseite" if lang == "de" else "Proxenos X Home"
+    return f"""<!doctype html>
+<html lang="{lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{e(title)}</title>
+<meta name="description" content="{e(description)}">
+<link rel="canonical" href="{e(canonical)}">
+<link rel="alternate" hreflang="de" href="{e(alt_de)}">
+<link rel="alternate" hreflang="en" href="{e(alt_en)}">
+<link rel="alternate" hreflang="x-default" href="{e(alt_de)}">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+{CSS}
+</style>
+<script type="application/ld+json">
+{ld}
+</script>
+</head>
+<body>
+<div class="banner"></div>
+<header class="masthead">
+  <div style="display:flex;align-items:center;gap:1rem">
+    <a class="brand" href="https://www.b2badgen.com/smarttech/" aria-label="Proxenos Media">
+      <img src="https://frauen.interaktivierung.net/proxenos-logo.png" alt="Proxenos">
+    </a>
+    <a href="{cfg['home']}" style="color:#163243;text-decoration:none;font-weight:700;border-left:1px solid #d7dcdb;padding-left:.8rem;font-size:.95rem" aria-label="{home_label}">X</a>
+    <div class="header-actions">
+      <a class="lang-switch" href="{e(switch_href)}" hreflang="{cfg['other_locale']}">{cfg['switch_label']}</a>
+      <a href="{cfg['prefix']}" style="font-weight:600;color:#254a5d;text-decoration:none;font-size:.9rem">{e(cfg['all_nodes'])}</a>
+    </div>
+  </div>
+</header>
+<main>
+{body}
+</main>
+<footer>
+  <p>{cfg['footer']} · <a href="{cfg['prefix']}">{e(cfg['all_nodes'])}</a> · <a href="{cfg['stack']}">{cfg['stack_label']}</a></p>
+  <nav class="legal-links">{legal}
+  </nav>
+</footer>
+</body>
+</html>
+"""
+
+
+def chips(node, cfg):
+    return "".join(
+        f'<a class="tag" href="{cfg["prefix"]}#{tag_anchor(t)}">{e(t)}</a>' for t in (node.get("tags") or [])
+    )
+
+
+def node_page(lang, cfg, node, nodes, freq, has_other):
+    nid = node["id"]
+    url = f"{BASE}{cfg['prefix']}/{nid}"
+    de_url = f"{BASE}/k/{nid}" if lang == "de" else f"{BASE}/k/{nid}"
+    en_url = f"{BASE}/en/k/{nid}"
+    other_prefix = "/en/k" if lang == "de" else "/k"
+    switch = f"{other_prefix}/{nid}" if has_other else ("/en" if lang == "de" else "/")
+    src = source_of(node)
+    desc = node.get("desc") or ""
+    title = node["title"]
+
+    src_links = []
+    if node.get("url"):
+        src_links.append(f'<a href="{e(node["url"])}" target="_blank" rel="noopener">{cfg["source"]}</a>')
+    if node.get("x"):
+        src_links.append(f'<a href="{e(node["x"])}" target="_blank" rel="noopener">{cfg["xpost"]}</a>')
+
+    rel = related(node, nodes, freq)
+    if rel:
+        cards = "\n".join(
+            f'<div class="node"><h3><a href="{cfg["prefix"]}/{e(r["id"])}">{e(r["title"])}</a></h3>'
+            f'<div>{chips(r, cfg)}</div><p>{e(meta_desc(r.get("desc") or "", 180))}</p></div>'
+            for r in rel
+        )
+        rel_html = f'<div class="group-grid">\n{cards}\n</div>'
+    else:
+        rel_html = f'<p>{e(cfg["no_connections"])}</p>'
+
+    overview_label = "Übersicht" if lang == "de" else "Overview"
+    body = f"""<p class="crumb"><a href="{cfg['home']}">{overview_label}</a> › <a href="{cfg['prefix']}">{e(cfg['all_nodes'])}</a> › {e(title)}</p>
+<article class="node-page">
+<h1>{e(title)}</h1>
+<div>{chips(node, cfg)}</div>
+<p class="lead">{e(desc)}</p>
+<p class="links">{' '.join(src_links)}</p>
+</article>
+<section>
+<h2>{e(cfg['connections'])}</h2>
+{rel_html}
+</section>
+<p style="margin-top:2rem"><a href="{cfg['home']}">{e(cfg['back'])}</a></p>"""
+
+    etype = entity_type(node, cfg)
+    entity = {"@type": etype, "@id": url + "#entity", "name": title, "description": desc, "url": url}
+    if src:
+        entity["sameAs"] = src
+    if etype == "DefinedTerm":
+        entity["inDefinedTermSet"] = BASE + cfg["prefix"]
+    webpage = {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": url,
+        "url": url,
+        "name": title,
+        "description": desc,
+        "inLanguage": lang,
+        "isPartOf": {"@type": "WebSite", "@id": BASE + "/#website", "name": "Proxenos X", "url": BASE + "/"},
+        "mainEntity": entity,
+        "keywords": ", ".join(node.get("tags") or []),
+    }
+    if src:
+        webpage["citation"] = src
+    if rel:
+        webpage["relatedLink"] = [f"{BASE}{cfg['prefix']}/{r['id']}" for r in rel]
+    return page_shell(lang, cfg, f"{title} · Proxenos X", meta_desc(desc or title), url, de_url, en_url, body, webpage, switch)
+
+
+def overview_page(lang, cfg, nodes):
+    url = BASE + cfg["prefix"]
+    freq = Counter(t for n in nodes for t in (n.get("tags") or []))
+    tags = sorted(freq, key=lambda t: t.lower())
+    nav = "".join(f'<a class="tag" href="#{tag_anchor(t)}">{e(t)} ({freq[t]})</a>' for t in tags)
+    sections = []
+    for t in tags:
+        items = sorted([n for n in nodes if t in (n.get("tags") or [])], key=lambda n: n["title"].lower())
+        lis = "\n".join(
+            f'<li><a href="{cfg["prefix"]}/{e(n["id"])}">{e(n["title"])}</a>'
+            + (f' – {e(meta_desc(n.get("desc") or "", 140))}' if n.get("desc") else "")
+            + "</li>"
+            for n in items
+        )
+        sections.append(f'<section id="{tag_anchor(t)}">\n<h2>{e(t)} ({len(items)})</h2>\n<ul>\n{lis}\n</ul>\n</section>')
+    untagged = [n for n in nodes if not n.get("tags")]
+    if untagged:
+        lis = "\n".join(f'<li><a href="{cfg["prefix"]}/{e(n["id"])}">{e(n["title"])}</a></li>' for n in untagged)
+        sections.append(f'<section id="tag-ohne-tags">\n<h2>{"Ohne Tags" if lang == "de" else "Untagged"}</h2>\n<ul>\n{lis}\n</ul>\n</section>')
+    count_label = f"{len(nodes)} Knoten" if lang == "de" else f"{len(nodes)} nodes"
+    overview_label = "Übersicht" if lang == "de" else "Overview"
+    body = f"""<p class="crumb"><a href="{cfg['home']}">{overview_label}</a> › {e(cfg['overview_title'])}</p>
+<h1>{e(cfg['overview_title'])} <small style="font-size:1rem;color:#435b68">({count_label})</small></h1>
+<p>{e(cfg['overview_intro'])}</p>
+<nav class="tag-nav" aria-label="Tags">{nav}</nav>
+""" + "\n".join(sections) + f"""
+<p style="margin-top:2rem"><a href="{cfg['home']}">{e(cfg['back'])}</a></p>"""
+    ld = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "@id": url,
+        "url": url,
+        "name": cfg["overview_title"] + " · Proxenos X",
+        "description": cfg["overview_desc"],
+        "inLanguage": lang,
+        "isPartOf": {"@type": "WebSite", "@id": BASE + "/#website", "name": "Proxenos X", "url": BASE + "/"},
+        "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": len(nodes),
+            "itemListElement": [
+                {"@type": "ListItem", "position": i + 1, "url": f"{url}/{n['id']}", "name": n["title"]}
+                for i, n in enumerate(nodes)
+            ],
+        },
+    }
+    switch = "/en/k" if lang == "de" else "/k"
+    return page_shell(lang, cfg, cfg["overview_title"] + " · Proxenos X", cfg["overview_desc"], url,
+                      BASE + "/k", BASE + "/en/k", body, ld, switch)
+
+
+def write(path, content):
+    full = os.path.join(ROOT, path)
+    os.makedirs(os.path.dirname(full), exist_ok=True)
+    if os.path.exists(full):
+        with open(full, encoding="utf-8") as f:
+            if f.read() == content:
+                return False
+    with open(full, "w", encoding="utf-8") as f:
+        f.write(content)
+    return True
+
+
+def clean_dir(rel_dir, keep):
+    full = os.path.join(ROOT, rel_dir)
+    removed = []
+    if not os.path.isdir(full):
+        return removed
+    for name in os.listdir(full):
+        if name.endswith(".html") and name not in keep:
+            os.remove(os.path.join(full, name))
+            removed.append(name)
+    return removed
+
+
+def sitemap(de, en, lastmod):
+    de_ids = {n["id"] for n in de}
+    en_ids = {n["id"] for n in en}
+
+    def entry(loc, de_alt, en_alt, freq, prio):
+        return (
+            "  <url>\n"
+            f"    <loc>{e(loc)}</loc>\n"
+            f"    <xhtml:link rel=\"alternate\" hreflang=\"de\" href=\"{e(de_alt)}\"/>\n"
+            f"    <xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"{e(en_alt)}\"/>\n"
+            f"    <lastmod>{lastmod}</lastmod>\n"
+            f"    <changefreq>{freq}</changefreq>\n"
+            f"    <priority>{prio}</priority>\n"
+            "  </url>\n"
+        )
+
+    out = ['<?xml version="1.0" encoding="UTF-8"?>\n',
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n']
+    out.append(entry(BASE + "/", BASE + "/", BASE + "/en", "daily", "1.0"))
+    out.append(entry(BASE + "/en", BASE + "/", BASE + "/en", "daily", "1.0"))
+    out.append(entry(BASE + "/stack", BASE + "/stack", BASE + "/en/stack", "monthly", "0.6"))
+    out.append(entry(BASE + "/en/stack", BASE + "/stack", BASE + "/en/stack", "monthly", "0.6"))
+    out.append(entry(BASE + "/k", BASE + "/k", BASE + "/en/k", "daily", "0.9"))
+    out.append(entry(BASE + "/en/k", BASE + "/k", BASE + "/en/k", "daily", "0.9"))
+    for n in de:
+        d = f"{BASE}/k/{n['id']}"
+        o = f"{BASE}/en/k/{n['id']}" if n["id"] in en_ids else BASE + "/en/k"
+        out.append(entry(d, d, o, "weekly", "0.7"))
+    for n in en:
+        o = f"{BASE}/en/k/{n['id']}"
+        d = f"{BASE}/k/{n['id']}" if n["id"] in de_ids else BASE + "/k"
+        out.append(entry(o, d, o, "weekly", "0.7"))
+    out.append("</urlset>\n")
+    return "".join(out)
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--lastmod", default=datetime.date.today().isoformat(), help="lastmod date for sitemap.xml (YYYY-MM-DD)")
+    args = ap.parse_args()
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", args.lastmod):
+        sys.exit("--lastmod must be YYYY-MM-DD")
+
+    data = {lang: load(cfg["data"]) for lang, cfg in LANGS.items()}
+    ids = {lang: {n["id"] for n in data[lang]} for lang in LANGS}
+    changed = 0
+    for lang, cfg in LANGS.items():
+        nodes = data[lang]
+        other = "en" if lang == "de" else "de"
+        freq = Counter(t for n in nodes for t in (n.get("tags") or []))
+        for n in nodes:
+            changed += write(os.path.join(cfg["dir"], n["id"] + ".html"), node_page(lang, cfg, n, nodes, freq, n["id"] in ids[other]))
+        changed += write(os.path.join(cfg["dir"], "index.html"), overview_page(lang, cfg, nodes))
+        removed = clean_dir(cfg["dir"], {n["id"] + ".html" for n in nodes} | {"index.html"})
+        if removed:
+            print(f"{cfg['dir']}: removed stale pages {removed}")
+        print(f"{lang}: {len(nodes)} node pages + overview in {cfg['dir']}/")
+    changed += write("sitemap.xml", sitemap(data["de"], data["en"], args.lastmod))
+    print(f"sitemap.xml: {6 + len(data['de']) + len(data['en'])} URLs, lastmod {args.lastmod}")
+    print(f"{changed} files written")
+
+
+if __name__ == "__main__":
+    main()

@@ -2,6 +2,23 @@
 
 Fortschrittslog der täglichen Erweiterung des öffentlichen Wissensgraphs x.interaktivierung.net und der verknüpften Portale. Neueste Einträge oben.
 
+## 2026-12-25 – Eigene Knotenseiten auf x
+
+### Neu
+- Generator `scripts/build-nodes.py` (Python-Standardbibliothek, keine Abhängigkeiten).
+- Statische Knotenseiten: DE `k/<id>.html` (erreichbar unter `/k/<id>`), EN `en/k/<id>.html` (erreichbar unter `/en/k/<id>`). Jede Seite enthält Titel, Beschreibung, Tags als Chips (Link auf den Tag-Abschnitt der Knotenübersicht), Quelle/X-Post, Abschnitt „Verbindungen“/„Connections“ (6–8 verwandte Knoten über gemeinsame Tags, seltenere Tags gewichtet), Canonical, hreflang DE/EN, Meta-Description und JSON-LD (WebPage mit Person, Organization oder DefinedTerm, sameAs/citation = Quelle, isPartOf Proxenos X).
+- Übersichtsseiten `/k` (`k/index.html`) und `/en/k` (`en/k/index.html`): alle Knoten als statisches HTML, gruppiert nach Tags, ohne JavaScript lesbar.
+- `sitemap.xml` wird vom Generator erzeugt: /, /en, /stack, /en/stack, /k, /en/k und alle Knotenseiten DE+EN (448 URLs), mit hreflang-Alternates und lastmod.
+- Startseite `index.html` und EN-Seiten `en.html` sowie `en/index.html`: Karten verlinken auf die interne Knotenseite (Titel und „Zum Knoten →“), die externe Quelle bleibt als zweiter Link. Gruppe „Personen“ (EN „People“) zeigt jetzt alle Knoten mit Tag „Person“ (vorher nur „Jahresauswahl“), damit sind die bisher unsichtbaren Personen sichtbar. `<noscript>`-Hinweis und Fußzeilen-Link auf /k bzw. /en/k, Meta-Description, Canonical und hreflang ergänzt. Sprachumschalter zeigt direkt auf /en statt auf die Weiterleitung /en/.
+- `skydance-corp` und `oracle-cloud` haben den Tag „Thema“ (EN „Topic“) erhalten und erscheinen damit unter „Themen“.
+
+### Neu erzeugen
+Nach jeder Änderung an `data.json` oder `data-en.json` im Repo-Wurzelverzeichnis:
+
+    python3 scripts/build-nodes.py
+
+Optional mit festem Datum: `python3 scripts/build-nodes.py --lastmod JJJJ-MM-TT`. Der Generator schreibt alle Knotenseiten und Übersichten neu, entfernt Seiten gelöschter IDs und erzeugt `sitemap.xml` neu. Die erzeugten Dateien immer mit committen.
+
 ## 2026-12-25 – Erster Erweiterungsschub
 
 ### Bestand vorher
