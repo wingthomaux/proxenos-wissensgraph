@@ -1673,92 +1673,144 @@
   {
     "id": "rusmir-nefic",
     "title": "Rusmir Nefic",
-    "desc": "Founder and CEO of a German-language business news platform for the DACH region. Connects international market signals with regional interpretation and access to decision-makers.",
+    "desc": "Founder and CEO of a German-language business news platform for the DACH region. Connects premium business media, executive networks and access to decision-makers with regional framing of international market signals.",
     "url": "https://maenner.interaktivierung.net/profile/rusmir-nefic/",
     "tags": [
       "Person",
-      "Männer",
-      "Medien",
+      "Men",
+      "Media",
       "DACH",
-      "B2B"
+      "B2B",
+      "Events",
+      "Premium Media"
     ]
   },
   {
     "id": "alexander-schuetz",
     "title": "Alexander Schütz",
-    "desc": "Investor and co-founder of a DACH business news platform. Brings asset management experience into the development of regional economic media.",
+    "desc": "Investor and co-founder of a DACH business news platform. Brings asset management experience into building premium economic media and capital-market-oriented executive networks.",
     "url": "https://maenner.interaktivierung.net/profile/alexander-schuetz/",
     "tags": [
       "Person",
-      "Männer",
-      "Medien",
+      "Men",
+      "Media",
       "DACH",
-      "B2B"
+      "B2B",
+      "Premium Media"
     ]
   },
   {
     "id": "benjamin-lakatos",
     "title": "Benjamin Lakatos",
-    "desc": "Investor and co-founder of a DACH business news platform. Combines experience from the energy sector with the development of regional media offerings.",
+    "desc": "Investor and co-founder of a DACH business news platform. Combines energy sector experience with financing and strategic positioning of regional business media and events.",
     "url": "https://maenner.interaktivierung.net/profile/benjamin-lakatos/",
     "tags": [
       "Person",
-      "Männer",
-      "Medien",
+      "Men",
+      "Media",
       "DACH",
-      "B2B"
+      "Energy",
+      "Events"
     ]
   },
   {
     "id": "martin-fleischhacker",
     "title": "Martin Fleischhacker",
-    "desc": "CFO and member of the management of a German-language business news platform. Brings experience from transforming traditional media houses into building the DACH platform.",
+    "desc": "CFO and member of the management team. Brings transformation experience from traditional media houses into building a multi-platform business news offering focused on sustainable models and executive reach.",
     "url": "https://maenner.interaktivierung.net/profile/martin-fleischhacker/",
     "tags": [
       "Person",
       "Men",
       "Media",
       "DACH",
-      "B2B"
+      "B2B",
+      "Premium Media"
     ]
   },
   {
     "id": "michael-radner",
     "title": "Michael Radner",
-    "desc": "Responsible for the partnership with the global business news network and connecting economic and media actors in the DACH region.",
+    "desc": "Managing Director focused on partnerships. Maintains the connection to the global network and builds executive contacts as well as event formats for decision-makers in the DACH region.",
     "url": "https://maenner.interaktivierung.net/profile/michael-radner/",
     "tags": [
       "Person",
       "Men",
       "Media",
       "DACH",
-      "B2B"
+      "B2B",
+      "Events"
     ]
   },
   {
     "id": "jelisaveta-lazarevic",
     "title": "Jelisaveta Lazarević",
-    "desc": "Leads product development of a German-language business news platform. Focus on digital offerings, watchlists and user experience for decision-makers.",
+    "desc": "Leads product development of a German-language business news platform. Focus on digital tools, data integrations and user experience for decision-makers and investors.",
     "url": "https://frauen.interaktivierung.net/profile/jelisaveta-lazarevic/",
     "tags": [
       "Person",
       "Women",
       "Media",
       "DACH",
-      "B2B"
+      "B2B",
+      "Data",
+      "Tools"
     ]
   },
   {
     "id": "selma-stern",
     "title": "Selma Stern",
-    "desc": "Advises on corporate strategy and strategic initiatives of a DACH business news platform. Connects market knowledge with long-term positioning.",
+    "desc": "Advises on corporate strategy and positioning of a DACH business news platform. Connects media reach with strategic executive networks and brand building.",
     "url": "https://frauen.interaktivierung.net/profile/selma-stern/",
     "tags": [
       "Person",
       "Women",
       "Media",
       "DACH",
-      "B2B"
+      "B2B",
+      "Events"
+    ]
+  },
+  {
+    "id": "tim-hoefinghoff",
+    "title": "Tim Höfinghoff",
+    "desc": "Builds the editorial team in Zurich. Responsible for regional economic and financial reporting as well as integrating local decision-makers into premium business media formats.",
+    "url": "https://maenner.interaktivierung.net/profile/tim-hoefinghoff/",
+    "tags": [
+      "Person",
+      "Men",
+      "Media",
+      "DACH",
+      "B2B",
+      "Editorial"
+    ]
+  },
+  {
+    "id": "filip-komnenovic",
+    "title": "Filip Komnenović",
+    "desc": "Develops the technology behind the business news platform. Focus on digital infrastructure, data tools and scalable multi-platform delivery for decision-makers.",
+    "url": "https://maenner.interaktivierung.net/profile/filip-komnenovic/",
+    "tags": [
+      "Person",
+      "Men",
+      "Media",
+      "DACH",
+      "Technology",
+      "Data",
+      "Tools"
+    ]
+  },
+  {
+    "id": "marie-hoffmann",
+    "title": "Marie Hoffmann",
+    "desc": "Builds the team of a German-language business news platform. Responsible for recruiting and organizational development in the context of premium media and executive networks.",
+    "url": "https://frauen.interaktivierung.net/profile/marie-hoffmann/",
+    "tags": [
+      "Person",
+      "Women",
+      "Media",
+      "DACH",
+      "B2B",
+      "Team"
     ]
   }
 ]
