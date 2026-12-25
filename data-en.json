@@ -2157,5 +2157,19 @@
       "Decision-Makers",
       "Premium Media"
     ]
+  },
+  {
+    "id": "mandelbrot-fraktale-finanzen",
+    "title": "Fractals and Finance (Mandelbrot)",
+    "desc": "Benoît Mandelbrot's application of fractal geometry to financial markets. He shows that price movements are not normally distributed but shaped by extreme events and self-similar patterns – relevant for risk models, volatility and decision-makers in finance and asset management.",
+    "url": "https://en.wikipedia.org/wiki/Benoit_Mandelbrot",
+    "tags": [
+      "Topic",
+      "Finance",
+      "Risk",
+      "Mathematics",
+      "Decision-Makers",
+      "Theory"
+    ]
   }
 ]
