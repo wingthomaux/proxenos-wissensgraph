@@ -1105,13 +1105,13 @@
   },
   {
     "id": "oracle-skydance",
-    "title": "Oracle und Skydance",
+    "title": "Oracle, Skydance and Media Architecture",
     "tags": [
-      "Topic",
+      "Thema",
       "Medien",
       "Technologie"
     ],
-    "desc": "Zusammenspiel von Cloud-Infrastruktur, KI und Medienkonzern nach den Zusammenschlüssen mit Paramount und Warner Bros. Discovery.",
+    "desc": "Merger of Skydance/Paramount and acquisition of Warner Bros. Discovery. Model of interaktivierung in the media industry.",
     "url": "https://atlas.b2badgen.com/interaktivierung/p/oracle-inkl-paramount-global.html"
   },
   {
@@ -1406,97 +1406,84 @@
     ]
   },
   {
-    "id": "interaktivierung-welt",
-    "title": "The Interaktivierung of the World",
-    "desc": "Essay on the shift of human agency through AI agents. From ZX81 to autonomous systems like MacroHard. Core text on the human-technology relationship.",
-    "url": "https://www.interaktivierung.net/2026/06/die-interaktivierung-der-welt.html",
+    "id": "interaktivierungs-atlas",
+    "title": "Interaktivierung Atlas",
+    "desc": "Proxenos Interactive documents feedback loops and system effects since 1995. 367 contributions and 228 core dossiers, ordered by mechanisms.",
+    "url": "https://atlas.b2badgen.com/",
     "tags": [
-      "Thema",
-      "KI",
+      "Portal",
       "Wissen",
       "Interaktivierung"
     ]
   },
   {
-    "id": "b2b-adgen-framework",
-    "title": "B2B AdGen Framework",
-    "desc": "Account-Based Native Advertising framework using AI ecosystems for high-quality B2B leads. Connects targeting, signals and sales.",
-    "url": "https://www.interaktivierung.net/2026/02/b2b-ad-gen.html",
+    "id": "gta-vi-fahndung",
+    "title": "GTA VI: Reactive Wanted System",
+    "desc": "Documented preview of a reactive game world. Player actions change the wanted system (description of character, vehicle, clothing).",
+    "url": "https://atlas.b2badgen.com/artikel/gta-vi-reaktive-fahndung/",
+    "tags": [
+      "Thema",
+      "Interaktivierung",
+      "Games"
+    ]
+  },
+  {
+    "id": "messen-interpretieren",
+    "title": "What Can Be Measured and What Must Be Interpreted",
+    "desc": "From Ziff Davis to the “second cup”. Tension between precise signals and human handoff in B2B systems.",
+    "url": "https://atlas.b2badgen.com/interaktivierung/2026/12/what-can-be-measured-what-must-be.html",
     "tags": [
       "Thema",
       "B2B",
-      "Marketing",
+      "Interaktivierung",
       "Wissen"
     ]
   },
   {
-    "id": "smarttech-katalog",
-    "title": "SmartTech Catalog",
-    "desc": "Open technology knowledge catalog with taxonomy and scoring. Observed publications and normalized providers for investment decisions.",
-    "url": "https://smarttech.b2badgen.com/",
-    "tags": [
-      "Portal",
-      "Wissen",
-      "Technologie",
-      "B2B"
-    ]
-  },
-  {
-    "id": "soofi",
-    "title": "SOOFI",
-    "desc": "Sovereign Open Source Foundation Models. German competence project for sovereign foundation model capability, funded by the BMWK.",
-    "url": "https://www.b2badgen.com/2026/08/soofi-als-souverane-basisschicht-fur.html",
+    "id": "tech-stack-ki",
+    "title": "Tech Stack for AI Projects",
+    "desc": "Questions before building: product or platform, modular monolith or wrapper. Communication layers and tools (as of December 2026).",
+    "url": "https://atlas.b2badgen.com/interaktivierung/p/tech-stack-fur-ki-projekte-stand.html",
     "tags": [
       "Thema",
       "KI",
-      "Souveränität",
-      "Deutschland"
+      "Wissen"
     ]
   },
   {
-    "id": "denny-vrandecic",
-    "title": "Denny Vrandečić",
-    "desc": "Computer scientist, co-founder of Wikidata and Semantic MediaWiki. Relevant for structured knowledge and verifiable statements.",
-    "url": "https://maenner.interaktivierung.net/",
-    "tags": [
-      "Person",
-      "Männer",
-      "Wissen",
-      "Technologie"
-    ]
-  },
-  {
-    "id": "jordanbad",
-    "title": "Jordanbad Biberach",
-    "desc": "Historic Kneipp and thermal bath. Examined in the Atlas as an example of Interaktivierung, AI and healing.",
-    "url": "https://atlas.b2badgen.com/interaktivierung/2026/11/interaktivierung-ki-und-heilung.html",
-    "tags": [
-      "Ort",
-      "Wissen",
-      "Gesundheit"
-    ]
-  },
-  {
-    "id": "lucius-pablo-france",
-    "title": "Lucius, Pablo and France",
-    "desc": "Literary perspectives from the work of Thomas Wingenfeld. Skeptical source reading, creative inquiry and openness to open questions. Present in the Men’s reading room.",
-    "url": "https://maenner.interaktivierung.net/",
+    "id": "ki-maenner-frauen",
+    "title": "AI, Men, Women",
+    "desc": "Atlas text on shifting roles and profiles. Connects the reading rooms with digital systems that do not forget actions.",
+    "url": "https://atlas.b2badgen.com/interaktivierung/2026/12/ki.html",
     "tags": [
       "Thema",
-      "Literatur",
+      "KI",
       "Männer",
-      "Kontext"
+      "Frauen",
+      "Interaktivierung"
     ]
   },
   {
-    "id": "zukunft-medien-werbung",
-    "title": "Future of Media and Advertising",
-    "desc": "Reflection on AI crawlers, publishing systems and the need for own systems rather than just goals. Related to the MVFP congress.",
-    "url": "https://www.interaktivierung.net/2026/02/zukunft-der-medien-zukunft-der-werbung.html",
+    "id": "blablacar-zen",
+    "title": "BlaBlaCar Zen",
+    "desc": "Demand-driven matching. Flexible route and prioritization. Example of reactive allocation in the Atlas.",
+    "url": "https://atlas.b2badgen.com/en/articles/blablacar-zen/",
+    "tags": [
+      "Thema",
+      "Interaktivierung",
+      "Mobilität"
+    ]
+  },
+  {
+    "id": "trade-desk-koa",
+    "title": "The Trade Desk: Koa",
+    "desc": "Historical boundary of human activation. Data-driven planning with approval by media buyers.",
+    "url": "https://atlas.b2badgen.com/en/articles/trade-desk-koa-next-wave/",
     "tags": [
       "Thema",
       "Medien",
-      "Wissen"
+      "Interaktivierung",
+      "B2B"
     ]
   }
 ]
