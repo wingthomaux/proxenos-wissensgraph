@@ -417,7 +417,8 @@ def sitemap(de, en, lastmod):
 NEWS_START = "<!-- news-des-tages:start -->"
 NEWS_END = "<!-- news-des-tages:end -->"
 NEWS_LIMIT = 7
-NEWS_HOME = {"de": "index.html", "en": os.path.join("en", "index.html")}
+# /en wird von Vercel aus der Datei en.html im Wurzelverzeichnis ausgeliefert; en/index.html wird mitgepflegt.
+NEWS_HOME = {"de": ["index.html"], "en": ["en.html", os.path.join("en", "index.html")]}
 NEWS_TEXT = {
     "de": {"title": "News des Tages", "x": "X-Kontext", "source": "Quelle", "post": "X-Post", "nodes": "Themen"},
     "en": {"title": "News of the Day", "x": "X context", "source": "Source", "post": "X post", "nodes": "Topics"},
@@ -527,23 +528,24 @@ def update_news_boxes(data):
         entries = json.load(f)
     entries = sorted((x for x in entries if isinstance(x, dict)), key=news_sort_key, reverse=True)[:NEWS_LIMIT]
     changed = 0
-    for lang, home in NEWS_HOME.items():
-        full = os.path.join(ROOT, home)
-        if not os.path.exists(full):
-            continue
-        with open(full, encoding="utf-8") as f:
-            page = f.read()
-        titles = {n["id"]: n["title"] for n in data[lang]}
-        box = news_box(lang, entries, titles)
-        if NEWS_START in page and NEWS_END in page:
-            new = re.sub(re.escape(NEWS_START) + r".*?" + re.escape(NEWS_END), lambda m: box, page, count=1, flags=re.S)
-        else:
-            anchor = '<main id="results">'
-            if anchor not in page:
-                print(f"News des Tages: Einfügestelle in {home} nicht gefunden")
+    for lang, homes in NEWS_HOME.items():
+        for home in homes:
+            full = os.path.join(ROOT, home)
+            if not os.path.exists(full):
                 continue
-            new = page.replace(anchor, box + "\n" + anchor, 1)
-        changed += write(home, new)
+            with open(full, encoding="utf-8") as f:
+                page = f.read()
+            titles = {n["id"]: n["title"] for n in data[lang]}
+            box = news_box(lang, entries, titles)
+            if NEWS_START in page and NEWS_END in page:
+                new = re.sub(re.escape(NEWS_START) + r".*?" + re.escape(NEWS_END), lambda m: box, page, count=1, flags=re.S)
+            else:
+                anchor = '<main id="results">'
+                if anchor not in page:
+                    print(f"News des Tages: Einfügestelle in {home} nicht gefunden")
+                    continue
+                new = page.replace(anchor, box + "\n" + anchor, 1)
+            changed += write(home, new)
     print(f"News des Tages: {len(entries)} Einträge auf den Startseiten")
     return changed
 
