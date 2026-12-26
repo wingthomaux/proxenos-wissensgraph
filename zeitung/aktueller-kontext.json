@@ -208,5 +208,27 @@
       "premium-business-medien"
     ],
     "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2026-12-26",
+    "id": "cnbc-2026-12-22-comcast-roberts-versant-blavatnik",
+    "title_de": "Brian Roberts verkauft Versant-Anteil an Len Blavatnik",
+    "title_en": "Brian Roberts to sell Versant stake to Len Blavatnik",
+    "text_de": "Comcast-Co-CEO Brian Roberts verkauft seine stimmberechtigten Class-B-Aktien an der Versant Media Group an AI Media Investments von Len Blavatnik, das danach 33,3 Prozent der Stimmrechte halten soll; Roberts will sich auf Comcast und die geplante Abspaltung von NBCUniversal konzentrieren.",
+    "text_en": "Comcast Co-CEO Brian Roberts is selling his voting Class B shares in Versant Media Group to Len Blavatnik's AI Media Investments, which is then expected to hold 33.3 percent of the voting power; Roberts wants to focus on Comcast and the planned separation of NBCUniversal.",
+    "source": "CNBC",
+    "published": "2026-12-22T15:21:00Z",
+    "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+    "nodes": [
+      "brian-roberts",
+      "comcast",
+      "versant-media-group",
+      "len-blavatnik",
+      "access-industries",
+      "nbcuniversal",
+      "mark-lazarus",
+      "cnbc"
+    ],
+    "rubrik": "Aktueller Kontext"
   }
 ]

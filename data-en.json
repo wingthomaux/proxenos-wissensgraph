@@ -4848,5 +4848,152 @@
     ],
     "desc": "Insurance for motor vehicles, consisting of compulsory motor third-party liability insurance and optional partial or fully comprehensive cover. In Germany many vehicle owners switch tariffs at the turn of the year; premiums depend, among other things, on claims history, vehicle type class, regional class and no-claims discount. Motor insurance is a highly competitive market for insurers, comparison portals and intermediaries.",
     "url": "https://www.gdv.de/gdv"
+  },
+  {
+    "id": "comcast",
+    "title": "Comcast Corporation",
+    "tags": [
+      "Topic",
+      "Company",
+      "Media",
+      "Business",
+      "USA",
+      "Global",
+      "US Media Groups"
+    ],
+    "desc": "American media and telecommunications group headquartered in Philadelphia, led by Chairman and Co-CEO Brian L. Roberts and Co-CEO Michael J. Cavanagh. Comcast comprises its broadband and connectivity business as well as NBCUniversal and Sky. In January 2026 Comcast spun off its cable networks around CNBC as Versant Media Group; the separation of NBCUniversal including Sky as an independent company is planned for mid-2027.",
+    "url": "https://corporate.comcast.com/"
+  },
+  {
+    "id": "nbcuniversal",
+    "title": "NBCUniversal",
+    "tags": [
+      "Topic",
+      "Company",
+      "Media",
+      "Business",
+      "USA",
+      "Global",
+      "US Media Groups"
+    ],
+    "desc": "Comcast's media and entertainment business, comprising the NBC and Telemundo networks, the Universal film and television studios, the Peacock streaming service and the Universal theme parks; the European media business Sky is part of it as well. Its separation from Comcast as an independent listed company is planned for mid-2027, after which Michael J. Cavanagh is set to lead NBCUniversal as CEO.",
+    "url": "https://www.nbcuniversal.com/"
+  },
+  {
+    "id": "versant-media-group",
+    "title": "Versant Media Group",
+    "tags": [
+      "Topic",
+      "Company",
+      "Media",
+      "Business",
+      "USA",
+      "Premium Media",
+      "US Media Groups"
+    ],
+    "desc": "American media company (Nasdaq: VSNT) that was spun off from Comcast in January 2026 and has been listed independently since then. Its portfolio includes CNBC, MS NOW, USA Network, Golf Channel, E!, Oxygen, SYFY as well as Fandango and Rotten Tomatoes. The CEO is Mark Lazarus, the CFO and COO is Anand M. Kini. In December 2026 Brian Roberts agreed to sell his Versant voting stake to Len Blavatnik's AI Media Investments.",
+    "url": "https://www.versantmedia.com/"
+  },
+  {
+    "id": "access-industries",
+    "title": "Access Industries",
+    "tags": [
+      "Topic",
+      "Company",
+      "Business",
+      "Finance",
+      "Media",
+      "USA",
+      "Global",
+      "US Media Groups"
+    ],
+    "desc": "International industrial and investment holding company founded by Len Blavatnik in 1986, focused on industrials, media, technology and real estate. Its holdings include Warner Music Group, the sports streaming service DAZN and the film studio A24. The CEO is Lincoln Benet. Through its affiliate AI Media Investments, Access is acquiring a 33.3 percent share of the voting power in Versant Media Group, without an operational role.",
+    "url": "https://www.accessindustries.com/"
+  },
+  {
+    "id": "brian-roberts",
+    "title": "Brian L. Roberts",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business",
+      "Media",
+      "USA",
+      "US Media Groups"
+    ],
+    "desc": "Chairman and Co-CEO of Comcast Corporation. In December 2026 he agreed to sell his stake in the voting Class B shares of Versant Media Group to Len Blavatnik's AI Media Investments in order to focus on Comcast and the separation of NBCUniversal planned for mid-2027; he intends to remain actively involved in both companies afterwards.",
+    "url": "https://corporate.comcast.com/company/leadership"
+  },
+  {
+    "id": "michael-cavanagh",
+    "title": "Michael J. Cavanagh",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business",
+      "Media",
+      "USA",
+      "US Media Groups"
+    ],
+    "desc": "Co-CEO of Comcast Corporation alongside Brian L. Roberts. After the separation of NBCUniversal including Sky planned for mid-2027, he is set to lead NBCUniversal as CEO.",
+    "url": "https://corporate.comcast.com/company/leadership"
+  },
+  {
+    "id": "mark-lazarus",
+    "title": "Mark Lazarus",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business",
+      "Media",
+      "USA",
+      "US Media Groups"
+    ],
+    "desc": "Chief executive officer of Versant Media Group and a member of its board of directors. He previously served as chairman of NBCUniversal Media Group. Commenting on the sale of Brian Roberts's Versant stake to Access Industries, he said it was a change in one of the company's shareholders, not a change in its direction.",
+    "url": "https://investors.versantmedia.com/board-member/mark-lazarus"
+  },
+  {
+    "id": "anand-kini",
+    "title": "Anand M. Kini",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business",
+      "Finance",
+      "Media",
+      "USA",
+      "US Media Groups"
+    ],
+    "desc": "Chief financial officer and chief operating officer of Versant Media Group, responsible for finance, strategy and operations. He previously served as executive vice president of corporate strategy at Comcast and, from 2015 to 2025, as chief financial officer of NBCUniversal.",
+    "url": "https://investors.versantmedia.com/"
+  },
+  {
+    "id": "len-blavatnik",
+    "title": "Len Blavatnik",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business",
+      "Finance",
+      "Media",
+      "USA",
+      "Global",
+      "US Media Groups"
+    ],
+    "desc": "Founder of Access Industries, an international industrial and investment holding company with holdings including Warner Music Group, DAZN and A24. In December 2026 his company AI Media Investments agreed to buy Brian Roberts's Versant stake; after closing it is expected to hold 33.3 percent of the voting power in Versant Media Group.",
+    "url": "https://www.accessindustries.com/leadership/"
+  },
+  {
+    "id": "lincoln-benet",
+    "title": "Lincoln Benet",
+    "tags": [
+      "Person",
+      "Decision-Makers",
+      "Business",
+      "Finance",
+      "USA"
+    ],
+    "desc": "Chief executive officer of Access Industries, the industrial and investment holding company founded by Len Blavatnik.",
+    "url": "https://www.accessindustries.com/leadership/"
   }
 ]
