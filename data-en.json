@@ -2979,9 +2979,10 @@
       "Topic",
       "Energy",
       "Deutschland",
-      "Politics"
+      "Politics",
+      "Telecommunications"
     ],
-    "desc": "Federal authority based in Bonn that regulates, among other things, the electricity and gas networks. It monitors the smart meter rollout and publishes its installation rates, informs consumers about dynamic electricity tariffs and provides electricity market data through the SMARD platform.",
+    "desc": "Federal authority based in Bonn that regulates, among other things, the electricity and gas networks. It monitors the smart meter rollout and publishes its installation rates, informs consumers about dynamic electricity tariffs and provides electricity market data through the SMARD platform. The Bundesnetzagentur also regulates the telecommunications and postal markets, assigns mobile frequencies and informs consumers about provider switching and broadband.",
     "url": "https://www.bundesnetzagentur.de/DE/Home/home_node.html"
   },
   {
@@ -4492,5 +4493,360 @@
     ],
     "desc": "William Edwards Deming (1900–1993) was an American statistician and pioneer of modern quality management. His PDCA cycle (Plan-Do-Check-Act) and System of Profound Knowledge shaped post-war industrial quality in Japan and data-driven process management worldwide.",
     "url": "https://en.wikipedia.org/wiki/W._Edwards_Deming"
+  },
+  {
+    "id": "netzentgelte",
+    "title": "Grid Fees (Netzentgelte)",
+    "tags": [
+      "Topic",
+      "Energy",
+      "Deutschland",
+      "Politics"
+    ],
+    "desc": "Charges levied by network operators for transporting electricity and gas through their grids, which form part of the energy price paid by end customers. The Bundesnetzagentur regulates grid fees for electricity and gas networks; their level depends, among other things, on grid expansion, renewable feed-in and how network costs are allocated.",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Netzentgelte/start.html"
+  },
+  {
+    "id": "strompreis",
+    "title": "Electricity Price",
+    "tags": [
+      "Topic",
+      "Energy",
+      "Deutschland"
+    ],
+    "desc": "Price that households and businesses pay for electrical energy. The retail electricity price consists of procurement and sales costs, grid fees, taxes, levies and surcharges. It depends on wholesale power prices, generation, network costs and political decisions, and is a central topic for consumers, utilities and sales partners.",
+    "url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/start.html"
+  },
+  {
+    "id": "gaspreis",
+    "title": "Gas Price",
+    "tags": [
+      "Topic",
+      "Energy",
+      "Deutschland"
+    ],
+    "desc": "Price that households and businesses pay for natural gas, for example for heating or industrial processes. The retail gas price includes procurement, grid fees, taxes and levies as well as CO2 pricing. It is influenced by wholesale prices, imports, storage levels and demand, and matters equally to utilities, Stadtwerke and consumers.",
+    "url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/start.html"
+  },
+  {
+    "id": "eeg-erneuerbare-energien-gesetz",
+    "title": "Renewable Energy Sources Act (EEG)",
+    "tags": [
+      "Topic",
+      "Energy",
+      "Deutschland",
+      "Politics"
+    ],
+    "desc": "German law that steers the expansion of electricity from renewable sources such as wind, solar, biomass and hydropower. It regulates, among other things, feed-in tariffs, auctions and grid connection rules for installations, shaping business models of generators, utilities and project developers as well as the costs of the energy transition.",
+    "url": "https://www.gesetze-im-internet.de/eeg_2014/"
+  },
+  {
+    "id": "ppa-stromliefervertrag",
+    "title": "Power Purchase Agreement (PPA)",
+    "tags": [
+      "Topic",
+      "Energy",
+      "Deutschland",
+      "Company"
+    ],
+    "desc": "Long-term electricity supply contract between a power generator and a buyer, often for electricity from wind or solar plants. PPAs define volume, price and duration and allow companies to secure renewable electricity over the long term and to finance plants without state support.",
+    "url": "https://de.wikipedia.org/wiki/Power_Purchase_Agreement"
+  },
+  {
+    "id": "deutsche-telekom",
+    "title": "Deutsche Telekom",
+    "tags": [
+      "Topic",
+      "Telecommunications",
+      "Company",
+      "Deutschland",
+      "DACH"
+    ],
+    "desc": "Telecommunications group headquartered in Bonn, which emerged from Deutsche Bundespost. Deutsche Telekom operates mobile and fixed networks, expands fibre and offers connections and tariffs for private and business customers under the Telekom brand; internationally it operates, among others, through T-Mobile US.",
+    "url": "https://www.telekom.com/de"
+  },
+  {
+    "id": "vodafone-deutschland",
+    "title": "Vodafone Germany",
+    "tags": [
+      "Topic",
+      "Telecommunications",
+      "Company",
+      "Deutschland"
+    ],
+    "desc": "German telecommunications provider headquartered in Düsseldorf and part of the British Vodafone Group. Vodafone Germany operates mobile and cable networks and offers mobile, internet, fixed-line and TV tariffs for private and business customers; its cable business includes the former Unitymedia network.",
+    "url": "https://www.vodafone.de/"
+  },
+  {
+    "id": "telefonica-deutschland",
+    "title": "Telefónica Deutschland (O2)",
+    "tags": [
+      "Topic",
+      "Telecommunications",
+      "Company",
+      "Deutschland"
+    ],
+    "desc": "German telecommunications provider headquartered in Munich and part of the Spanish Telefónica group. The company operates its own mobile network and markets mobile and fixed-line tariffs mainly under the O2 brand as well as through other brands and partners.",
+    "url": "https://www.telefonica.de/"
+  },
+  {
+    "id": "1und1",
+    "title": "1&1",
+    "tags": [
+      "Topic",
+      "Telecommunications",
+      "Company",
+      "Deutschland"
+    ],
+    "desc": "Telecommunications provider headquartered in Montabaur and part of United Internet AG. 1&1 offers DSL, fibre and mobile tariffs for private and business customers and is building its own mobile network; previously it used other operators' networks as a service provider.",
+    "url": "https://www.1und1.ag/"
+  },
+  {
+    "id": "glasfaser-ftth",
+    "title": "Fibre Optics and FTTH",
+    "tags": [
+      "Topic",
+      "Telecommunications",
+      "Technology",
+      "Deutschland"
+    ],
+    "desc": "Broadband connection via optical fibre that enables high data rates. FTTH (fibre to the home) means fibre all the way into the dwelling, FTTB into the building. Fibre rollout is driven by telecommunications companies, Stadtwerke and investors and is a central topic for customers, network operators and regulators.",
+    "url": "https://de.wikipedia.org/wiki/Glasfasernetz"
+  },
+  {
+    "id": "5g-mobilfunk",
+    "title": "5G Mobile Communications",
+    "tags": [
+      "Topic",
+      "Telecommunications",
+      "Technology",
+      "Deutschland"
+    ],
+    "desc": "Fifth generation of mobile communications, offering higher data rates, lower latency and more simultaneous connections than earlier standards. In Germany, network operators have been rolling out 5G since 2019; frequencies are assigned by the Bundesnetzagentur. 5G underpins mobile data use, industrial applications and new tariff offers.",
+    "url": "https://de.wikipedia.org/wiki/5G"
+  },
+  {
+    "id": "breitbandausbau",
+    "title": "Broadband Rollout",
+    "tags": [
+      "Topic",
+      "Telecommunications",
+      "Deutschland",
+      "Politics"
+    ],
+    "desc": "Expansion of high-performance internet connections via fibre, cable, DSL or mobile networks. In Germany, broadband rollout is driven by operators' commercial investment, federal and state funding programmes and regulation. It concerns coverage in rural areas, competition between network operators and the availability of fast connections for households and businesses.",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/start.html"
+  },
+  {
+    "id": "telekommunikationsgesetz",
+    "title": "Telecommunications Act (TKG)",
+    "tags": [
+      "Topic",
+      "Telecommunications",
+      "Deutschland",
+      "Politics"
+    ],
+    "desc": "Central law for the telecommunications market in Germany, recast in 2021. It regulates, among other things, competition and network access, frequencies, consumer protection, contract terms and provider switching as well as public security. The TKG is the basis for many decisions of the Bundesnetzagentur and affects providers, intermediaries and customers.",
+    "url": "https://www.gesetze-im-internet.de/tkg_2021/"
+  },
+  {
+    "id": "breko",
+    "title": "BREKO Federal Association for Broadband Communication",
+    "tags": [
+      "Topic",
+      "Telecommunications",
+      "Deutschland",
+      "Company"
+    ],
+    "desc": "Industry association based in Bonn that mainly represents competitive telecommunications companies in the German broadband and fibre market, including many regional network operators and Stadtwerke subsidiaries. BREKO publishes market data on fibre rollout and comments on regulation and funding.",
+    "url": "https://www.brekoverband.de/"
+  },
+  {
+    "id": "vatm",
+    "title": "VATM Association of Telecommunications and Value-Added Service Providers",
+    "tags": [
+      "Topic",
+      "Telecommunications",
+      "Deutschland",
+      "Company"
+    ],
+    "desc": "Industry association based in Cologne that represents telecommunications and value-added service providers competing with Deutsche Telekom, including network operators, service providers and resellers. VATM publishes market studies and comments on regulation, competition and consumer issues in the telecommunications market.",
+    "url": "https://www.vatm.de/"
+  },
+  {
+    "id": "bafin",
+    "title": "BaFin Federal Financial Supervisory Authority",
+    "tags": [
+      "Topic",
+      "Insurance",
+      "Finance",
+      "Deutschland",
+      "Politics"
+    ],
+    "desc": "German integrated financial supervisor based in Bonn and Frankfurt am Main. BaFin supervises banks, insurers, pension funds and securities trading and safeguards the stability of the financial system as well as customer protection. Its requirements on solvency, distribution and complaints are decisive for insurers and intermediaries.",
+    "url": "https://www.bafin.de/"
+  },
+  {
+    "id": "gdv",
+    "title": "GDV German Insurance Association",
+    "tags": [
+      "Topic",
+      "Insurance",
+      "Deutschland",
+      "Company"
+    ],
+    "desc": "Umbrella association of private insurers in Germany, based in Berlin. The GDV represents the interests of its member companies, publishes statistics and positions on property, casualty, life, health and reinsurance, and comments on regulation, natural hazards and retirement provision.",
+    "url": "https://www.gdv.de/"
+  },
+  {
+    "id": "allianz",
+    "title": "Allianz",
+    "tags": [
+      "Topic",
+      "Insurance",
+      "Finance",
+      "Company",
+      "Deutschland",
+      "Global"
+    ],
+    "desc": "International insurance and financial services group headquartered in Munich, founded in 1890. Allianz offers property, casualty, life and health insurance as well as asset management and operates in many countries. In Germany it is one of the largest insurers and distributes through agents, brokers and other partners.",
+    "url": "https://www.allianz.com/"
+  },
+  {
+    "id": "munich-re",
+    "title": "Munich Re",
+    "tags": [
+      "Topic",
+      "Insurance",
+      "Finance",
+      "Company",
+      "Deutschland",
+      "Global"
+    ],
+    "desc": "Reinsurance company headquartered in Munich, founded in 1880 and one of the largest in the world. Munich Re insures primary insurers against major losses and risks and, through its primary insurance subsidiary ERGO, also serves private and corporate customers. The company publishes analyses of natural disasters and climate risks.",
+    "url": "https://www.munichre.com/de.html"
+  },
+  {
+    "id": "axa-deutschland",
+    "title": "AXA Germany",
+    "tags": [
+      "Topic",
+      "Insurance",
+      "Company",
+      "Deutschland"
+    ],
+    "desc": "German insurer headquartered in Cologne and part of the French AXA group. AXA Germany offers property, casualty, life and health insurance as well as retirement provision for private and corporate customers, distributed through tied agents, brokers and other channels.",
+    "url": "https://www.axa.de/"
+  },
+  {
+    "id": "huk-coburg",
+    "title": "HUK-Coburg",
+    "tags": [
+      "Topic",
+      "Insurance",
+      "Company",
+      "Deutschland"
+    ],
+    "desc": "Insurance group headquartered in Coburg, which grew out of a mutual aid organisation for civil servants. HUK-Coburg is known above all as a motor insurer and also offers property, liability, legal expenses, life and health insurance; it distributes mainly directly and through its own offices.",
+    "url": "https://www.huk.de/"
+  },
+  {
+    "id": "debeka",
+    "title": "Debeka",
+    "tags": [
+      "Topic",
+      "Insurance",
+      "Company",
+      "Deutschland",
+      "Health"
+    ],
+    "desc": "Mutual insurance group headquartered in Koblenz, originally founded as a mutual aid organisation for civil servants. Debeka is one of the largest private health insurers in Germany and also offers life, property and accident insurance as well as building savings; distribution is mainly through its own field staff.",
+    "url": "https://www.debeka.de/"
+  },
+  {
+    "id": "bvk-vermittlerverband",
+    "title": "BVK Federal Association of German Insurance Sales Professionals",
+    "tags": [
+      "Topic",
+      "Insurance",
+      "Deutschland",
+      "Company"
+    ],
+    "desc": "Professional association of self-employed insurance intermediaries in Germany, based in Bonn. The BVK represents insurance agents and brokers, advocates for their professional conditions and comments on regulation, remuneration and digitalisation in insurance distribution.",
+    "url": "https://www.bvk.de/"
+  },
+  {
+    "id": "afw-bundesverband",
+    "title": "AfW Federal Association of Financial Services",
+    "tags": [
+      "Topic",
+      "Insurance",
+      "Finance",
+      "Deutschland",
+      "Company"
+    ],
+    "desc": "Professional association of independent financial and insurance intermediaries in Germany, based in Berlin. The AfW mainly represents insurance brokers and financial investment intermediaries and comments on regulation, intermediary law, commissions and professional training.",
+    "url": "https://afw-verband.de/"
+  },
+  {
+    "id": "idd-versicherungsvertrieb",
+    "title": "Insurance Distribution Directive (IDD)",
+    "tags": [
+      "Topic",
+      "Insurance",
+      "Deutschland",
+      "Europe",
+      "Politics"
+    ],
+    "desc": "EU directive on insurance distribution, applicable since 2018. It sets requirements for intermediaries and insurers, such as registration, continuing professional development, advice, information duties and handling of conflicts of interest and remuneration. In Germany it is implemented, among others, in the Trade Regulation Act and shapes the work of brokers and agents.",
+    "url": "https://www.eiopa.europa.eu/browse/regulation-and-policy/insurance-distribution-directive-idd_en"
+  },
+  {
+    "id": "versicherungsvermittler",
+    "title": "Insurance Intermediaries and Brokers",
+    "tags": [
+      "Topic",
+      "Insurance",
+      "Deutschland",
+      "Marketing"
+    ],
+    "desc": "Individuals and companies that arrange insurance or advise customers on taking out policies. Tied agents work on behalf of one or more insurers, while insurance brokers act on the customer's side. In Germany, commercial intermediaries generally need a licence under section 34d of the Trade Regulation Act and registration in the intermediary register.",
+    "url": "https://www.gesetze-im-internet.de/gewo/__34d.html"
+  },
+  {
+    "id": "private-krankenversicherung",
+    "title": "Private Health Insurance (PKV)",
+    "tags": [
+      "Topic",
+      "Insurance",
+      "Health",
+      "Deutschland"
+    ],
+    "desc": "Health insurance offered by private insurance companies that reimburses benefits according to the chosen tariff. In Germany, civil servants, the self-employed and employees above the compulsory insurance income threshold in particular can take out private cover. Premiums depend on age at entry, health status and tariff; the Association of Private Health Insurers represents the sector.",
+    "url": "https://www.pkv.de/"
+  },
+  {
+    "id": "betriebliche-altersversorgung",
+    "title": "Occupational Pension Schemes (bAV)",
+    "tags": [
+      "Topic",
+      "Insurance",
+      "Finance",
+      "Deutschland"
+    ],
+    "desc": "Retirement provision promised by employers to their employees, for example through direct insurance, pension funds or direct commitments. In Germany, employees have a right to deferred compensation. Occupational pensions are an important business area for life insurers and an advisory topic for intermediaries and companies.",
+    "url": "https://www.bmas.de/DE/Soziales/Rente-und-Altersvorsorge/Betriebliche-Altersversorgung/betriebliche-altersversorgung.html"
+  },
+  {
+    "id": "kfz-versicherung",
+    "title": "Motor Insurance",
+    "tags": [
+      "Topic",
+      "Insurance",
+      "Deutschland",
+      "Mobility"
+    ],
+    "desc": "Insurance for motor vehicles, consisting of compulsory motor third-party liability insurance and optional partial or fully comprehensive cover. In Germany many vehicle owners switch tariffs at the turn of the year; premiums depend, among other things, on claims history, vehicle type class, regional class and no-claims discount. Motor insurance is a highly competitive market for insurers, comparison portals and intermediaries.",
+    "url": "https://www.gdv.de/gdv"
   }
 ]

@@ -416,6 +416,11 @@ def main():
             print(f"{cfg['dir']}: removed stale pages {removed}")
         print(f"{lang}: {len(nodes)} node pages + overview in {cfg['dir']}/")
     changed += write("sitemap.xml", sitemap(data["de"], data["en"], args.lastmod))
+    # Branchenzeitungen: Einträge vorhandener Zeitungsseiten wieder anhängen (ab Start 1.1.2027)
+    zr = os.path.join(ROOT, "scripts", "zeitung", "render.py")
+    if os.path.exists(zr):
+        import subprocess
+        subprocess.run([sys.executable, zr, "--sitemap-only"], check=False)
     print(f"sitemap.xml: {6 + len(data['de']) + len(data['en'])} URLs, lastmod {args.lastmod}")
     print(f"{changed} files written")
 

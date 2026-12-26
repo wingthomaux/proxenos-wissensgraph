@@ -2,6 +2,21 @@
 
 Fortschrittslog der täglichen Erweiterung des öffentlichen Wissensgraphs x.interaktivierung.net und der verknüpften Portale. Neueste Einträge oben.
 
+## 2026-12-26 – Vorbereitung Branchenzeitungen Energie, Telekommunikation und Versicherung (Start 1.1.2027)
+
+### Hinzugefügt (DE und EN, gleiche IDs)
+- Energie (5): **Netzentgelte** (`netzentgelte`), **Strompreis** (`strompreis`), **Gaspreis** (`gaspreis`), **Erneuerbare-Energien-Gesetz (EEG)** (`eeg-erneuerbare-energien-gesetz`), **Power Purchase Agreement (PPA)** (`ppa-stromliefervertrag`).
+- Telekommunikation (10): **Deutsche Telekom** (`deutsche-telekom`), **Vodafone Deutschland** (`vodafone-deutschland`), **Telefónica Deutschland (O2)** (`telefonica-deutschland`), **1&1** (`1und1`), **Glasfaser und FTTH** (`glasfaser-ftth`), **5G-Mobilfunk** (`5g-mobilfunk`), **Breitbandausbau** (`breitbandausbau`), **Telekommunikationsgesetz (TKG)** (`telekommunikationsgesetz`), **BREKO** (`breko`), **VATM** (`vatm`).
+- Versicherung (14): **BaFin** (`bafin`), **GDV** (`gdv`), **Allianz** (`allianz`), **Munich Re** (`munich-re`), **AXA Deutschland** (`axa-deutschland`), **HUK-Coburg** (`huk-coburg`), **Debeka** (`debeka`), **BVK** (`bvk-vermittlerverband`), **AfW** (`afw-bundesverband`), **Versicherungsvertriebsrichtlinie (IDD)** (`idd-versicherungsvertrieb`), **Versicherungsvermittler und Versicherungsmakler** (`versicherungsvermittler`), **Private Krankenversicherung (PKV)** (`private-krankenversicherung`), **Betriebliche Altersversorgung (bAV)** (`betriebliche-altersversorgung`), **Kfz-Versicherung** (`kfz-versicherung`).
+- **Bundesnetzagentur** (`bundesnetzagentur`): Beschreibung um die Regulierung von Telekommunikation und Post ergänzt, Tag Telekommunikation hinzugefügt.
+- Bestand vorher: 391 Knoten. Bestand nachher: 420 Knoten (DE und EN). Sitemap: 846 URLs.
+
+### Branchenzeitungen (Generator vorbereitet, Seiten erst ab 1.1.2027)
+- Pipeline unter `scripts/zeitung/`: `collect.py` (Google-News-RSS je Branche, Filter, Deduplizierung über `zeitung/state/seen.json`, höchstens 8 Kandidaten je Branche), `make-prompts.py`, `validate.py`, `render.py`, `run-daily.sh`; Konfiguration und Prompt unter `zeitung/config/`; Anleitung in `zeitung/README.md`.
+- Geplante Pfade: `/zeitung/<branche>/<zielgruppe>` und `/en/zeitung/<branche>/<zielgruppe>` für Kunden, Berater/Mittler und Marken, dazu Übersichten und Tagesarchive.
+- Das Modell schreibt nur die Kurztexte, ein Aufruf je Branche und Tag. Nur öffentliche Signale, eigene Sätze, keine Werbung, keine Tracking-Links.
+- Trockenlauf am 26.12.2026 mit echten RSS-Daten; die Vorschauseiten wurden nicht committet.
+
 ## 2026-12-26 – Internationale Premium-Business-Medien, Systemdynamik/Lean/Deming, Europa-Deeplinks & Aktueller Kontext
 
 ### Hinzugefügt (DE und EN, gleiche IDs)

@@ -2979,9 +2979,10 @@
       "Thema",
       "Energie",
       "Deutschland",
-      "Politik"
+      "Politik",
+      "Telekommunikation"
     ],
-    "desc": "Bundesbehörde mit Sitz in Bonn, die unter anderem die Strom- und Gasnetze reguliert. Sie überwacht den Smart-Meter-Rollout und veröffentlicht dessen Einbauquoten, informiert Verbraucherinnen und Verbraucher über dynamische Stromtarife und stellt mit der Plattform SMARD Daten zum Strommarkt bereit.",
+    "desc": "Bundesbehörde mit Sitz in Bonn, die unter anderem die Strom- und Gasnetze reguliert. Sie überwacht den Smart-Meter-Rollout und veröffentlicht dessen Einbauquoten, informiert Verbraucherinnen und Verbraucher über dynamische Stromtarife und stellt mit der Plattform SMARD Daten zum Strommarkt bereit. Die Bundesnetzagentur reguliert außerdem den Telekommunikations- und den Postmarkt, vergibt Mobilfunkfrequenzen und informiert Verbraucherinnen und Verbraucher zu Anbieterwechsel und Breitband.",
     "url": "https://www.bundesnetzagentur.de/DE/Home/home_node.html"
   },
   {
@@ -4492,5 +4493,360 @@
     ],
     "desc": "William Edwards Deming (1900–1993) war US-amerikanischer Statistiker und Pionier des modernen Qualitätsmanagements. Sein PDCA-Zyklus (Plan-Do-Check-Act) und sein „System of Profound Knowledge“ prägten den industriellen Aufstieg Japans sowie datengestützte Prozesssteuerung weltweit.",
     "url": "https://de.wikipedia.org/wiki/W._Edwards_Deming"
+  },
+  {
+    "id": "netzentgelte",
+    "title": "Netzentgelte",
+    "tags": [
+      "Thema",
+      "Energie",
+      "Deutschland",
+      "Politik"
+    ],
+    "desc": "Entgelte, die Netzbetreiber für den Transport von Strom und Gas durch ihre Netze erheben und die Teil des Energiepreises für Endkunden sind. Die Bundesnetzagentur reguliert die Netzentgelte der Strom- und Gasnetze; ihre Höhe hängt unter anderem von Netzausbau, Einspeisung erneuerbarer Energien und der Verteilung der Netzkosten ab.",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Netzentgelte/start.html"
+  },
+  {
+    "id": "strompreis",
+    "title": "Strompreis",
+    "tags": [
+      "Thema",
+      "Energie",
+      "Deutschland"
+    ],
+    "desc": "Preis, den Haushalte und Unternehmen für elektrische Energie zahlen. Der Strompreis für Endkunden setzt sich aus Beschaffungs- und Vertriebskosten, Netzentgelten, Steuern, Abgaben und Umlagen zusammen. Er hängt von Börsenstrompreisen, Erzeugung, Netzkosten und politischen Entscheidungen ab und ist ein zentrales Thema für Verbraucher, Versorger und Vertrieb.",
+    "url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/start.html"
+  },
+  {
+    "id": "gaspreis",
+    "title": "Gaspreis",
+    "tags": [
+      "Thema",
+      "Energie",
+      "Deutschland"
+    ],
+    "desc": "Preis, den Haushalte und Unternehmen für Erdgas zahlen, etwa zum Heizen oder für industrielle Prozesse. Der Gaspreis für Endkunden umfasst Beschaffung, Netzentgelte, Steuern und Abgaben sowie die CO2-Bepreisung. Er wird von Großhandelspreisen, Importen, Speichern und Nachfrage beeinflusst und ist für Versorger, Stadtwerke und Verbraucher gleichermaßen relevant.",
+    "url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/start.html"
+  },
+  {
+    "id": "eeg-erneuerbare-energien-gesetz",
+    "title": "Erneuerbare-Energien-Gesetz (EEG)",
+    "tags": [
+      "Thema",
+      "Energie",
+      "Deutschland",
+      "Politik"
+    ],
+    "desc": "Deutsches Gesetz, das den Ausbau von Strom aus erneuerbaren Quellen wie Wind, Sonne, Biomasse und Wasserkraft steuert. Es regelt unter anderem Einspeisevergütungen, Ausschreibungen und Anschlussregeln für Anlagen und prägt damit Geschäftsmodelle von Erzeugern, Versorgern und Projektierern sowie die Kosten der Energiewende.",
+    "url": "https://www.gesetze-im-internet.de/eeg_2014/"
+  },
+  {
+    "id": "ppa-stromliefervertrag",
+    "title": "Power Purchase Agreement (PPA)",
+    "tags": [
+      "Thema",
+      "Energie",
+      "Deutschland",
+      "Unternehmen"
+    ],
+    "desc": "Langfristiger Stromliefervertrag zwischen einem Stromerzeuger und einem Abnehmer, häufig für Strom aus Wind- oder Solaranlagen. PPAs legen Menge, Preis und Laufzeit fest und ermöglichen es Unternehmen, sich langfristig mit erneuerbarem Strom zu versorgen und Anlagen ohne staatliche Förderung zu finanzieren.",
+    "url": "https://de.wikipedia.org/wiki/Power_Purchase_Agreement"
+  },
+  {
+    "id": "deutsche-telekom",
+    "title": "Deutsche Telekom",
+    "tags": [
+      "Thema",
+      "Telekommunikation",
+      "Unternehmen",
+      "Deutschland",
+      "DACH"
+    ],
+    "desc": "Telekommunikationskonzern mit Sitz in Bonn, hervorgegangen aus der Deutschen Bundespost. Die Deutsche Telekom betreibt Mobilfunk- und Festnetze, baut Glasfaser aus und bietet unter der Marke Telekom Anschlüsse und Tarife für Privat- und Geschäftskunden an; international ist sie unter anderem mit T-Mobile US tätig.",
+    "url": "https://www.telekom.com/de"
+  },
+  {
+    "id": "vodafone-deutschland",
+    "title": "Vodafone Deutschland",
+    "tags": [
+      "Thema",
+      "Telekommunikation",
+      "Unternehmen",
+      "Deutschland"
+    ],
+    "desc": "Deutscher Telekommunikationsanbieter mit Sitz in Düsseldorf, Teil der britischen Vodafone Group. Vodafone Deutschland betreibt Mobilfunk- und Kabelnetze und bietet Mobilfunk-, Internet-, Festnetz- und TV-Tarife für Privat- und Geschäftskunden an; zum Kabelgeschäft gehört das frühere Netz von Unitymedia.",
+    "url": "https://www.vodafone.de/"
+  },
+  {
+    "id": "telefonica-deutschland",
+    "title": "Telefónica Deutschland (O2)",
+    "tags": [
+      "Thema",
+      "Telekommunikation",
+      "Unternehmen",
+      "Deutschland"
+    ],
+    "desc": "Deutscher Telekommunikationsanbieter mit Sitz in München und Teil der spanischen Telefónica-Gruppe. Das Unternehmen betreibt ein eigenes Mobilfunknetz und vermarktet Mobilfunk- und Festnetztarife vor allem unter der Marke O2 sowie über weitere Marken und Partner.",
+    "url": "https://www.telefonica.de/"
+  },
+  {
+    "id": "1und1",
+    "title": "1&1",
+    "tags": [
+      "Thema",
+      "Telekommunikation",
+      "Unternehmen",
+      "Deutschland"
+    ],
+    "desc": "Telekommunikationsanbieter mit Sitz in Montabaur und Teil der United Internet AG. 1&1 bietet DSL-, Glasfaser- und Mobilfunktarife für Privat- und Geschäftskunden an und baut ein eigenes Mobilfunknetz auf; zuvor nutzte das Unternehmen als Dienstleister Netze anderer Betreiber.",
+    "url": "https://www.1und1.ag/"
+  },
+  {
+    "id": "glasfaser-ftth",
+    "title": "Glasfaser und FTTH",
+    "tags": [
+      "Thema",
+      "Telekommunikation",
+      "Technologie",
+      "Deutschland"
+    ],
+    "desc": "Breitbandanschluss über Lichtwellenleiter, der hohe Datenraten ermöglicht. FTTH (Fibre to the Home) bezeichnet Glasfaser bis in die Wohnung, FTTB bis ins Gebäude. Der Glasfaserausbau wird von Telekommunikationsunternehmen, Stadtwerken und Investoren vorangetrieben und ist ein zentrales Thema für Kunden, Netzbetreiber und Regulierung.",
+    "url": "https://de.wikipedia.org/wiki/Glasfasernetz"
+  },
+  {
+    "id": "5g-mobilfunk",
+    "title": "5G-Mobilfunk",
+    "tags": [
+      "Thema",
+      "Telekommunikation",
+      "Technologie",
+      "Deutschland"
+    ],
+    "desc": "Fünfte Generation des Mobilfunks, die höhere Datenraten, geringere Latenz und mehr gleichzeitige Verbindungen als frühere Standards ermöglicht. In Deutschland bauen die Netzbetreiber 5G seit 2019 aus; Frequenzen werden von der Bundesnetzagentur vergeben. 5G ist Grundlage für mobile Datennutzung, Industrieanwendungen und neue Tarifangebote.",
+    "url": "https://de.wikipedia.org/wiki/5G"
+  },
+  {
+    "id": "breitbandausbau",
+    "title": "Breitbandausbau",
+    "tags": [
+      "Thema",
+      "Telekommunikation",
+      "Deutschland",
+      "Politik"
+    ],
+    "desc": "Ausbau leistungsfähiger Internetanschlüsse über Glasfaser, Kabel, DSL oder Mobilfunk. In Deutschland wird der Breitbandausbau durch eigenwirtschaftlichen Ausbau der Anbieter, Förderprogramme von Bund und Ländern und Regulierung vorangetrieben. Er betrifft Versorgung im ländlichen Raum, Wettbewerb zwischen Netzbetreibern und die Verfügbarkeit schneller Anschlüsse für Haushalte und Unternehmen.",
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/start.html"
+  },
+  {
+    "id": "telekommunikationsgesetz",
+    "title": "Telekommunikationsgesetz (TKG)",
+    "tags": [
+      "Thema",
+      "Telekommunikation",
+      "Deutschland",
+      "Politik"
+    ],
+    "desc": "Zentrales Gesetz für den Telekommunikationsmarkt in Deutschland, 2021 neu gefasst. Es regelt unter anderem Wettbewerb und Netzzugang, Frequenzen, Kundenschutz, Vertragslaufzeiten und Anbieterwechsel sowie öffentliche Sicherheit. Das TKG ist Grundlage vieler Entscheidungen der Bundesnetzagentur und betrifft Anbieter, Vermittler und Kunden.",
+    "url": "https://www.gesetze-im-internet.de/tkg_2021/"
+  },
+  {
+    "id": "breko",
+    "title": "BREKO Bundesverband Breitbandkommunikation",
+    "tags": [
+      "Thema",
+      "Telekommunikation",
+      "Deutschland",
+      "Unternehmen"
+    ],
+    "desc": "Branchenverband mit Sitz in Bonn, der überwiegend wettbewerbsorientierte Telekommunikationsunternehmen im deutschen Breitband- und Glasfasermarkt vertritt, darunter viele regionale Netzbetreiber und Stadtwerke-Töchter. Der BREKO veröffentlicht Marktdaten zum Glasfaserausbau und nimmt zu Regulierung und Förderung Stellung.",
+    "url": "https://www.brekoverband.de/"
+  },
+  {
+    "id": "vatm",
+    "title": "VATM Verband der Anbieter von Telekommunikations- und Mehrwertdiensten",
+    "tags": [
+      "Thema",
+      "Telekommunikation",
+      "Deutschland",
+      "Unternehmen"
+    ],
+    "desc": "Branchenverband mit Sitz in Köln, der Telekommunikations- und Mehrwertdiensteanbieter im Wettbewerb zur Deutschen Telekom vertritt, darunter Netzbetreiber, Serviceprovider und Wiederverkäufer. Der VATM veröffentlicht Marktstudien und äußert sich zu Regulierung, Wettbewerb und Verbraucherfragen im Telekommunikationsmarkt.",
+    "url": "https://www.vatm.de/"
+  },
+  {
+    "id": "bafin",
+    "title": "BaFin Bundesanstalt für Finanzdienstleistungsaufsicht",
+    "tags": [
+      "Thema",
+      "Versicherung",
+      "Finanz",
+      "Deutschland",
+      "Politik"
+    ],
+    "desc": "Deutsche Allfinanzaufsicht mit Sitz in Bonn und Frankfurt am Main. Die BaFin beaufsichtigt Banken, Versicherer, Pensionsfonds und den Wertpapierhandel und achtet auf die Stabilität des Finanzsystems sowie den Schutz von Kundinnen und Kunden. Für Versicherer und Vermittler sind ihre Vorgaben zu Solvenz, Vertrieb und Beschwerden maßgeblich.",
+    "url": "https://www.bafin.de/"
+  },
+  {
+    "id": "gdv",
+    "title": "GDV Gesamtverband der Deutschen Versicherungswirtschaft",
+    "tags": [
+      "Thema",
+      "Versicherung",
+      "Deutschland",
+      "Unternehmen"
+    ],
+    "desc": "Spitzenverband der privaten Versicherer in Deutschland mit Sitz in Berlin. Der GDV vertritt die Interessen seiner Mitgliedsunternehmen, veröffentlicht Statistiken und Positionen zu Schaden-, Unfall-, Lebens-, Kranken- und Rückversicherung und äußert sich zu Regulierung, Naturgefahren und Altersvorsorge.",
+    "url": "https://www.gdv.de/"
+  },
+  {
+    "id": "allianz",
+    "title": "Allianz",
+    "tags": [
+      "Thema",
+      "Versicherung",
+      "Finanz",
+      "Unternehmen",
+      "Deutschland",
+      "Global"
+    ],
+    "desc": "Internationaler Versicherungs- und Finanzkonzern mit Sitz in München, 1890 gegründet. Die Allianz bietet Schaden-, Unfall-, Lebens- und Krankenversicherungen sowie Vermögensverwaltung an und ist in vielen Ländern tätig. In Deutschland gehört sie zu den größten Versicherern und vertreibt über Vertreter, Makler und weitere Partner.",
+    "url": "https://www.allianz.com/"
+  },
+  {
+    "id": "munich-re",
+    "title": "Munich Re",
+    "tags": [
+      "Thema",
+      "Versicherung",
+      "Finanz",
+      "Unternehmen",
+      "Deutschland",
+      "Global"
+    ],
+    "desc": "Rückversicherungsunternehmen mit Sitz in München, 1880 gegründet, eines der größten der Welt. Munich Re versichert Erstversicherer gegen Großschäden und Risiken und ist über die Erstversicherungstochter ERGO auch im Privat- und Firmenkundengeschäft tätig. Das Unternehmen veröffentlicht Analysen zu Naturkatastrophen und Klimarisiken.",
+    "url": "https://www.munichre.com/de.html"
+  },
+  {
+    "id": "axa-deutschland",
+    "title": "AXA Deutschland",
+    "tags": [
+      "Thema",
+      "Versicherung",
+      "Unternehmen",
+      "Deutschland"
+    ],
+    "desc": "Deutscher Versicherer mit Sitz in Köln, Teil der französischen AXA-Gruppe. AXA Deutschland bietet Schaden-, Unfall-, Lebens- und Krankenversicherungen sowie Altersvorsorge für Privat- und Firmenkunden an und vertreibt über Ausschließlichkeitsvertreter, Makler und weitere Vertriebswege.",
+    "url": "https://www.axa.de/"
+  },
+  {
+    "id": "huk-coburg",
+    "title": "HUK-Coburg",
+    "tags": [
+      "Thema",
+      "Versicherung",
+      "Unternehmen",
+      "Deutschland"
+    ],
+    "desc": "Versicherungsgruppe mit Sitz in Coburg, hervorgegangen aus einer Selbsthilfeeinrichtung von Beamten. Die HUK-Coburg ist vor allem als Kfz-Versicherer bekannt und bietet darüber hinaus Sach-, Haftpflicht-, Rechtsschutz-, Lebens- und Krankenversicherungen an; sie vertreibt überwiegend direkt und über eigene Geschäftsstellen.",
+    "url": "https://www.huk.de/"
+  },
+  {
+    "id": "debeka",
+    "title": "Debeka",
+    "tags": [
+      "Thema",
+      "Versicherung",
+      "Unternehmen",
+      "Deutschland",
+      "Gesundheit"
+    ],
+    "desc": "Versicherungsgruppe auf Gegenseitigkeit mit Sitz in Koblenz, ursprünglich als Selbsthilfeeinrichtung für Beamte gegründet. Die Debeka gehört zu den größten privaten Krankenversicherern in Deutschland und bietet außerdem Lebens-, Sach- und Unfallversicherungen sowie Bausparen an; der Vertrieb erfolgt vor allem über eigene Außendienstmitarbeiter.",
+    "url": "https://www.debeka.de/"
+  },
+  {
+    "id": "bvk-vermittlerverband",
+    "title": "BVK Bundesverband Deutscher Versicherungskaufleute",
+    "tags": [
+      "Thema",
+      "Versicherung",
+      "Deutschland",
+      "Unternehmen"
+    ],
+    "desc": "Berufsverband der selbständigen Versicherungsvermittler in Deutschland mit Sitz in Bonn. Der BVK vertritt Versicherungsvertreter und Makler, setzt sich für deren berufliche Rahmenbedingungen ein und äußert sich zu Regulierung, Vergütung und Digitalisierung im Versicherungsvertrieb.",
+    "url": "https://www.bvk.de/"
+  },
+  {
+    "id": "afw-bundesverband",
+    "title": "AfW Bundesverband Finanzdienstleistung",
+    "tags": [
+      "Thema",
+      "Versicherung",
+      "Finanz",
+      "Deutschland",
+      "Unternehmen"
+    ],
+    "desc": "Berufsverband unabhängiger Finanz- und Versicherungsvermittler in Deutschland mit Sitz in Berlin. Der AfW vertritt vor allem Versicherungsmakler und Finanzanlagenvermittler und nimmt Stellung zu Regulierung, Vermittlerrecht, Provisionen und Weiterbildung.",
+    "url": "https://afw-verband.de/"
+  },
+  {
+    "id": "idd-versicherungsvertrieb",
+    "title": "Versicherungsvertriebsrichtlinie (IDD)",
+    "tags": [
+      "Thema",
+      "Versicherung",
+      "Deutschland",
+      "Europa",
+      "Politik"
+    ],
+    "desc": "EU-Richtlinie über den Versicherungsvertrieb (Insurance Distribution Directive), die seit 2018 gilt. Sie regelt Anforderungen an Vermittler und Versicherer, etwa Registrierung, Weiterbildung, Beratung, Informationspflichten und den Umgang mit Interessenkonflikten und Vergütung. In Deutschland ist sie unter anderem in der Gewerbeordnung umgesetzt und prägt die Arbeit von Maklern und Vertretern.",
+    "url": "https://www.eiopa.europa.eu/browse/regulation-and-policy/insurance-distribution-directive-idd_en"
+  },
+  {
+    "id": "versicherungsvermittler",
+    "title": "Versicherungsvermittler und Versicherungsmakler",
+    "tags": [
+      "Thema",
+      "Versicherung",
+      "Deutschland",
+      "Marketing"
+    ],
+    "desc": "Personen und Unternehmen, die Versicherungen vermitteln oder Kunden beim Abschluss beraten. Versicherungsvertreter arbeiten im Auftrag eines oder mehrerer Versicherer, Versicherungsmakler stehen im Lager des Kunden. In Deutschland benötigen gewerbsmäßige Vermittler in der Regel eine Erlaubnis nach § 34d Gewerbeordnung und eine Registrierung im Vermittlerregister.",
+    "url": "https://www.gesetze-im-internet.de/gewo/__34d.html"
+  },
+  {
+    "id": "private-krankenversicherung",
+    "title": "Private Krankenversicherung (PKV)",
+    "tags": [
+      "Thema",
+      "Versicherung",
+      "Gesundheit",
+      "Deutschland"
+    ],
+    "desc": "Krankenversicherung, die von privaten Versicherungsunternehmen angeboten wird und Leistungen nach Vertragstarif erstattet. In Deutschland können sich vor allem Beamte, Selbständige und Angestellte oberhalb der Versicherungspflichtgrenze privat versichern. Beiträge richten sich nach Eintrittsalter, Gesundheitszustand und Tarif; der Verband der Privaten Krankenversicherung vertritt die Branche.",
+    "url": "https://www.pkv.de/"
+  },
+  {
+    "id": "betriebliche-altersversorgung",
+    "title": "Betriebliche Altersversorgung (bAV)",
+    "tags": [
+      "Thema",
+      "Versicherung",
+      "Finanz",
+      "Deutschland"
+    ],
+    "desc": "Altersvorsorge, die Arbeitgeber ihren Beschäftigten zusagen, etwa über Direktversicherung, Pensionskasse, Pensionsfonds, Unterstützungskasse oder Direktzusage. Beschäftigte haben in Deutschland einen Anspruch auf Entgeltumwandlung. Die bAV ist ein wichtiges Geschäftsfeld für Lebensversicherer und ein Beratungsthema für Vermittler und Unternehmen.",
+    "url": "https://www.bmas.de/DE/Soziales/Rente-und-Altersvorsorge/Betriebliche-Altersversorgung/betriebliche-altersversorgung.html"
+  },
+  {
+    "id": "kfz-versicherung",
+    "title": "Kfz-Versicherung",
+    "tags": [
+      "Thema",
+      "Versicherung",
+      "Deutschland",
+      "Mobilität"
+    ],
+    "desc": "Versicherung für Kraftfahrzeuge, bestehend aus der gesetzlich vorgeschriebenen Kfz-Haftpflichtversicherung sowie optionaler Teil- oder Vollkaskoversicherung. In Deutschland wechseln viele Halter zum Jahreswechsel den Tarif; Beiträge hängen unter anderem von Schadenverlauf, Typklasse, Regionalklasse und Schadenfreiheitsrabatt ab. Die Kfz-Versicherung ist ein stark umkämpfter Markt für Versicherer, Vergleichsportale und Vermittler.",
+    "url": "https://www.gdv.de/gdv"
   }
 ]

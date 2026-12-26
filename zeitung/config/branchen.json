@@ -1,0 +1,733 @@
+{
+  "_hinweis": "Stichwortlisten für die Branchenzeitungen. Abgleich ohne Groß-/Kleinschreibung; Einträge mit * am Ende sind Wortanfänge (z. B. 'netzentgelt*' trifft 'Netzentgelte'). Keine Modellaufrufe.",
+  "start": "2027-01-01",
+  "max_kandidaten": 8,
+  "max_alter_tage": 4,
+  "seen_tage": 30,
+  "sprachen": {
+    "de": {
+      "hl": "de",
+      "gl": "DE",
+      "ceid": "DE:de"
+    },
+    "en": {
+      "hl": "en-GB",
+      "gl": "GB",
+      "ceid": "GB:en"
+    }
+  },
+  "branchen": {
+    "energie": {
+      "slug": {
+        "de": "energie",
+        "en": "energy"
+      },
+      "name": {
+        "de": "Energie",
+        "en": "Energy"
+      },
+      "suchen": {
+        "de": [
+          "Netzentgelt OR Strompreis OR Gaspreis OR Stromtarif OR Gastarif",
+          "Stadtwerke OR Grundversorger OR Energieversorger",
+          "Wärmepumpe OR Fernwärme OR kommunale Wärmeplanung",
+          "Bundesnetzagentur Strom OR Bundesnetzagentur Gas OR Energiewende",
+          "EEG OR Einspeisevergütung OR Photovoltaik Förderung",
+          "PPA Stromliefervertrag OR Strombörse OR Batteriespeicher"
+        ],
+        "en": [
+          "Germany electricity prices OR Germany gas prices OR grid fees Germany",
+          "German utilities OR Stadtwerke OR German energy market",
+          "heat pump Germany OR district heating Germany",
+          "Germany renewable energy EEG OR solar Germany",
+          "power purchase agreement Europe OR battery storage Germany"
+        ]
+      },
+      "pflicht": [
+        "energie",
+        "energy",
+        "strom",
+        "electric",
+        "power",
+        "gas",
+        "wärme",
+        "waerme",
+        "heat",
+        "netz",
+        "grid",
+        "stadtwerk",
+        "versorger",
+        "utilit",
+        "photovoltaik",
+        "solar",
+        "wind",
+        "eeg",
+        "ppa",
+        "speicher",
+        "storage",
+        "fernwärme",
+        "fernwaerme",
+        "bundesnetzagentur",
+        "tarif",
+        "umlage",
+        "stromsteuer"
+      ],
+      "knoten_tags": [
+        "Energie",
+        "Energy",
+        "Versorger",
+        "Utilities"
+      ],
+      "einordnung": {
+        "kunden": [
+          "dynamische-stromtarife",
+          "grundversorgung-energie",
+          "smart-meter-rollout",
+          "netzentgelte",
+          "strompreis",
+          "vergleichsportale"
+        ],
+        "mittler": [
+          "direktvertrieb",
+          "ranger",
+          "vergleichsportale",
+          "check24",
+          "grundversorgung-energie",
+          "stadtwerke"
+        ],
+        "marken": [
+          "stadtwerke",
+          "eon",
+          "enbw",
+          "rwe",
+          "vattenfall",
+          "bdew",
+          "energiewende-deutschland",
+          "energie-smarttech"
+        ]
+      },
+      "knoten_stop": [
+        "energy",
+        "energie",
+        "strom",
+        "gas",
+        "netz",
+        "grid",
+        "power"
+      ],
+      "standard_knoten": [
+        "energie-smarttech",
+        "bundesnetzagentur"
+      ],
+      "knoten_aliase": {
+        "netzentgelte": [
+          "Netzentgelt",
+          "Netzentgelte",
+          "grid fees",
+          "Netzkosten"
+        ],
+        "strompreis": [
+          "Strompreis",
+          "Strompreise",
+          "Stromtarif",
+          "electricity prices"
+        ],
+        "gaspreis": [
+          "Gaspreis",
+          "Gaspreise",
+          "gas prices"
+        ],
+        "eeg-erneuerbare-energien-gesetz": [
+          "EEG",
+          "Einspeisevergütung"
+        ],
+        "ppa-stromliefervertrag": [
+          "PPA",
+          "PPAs",
+          "Power Purchase Agreement"
+        ],
+        "stadtwerke": [
+          "Stadtwerke"
+        ],
+        "waermepumpe": [
+          "Wärmepumpe",
+          "Wärmepumpen",
+          "heat pump"
+        ],
+        "photovoltaik": [
+          "Photovoltaik",
+          "Solarstrom",
+          "PV"
+        ],
+        "grundversorgung-energie": [
+          "Grundversorger",
+          "Grundversorgung"
+        ],
+        "fernwaerme-netzverdichtung": [
+          "Fernwärme"
+        ],
+        "batterie-grossspeicher": [
+          "Batteriespeicher",
+          "Speicher",
+          "storage"
+        ]
+      },
+      "kontext_knoten": []
+    },
+    "telko": {
+      "slug": {
+        "de": "telko",
+        "en": "telecom"
+      },
+      "name": {
+        "de": "Telekommunikation",
+        "en": "Telecommunications"
+      },
+      "suchen": {
+        "de": [
+          "Glasfaser OR FTTH OR Breitbandausbau",
+          "5G OR Mobilfunk OR Mobilfunktarif",
+          "Telekom OR Vodafone OR Telefónica OR O2 OR \"1&1\"",
+          "Bundesnetzagentur Telekommunikation OR Frequenzen Mobilfunk OR TKG",
+          "DSL OR Internetanbieter OR Anbieterwechsel Telekommunikation"
+        ],
+        "en": [
+          "fibre broadband Germany OR fiber rollout Germany",
+          "5G Germany OR mobile network Germany",
+          "Deutsche Telekom OR Vodafone Germany OR Telefonica Deutschland OR 1&1"
+        ]
+      },
+      "pflicht": [
+        "glasfaser",
+        "fibre",
+        "fiber",
+        "ftth",
+        "5g",
+        "6g",
+        "mobilfunk",
+        "mobile network",
+        "mobile operator",
+        "telekom",
+        "vodafone",
+        "telefónica",
+        "telefonica",
+        "o2",
+        "1&1",
+        "breitband",
+        "broadband",
+        "dsl",
+        "internetanbieter",
+        "internetanschluss",
+        "telekommun",
+        "telecom",
+        "netzbetreiber",
+        "funkloch",
+        "funklöcher",
+        "frequenz",
+        "spectrum",
+        "esim",
+        "roaming",
+        "mvno",
+        "freenet"
+      ],
+      "knoten_tags": [
+        "Telekommunikation",
+        "Telecommunications"
+      ],
+      "einordnung": {
+        "kunden": [
+          "glasfaser-ftth",
+          "breitbandausbau",
+          "5g-mobilfunk",
+          "telekommunikationsgesetz",
+          "vergleichsportale"
+        ],
+        "mittler": [
+          "direktvertrieb",
+          "ranger",
+          "vergleichsportale",
+          "check24",
+          "vatm",
+          "breko"
+        ],
+        "marken": [
+          "deutsche-telekom",
+          "vodafone-deutschland",
+          "telefonica-deutschland",
+          "1und1",
+          "breko",
+          "vatm",
+          "m-net"
+        ]
+      },
+      "ausschluss": [
+        "baskets",
+        "dome"
+      ],
+      "standard_knoten": [
+        "bundesnetzagentur",
+        "breitbandausbau"
+      ],
+      "knoten_stop": [
+        "telekommunikation",
+        "telecommunications",
+        "netz",
+        "network"
+      ],
+      "knoten_aliase": {
+        "deutsche-telekom": [
+          "Telekom",
+          "Telekom Deutschland",
+          "T-Mobile"
+        ],
+        "telefonica-deutschland": [
+          "Telefónica",
+          "Telefonica",
+          "O2",
+          "o2"
+        ],
+        "vodafone-deutschland": [
+          "Vodafone"
+        ],
+        "1und1": [
+          "1&1",
+          "1 und 1"
+        ],
+        "glasfaser-ftth": [
+          "Glasfaser",
+          "fibre",
+          "fiber",
+          "FTTH"
+        ],
+        "5g-mobilfunk": [
+          "5G",
+          "Mobilfunk"
+        ],
+        "bundesnetzagentur": [
+          "Netzagentur",
+          "Bundesnetzagentur"
+        ],
+        "breitbandausbau": [
+          "Breitband",
+          "Breitbandausbau",
+          "broadband"
+        ],
+        "m-net": [
+          "M-net"
+        ]
+      },
+      "kontext_knoten": [
+        "extra-8",
+        "extra-14",
+        "deutsche-telekom",
+        "telefonica-deutschland"
+      ]
+    },
+    "versicherung": {
+      "slug": {
+        "de": "versicherung",
+        "en": "insurance"
+      },
+      "name": {
+        "de": "Versicherung",
+        "en": "Insurance"
+      },
+      "suchen": {
+        "de": [
+          "Versicherung OR Versicherer OR Versicherungstarif",
+          "BaFin Versicherung OR Versicherungsaufsicht",
+          "Versicherungsmakler OR Versicherungsvermittler OR Provision Versicherung",
+          "Kfz-Versicherung OR Autoversicherung OR Wohngebäudeversicherung",
+          "PKV OR private Krankenversicherung",
+          "betriebliche Altersversorgung OR bAV OR Lebensversicherung OR Altersvorsorgedepot"
+        ],
+        "en": [
+          "insurance Germany OR German insurers",
+          "BaFin insurance OR insurance regulation Europe",
+          "insurance broker Germany OR insurance distribution directive",
+          "car insurance Germany OR motor insurance",
+          "private health insurance Germany OR occupational pension Germany"
+        ]
+      },
+      "pflicht": [
+        "versicher",
+        "insur",
+        "bafin",
+        "makler",
+        "broker",
+        "vermittler",
+        "pkv",
+        "bav",
+        "betriebliche altersversorgung",
+        "occupational pension",
+        "rückversicher",
+        "rueckversicher",
+        "reinsur",
+        "police",
+        "assekuranz",
+        "allianz",
+        "munich re",
+        "huk",
+        "debeka",
+        "ergo",
+        "talanx",
+        "altersvorsorgedepot"
+      ],
+      "knoten_tags": [
+        "Versicherung",
+        "Insurance"
+      ],
+      "einordnung": {
+        "kunden": [
+          "kfz-versicherung",
+          "private-krankenversicherung",
+          "betriebliche-altersversorgung",
+          "versicherungsvertragsgesetz",
+          "vergleichsportale"
+        ],
+        "mittler": [
+          "versicherungsvermittler",
+          "bvk-vermittlerverband",
+          "afw-bundesverband",
+          "idd-versicherungsvertrieb",
+          "bafin"
+        ],
+        "marken": [
+          "allianz",
+          "munich-re",
+          "axa-deutschland",
+          "huk-coburg",
+          "debeka",
+          "gdv",
+          "bafin"
+        ]
+      },
+      "ausschluss": [
+        "ohne versicherung",
+        "ohne führerschein",
+        "unfall in frankreich",
+        "mutterkühe",
+        "gibt ihr schuld",
+        "depot-versicherung"
+      ],
+      "standard_knoten": [
+        "gdv",
+        "bafin"
+      ],
+      "knoten_stop": [
+        "versicherung",
+        "insurance",
+        "versicherer",
+        "insurer",
+        "insurers"
+      ],
+      "knoten_aliase": {
+        "private-krankenversicherung": [
+          "PKV",
+          "private Krankenversicherung",
+          "Privatversicherte"
+        ],
+        "betriebliche-altersversorgung": [
+          "bAV",
+          "betriebliche Altersversorgung",
+          "Betriebsrente",
+          "Betriebsrenten"
+        ],
+        "kfz-versicherung": [
+          "Kfz-Versicherung",
+          "Autoversicherung",
+          "Kfz-Versicherer"
+        ],
+        "munich-re": [
+          "Munich Re",
+          "Münchener Rück"
+        ],
+        "allianz": [
+          "Allianz"
+        ],
+        "huk-coburg": [
+          "HUK",
+          "HUK-Coburg"
+        ],
+        "debeka": [
+          "Debeka"
+        ],
+        "axa-deutschland": [
+          "AXA"
+        ],
+        "bafin": [
+          "BaFin"
+        ],
+        "gdv": [
+          "GDV"
+        ],
+        "versicherungsvermittler": [
+          "Makler",
+          "Versicherungsmakler",
+          "Vermittler",
+          "Versicherungsvermittler"
+        ],
+        "idd-versicherungsvertrieb": [
+          "IDD"
+        ]
+      },
+      "kontext_knoten": []
+    }
+  },
+  "ausschluss": [
+    "anzeige",
+    "sponsored",
+    "gewinnspiel",
+    "gutschein",
+    "rabattcode",
+    "deal des tages",
+    "im angebot",
+    "coupon",
+    "promo code",
+    "horoskop",
+    "aktie news",
+    "aktie:",
+    "aktie im",
+    "charttechnik",
+    "kaufsignal",
+    "kursrallye",
+    "turbo long",
+    "turbo short",
+    "im labor",
+    "leak",
+    "geekbench",
+    "vorgestellt",
+    "smartphone",
+    "galaxy",
+    "xiaomi",
+    "oneplus",
+    "pixel",
+    "tablet",
+    "livestre",
+    "baskets",
+    "weihnachtsgrüße",
+    "öffnungszeiten",
+    "basketball"
+  ],
+  "zielgruppen": {
+    "kunden": {
+      "slug": {
+        "de": "kunden",
+        "en": "customers"
+      },
+      "keywords": {
+        "de": [
+          "tarif*",
+          "wechsel*",
+          "preis*",
+          "kosten",
+          "beitrag",
+          "beiträge",
+          "beitragserhöhung",
+          "erhöhung",
+          "verbraucher*",
+          "rechte",
+          "kündig*",
+          "rechnung",
+          "haushalte",
+          "mieter*",
+          "sparen",
+          "erstattung",
+          "urteil",
+          "bgh",
+          "entschaedigung",
+          "entschädigung",
+          "vertrag*",
+          "kund*",
+          "zahlen",
+          "teurer",
+          "teure",
+          "günstiger",
+          "guenstiger",
+          "sinkt",
+          "sinken",
+          "steigt",
+          "steigen",
+          "erhöhung",
+          "erhoehung",
+          "haushalt*",
+          "kosten senken",
+          "sparen",
+          "spar*",
+          "was sich",
+          "bedeutet"
+        ],
+        "en": [
+          "tariff*",
+          "price*",
+          "cost*",
+          "switch*",
+          "consumer*",
+          "rights",
+          "bill*",
+          "household*",
+          "customer*",
+          "refund",
+          "ruling",
+          "contract*",
+          "premium*",
+          "pay",
+          "cheaper",
+          "rise",
+          "rises",
+          "increase*",
+          "saving*",
+          "save"
+        ]
+      }
+    },
+    "mittler": {
+      "slug": {
+        "de": "mittler",
+        "en": "advisors"
+      },
+      "keywords": {
+        "de": [
+          "regulierung",
+          "regulier*",
+          "vertrieb*",
+          "provision*",
+          "vermittler*",
+          "makler*",
+          "beratung",
+          "berater*",
+          "idd",
+          "bafin",
+          "bundesnetzagentur",
+          "gesetz*",
+          "pflicht*",
+          "aufsicht",
+          "richtlinie",
+          "verordnung",
+          "compliance",
+          "weiterbildung",
+          "strukturvertrieb",
+          "handelsvertreter*",
+          "wechselrecht",
+          "widerruf",
+          "gericht",
+          "bgh",
+          "olg",
+          "urteil"
+        ],
+        "en": [
+          "regulat*",
+          "distribution",
+          "commission*",
+          "broker*",
+          "intermediar*",
+          "adviser*",
+          "advisor*",
+          "idd",
+          "bafin",
+          "law",
+          "directive",
+          "compliance",
+          "supervision",
+          "rules"
+        ]
+      }
+    },
+    "marken": {
+      "slug": {
+        "de": "marken",
+        "en": "brands"
+      },
+      "keywords": {
+        "de": [
+          "wettbewerb*",
+          "übernahme",
+          "uebernahme",
+          "übernimmt",
+          "fusion*",
+          "positionierung",
+          "kampagne*",
+          "marke*",
+          "marktanteil*",
+          "strategie*",
+          "konkurren*",
+          "börse*",
+          "aktie*",
+          "umsatz",
+          "gewinn",
+          "partnerschaft",
+          "kooperation",
+          "investor*",
+          "ceo",
+          "vorstand*",
+          "vertrag mit",
+          "kooper*",
+          "joint venture",
+          "prognose",
+          "launch",
+          "startet",
+          "stellt vor",
+          "kündigt an",
+          "plant",
+          "modernisiert",
+          "baut"
+        ],
+        "en": [
+          "competit*",
+          "acquisition",
+          "acquire*",
+          "takeover",
+          "merger*",
+          "positioning",
+          "campaign*",
+          "brand*",
+          "market share",
+          "strateg*",
+          "shares",
+          "revenue",
+          "profit",
+          "partnership",
+          "investor*",
+          "ceo",
+          "deal",
+          "upgrade*",
+          "launch*",
+          "plans",
+          "trial"
+        ]
+      }
+    }
+  },
+  "quelle_nur_mit_bezug": {
+    "vodafone live": [
+      "vodafone"
+    ],
+    "1&1": [
+      "1&1",
+      "1und1",
+      "mobilfunk",
+      "glasfaser",
+      "dsl",
+      "tarif",
+      "internet"
+    ],
+    "vodafone": [
+      "vodafone"
+    ]
+  },
+  "rauschen": [
+    "aktie",
+    "aktien",
+    "börse",
+    "anleger",
+    "charttechnik",
+    "kursziel"
+  ],
+  "quellen_ausschluss": [
+    "Anwalt.de",
+    "Hassan KOHEN",
+    "Presseportal",
+    "openPR.de",
+    "PresseBox"
+  ]
+}

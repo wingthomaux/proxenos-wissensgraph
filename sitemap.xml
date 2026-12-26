@@ -3177,6 +3177,238 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://x.interaktivierung.net/k/netzentgelte</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/netzentgelte"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/netzentgelte"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/strompreis</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/strompreis"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/strompreis"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/gaspreis</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/gaspreis"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/gaspreis"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/eeg-erneuerbare-energien-gesetz</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/eeg-erneuerbare-energien-gesetz"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/eeg-erneuerbare-energien-gesetz"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/ppa-stromliefervertrag</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/ppa-stromliefervertrag"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/ppa-stromliefervertrag"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/deutsche-telekom</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/deutsche-telekom"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/deutsche-telekom"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/vodafone-deutschland</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/vodafone-deutschland"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/vodafone-deutschland"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/telefonica-deutschland</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/telefonica-deutschland"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/telefonica-deutschland"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/1und1</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/1und1"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/1und1"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/glasfaser-ftth</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/glasfaser-ftth"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/glasfaser-ftth"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/5g-mobilfunk</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/5g-mobilfunk"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/5g-mobilfunk"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/breitbandausbau</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/breitbandausbau"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/breitbandausbau"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/telekommunikationsgesetz</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/telekommunikationsgesetz"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/telekommunikationsgesetz"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/breko</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/breko"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/breko"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/vatm</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/vatm"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/vatm"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/bafin</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/bafin"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/bafin"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/gdv</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/gdv"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/gdv"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/allianz</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/allianz"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/allianz"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/munich-re</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/munich-re"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/munich-re"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/axa-deutschland</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/axa-deutschland"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/axa-deutschland"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/huk-coburg</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/huk-coburg"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/huk-coburg"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/debeka</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/debeka"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/debeka"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/bvk-vermittlerverband</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/bvk-vermittlerverband"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/bvk-vermittlerverband"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/afw-bundesverband</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/afw-bundesverband"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/afw-bundesverband"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/idd-versicherungsvertrieb</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/idd-versicherungsvertrieb"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/idd-versicherungsvertrieb"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/versicherungsvermittler</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/versicherungsvermittler"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/versicherungsvermittler"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/private-krankenversicherung</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/private-krankenversicherung"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/private-krankenversicherung"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/betriebliche-altersversorgung</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/betriebliche-altersversorgung"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/betriebliche-altersversorgung"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/kfz-versicherung</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/kfz-versicherung"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/kfz-versicherung"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://x.interaktivierung.net/en/k/portal-maenner</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/portal-maenner"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/portal-maenner"/>
@@ -6300,6 +6532,238 @@
     <loc>https://x.interaktivierung.net/en/k/w-edwards-deming</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/w-edwards-deming"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/w-edwards-deming"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/netzentgelte</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/netzentgelte"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/netzentgelte"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/strompreis</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/strompreis"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/strompreis"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/gaspreis</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/gaspreis"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/gaspreis"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/eeg-erneuerbare-energien-gesetz</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/eeg-erneuerbare-energien-gesetz"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/eeg-erneuerbare-energien-gesetz"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/ppa-stromliefervertrag</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/ppa-stromliefervertrag"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/ppa-stromliefervertrag"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/deutsche-telekom</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/deutsche-telekom"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/deutsche-telekom"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/vodafone-deutschland</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/vodafone-deutschland"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/vodafone-deutschland"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/telefonica-deutschland</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/telefonica-deutschland"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/telefonica-deutschland"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/1und1</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/1und1"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/1und1"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/glasfaser-ftth</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/glasfaser-ftth"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/glasfaser-ftth"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/5g-mobilfunk</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/5g-mobilfunk"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/5g-mobilfunk"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/breitbandausbau</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/breitbandausbau"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/breitbandausbau"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/telekommunikationsgesetz</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/telekommunikationsgesetz"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/telekommunikationsgesetz"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/breko</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/breko"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/breko"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/vatm</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/vatm"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/vatm"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/bafin</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/bafin"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/bafin"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/gdv</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/gdv"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/gdv"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/allianz</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/allianz"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/allianz"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/munich-re</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/munich-re"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/munich-re"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/axa-deutschland</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/axa-deutschland"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/axa-deutschland"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/huk-coburg</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/huk-coburg"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/huk-coburg"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/debeka</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/debeka"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/debeka"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/bvk-vermittlerverband</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/bvk-vermittlerverband"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/bvk-vermittlerverband"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/afw-bundesverband</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/afw-bundesverband"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/afw-bundesverband"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/idd-versicherungsvertrieb</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/idd-versicherungsvertrieb"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/idd-versicherungsvertrieb"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/versicherungsvermittler</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/versicherungsvermittler"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/versicherungsvermittler"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/private-krankenversicherung</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/private-krankenversicherung"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/private-krankenversicherung"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/betriebliche-altersversorgung</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/betriebliche-altersversorgung"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/betriebliche-altersversorgung"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/kfz-versicherung</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/kfz-versicherung"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/kfz-versicherung"/>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
