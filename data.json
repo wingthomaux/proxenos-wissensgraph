@@ -4905,9 +4905,10 @@
       "Medien",
       "USA",
       "Global",
-      "US-Medienkonzerne"
+      "US-Medienkonzerne",
+      "Access-Beteiligungen"
     ],
-    "desc": "Internationale Industrie- und Investmentholding, 1986 von Len Blavatnik gegründet, mit Schwerpunkten in Industrie, Medien, Technologie und Immobilien. Zu den Beteiligungen zählen Warner Music Group, der Sport-Streamingdienst DAZN und das Filmstudio A24. CEO ist Lincoln Benet. Über die Tochter AI Media Investments übernimmt Access einen Anteil von 33,3 Prozent der Stimmrechte an der Versant Media Group, ohne operative Rolle.",
+    "desc": "Internationale Industrie- und Investmentholding, 1986 von Len Blavatnik gegründet, mit Schwerpunkten in Industrie, Medien, Technologie und Immobilien. Zu den Beteiligungen zählen Warner Music Group, der Sport-Streamingdienst DAZN und das Filmstudio A24. CEO ist Lincoln Benet. Über die Tochter AI Media Investments übernimmt Access einen Anteil von 33,3 Prozent der Stimmrechte an der Versant Media Group, ohne operative Rolle. Weitere wesentliche Beteiligungen sind LyondellBasell, bei der Access größter Aktionär ist, und DigitalOcean.",
     "url": "https://www.accessindustries.com/"
   },
   {
@@ -4978,9 +4979,11 @@
       "Medien",
       "USA",
       "Global",
-      "US-Medienkonzerne"
+      "US-Medienkonzerne",
+      "Access-Beteiligungen",
+      "Blavatnik Family Foundation"
     ],
-    "desc": "Gründer von Access Industries, einer internationalen Industrie- und Investmentholding mit Beteiligungen unter anderem an Warner Music Group, DAZN und A24. Im Dezember 2026 vereinbarte seine Gesellschaft AI Media Investments den Kauf des Versant-Anteils von Brian Roberts; nach Abschluss soll sie 33,3 Prozent der Stimmrechte an der Versant Media Group halten.",
+    "desc": "Gründer von Access Industries, einer internationalen Industrie- und Investmentholding mit Beteiligungen unter anderem an Warner Music Group, DAZN und A24. Im Dezember 2026 vereinbarte seine Gesellschaft AI Media Investments den Kauf des Versant-Anteils von Brian Roberts; nach Abschluss soll sie 33,3 Prozent der Stimmrechte an der Versant Media Group halten. Er ist außerdem Gründer der Blavatnik Family Foundation.",
     "url": "https://www.accessindustries.com/leadership/"
   },
   {
@@ -4995,5 +4998,232 @@
     ],
     "desc": "Chief Executive Officer von Access Industries, der von Len Blavatnik gegründeten Industrie- und Investmentholding.",
     "url": "https://www.accessindustries.com/leadership/"
+  },
+  {
+    "id": "warner-music-group",
+    "title": "Warner Music Group",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Medien",
+      "Business",
+      "USA",
+      "Global",
+      "Access-Beteiligungen",
+      "Warner Music"
+    ],
+    "desc": "Warner Music Group Corp. (Nasdaq: WMG) ist eines der drei großen Musikunternehmen weltweit, mit Tonträgerlabels wie Atlantic, Warner Records und Warner Music und dem Musikverlag Warner Chappell Music. Access Industries übernahm das Unternehmen 2011 und hält laut Geschäftsbericht 2026 sämtliche Class-B-Aktien, was rund 98 Prozent der Stimmrechte und etwa 71 Prozent des wirtschaftlichen Anteils entspricht. CEO ist Robert Kyncl, amtierender CFO ist Lou Dickler; Chairman des Board of Directors ist Michael Lynton, Vice Chairman ist Len Blavatnik.",
+    "url": "https://www.wmg.com/"
+  },
+  {
+    "id": "robert-kyncl",
+    "title": "Robert Kyncl",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Medien",
+      "Access-Beteiligungen",
+      "Warner Music"
+    ],
+    "desc": "Chief Executive Officer der Warner Music Group, die mehrheitlich von Access Industries kontrolliert wird. Er gehört außerdem dem Board of Directors des Unternehmens an.",
+    "url": "https://www.wmg.com/leadership"
+  },
+  {
+    "id": "lou-dickler",
+    "title": "Lou Dickler",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Finanz",
+      "Access-Beteiligungen",
+      "Warner Music"
+    ],
+    "desc": "Amtierender Chief Financial Officer (Acting CFO) der Warner Music Group, einer Mehrheitsbeteiligung von Access Industries.",
+    "url": "https://www.wmg.com/leadership"
+  },
+  {
+    "id": "michael-lynton",
+    "title": "Michael Lynton",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Medien",
+      "Access-Beteiligungen",
+      "Warner Music"
+    ],
+    "desc": "Chairman des Board of Directors der Warner Music Group seit Februar 2019. Er ist außerdem Chairman des Verwaltungsrats von Snap Inc.",
+    "url": "https://investors.wmg.com/"
+  },
+  {
+    "id": "lyondellbasell",
+    "title": "LyondellBasell",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Business",
+      "Global",
+      "Access-Beteiligungen",
+      "LyondellBasell"
+    ],
+    "desc": "LyondellBasell Industries N.V. (NYSE: LYB) ist ein internationaler Chemiekonzern und einer der weltweit größten Hersteller von Kunststoffen wie Polyethylen und Polypropylen. Das Unternehmen entstand 2007 aus der Übernahme von Lyondell durch Basell, das Access Industries 2005 erworben hatte. Access Industries ist mit rund 19,6 Prozent der Aktien (Stand November 2026) größter Aktionär. CEO ist Peter Vanacker, CFO ist Agustin Izquierdo, Vorsitzender des Verwaltungsrats ist Jacques Aigrain.",
+    "url": "https://www.lyondellbasell.com/"
+  },
+  {
+    "id": "peter-vanacker",
+    "title": "Peter Vanacker",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Access-Beteiligungen",
+      "LyondellBasell"
+    ],
+    "desc": "Chief Executive Officer von LyondellBasell und Mitglied des Verwaltungsrats. Größter Aktionär des Chemiekonzerns ist Access Industries.",
+    "url": "https://www.lyondellbasell.com/en/who-we-are/leadership/executive-committee-and-board/"
+  },
+  {
+    "id": "agustin-izquierdo",
+    "title": "Agustin Izquierdo",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Finanz",
+      "Access-Beteiligungen",
+      "LyondellBasell"
+    ],
+    "desc": "Executive Vice President und Chief Financial Officer von LyondellBasell. Er verantwortet unter anderem Steuern, Investor Relations, Rechnungswesen, Treasury, Corporate Development und Risikomanagement.",
+    "url": "https://www.lyondellbasell.com/en/who-we-are/leadership/executive-committee-and-board/agustin-izquierdo/"
+  },
+  {
+    "id": "jacques-aigrain",
+    "title": "Jacques Aigrain",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Access-Beteiligungen",
+      "LyondellBasell"
+    ],
+    "desc": "Unabhängiger Vorsitzender des Verwaltungsrats (Chair of the Board) von LyondellBasell, dessen größter Aktionär Access Industries ist.",
+    "url": "https://www.lyondellbasell.com/en/who-we-are/leadership/executive-committee-and-board/"
+  },
+  {
+    "id": "dazn",
+    "title": "DAZN",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Medien",
+      "Business",
+      "Global",
+      "Access-Beteiligungen",
+      "DAZN"
+    ],
+    "desc": "DAZN ist ein globaler Sport-Streamingdienst der DAZN Group mit Sitz in London, der Live-Sport und Sportinhalte in mehr als 200 Märkten anbietet. Die Gruppe ging aus der Perform Group hervor und gehört mehrheitlich Access Industries. CEO ist Shay Segev, CFO ist seit September 2026 Alex Gersh.",
+    "url": "https://dazngroup.com/"
+  },
+  {
+    "id": "shay-segev",
+    "title": "Shay Segev",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Medien",
+      "Access-Beteiligungen",
+      "DAZN"
+    ],
+    "desc": "Chief Executive Officer der DAZN Group, des Sport-Streamingunternehmens, das mehrheitlich zu Access Industries gehört.",
+    "url": "https://dazngroup.com/press-room/dazn-strengthens-leadership-team-to-accelerate-profitable-growth/"
+  },
+  {
+    "id": "alex-gersh",
+    "title": "Alex Gersh",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Finanz",
+      "Access-Beteiligungen",
+      "DAZN"
+    ],
+    "desc": "Chief Financial Officer von DAZN seit September 2026, zuständig für Finanzstrategie, Kapitalallokation und Konzernsteuerung. Zuvor war er CFO von Sportradar sowie von Betfair und Paddy Power Betfair.",
+    "url": "https://dazngroup.com/press-room/dazn-strengthens-leadership-team-to-accelerate-profitable-growth/"
+  },
+  {
+    "id": "digitalocean",
+    "title": "DigitalOcean",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Technologie",
+      "Cloud",
+      "Business",
+      "USA",
+      "Access-Beteiligungen",
+      "DigitalOcean"
+    ],
+    "desc": "DigitalOcean Holdings, Inc. (NYSE: DOCN) ist ein US-amerikanischer Cloud-Anbieter, der sich als KI-native Cloud für Inferenz- und Agenten-Workloads positioniert und sich vor allem an Entwickler, Start-ups und kleinere Unternehmen richtet. Access Industries ist größter Aktionär mit rund 15,9 Prozent der Aktien (Stand August 2026). CEO ist Paddy Srinivasan, CFO ist Matt Steinfort.",
+    "url": "https://www.digitalocean.com/"
+  },
+  {
+    "id": "paddy-srinivasan",
+    "title": "Paddy Srinivasan",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Technologie",
+      "Cloud",
+      "Access-Beteiligungen",
+      "DigitalOcean"
+    ],
+    "desc": "Chief Executive Officer von DigitalOcean. Vor seinem Wechsel zu DigitalOcean war er CEO des Softwareunternehmens GoTo und hatte Führungspositionen bei Microsoft, Amazon und Oracle inne.",
+    "url": "https://www.digitalocean.com/about/leadership"
+  },
+  {
+    "id": "matt-steinfort",
+    "title": "Matt Steinfort",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Finanz",
+      "Technologie",
+      "Access-Beteiligungen",
+      "DigitalOcean"
+    ],
+    "desc": "Chief Financial Officer von DigitalOcean, verantwortlich für die weltweite Finanzorganisation des Cloud-Anbieters. Zuvor war er CFO von Zayo Group.",
+    "url": "https://www.digitalocean.com/about/leadership"
+  },
+  {
+    "id": "blavatnik-family-foundation",
+    "title": "Blavatnik Family Foundation",
+    "tags": [
+      "Thema",
+      "Wissen",
+      "Wissenschaft",
+      "Global",
+      "USA",
+      "Access-Beteiligungen",
+      "Blavatnik Family Foundation"
+    ],
+    "desc": "Private gemeinnützige Stiftung (501(c)(3)) der Familie Blavatnik, die Wissenschaft, Bildung, Kunst und Kultur sowie jüdische Geschichte fördert. Nach eigenen Angaben hat sie im vergangenen Jahrzehnt mehr als 1,5 Milliarden US-Dollar an über 300 Institutionen und Organisationen gegeben; zu ihren Programmen gehören die Blavatnik Awards for Young Scientists. Gründer ist Sir Leonard Blavatnik, Co-Chair ist Lady Emily Blavatnik.",
+    "url": "https://blavatnikfoundation.org/"
+  },
+  {
+    "id": "emily-blavatnik",
+    "title": "Lady Emily Blavatnik",
+    "tags": [
+      "Person",
+      "Access-Beteiligungen",
+      "Blavatnik Family Foundation"
+    ],
+    "desc": "Co-Chair der Blavatnik Family Foundation. Sie engagiert sich als Mäzenin für Kulturinstitutionen wie das New York City Ballet, Alvin Ailey, American Ballet Theatre und Carnegie Hall sowie für soziale Projekte.",
+    "url": "https://blavatnikfoundation.org/about-us/"
   }
 ]
