@@ -181,11 +181,11 @@ def advisor_registration(lang, content):
     href = ("https://www.proxenos.com/berater?utm_source=x-interaktivierung&amp;utm_medium=website"
             "&amp;utm_campaign=berater-rekrutierung-twi-2026&amp;utm_content=" + content)
     if lang == "de":
-        text = (f'Möchten Sie <a href="/k/versicherungsvermittler">Berater</a> werden? '
+        text = (f'Möchten Sie <a href="https://www.b2badgen.com/smarttech/funktionen/freie-handelsvertreter">Berater</a> werden? '
                 f'Registrieren Sie sich kostenfrei bei <a href="{href}">Proxenos</a>')
         label = "Berater werden"
     else:
-        text = (f'Want to become an <a href="/en/k/versicherungsvermittler">advisor</a>? '
+        text = (f'Want to become an <a href="https://www.b2badgen.com/smarttech/en/functions/freie-handelsvertreter">advisor</a>? '
                 f'Register for free with <a href="{href}">Proxenos</a>')
         label = "Become an advisor"
     return (f'<p class="advisor-registration" id="advisor-registration" aria-label="{label}" '
