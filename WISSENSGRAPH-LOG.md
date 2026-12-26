@@ -2,6 +2,27 @@
 
 Fortschrittslog der täglichen Erweiterung des öffentlichen Wissensgraphs x.interaktivierung.net und der verknüpften Portale. Neueste Einträge oben.
 
+## 2026-12-26 – Internationale Premium-Business-Medien, Systemdynamik/Lean/Deming, Europa-Deeplinks & Aktueller Kontext
+
+### Hinzugefügt (DE und EN, gleiche IDs)
+- Internationale Premium-Business-Medien: **The Economist** (`the-economist`), **Financial Times** (`financial-times`), **The Wall Street Journal (WSJ)** (`wall-street-journal`), **Forbes** (`forbes`), **Harvard Business Review (HBR)** (`harvard-business-review`).
+- Systemdenken, Management & Qualität: **Donella Meadows (Systemdynamik)** (`donella-meadows`), **Lean Management & Kaizen (Taiichi Ohno)** (`lean-kaizen-ohno`), **W. Edwards Deming (PDCA & Qualität)** (`w-edwards-deming`).
+
+### Qualitätsverbesserungen
+- Alle 15 Länderknoten (`country-*`) sowie `place-berlin` und `place-luxembourg` von der Startseite `europa.interaktivierung.net/` auf ihre konkreten Länder- bzw. Hauptstadtseiten (DE `/laender/…` bzw. `/hauptstaedte/…`, EN `/en/countries/…` bzw. `/en/capitals/…`) umgestellt.
+- Knotenseiten, Übersichten und `sitemap.xml` mit `python3 scripts/build-nodes.py --lastmod 2026-12-26` neu erzeugt.
+- Bestand vorher: 383 Knoten. Bestand nachher: 391 Knoten (DE und EN, strikt synchron).
+
+### Aktueller Kontext (`zeitung/aktueller-kontext.json`, getrennt vom Graph)
+- Neu angelegt zur Vorbereitung der Online-Zeitung (Start 1.1.2027), strikt getrennt von Graph, Generator und Sitemap.
+- **Google News („Aktueller Kontext“):** 8 Einträge (CNBC, WELT/Business Insider, Bloomberg, Computer Weekly/Business Insider, DIE ZEIT/FAZ, OpenAI/tagesschau.de, ZDFheute/Spiegel, Handelsblatt), jeweils mit 1–3 Graph-Knoten verknüpft, ohne Tracking-Links.
+- **X-Kontext (`@erloesung`):** 5 Einträge aus den letzten 7 Tagen (Skydance/Oracle, Tech Stack, KI-Medienwandel, EU AI Gigafactories, Go-To-Market Academy), mit Permalink und bereinigten Direktlinks.
+
+### Nächster Plan & verbleibende Lücken
+- Thematische Vertiefung: Behavioral Finance (Richard Thaler, Robert Shiller), Kybernetik (Norbert Wiener, Stafford Beer), Kanban/Lean-Vertiefung sowie Philosophie-Vertiefung (Karl Popper, Stoizismus/Marc Aurel, Immanuel Kant).
+- Ausgewählte öffentlich bekannte Chefredaktionen/Herausgeber der Business-Medien (nur öffentlich belegbare Fakten) sowie Konkretisierung dünner Beschreibungen und Verknüpfung mit `maenner-leseraum` bei Bedarf.
+- Frauen-Portal (`frauen-welten-leseraum`) bleibt pausiert, solange die Live-Auslieferung nicht wieder mit 200 antwortet.
+
 ## 2026-12-25 – B2B-Unternehmen, Datenanbieter, Events und Medien
 
 ### Hinzugefügt (DE und EN, gleiche IDs)

@@ -455,7 +455,7 @@
       "Ort"
     ],
     "desc": "Standort oder Bezugsort.",
-    "url": "https://europa.interaktivierung.net/"
+    "url": "https://europa.interaktivierung.net/hauptstaedte/lu/luxembourg-city/"
   },
   {
     "id": "place-berlin",
@@ -464,7 +464,7 @@
       "Ort"
     ],
     "desc": "Standort oder Bezugsort.",
-    "url": "https://europa.interaktivierung.net/"
+    "url": "https://europa.interaktivierung.net/hauptstaedte/de/berlin/"
   },
   {
     "id": "place-frankfurt",
@@ -492,7 +492,7 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/"
+    "url": "https://europa.interaktivierung.net/laender/de/"
   },
   {
     "id": "country-frankreich",
@@ -502,7 +502,7 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/"
+    "url": "https://europa.interaktivierung.net/laender/fr/"
   },
   {
     "id": "country-italien",
@@ -512,7 +512,7 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/"
+    "url": "https://europa.interaktivierung.net/laender/it/"
   },
   {
     "id": "country-spanien",
@@ -522,7 +522,7 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/"
+    "url": "https://europa.interaktivierung.net/laender/es/"
   },
   {
     "id": "country-polen",
@@ -532,7 +532,7 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/"
+    "url": "https://europa.interaktivierung.net/laender/pl/"
   },
   {
     "id": "country-niederlande",
@@ -542,7 +542,7 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/"
+    "url": "https://europa.interaktivierung.net/laender/nl/"
   },
   {
     "id": "country-schweden",
@@ -552,7 +552,7 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/"
+    "url": "https://europa.interaktivierung.net/laender/se/"
   },
   {
     "id": "country-finnland",
@@ -562,7 +562,7 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/"
+    "url": "https://europa.interaktivierung.net/laender/fi/"
   },
   {
     "id": "country-portugal",
@@ -572,7 +572,7 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/"
+    "url": "https://europa.interaktivierung.net/laender/pt/"
   },
   {
     "id": "country-griechenland",
@@ -582,7 +582,7 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/"
+    "url": "https://europa.interaktivierung.net/laender/gr/"
   },
   {
     "id": "country-tschechien",
@@ -592,7 +592,7 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/"
+    "url": "https://europa.interaktivierung.net/laender/cz/"
   },
   {
     "id": "country-oesterreich",
@@ -602,7 +602,7 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/"
+    "url": "https://europa.interaktivierung.net/laender/at/"
   },
   {
     "id": "country-schweiz",
@@ -612,7 +612,7 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/"
+    "url": "https://europa.interaktivierung.net/laender/ch/"
   },
   {
     "id": "country-belgien",
@@ -622,7 +622,7 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/"
+    "url": "https://europa.interaktivierung.net/laender/be/"
   },
   {
     "id": "country-daenemark",
@@ -632,7 +632,7 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/"
+    "url": "https://europa.interaktivierung.net/laender/dk/"
   },
   {
     "id": "x-euaigf",
@@ -4373,5 +4373,124 @@
     ],
     "desc": "nLighten ist ein Betreiber von Edge-Rechenzentren in Europa. Die Plattform umfasst mehr als 30 Edge-Rechenzentren in sieben europäischen Ländern und bietet Colocation, Konnektivität und Infrastruktur für Unternehmen, Cloud-Anbieter und KI-Anwendungen nahe an Nutzern und Datenquellen.",
     "url": "https://www.nlighten.com/"
+  },
+  {
+    "id": "the-economist",
+    "title": "The Economist",
+    "tags": [
+      "Thema",
+      "Medien",
+      "Business",
+      "Finanz",
+      "Entscheider",
+      "Premium-Medien",
+      "Global"
+    ],
+    "desc": "Britisches Wochenmagazin für Weltwirtschaft, internationale Politik, Finanzen und Technologie (gegründet 1843 in London). Weltweite Referenzlektüre für Vorstände, Investoren und politische Entscheider.",
+    "url": "https://www.economist.com/"
+  },
+  {
+    "id": "financial-times",
+    "title": "Financial Times",
+    "tags": [
+      "Thema",
+      "Medien",
+      "Business",
+      "Finanz",
+      "Entscheider",
+      "Premium-Medien",
+      "Global"
+    ],
+    "desc": "Internationale Wirtschafts- und Finanzzeitung mit Sitz in London (seit 1888, heute Teil von Nikkei). Führendes globales Medium für Kapitalmärkte, Unternehmensstrategien, Geopolitik und B2B-Entscheider.",
+    "url": "https://www.ft.com/"
+  },
+  {
+    "id": "wall-street-journal",
+    "title": "The Wall Street Journal (WSJ)",
+    "tags": [
+      "Thema",
+      "Medien",
+      "Business",
+      "Finanz",
+      "Entscheider",
+      "Premium-Medien",
+      "Global",
+      "USA"
+    ],
+    "desc": "US-amerikanische Wirtschafts- und Finanzzeitung aus New York (Dow Jones & Company / News Corp, seit 1889). Zentrales Leitmedium für Wall Street, Unternehmensführung, Technologie und globale Märkte.",
+    "url": "https://www.wsj.com/"
+  },
+  {
+    "id": "forbes",
+    "title": "Forbes",
+    "tags": [
+      "Thema",
+      "Medien",
+      "Business",
+      "Finanz",
+      "Entscheider",
+      "Premium-Medien",
+      "Global",
+      "USA"
+    ],
+    "desc": "US-amerikanisches Wirtschaftsmagazin und digitales Medienhaus (gegründet 1917), bekannt für Berichte über Unternehmertum, Finanzen, Technologie, Leadership und internationale Unternehmens-Rankings.",
+    "url": "https://www.forbes.com/"
+  },
+  {
+    "id": "harvard-business-review",
+    "title": "Harvard Business Review (HBR)",
+    "tags": [
+      "Thema",
+      "Medien",
+      "Business",
+      "Management",
+      "Entscheider",
+      "Premium-Medien",
+      "Global",
+      "USA"
+    ],
+    "desc": "Fachmagazin für Unternehmensführung, Strategie und Organisationsentwicklung, herausgegeben von Harvard Business Publishing (seit 1922). Verbindet akademische Managementforschung mit Praxis für Führungskräfte.",
+    "url": "https://hbr.org/"
+  },
+  {
+    "id": "donella-meadows",
+    "title": "Donella Meadows (Systemdynamik)",
+    "tags": [
+      "Thema",
+      "Systeme",
+      "Denken",
+      "Wissenschaft",
+      "Entscheider"
+    ],
+    "desc": "Donella H. Meadows (1941–2001) war Umweltwissenschaftlerin und Systemanalytikerin am MIT, Hauptautorin von „Die Grenzen des Wachstums“ (1972) und Autorin von „Thinking in Systems“. Ihre zwölf Hebelpunkte (Leverage Points) beschreiben, wo Eingriffe in komplexe Systeme die größte Wirkung entfalten.",
+    "url": "https://de.wikipedia.org/wiki/Donella_Meadows"
+  },
+  {
+    "id": "lean-kaizen-ohno",
+    "title": "Lean Management & Kaizen (Taiichi Ohno)",
+    "tags": [
+      "Thema",
+      "Systeme",
+      "Management",
+      "Denken",
+      "Business",
+      "Entscheider"
+    ],
+    "desc": "Taiichi Ohno (1912–1990) entwickelte bei Toyota das Toyota-Produktionssystem (TPS), aus dem Lean Management, Just-in-Time, Kanban und kontinuierliche Verbesserung (Kaizen) hervorgingen. Leitprinzip ist die systematische Vermeidung von Verschwendung (Muda) zugunsten von Fluss und Kundennutzen.",
+    "url": "https://de.wikipedia.org/wiki/Taiichi_%C5%8Chno"
+  },
+  {
+    "id": "w-edwards-deming",
+    "title": "W. Edwards Deming (PDCA & Qualität)",
+    "tags": [
+      "Thema",
+      "Systeme",
+      "Management",
+      "Denken",
+      "Wissenschaft",
+      "Entscheider"
+    ],
+    "desc": "William Edwards Deming (1900–1993) war US-amerikanischer Statistiker und Pionier des modernen Qualitätsmanagements. Sein PDCA-Zyklus (Plan-Do-Check-Act) und sein „System of Profound Knowledge“ prägten den industriellen Aufstieg Japans sowie datengestützte Prozesssteuerung weltweit.",
+    "url": "https://de.wikipedia.org/wiki/W._Edwards_Deming"
   }
 ]
