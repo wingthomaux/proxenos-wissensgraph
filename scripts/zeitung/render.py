@@ -176,6 +176,22 @@ def meta_desc(text, limit=158):
     return cut.rstrip(",;:.") + "…"
 
 
+def advisor_registration(lang, content):
+    """Fußzeilen-Hinweis „Berater werden“ mit Kampagnen-UTM (Schema wie b2badgen.com/smarttech: utm_content = Seitentyp)."""
+    href = ("https://www.proxenos.com/berater?utm_source=x-interaktivierung&amp;utm_medium=website"
+            "&amp;utm_campaign=berater-rekrutierung-twi-2026&amp;utm_content=" + content)
+    if lang == "de":
+        text = (f'Möchten Sie <a href="/k/versicherungsvermittler">Berater</a> werden? '
+                f'Registrieren Sie sich kostenfrei bei <a href="{href}">Proxenos</a>')
+        label = "Berater werden"
+    else:
+        text = (f'Want to become an <a href="/en/k/versicherungsvermittler">advisor</a>? '
+                f'Register for free with <a href="{href}">Proxenos</a>')
+        label = "Become an advisor"
+    return (f'<p class="advisor-registration" id="advisor-registration" aria-label="{label}" '
+            f'style="flex-basis:100%;margin:.75rem 0 0">{text}</p>')
+
+
 def shell(lang, title, description, canonical, alt_de, alt_en, body, noindex=False):
     t = T[lang]
     legal = "".join(f'\n    <a href="{e(u)}">{e(x)}</a>' for u, x in t["legal"])
@@ -225,6 +241,7 @@ def shell(lang, title, description, canonical, alt_de, alt_en, body, noindex=Fal
   <p>{t['footer']} · <a href="{t['k']}">{e(t['all_nodes'])}</a> · <a href="{t['stack']}">{t['stack_label']}</a></p>
   <nav class="legal-links">{legal}
   </nav>
+  {advisor_registration(lang, 'zeitung')}
 </footer>
 </body>
 </html>
