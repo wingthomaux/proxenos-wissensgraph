@@ -22,6 +22,7 @@ import os
 import re
 import sys
 import unicodedata
+import urllib.parse
 from collections import Counter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -411,6 +412,141 @@ def sitemap(de, en, lastmod):
     return "".join(out)
 
 
+
+# --- News des Tages: Kasten oben auf den Startseiten (index.html, en/index.html) ---
+NEWS_START = "<!-- news-des-tages:start -->"
+NEWS_END = "<!-- news-des-tages:end -->"
+NEWS_LIMIT = 7
+NEWS_HOME = {"de": "index.html", "en": os.path.join("en", "index.html")}
+NEWS_TEXT = {
+    "de": {"title": "News des Tages", "x": "X-Kontext", "source": "Quelle", "post": "X-Post", "nodes": "Themen"},
+    "en": {"title": "News of the Day", "x": "X context", "source": "Source", "post": "X post", "nodes": "Topics"},
+}
+NEWS_CSS = (
+    "<style>"
+    ".news-day{max-width:1040px;margin:1.25rem auto 0;padding:0 5%}"
+    ".news-day-box{background:#fff;border:1px solid #d7dcdb;border-top:3px solid #D7B35F;border-radius:.5rem;padding:.8rem 1rem .4rem}"
+    ".news-day h2{font-size:1.15rem;margin:0 0 .4rem;color:#163243}"
+    ".news-day ol{list-style:none;margin:0;padding:0}"
+    ".news-day li{padding:.5rem 0;border-top:1px solid #eceff0}"
+    ".news-day li:first-child{border-top:0}"
+    ".news-day h3{font-size:.98rem;margin:0 0 .15rem;line-height:1.35}"
+    ".news-day h3 a{color:#254a5d;text-decoration:underline;text-underline-offset:.2em}"
+    ".news-day p{margin:0 0 .25rem;font-size:.88rem;color:#435b68;line-height:1.45}"
+    ".news-meta{font-size:.76rem;color:#5b6f7a;display:flex;flex-wrap:wrap;gap:.2rem .6rem;align-items:center}"
+    ".news-meta a{color:#254a5d}"
+    ".news-label{display:inline-block;background:#163243;color:#fff;padding:0 .35rem;border-radius:3px;font-size:.68rem;letter-spacing:.02em}"
+    ".news-chips{display:flex;flex-wrap:wrap;gap:.25rem;margin-top:.3rem}"
+    ".news-chips a{display:inline-block;background:#eef4f6;color:#254a5d;padding:.02rem .45rem;border-radius:4px;font-size:.72rem;text-decoration:none}"
+    ".news-chips a:hover{text-decoration:underline}"
+    "@media(max-width:600px){.news-day{margin-top:.9rem}.news-day-box{padding:.65rem .75rem .3rem}.news-day h2{font-size:1.05rem}}"
+    "</style>"
+)
+TRACKING_PARAM = re.compile(r"^(utm_.*|oc|ocid|gclid|fbclid|mc_cid|mc_eid|igshid|ref_src|ref|cmpid|ncid|s|t|cxt|twclid|msclkid|_ga)$", re.I)
+MONTHS_EN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+
+
+def clean_link(url):
+    """Nur http(s)-Links, ohne Tracking-Parameter."""
+    if not url or not isinstance(url, str) or not re.match(r"^https?://", url):
+        return ""
+    parts = urllib.parse.urlsplit(url.strip())
+    query = [(k, v) for k, v in urllib.parse.parse_qsl(parts.query, keep_blank_values=True) if not TRACKING_PARAM.match(k)]
+    return urllib.parse.urlunsplit((parts.scheme, parts.netloc, parts.path, urllib.parse.urlencode(query), ""))
+
+
+def news_date(entry, lang):
+    raw = entry.get("published") or ""
+    d = None
+    try:
+        dt = datetime.datetime.fromisoformat(raw.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=datetime.timezone.utc)
+        try:
+            from zoneinfo import ZoneInfo
+            dt = dt.astimezone(ZoneInfo("Europe/Berlin"))
+        except Exception:
+            pass
+        d = dt.date()
+    except ValueError:
+        try:
+            d = datetime.date.fromisoformat(entry.get("date") or "")
+        except ValueError:
+            return ""
+    if lang == "de":
+        return f"{d.day:02d}.{d.month:02d}.{d.year}"
+    return f"{d.day} {MONTHS_EN[d.month - 1]} {d.year}"
+
+
+def news_sort_key(entry):
+    return (entry.get("date") or "", entry.get("published") or "")
+
+
+def news_box(lang, entries, titles):
+    t = NEWS_TEXT[lang]
+    prefix = "/k" if lang == "de" else "/en/k"
+    items = []
+    for x in entries:
+        is_x = x.get("unterrubrik") == "X-Kontext" or str(x.get("source", "")).startswith("X ")
+        link = clean_link(x.get("post_url") if is_x and x.get("post_url") else (x.get("url") or x.get("post_url")))
+        title = x.get("title_de" if lang == "de" else "title_en") or x.get("title_de") or ""
+        text = x.get("text_de" if lang == "de" else "text_en") or x.get("text_de") or ""
+        head = (f'<a href="{e(link)}" target="_blank" rel="noopener">{e(title)}</a>' if link else e(title))
+        meta = []
+        if is_x:
+            meta.append(f'<span class="news-label">{e(t["x"])}</span>')
+        if x.get("source"):
+            meta.append(f'<span>{e(x["source"])}</span>')
+        date = news_date(x, lang)
+        if date:
+            meta.append(f'<time datetime="{e((x.get("published") or x.get("date") or ""))}">{e(date)}</time>')
+        if link:
+            label = t["post"] if is_x else t["source"]
+            meta.append(f'<a href="{e(link)}" target="_blank" rel="noopener">{e(label)} ↗</a>')
+        chips = "".join(
+            f'<a href="{prefix}/{e(nid)}">{e(titles[nid])}</a>' for nid in (x.get("nodes") or []) if nid in titles
+        )
+        chips_html = f'\n<div class="news-chips" aria-label="{e(t["nodes"])}">{chips}</div>' if chips else ""
+        items.append(
+            f'<li>\n<h3>{head}</h3>\n<p>{e(text)}</p>\n<div class="news-meta">{"".join(meta)}</div>{chips_html}\n</li>'
+        )
+    return (
+        f"{NEWS_START}\n{NEWS_CSS}\n"
+        f'<section class="news-day" aria-labelledby="news-day-title">\n<div class="news-day-box">\n'
+        f'<h2 id="news-day-title">{e(t["title"])}</h2>\n<ol>\n' + "\n".join(items) + "\n</ol>\n</div>\n</section>\n"
+        f"{NEWS_END}"
+    )
+
+
+def update_news_boxes(data):
+    path = os.path.join(ROOT, "zeitung", "aktueller-kontext.json")
+    if not os.path.exists(path):
+        print("News des Tages: zeitung/aktueller-kontext.json fehlt, Startseiten unverändert")
+        return 0
+    with open(path, encoding="utf-8") as f:
+        entries = json.load(f)
+    entries = sorted((x for x in entries if isinstance(x, dict)), key=news_sort_key, reverse=True)[:NEWS_LIMIT]
+    changed = 0
+    for lang, home in NEWS_HOME.items():
+        full = os.path.join(ROOT, home)
+        if not os.path.exists(full):
+            continue
+        with open(full, encoding="utf-8") as f:
+            page = f.read()
+        titles = {n["id"]: n["title"] for n in data[lang]}
+        box = news_box(lang, entries, titles)
+        if NEWS_START in page and NEWS_END in page:
+            new = re.sub(re.escape(NEWS_START) + r".*?" + re.escape(NEWS_END), lambda m: box, page, count=1, flags=re.S)
+        else:
+            anchor = '<main id="results">'
+            if anchor not in page:
+                print(f"News des Tages: Einfügestelle in {home} nicht gefunden")
+                continue
+            new = page.replace(anchor, box + "\n" + anchor, 1)
+        changed += write(home, new)
+    print(f"News des Tages: {len(entries)} Einträge auf den Startseiten")
+    return changed
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--lastmod", default=datetime.date.today().isoformat(), help="lastmod date for sitemap.xml (YYYY-MM-DD)")
@@ -433,6 +569,7 @@ def main():
             print(f"{cfg['dir']}: removed stale pages {removed}")
         print(f"{lang}: {len(nodes)} node pages + overview in {cfg['dir']}/")
     changed += write("sitemap.xml", sitemap(data["de"], data["en"], args.lastmod))
+    changed += update_news_boxes(data)
     # Branchenzeitungen: Einträge vorhandener Zeitungsseiten wieder anhängen (ab Start 1.1.2027)
     zr = os.path.join(ROOT, "scripts", "zeitung", "render.py")
     if os.path.exists(zr):
