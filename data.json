@@ -5,7 +5,7 @@
     "tags": [
       "Portal"
     ],
-    "desc": "Leseraum und Porträts zu Rollenbildern. Jahresauswahl 2026.",
+    "desc": "Kuratierter Leseraum und redaktionelle Porträts zu modernen männlichen Rollenbildern aus Wirtschaft, Wissenschaft, Gesellschaft und Kultur im Rahmen der Jahresauswahl 2026.",
     "url": "https://maenner.interaktivierung.net/"
   },
   {
@@ -25,7 +25,7 @@
       "AI",
       "Europa"
     ],
-    "desc": "Research Monitor zu AI Factories und Gigafactories.",
+    "desc": "Öffentlicher Research-Monitor zu europäischen AI Factories und AI Gigafactories mit strukturiertem Überblick über Standorte, Konsortien, Rechenkapazitäten und europäische KI-Infrastruktur.",
     "url": "https://euaigf.b2badgen.com/"
   },
   {
@@ -35,7 +35,7 @@
       "Portal",
       "Europa"
     ],
-    "desc": "Länderverzeichnis und Marktrecherche.",
+    "desc": "Europäisches Länder- und Hauptstadtverzeichnis für strukturierte Marktrecherche, Standortvergleiche und wirtschaftliche Einordnung ausgewählter Märkte in Europa.",
     "url": "https://europa.interaktivierung.net/"
   },
   {
@@ -44,7 +44,7 @@
     "tags": [
       "Portal"
     ],
-    "desc": "Bestehender Graph mit ca. 8.900 Knoten.",
+    "desc": "Bestehender öffentlicher Wissensgraph mit rund 8.900 vernetzten Knoten zu Unternehmen, Technologien, Branchen und Themen als Referenzbasis für strukturierte Recherche.",
     "url": "https://wissen.b2badgen.com/"
   },
   {
@@ -53,7 +53,7 @@
     "tags": [
       "Portal"
     ],
-    "desc": "Marketing und Media für Markenteams.",
+    "desc": "Praxisorientierte Wissens- und Lernplattform zu B2B-Marketing, Media-Planung und Go-To-Market-Methodik für Markenteams und Entscheider.",
     "url": "https://academy.interaktivierung.net/"
   },
   {
@@ -62,7 +62,7 @@
     "tags": [
       "Portal"
     ],
-    "desc": "Technologie-Wissenskatalog.",
+    "desc": "Redaktioneller Technologie-Wissenskatalog mit strukturierten Analysen zu KI-Infrastruktur, Cloud, Energie, Medienwandel und industriellen Anwendungsfeldern.",
     "url": "https://smarttech.b2badgen.com/"
   },
   {
@@ -71,7 +71,7 @@
     "tags": [
       "Portal"
     ],
-    "desc": "Atlas und interaktive Inhalte.",
+    "desc": "Interaktiver Themen-Atlas mit strukturierten Karten, Übersichten und visuellen Einstiegen in komplexe Wirtschafts-, Technologie- und Medienlandschaften.",
     "url": "https://atlas.b2badgen.com/"
   },
   {
@@ -98,7 +98,7 @@
     "tags": [
       "Portal"
     ],
-    "desc": "Leseraum für Boomer.",
+    "desc": "Redaktioneller Leseraum mit Porträts, Perspektiven und gesellschaftlichen Einordnungen rund um die Generation der Babyboomer in Wirtschaft, Kultur und Alltag.",
     "url": "https://karl.interaktivierung.net/"
   },
   {
@@ -3997,8 +3997,7 @@
     "title": "Tobias Lütke",
     "tags": [
       "Person",
-      "Entscheider",
-      "Business"
+      "Entscheider",      "Business"
     ],
     "desc": "Mitgründer und CEO von Shopify sowie Vorsitzender des Verwaltungsrats. Er gründete das Unternehmen 2006 gemeinsam mit Daniel Weinand und Scott Lake.",
     "url": "https://en.wikipedia.org/wiki/Shopify"
@@ -5225,5 +5224,114 @@
     ],
     "desc": "Co-Chair der Blavatnik Family Foundation. Sie engagiert sich als Mäzenin für Kulturinstitutionen wie das New York City Ballet, Alvin Ailey, American Ballet Theatre und Carnegie Hall sowie für soziale Projekte.",
     "url": "https://blavatnikfoundation.org/about-us/"
+  },
+  {
+    "id": "behavioral-finance",
+    "title": "Behavioral Finance (Richard Thaler & Robert Shiller)",
+    "tags": [
+      "Thema",
+      "Finanzen",
+      "Denken",
+      "Wissenschaft",
+      "Entscheider"
+    ],
+    "desc": "Forschungsfeld der Verhaltensökonomie und Finanzmarktforschung, geprägt durch Nobelpreisträger wie Richard Thaler und Robert Shiller. Untersucht begrenzte Rationalität, Entscheidungsarchitektur (Nudging), Marktanomalien und spekulative Blasen.",
+    "url": "https://en.wikipedia.org/wiki/Behavioral_economics"
+  },
+  {
+    "id": "kybernetik-wiener-beer",
+    "title": "Kybernetik (Norbert Wiener & Stafford Beer)",
+    "tags": [
+      "Thema",
+      "Systeme",
+      "Denken",
+      "Management",
+      "Wissenschaft",
+      "Entscheider"
+    ],
+    "desc": "Wissenschaft von Steuerung, Regelung und Rückkopplung in technischen, biologischen und sozialen Systemen, begründet von Norbert Wiener und von Stafford Beer mit dem Viable System Model auf Organisationen übertragen.",
+    "url": "https://en.wikipedia.org/wiki/Cybernetics"
+  },
+  {
+    "id": "kanban-flow",
+    "title": "Kanban & Flow-Management",
+    "tags": [
+      "Thema",
+      "Systeme",
+      "Management",
+      "Lean",
+      "Operations",
+      "Business",
+      "Entscheider"
+    ],
+    "desc": "Methode zur visuellen Steuerung von Arbeitsflüssen nach dem Pull-Prinzip und mit Begrenzung paralleler Arbeit (Work in Progress). Ursprünglich Teil des Toyota-Produktionssystems, heute Standard in Operations, IT und Wissensarbeit.",
+    "url": "https://en.wikipedia.org/wiki/Kanban"
+  },
+  {
+    "id": "karl-popper",
+    "title": "Karl Popper (Kritischer Rationalismus)",
+    "tags": [
+      "Thema",
+      "Philosophie",
+      "Denken",
+      "Wissenschaft",
+      "Logik",
+      "Entscheider"
+    ],
+    "desc": "Österreichisch-britischer Philosoph des Kritischen Rationalismus. Bekannt für das Falsifikationsprinzip als Abgrenzungskriterium der Wissenschaft und für seine Verteidigung der offenen Gesellschaft gegen geschlossene Ideologien.",
+    "url": "https://de.wikipedia.org/wiki/Karl_Popper"
+  },
+  {
+    "id": "stoizismus-marc-aurel",
+    "title": "Stoizismus & Marc Aurel",
+    "tags": [
+      "Thema",
+      "Philosophie",
+      "Denken",
+      "Entscheider"
+    ],
+    "desc": "Antike philosophische Schule, prominent vertreten durch Marc Aurel, Seneca und Epiktet. Fokussiert auf klare Urteilskraft, Pflichtbewusstsein, innere Gelassenheit und die Unterscheidung zwischen Kontrollierbarem und Unkontrollierbarem.",
+    "url": "https://de.wikipedia.org/wiki/Stoa"
+  },
+  {
+    "id": "immanuel-kant",
+    "title": "Immanuel Kant (Aufklärung & Ethik)",
+    "tags": [
+      "Thema",
+      "Philosophie",
+      "Denken",
+      "Logik",
+      "Entscheider"
+    ],
+    "desc": "Zentraler Philosoph der europäischen Aufklärung. Seine Erkenntnistheorie, der kategorische Imperativ und das Ideal selbstständigen Vernunftgebrauchs prägen Ethik, Rechtsverständnis und moderne Urteilskraft.",
+    "url": "https://de.wikipedia.org/wiki/Immanuel_Kant"
+  },
+  {
+    "id": "sebastian-matthes",
+    "title": "Sebastian Matthes (Handelsblatt)",
+    "tags": [
+      "Person",
+      "Medien",
+      "DACH",
+      "Business",
+      "Entscheider",
+      "Premium-Medien"
+    ],
+    "desc": "Chefredakteur des Handelsblatts und wirtschaftsjournalistischer Impulsgeber im deutschsprachigen Raum. Prägt die digitale Transformation der Wirtschaftsberichterstattung zu Unternehmen, Technologie, Kapitalmärkten und Industriepolitik.",
+    "url": "https://www.handelsblatt.com/"
+  },
+  {
+    "id": "giovanni-di-lorenzo",
+    "title": "Giovanni di Lorenzo (Die Zeit)",
+    "tags": [
+      "Person",
+      "Medien",
+      "DACH",
+      "Business",
+      "LAE",
+      "Entscheider"
+    ],
+    "desc": "Langjähriger Chefredakteur der Wochenzeitung Die Zeit und Herausgeber im deutschen Qualitätsjournalismus. Steht für gesellschaftliche, politische und wirtschaftliche Einordnung mit hoher Reichweite bei Entscheidern im DACH-Raum.",
+    "url": "https://www.zeit.de/"
   }
 ]

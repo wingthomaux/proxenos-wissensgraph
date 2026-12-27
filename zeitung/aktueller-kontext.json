@@ -1,5 +1,204 @@
 [
   {
+    "date": "2026-12-27",
+    "id": "x-2136821309308907832",
+    "title_de": "Systemdebatte über Europas postindustrielle Wettbewerbsfähigkeit",
+    "title_en": "Systemic debate on Europe's post-industrial competitiveness",
+    "text_de": "Zugespitzte Einordnung zu strukturellen Reformhemmnissen in Deutschland und der EU im Vergleich zu den USA und China im Übergang zur postindustriellen Technologieökonomie.",
+    "text_en": "Pointed commentary on structural reform barriers in Germany and the EU compared with the United States and China during the transition to a post-industrial technology economy.",
+    "source": "X @erloesung",
+    "published": "2026-12-26T13:47:55Z",
+    "post_url": "https://x.com/erloesung/status/2136821309308907832",
+    "nodes": [
+      "portal-europa",
+      "topic-ai-sovereignty"
+    ],
+    "rubrik": "Aktueller Kontext",
+    "unterrubrik": "X-Kontext"
+  },
+  {
+    "date": "2026-12-27",
+    "id": "x-2136803169715778029",
+    "title_de": "Access Industries, Versant Media und neuer Wettbewerb für Skydance",
+    "title_en": "Access Industries, Versant Media and new competition for Skydance",
+    "text_de": "Kommentar zur geplanten Versant-Beteiligung von Len Blavatniks Access Industries als zusätzlichem Wettbewerbsimpuls im US-Medienmarkt gegenüber Skydance, mit Direktlink auf den Graph-Knoten.",
+    "text_en": "Commentary on Len Blavatnik's Access Industries taking a Versant Media stake as added competitive pressure on Skydance in US media, linking directly to the knowledge graph node.",
+    "source": "X @erloesung",
+    "published": "2026-12-26T12:35:50Z",
+    "post_url": "https://x.com/erloesung/status/2136803169715778029",
+    "url": "https://x.interaktivierung.net/k/access-industries",
+    "nodes": [
+      "access-industries",
+      "len-blavatnik",
+      "versant-media-group"
+    ],
+    "rubrik": "Aktueller Kontext",
+    "unterrubrik": "X-Kontext"
+  },
+  {
+    "date": "2026-12-27",
+    "id": "x-2136780630738317446",
+    "title_de": "Plattformen, Storytelling und SmartTech-Kontext zu Skydance und Oracle",
+    "title_en": "Platforms, storytelling and SmartTech context on Skydance and Oracle",
+    "text_de": "Hinweis auf die Verbindung von Storytelling und technologischen Plattformen mit Ausblick auf 2027 sowie Verweis auf die englischsprachige SmartTech-Analyse zu Skydance und Oracle.",
+    "text_en": "Note highlighting the interplay of storytelling and technology platforms heading into 2027, linking to the English SmartTech background piece on Skydance and Oracle.",
+    "source": "X @erloesung",
+    "published": "2026-12-26T11:06:16Z",
+    "post_url": "https://x.com/erloesung/status/2136780630738317446",
+    "url": "https://www.b2badgen.com/smarttech/en/knowledge/810005-skydance-and-oracle-historical-technology-context",
+    "nodes": [
+      "skydance-oracle-kontext",
+      "skydance-corp",
+      "oracle-cloud"
+    ],
+    "rubrik": "Aktueller Kontext",
+    "unterrubrik": "X-Kontext"
+  },
+  {
+    "date": "2026-12-27",
+    "id": "x-2136756611612127284",
+    "title_de": "Europas industrielle Hidden Champions und das Europa-Portal",
+    "title_en": "Europe's industrial hidden champions and the Europe portal",
+    "text_de": "Bezug auf eine Initiative zur Sichtbarkeit europäischer Hidden Champions in der Industrie mit dem Hinweis, dass das Thema gut an das Länder- und Rechercheportal Proxenos Europa anschließt.",
+    "text_en": "Reference to an initiative mapping Europe's industrial hidden champions, noting its thematic fit with the Proxenos Europe country and market research portal.",
+    "source": "X @erloesung",
+    "published": "2026-12-26T09:30:49Z",
+    "post_url": "https://x.com/erloesung/status/2136756611612127284",
+    "url": "https://europa.interaktivierung.net/en/",
+    "nodes": [
+      "portal-europa",
+      "markt-und-mittelstand"
+    ],
+    "rubrik": "Aktueller Kontext",
+    "unterrubrik": "X-Kontext"
+  },
+  {
+    "date": "2026-12-27",
+    "id": "x-2136740653014888461",
+    "title_de": "Rolle von Sales Engineering und Coaching in der KI-Ökonomie",
+    "title_en": "Role of Sales Engineering and coaching in the AI economy",
+    "text_de": "Pointierte These zur Auswirkung von KI auf Wissensarbeit: Sales Engineers, ihre Coaches und der gezielte Einsatz von KI-Tokens bleiben demnach zentrale Wertschöpfungsrollen.",
+    "text_en": "Pointed thesis on AI's impact on knowledge work, arguing that sales engineers, their coaches, and effective use of AI tokens remain core value-creating roles.",
+    "source": "X @erloesung",
+    "published": "2026-12-26T08:27:25Z",
+    "post_url": "https://x.com/erloesung/status/2136740653014888461",
+    "nodes": [
+      "sales-engineering",
+      "x-sales",
+      "tech-stack-ki"
+    ],
+    "rubrik": "Aktueller Kontext",
+    "unterrubrik": "X-Kontext"
+  },
+  {
+    "date": "2026-12-27",
+    "id": "gnews-2026-12-27-welt-bnetza-bahn-baustellen",
+    "title_de": "Bundesnetzagentur kritisiert Baustellen-Management der Deutschen Bahn",
+    "title_en": "Federal Network Agency criticizes Deutsche Bahn construction management",
+    "text_de": "Laut Berichten von WELT und Deutschlandfunk übt die Bundesnetzagentur deutliche Kritik am Baustellen-Management der Deutschen Bahn und bemängelt fehlende Verlässlichkeit im Netzbetrieb.",
+    "text_en": "According to reports by WELT and Deutschlandfunk, Germany's Federal Network Agency has sharply criticized Deutsche Bahn's construction management and network reliability.",
+    "source": "WELT / Deutschlandfunk",
+    "published": "2026-12-27T02:24:06Z",
+    "nodes": [
+      "bundesnetzagentur",
+      "welt"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2026-12-27",
+    "id": "gnews-2026-12-27-faz-rechenzentren-nachhaltigkeit",
+    "title_de": "Rechenzentren in Deutschland: Wege zu mehr Effizienz und Nachhaltigkeit",
+    "title_en": "Data centers in Germany: paths toward greater efficiency and sustainability",
+    "text_de": "Die FAZ beleuchtet, wie Rechenzentren in Deutschland angesichts steigender KI-Lasten energieeffizienter und nachhaltiger betrieben werden können.",
+    "text_en": "FAZ examines how data centers in Germany can operate more efficiently and sustainably amid rising AI-driven power demand.",
+    "source": "FAZ",
+    "published": "2026-12-26T16:11:02Z",
+    "nodes": [
+      "topic-data-centers",
+      "faz-wirtschaft",
+      "energiewende-deutschland"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2026-12-27",
+    "id": "gnews-2026-12-27-faz-energiepreise-geopolitik",
+    "title_de": "Energiepreise und geopolitische Risiken: Schock fällt glimpflicher aus als befürchtet",
+    "title_en": "Energy prices and geopolitical risks: shock proves milder than feared",
+    "text_de": "Die FAZ ordnet die Entwicklung der Energiepreise vor dem Hintergrund geopolitischer Spannungen ein und zeigt auf, warum die befürchtete Eskalation bei Strom- und Gaspreisen bislang ausblieb.",
+    "text_en": "FAZ analyzes recent energy price movements amid geopolitical tensions, explaining why the feared spike in power and gas prices has so far been milder than expected.",
+    "source": "FAZ",
+    "published": "2026-12-25T13:22:59Z",
+    "nodes": [
+      "strompreis",
+      "gaspreis",
+      "faz-wirtschaft"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2026-12-27",
+    "id": "gnews-2026-12-27-ft-amazon-ai-shopping-ads",
+    "title_de": "Amazon öffnet sich für KI-Shopping-Assistenten trotz Druck auf Werbeerlöse",
+    "title_en": "Amazon opens door to AI shopping assistants despite ad revenue pressure",
+    "text_de": "Laut Financial Times lässt Amazon KI-gestützte Einkaufsassistenten stärker zu, obwohl automatisierte Produktauswahl bestehende Werbeerlösmodelle unter Druck setzen kann.",
+    "text_en": "According to the Financial Times, Amazon is opening up to AI shopping assistants even though automated product discovery could put pressure on traditional advertising revenues.",
+    "source": "Financial Times",
+    "published": "2026-12-25T11:00:08Z",
+    "nodes": [
+      "financial-times",
+      "ai-sichtbarkeit-geo"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2026-12-27",
+    "id": "gnews-2026-12-27-ft-banks-ai-cyberattacks",
+    "title_de": "KI-gestützte Cyberangriffe erhöhen den Druck auf Banken und Finanzsektor",
+    "title_en": "AI-assisted cyberattacks intensify pressure on banks and financial institutions",
+    "text_de": "Die Financial Times berichtet über eine Welle KI-gestützter Cyberangriffe auf Banken, die durch leichter verfügbare Werkzeuge die Sicherheitsanforderungen im Finanzsektor weiter verschärfen.",
+    "text_en": "The Financial Times reports on a surge of AI-assisted cyberattacks targeting banks, as more accessible tools heighten security demands across the financial sector.",
+    "source": "Financial Times",
+    "published": "2026-12-25T05:03:35Z",
+    "nodes": [
+      "financial-times",
+      "bafin"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2026-12-27",
+    "id": "gnews-2026-12-27-zeit-netzentgelte-2029",
+    "title_de": "Netzentgelte: Bundesnetzagentur will Stromerzeuger und Speicher ab 2029 beteiligen",
+    "title_en": "Grid fees: Federal Network Agency plans to include power generators and storage from 2029",
+    "text_de": "Wie DIE ZEIT und n-tv.de berichten, plant die Bundesnetzagentur, ab 2029 auch Stromerzeuger und Speicherbetreiber an den Kosten des Netzausbaus zu beteiligen.",
+    "text_en": "As DIE ZEIT and n-tv.de report, Germany's Federal Network Agency plans to require electricity generators and storage operators to contribute to grid expansion costs starting in 2029.",
+    "source": "DIE ZEIT / n-tv.de",
+    "published": "2026-12-23T12:13:34Z",
+    "nodes": [
+      "netzentgelte",
+      "bundesnetzagentur",
+      "zeit"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2026-12-27",
+    "id": "gnews-2026-12-27-ft-mckinsey-ai-spending",
+    "title_de": "McKinsey bremst unkontrollierte KI-Ausgaben von Beratern bei steigenden Kosten",
+    "title_en": "McKinsey curbs uncontrolled AI spending by consultants as costs climb",
+    "text_de": "Laut Financial Times zieht McKinsey bei der internen KI-Nutzung durch Berater engere Grenzen, um stark steigende Token- und Rechenkosten besser zu steuern.",
+    "text_en": "According to the Financial Times, McKinsey is tightening controls on internal AI usage by consultants to rein in rapidly rising compute and token costs.",
+    "source": "Financial Times",
+    "published": "2026-12-23T05:02:01Z",
+    "nodes": [
+      "financial-times",
+      "tech-stack-ki"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
     "date": "2026-12-26",
     "id": "x-2136503509247750516",
     "title_de": "Skydance, PIF und historischer Technologiebezug zu Oracle",

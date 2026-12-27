@@ -2,6 +2,27 @@
 
 Fortschrittslog der täglichen Erweiterung des öffentlichen Wissensgraphs x.interaktivierung.net und der verknüpften Portale. Neueste Einträge oben.
 
+## 2026-12-27 – Behavioral Finance, Kybernetik, Kanban, Philosophie, Chefredaktionen & Aktueller Kontext
+
+### Hinzugefügt (DE und EN, gleiche IDs)
+- Thematische Vertiefung (6): **Behavioral Finance (Richard Thaler & Robert Shiller)** (`behavioral-finance`), **Kybernetik (Norbert Wiener & Stafford Beer)** (`kybernetik-wiener-beer`), **Kanban & Flow-Management** (`kanban-flow`), **Karl Popper (Kritischer Rationalismus)** (`karl-popper`), **Stoizismus & Marc Aurel** (`stoizismus-marc-aurel`), **Immanuel Kant (Aufklärung & Ethik)** (`immanuel-kant`).
+- Redaktions- & Entscheiderprofile (2): **Sebastian Matthes (Handelsblatt)** (`sebastian-matthes`), **Giovanni di Lorenzo (Die Zeit)** (`giovanni-di-lorenzo`).
+
+### Qualitätsverbesserungen
+- 8 knappe Portal-Beschreibungen (`portal-maenner`, `portal-euaigf`, `portal-europa`, `portal-wissen`, `portal-academy`, `portal-smarttech`, `portal-atlas`, `portal-boomer`) in DE und EN inhaltlich konkretisiert.
+- Knotenseiten, Übersichten und `sitemap.xml` mit `python3 scripts/build-nodes.py --lastmod 2026-12-27` neu erzeugt.
+- Bestand vorher: 446 Knoten. Bestand nachher: 454 Knoten (DE und EN, strikt synchron).
+
+### Aktueller Kontext (`zeitung/aktueller-kontext.json`, getrennt vom Graph)
+- **Google News („Aktueller Kontext“):** 7 neue Einträge (WELT/Deutschlandfunk, FAZ ×2, Financial Times ×3, DIE ZEIT/n-tv.de), jeweils mit 2–3 Graph-Knoten verknüpft, ohne Tracking-Links.
+- **X-Kontext (`@erloesung`):** 5 neue Einträge vom 26.12.2026 (Europas Wettbewerbsfähigkeit, Access Industries/Versant, Skydance/Oracle-SmartTech, Hidden Champions/Europa-Portal, Sales Engineering in der KI-Ökonomie), mit Permalink und bereinigten Direktlinks.
+- Gesamtbestand Kontext-Datei: 26 Einträge.
+
+### Nächster Plan & verbleibende Lücken
+- Weitere öffentlich bekannte Chefredaktionen/Herausgeber großer Business-Medien (z. B. FAZ, WirtschaftsWoche, Spiegel, SZ, Financial Times, The Economist) sowie Prüfung und saubere Zusammenführung möglicher Dubletten (u. a. `bloomberg` / `bloomberg-business`, `person-*`-Profile).
+- Weitere Konkretisierung dünner Personen- und Themenbeschreibungen sowie ggf. ergänzende Porträt-Verknüpfung mit `maenner-leseraum` (inkl. Standard-Header/-Footer).
+- Frauen-Portal (`frauen-welten-leseraum`) bleibt pausiert, solange die Live-Auslieferung nicht wieder mit 200 antwortet.
+
 ## 2026-12-26 – Vorbereitung Branchenzeitungen Energie, Telekommunikation und Versicherung (Start 1.1.2027)
 
 ### Hinzugefügt (DE und EN, gleiche IDs)
