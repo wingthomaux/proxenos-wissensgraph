@@ -496,8 +496,11 @@
     "tags": [
       "Topic"
     ],
-    "desc": "Topic from Proxenos context.",
-    "url": "https://maenner.interaktivierung.net/jahresauswahl-2026/"
+    "desc": "The annual selection describes four criteria: source quality, documented contribution, relevance to 2026 and thematic fit. Each is scored from 0 to 5 and multiplied by five, for a maximum of 100 points.",
+    "url": "https://maenner.interaktivierung.net/jahresauswahl-2026/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://maenner.interaktivierung.net/jahresauswahl-2026/",
+    "source_review_scope": "Project page and stated selection methodology; not a verification of every score; additional details have not been fully verified."
   },
   {
     "id": "topic-jahresauswahl",
@@ -505,8 +508,11 @@
     "tags": [
       "Topic"
     ],
-    "desc": "Topic from Proxenos context.",
-    "url": "https://maenner.interaktivierung.net/jahresauswahl-2026/"
+    "desc": "The 2026 annual selection presents people in an editorial series and explains its selection criteria.",
+    "url": "https://maenner.interaktivierung.net/jahresauswahl-2026/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://maenner.interaktivierung.net/jahresauswahl-2026/",
+    "source_review_scope": "Project page and stated selection methodology; not a verification of every score; additional details have not been fully verified."
   },
   {
     "id": "place-schweinfurt",
@@ -593,7 +599,10 @@
       "Place"
     ],
     "desc": "Location or reference site.",
-    "url": "https://euaigf.b2badgen.com/"
+    "url": "https://euaigf.b2badgen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.datacenterdynamics.com/en/news/power-requirements-for-ai-data-center-in-maritsa-bulgaria-rise-to-105gw/",
+    "source_review_scope": "Reported data center project and Maritsa location; additional details have not been fully verified."
   },
   {
     "id": "country-deutschland",
@@ -841,8 +850,11 @@
     "tags": [
       "Context"
     ],
-    "desc": "Supplementary node from project and world knowledge.",
-    "url": "https://grokipedia.com/page/Reinhard_Marx"
+    "desc": "Reinhard Marx is a cardinal and Archbishop of Munich and Freising.",
+    "url": "https://grokipedia.com/page/Reinhard_Marx",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.erzbistum-muenchen.de/ueber-das-erzbistum/erzbischof/kurzbiografie",
+    "source_review_scope": "Biography and office of Reinhard Marx; additional details have not been fully verified."
   },
   {
     "id": "extra-6",
@@ -850,8 +862,11 @@
     "tags": [
       "Context"
     ],
-    "desc": "Supplementary node from project and world knowledge.",
-    "url": "https://grokipedia.com/page/Reinhard_Marx"
+    "desc": "Catholic social teaching addresses social responsibility and questions of social life.",
+    "url": "https://grokipedia.com/page/Reinhard_Marx",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.dbk.de/katholische-kirche/aufgaben/soziale-verantwortung",
+    "source_review_scope": "Social responsibility as a topic of the Catholic Church; additional details have not been fully verified."
   },
   {
     "id": "extra-7",
@@ -859,8 +874,11 @@
     "tags": [
       "Context"
     ],
-    "desc": "Supplementary node from project and world knowledge.",
-    "url": "https://grokipedia.com/page/Reinhard_Marx"
+    "desc": "The Synodal Path is a reform dialogue in the Catholic Church in Germany.",
+    "url": "https://grokipedia.com/page/Reinhard_Marx",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.dbk.de/presse/aktuelles/meldung/flyer-zum-synodalen-weg-veroeffentlicht",
+    "source_review_scope": "Existence and subject of the Synodal Path; additional details have not been fully verified."
   },
   {
     "id": "extra-8",
@@ -964,8 +982,11 @@
     "tags": [
       "Context"
     ],
-    "desc": "Supplementary node from project and world knowledge.",
-    "url": "https://euaigf.b2badgen.com/"
+    "desc": "Hermes is a Data4 data center project in Paiania near Athens. The campus expansion was reported in 2026.",
+    "url": "https://euaigf.b2badgen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://ered.gr/en/data4-breaks-ground-on-its-mega-data-centre-campus-in-paiania/",
+    "source_review_scope": "Hermes project and Paiania location according to reporting; additional details have not been fully verified."
   },
   {
     "id": "extra-17",
@@ -973,8 +994,11 @@
     "tags": [
       "Context"
     ],
-    "desc": "Supplementary node from project and world knowledge.",
-    "url": "https://euaigf.b2badgen.com/"
+    "desc": "Titan is a planned AI data center project in Maritsa, Bulgaria. Implementation and capacity estimates may change.",
+    "url": "https://euaigf.b2badgen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.datacenterdynamics.com/en/news/power-requirements-for-ai-data-center-in-maritsa-bulgaria-rise-to-105gw/",
+    "source_review_scope": "Reported data center project and Maritsa location; additional details have not been fully verified."
   },
   {
     "id": "extra-18",
@@ -982,8 +1006,11 @@
     "tags": [
       "Context"
     ],
-    "desc": "Supplementary node from project and world knowledge.",
-    "url": "https://euaigf.b2badgen.com/"
+    "desc": "LUMI-AI is an AI supercomputer commissioned by EuroHPC for Kajaani, Finland. Its procurement was announced in 2026.",
+    "url": "https://euaigf.b2badgen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.eurohpc-ju.europa.eu/eurohpc-ju-signs-contract-deploy-lumi-ai-supercomputer-2026-08-31_en",
+    "source_review_scope": "EuroHPC contract and LUMI-AI project status; additional details have not been fully verified."
   },
   {
     "id": "extra-19",
@@ -991,8 +1018,11 @@
     "tags": [
       "Context"
     ],
-    "desc": "Supplementary node from project and world knowledge.",
-    "url": "https://euaigf.b2badgen.com/"
+    "desc": "HammerHAI is an AI supercomputer commissioned by EuroHPC for the AI Factory in Stuttgart. The contract was announced in 2026.",
+    "url": "https://euaigf.b2badgen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.eurohpc-ju.europa.eu/eurohpc-ju-signs-contract-deploy-ai-supercomputer-hammerhai-2026-03-16_en",
+    "source_review_scope": "EuroHPC contract for the HammerHAI supercomputer; additional details have not been fully verified."
   },
   {
     "id": "extra-20",
@@ -1000,8 +1030,11 @@
     "tags": [
       "Context"
     ],
-    "desc": "Supplementary node from project and world knowledge.",
-    "url": "https://euaigf.b2badgen.com/"
+    "desc": "IT4LIA is an Italian AI Factory based in Bologna. EuroHPC announced a contract to expand its AI computing capacity in 2026.",
+    "url": "https://euaigf.b2badgen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.eurohpc-ju.europa.eu/eurohpc-ju-signs-contract-boost-ai-capabilities-it4lia-ai-factory-2026-04-22_en",
+    "source_review_scope": "EuroHPC contract and IT4LIA location; additional details have not been fully verified."
   },
   {
     "id": "extra-21",
@@ -1182,7 +1215,10 @@
       "Portal"
     ],
     "desc": "Porträts und Fallstudien zu Rollenbildern.",
-    "url": "https://wissen.b2badgen.com/k/0/"
+    "url": "https://wissen.b2badgen.com/k/0/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://wissen.b2badgen.com/en/k/0/",
+    "source_review_scope": "Identity and subject of the linked knowledge page; additional details have not been fully verified."
   },
   {
     "id": "wissen-academy",
@@ -1192,7 +1228,10 @@
       "Portal"
     ],
     "desc": "Lernwege und Praxisfälle für Marketing und Media.",
-    "url": "https://wissen.b2badgen.com/k/1/"
+    "url": "https://wissen.b2badgen.com/k/1/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://wissen.b2badgen.com/en/k/1/",
+    "source_review_scope": "Identity and subject of the linked knowledge page; additional details have not been fully verified."
   },
   {
     "id": "wissen-apac",
@@ -1202,7 +1241,10 @@
       "Portal"
     ],
     "desc": "Marktrecherche und Vertrieb in Hongkong.",
-    "url": "https://wissen.b2badgen.com/k/3/"
+    "url": "https://wissen.b2badgen.com/k/3/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://wissen.b2badgen.com/en/k/3/",
+    "source_review_scope": "Identity and subject of the linked knowledge page; additional details have not been fully verified."
   },
   {
     "id": "wissen-physik",
@@ -1212,7 +1254,10 @@
       "Portal"
     ],
     "desc": "Messungen, Weltbilder und religiöse Traditionen.",
-    "url": "https://wissen.b2badgen.com/k/6/"
+    "url": "https://wissen.b2badgen.com/k/6/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://wissen.b2badgen.com/en/k/6/",
+    "source_review_scope": "Identity and subject of the linked knowledge page; additional details have not been fully verified."
   },
   {
     "id": "wissen-frauen",
@@ -1222,7 +1267,10 @@
       "Portal"
     ],
     "desc": "Personen und Begriffe aus Frauen-Welten.",
-    "url": "https://wissen.b2badgen.com/k/14/"
+    "url": "https://wissen.b2badgen.com/k/14/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://wissen.b2badgen.com/en/k/14/",
+    "source_review_scope": "Identity and subject of the linked knowledge page; additional details have not been fully verified."
   },
   {
     "id": "wissen-euaigf",
@@ -1232,7 +1280,10 @@
       "Portal"
     ],
     "desc": "Kandidaturen, Standorte und Konsortien.",
-    "url": "https://wissen.b2badgen.com/k/15/"
+    "url": "https://wissen.b2badgen.com/k/15/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://wissen.b2badgen.com/en/k/15/",
+    "source_review_scope": "Identity and subject of the linked knowledge page; additional details have not been fully verified."
   },
   {
     "id": "wissen-atlas",
@@ -1242,7 +1293,10 @@
       "Portal"
     ],
     "desc": "Fallstudien zu digitalen Geschäftsmodellen.",
-    "url": "https://wissen.b2badgen.com/k/17/"
+    "url": "https://wissen.b2badgen.com/k/17/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://wissen.b2badgen.com/en/k/17/",
+    "source_review_scope": "Identity and subject of the linked knowledge page; additional details have not been fully verified."
   },
   {
     "id": "wissen-smarttech",
@@ -1252,7 +1306,10 @@
       "Portal"
     ],
     "desc": "Anbieter, Fachartikel und Regionen.",
-    "url": "https://wissen.b2badgen.com/k/741/"
+    "url": "https://wissen.b2badgen.com/k/741/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://wissen.b2badgen.com/en/k/741/",
+    "source_review_scope": "Identity and subject of the linked knowledge page; additional details have not been fully verified."
   },
   {
     "id": "wissen-americas",
@@ -1262,7 +1319,10 @@
       "Portal"
     ],
     "desc": "Regionalportal für die Americas.",
-    "url": "https://wissen.b2badgen.com/k/16902/"
+    "url": "https://wissen.b2badgen.com/k/16902/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://wissen.b2badgen.com/en/k/16902/",
+    "source_review_scope": "Identity and subject of the linked knowledge page; additional details have not been fully verified."
   },
   {
     "id": "wissen-grokipedia",
@@ -1272,7 +1332,10 @@
       "Portal"
     ],
     "desc": "Externe Recherchequellen.",
-    "url": "https://wissen.b2badgen.com/k/15778/"
+    "url": "https://wissen.b2badgen.com/k/15778/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://wissen.b2badgen.com/en/k/15778/",
+    "source_review_scope": "Identity and subject of the linked knowledge page; additional details have not been fully verified."
   },
   {
     "id": "stack-page",
@@ -1296,7 +1359,10 @@
       "Technology"
     ],
     "desc": "Merger of Skydance/Paramount and acquisition of Warner Bros. Discovery. Model of interaktivierung in the media industry.",
-    "url": "https://atlas.b2badgen.com/interaktivierung/p/oracle-inkl-paramount-global.html"
+    "url": "https://atlas.b2badgen.com/interaktivierung/p/oracle-inkl-paramount-global.html",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sec.gov/Archives/edgar/data/2041610/000204161026000067/skyd-20260930.htm",
+    "source_review_scope": "Transactions and Oracle contract according to company report; additional details have not been fully verified."
   },
   {
     "id": "skydance-corp",
@@ -1307,7 +1373,10 @@
       "Media"
     ],
     "desc": "Medienkonzern nach Zusammenschluss mit Paramount Global (2025) und Übernahme von Warner Bros. Discovery (2026).",
-    "url": "https://wissen.b2badgen.com/k/12594/"
+    "url": "https://wissen.b2badgen.com/k/12594/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sec.gov/Archives/edgar/data/2041610/000204161026000067/skyd-20260930.htm",
+    "source_review_scope": "Transactions and Oracle contract according to company report; additional details have not been fully verified."
   },
   {
     "id": "oracle-cloud",
@@ -1343,7 +1412,10 @@
       "Person"
     ],
     "desc": "Chairman und CEO von Skydance Corporation.",
-    "url": "https://wissen.b2badgen.com/k/6099/"
+    "url": "https://wissen.b2badgen.com/k/6099/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.skydance.com/about/leadership",
+    "source_review_scope": "Skydance leadership role according to the company; additional details have not been fully verified."
   },
   {
     "id": "n-ergie",
@@ -1448,7 +1520,10 @@
       "Deutschland",
       "Topic",
       "Politics"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bundesnetzagentur.de/DE/Allgemeines/DieBundesnetzagentur/Insight/Texte/Energiewende/Stromnetzausbau.html",
+    "source_review_scope": "Grid expansion as an aspect of the energy transition; additional details have not been fully verified."
   },
   {
     "id": "stadtwerke-nuernberg",
@@ -1489,7 +1564,10 @@
       "Bayern",
       "Deutschland",
       "Topic"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bayernwerk.de/content/dam/revu-global/bayernwerk/documents/ueber-bayernwerk/gleichbehandlung/gleichbehandlungsbericht-2025.pdf",
+    "source_review_scope": "Bayernwerk grid area according to company report; additional details have not been fully verified."
   },
   {
     "id": "tristan-buckmaster",
@@ -1722,7 +1800,10 @@
       "Technology"
     ],
     "desc": "Computer scientist, co-founder of Wikidata and Semantic MediaWiki. Relevant to structured knowledge and verifiable statements.",
-    "url": "https://maenner.interaktivierung.net/"
+    "url": "https://maenner.interaktivierung.net/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://wikimediafoundation.org/es/profile/denny-vrandecic/",
+    "source_review_scope": "Role in creating Wikidata and Semantic MediaWiki; additional details have not been fully verified."
   },
   {
     "id": "jordanbad",
@@ -1732,8 +1813,11 @@
       "Knowledge",
       "Health"
     ],
-    "desc": "Historic Kneipp and thermal spa. Examined in the Atlas as an example of interactivation, AI and healing.",
-    "url": "https://atlas.b2badgen.com/interaktivierung/2026/11/interaktivierung-ki-und-heilung.html"
+    "desc": "Jordanbad near Biberach was historically a Kneipp spa. An Atlas essay discusses interaction and AI in the context of the location.",
+    "url": "https://atlas.b2badgen.com/interaktivierung/2026/11/interaktivierung-ki-und-heilung.html",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.visitbiberach.de/entdecken/typisch-biberach/sebastian-kneipp",
+    "source_review_scope": "Historical connection to the Kneipp spa; no medical efficacy claim; additional details have not been fully verified."
   },
   {
     "id": "lucius-pablo-france",
@@ -1800,7 +1884,10 @@
       "B2B",
       "Interaktivierung",
       "Knowledge"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://atlas.b2badgen.com/interaktivierung/2026/12/what-can-be-measured-what-must-be.html",
+    "source_review_scope": "Topic and argument of the linked essay; no performance claim; additional details have not been fully verified."
   },
   {
     "id": "tech-stack-ki",
@@ -1827,7 +1914,10 @@
       "Men",
       "Women",
       "Interaktivierung"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://atlas.b2badgen.com/interaktivierung/2026/12/ki.html",
+    "source_review_scope": "Topic of the linked essay; additional details have not been fully verified."
   },
   {
     "id": "blablacar-zen",
@@ -1869,7 +1959,10 @@
       "Media",
       "Technology",
       "Knowledge"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sec.gov/Archives/edgar/data/2041610/000204161026000067/skyd-20260930.htm",
+    "source_review_scope": "Transactions and Oracle contract according to company report; additional details have not been fully verified."
   },
   {
     "id": "vivek-shah",
@@ -2021,7 +2114,10 @@
       "B2B",
       "Interaktivierung",
       "Knowledge"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://atlas.b2badgen.com/interaktivierung/2026/12/what-can-be-measured-what-must-be.html",
+    "source_review_scope": "Topic and argument of the linked essay; no performance claim; additional details have not been fully verified."
   },
   {
     "id": "marc-laplante",
@@ -2033,7 +2129,10 @@
       "Intent"
     ],
     "desc": "Strategic leadership of an intent-data company. Combines B2B media experience with translating buying signals into activatable programs.",
-    "url": "https://maenner.interaktivierung.net/profile/marc-laplante/"
+    "url": "https://maenner.interaktivierung.net/profile/marc-laplante/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://intentsify.io/leadership/",
+    "source_review_scope": "Intentsify role according to company website; Jenny Gustafson’s seniority title is inconsistent there; additional details have not been fully verified."
   },
   {
     "id": "ajay-subherwal",
@@ -2045,7 +2144,10 @@
       "Intent"
     ],
     "desc": "Head of Revenue EMEA and APAC. Responsible for the international expansion of intent-based programs and regional activation.",
-    "url": "https://maenner.interaktivierung.net/profile/ajay-subherwal/"
+    "url": "https://maenner.interaktivierung.net/profile/ajay-subherwal/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://intentsify.io/leadership/",
+    "source_review_scope": "Intentsify role according to company website; Jenny Gustafson’s seniority title is inconsistent there; additional details have not been fully verified."
   },
   {
     "id": "devon-wellbrock",
@@ -2057,7 +2159,10 @@
       "Intent"
     ],
     "desc": "General Manager for Enterprise Demand Generation. Develops AI-supported programs that translate intent signals into pipeline.",
-    "url": "https://frauen.interaktivierung.net/profile/devon-wellbrock/"
+    "url": "https://frauen.interaktivierung.net/profile/devon-wellbrock/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://intentsify.io/leadership/",
+    "source_review_scope": "Intentsify role according to company website; Jenny Gustafson’s seniority title is inconsistent there; additional details have not been fully verified."
   },
   {
     "id": "jenny-gustafson",
@@ -2069,7 +2174,10 @@
       "Intent"
     ],
     "desc": "Head of Customer Operations. Responsible for the operational execution and traceability of intent-based campaigns.",
-    "url": "https://frauen.interaktivierung.net/profile/jenny-gustafson/"
+    "url": "https://frauen.interaktivierung.net/profile/jenny-gustafson/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://intentsify.io/leadership/",
+    "source_review_scope": "Intentsify role according to company website; Jenny Gustafson’s seniority title is inconsistent there; additional details have not been fully verified."
   },
   {
     "id": "premium-business-medien",
@@ -2105,7 +2213,10 @@
       "Events",
       "B2B",
       "Media"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.cnbcevents.com/ceo-council-summit-2026/",
+    "source_review_scope": "Example of an executive event, without claims about its economic effects; additional details have not been fully verified."
   },
   {
     "id": "branded-content-b2b",
@@ -2393,7 +2504,10 @@
       "DACH",
       "Business",
       "Premium Media"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bertelsmann.com/en/media/news/rtl-deutschland-reorganises-its-publishing-business.html",
+    "source_review_scope": "Publishing affiliation according to the 2023 company announcement; additional details have not been fully verified."
   },
   {
     "id": "faz-wirtschaft",
@@ -2721,7 +2835,7 @@
   {
     "id": "mandelbrot-fraktale-finanzen",
     "title": "Fractals and Finance (Mandelbrot)",
-    "desc": "Benoît Mandelbrot's application of fractal geometry to financial markets. He shows that price movements are not normally distributed but shaped by extreme events and self-similar patterns – relevant for risk models, volatility and decision-makers in finance and asset management.",
+    "desc": "Benoît Mandelbrot studied financial price movements and criticized normal-distribution models. His approaches address extreme changes, dependence and multifractality; they do not provide certain price forecasts.",
     "url": "https://en.wikipedia.org/wiki/Benoit_Mandelbrot",
     "tags": [
       "Topic",
@@ -2730,7 +2844,10 @@
       "Mathematics",
       "Decision-Makers",
       "Theory"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://onlinelibrary.wiley.com/doi/10.1002/cplx.20264",
+    "source_review_scope": "Mandelbrot’s critique and fractal models of finance; additional details have not been fully verified."
   },
   {
     "id": "toyota-prinzip",
@@ -2777,7 +2894,10 @@
       "Systems",
       "Thinking",
       "Decision-Makers"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.pulitzer.org/winners/douglas-r-hofstadter",
+    "source_review_scope": "Author, book title and 1980 Pulitzer Prize; additional details have not been fully verified."
   },
   {
     "id": "cnbc",
@@ -2824,7 +2944,10 @@
       "Decision-Makers"
     ],
     "desc": "Nassim Nicholas Taleb is an essayist and researcher on statistics, randomness and uncertainty, and a former options trader and risk analyst. His books “The Black Swan” (2007) and “Antifragile” (2012) deal with rare extreme events and systems that benefit from disorder, complementing the node on Mandelbrot's fractal financial markets.",
-    "url": "https://en.wikipedia.org/wiki/Nassim_Nicholas_Taleb"
+    "url": "https://en.wikipedia.org/wiki/Nassim_Nicholas_Taleb",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://engineering.nyu.edu/events/2023/10/05/peter-carr-brooklyn-quant-experience-bqe-lecture-series-nassim-nicholas-taleb",
+    "source_review_scope": "Professional background and Incerto; additional details have not been fully verified."
   },
   {
     "id": "peter-drucker",
@@ -3353,7 +3476,10 @@
       "Politics"
     ],
     "desc": "The Buildings Energy Act (Gebäudeenergiegesetz, GEG) governs energy requirements for buildings in Germany. On 10 July 2026 the Bundestag and Bundesrat adopted the Building Modernization Act (Gebäudemodernisierungsgesetz, GModG), whose first provisions took effect on 29 July 2026. It amends the GEG, introduces among other things a gradually rising share of biogenic fuels for new gas and oil heating systems, and implements requirements of the EU Energy Performance of Buildings Directive. It is linked to heat pumps, photovoltaics and municipal heat planning.",
-    "url": "https://www.gmodg.bund.de/GModG/DE/Home/home_node.html"
+    "url": "https://www.gmodg.bund.de/GModG/DE/Home/home_node.html",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/neues-gebaeudemodernisierungsgesetz-2430284",
+    "source_review_scope": "Law and timing according to the federal government; no comprehensive legal review; additional details have not been fully verified."
   },
   {
     "id": "waermepumpe",
@@ -3589,7 +3715,10 @@
       "Knowledge"
     ],
     "desc": "Publishers and media outlets that cover local and regional topics such as municipal politics, business, culture, sport and community life, as printed regional newspapers, e-papers or local online portals. They are an important source of information for their region and reach readers within their distribution area. They also cover municipal topics and municipal utilities; the German association of digital publishers and newspaper publishers (BDZV) represents newspaper publishers in Germany.",
-    "url": "https://www.bdzv.de/"
+    "url": "https://www.bdzv.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bdzv.de/service/presse/branchennachrichten/2025/sueddeutsche-zeitung-lokalinformationen-per-whatsapp",
+    "source_review_scope": "Example of local news distribution, not a general market statistic; additional details have not been fully verified."
   },
   {
     "id": "stroeer",
@@ -3963,7 +4092,10 @@
       "Media"
     ],
     "desc": "International association that fosters a professional community around location-based advertising, marketing and services. The LBMA is headquartered in Toronto and has an office in Erding near Munich; its events include the LOCA conference.",
-    "url": "https://thelbma.org/"
+    "url": "https://thelbma.org/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.thelbma.com/contact",
+    "source_review_scope": "Identity and locations according to the organization; additional details have not been fully verified."
   },
   {
     "id": "martin-sinner",
@@ -3974,7 +4106,10 @@
       "Business"
     ],
     "desc": "German entrepreneur and co-founder of the price comparison portal idealo, which he helped build in Berlin in 2000. He was part of its management for many years; in March 2025 his departure from the management was announced. Not to be confused with the former tennis player of the same name.",
-    "url": "https://de.wikipedia.org/wiki/Idealo"
+    "url": "https://de.wikipedia.org/wiki/Idealo",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.idealo.de/unternehmen/pressemitteilungen/idealo-verschlankt-geschaeftsfuehrung",
+    "source_review_scope": "Announced 2025 change in idealo management; additional details have not been fully verified."
   },
   {
     "id": "edgar-geffroy",
@@ -5159,7 +5294,10 @@
       "Business"
     ],
     "desc": "Pavilion is an international peer community for leaders in sales, marketing, customer success and revenue operations. Members exchange ideas in small groups, mentoring calls and local gatherings and use training programs for their go-to-market careers.",
-    "url": "https://www.joinpavilion.com/"
+    "url": "https://www.joinpavilion.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.joinpavilion.com/community",
+    "source_review_scope": "Community offering according to the provider; additional details have not been fully verified."
   },
   {
     "id": "curated-media",
@@ -6086,7 +6224,10 @@
       "Warner Music"
     ],
     "desc": "Chairman of the board of directors of Warner Music Group since February 2019. He also serves as chairman of the board of Snap Inc.",
-    "url": "https://investors.wmg.com/"
+    "url": "https://investors.wmg.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.wmg.com/news/michael-lynton-joins-warner-music-group-board-directors-chairman-34081",
+    "source_review_scope": "2019 appointment as Warner Music board chair; additional details have not been fully verified."
   },
   {
     "id": "lyondellbasell",
@@ -6304,7 +6445,10 @@
       "Decision-Makers"
     ],
     "desc": "Field of behavioral economics and financial market research shaped by Nobel laureates such as Richard Thaler and Robert Shiller. Examines bounded rationality, choice architecture (nudging), market anomalies, and speculative bubbles.",
-    "url": "https://en.wikipedia.org/wiki/Behavioral_economics"
+    "url": "https://en.wikipedia.org/wiki/Behavioral_economics",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2017.pdf",
+    "source_review_scope": "Richard Thaler’s behavioral economics research approach; additional details have not been fully verified."
   },
   {
     "id": "kybernetik-wiener-beer",
@@ -6318,7 +6462,10 @@
       "Decision-Makers"
     ],
     "desc": "Science of control, regulation, and feedback in technical, biological, and social systems, founded by Norbert Wiener and extended to organizations by Stafford Beer through the Viable System Model.",
-    "url": "https://en.wikipedia.org/wiki/Cybernetics"
+    "url": "https://en.wikipedia.org/wiki/Cybernetics",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://libraries.mit.edu/150books/2011/04/04/1948/",
+    "source_review_scope": "Wiener’s cybernetics and book; no full review of Stafford Beer; additional details have not been fully verified."
   },
   {
     "id": "kanban-flow",
@@ -6333,7 +6480,10 @@
       "Decision-Makers"
     ],
     "desc": "Method for visually managing workflows via pull principles and work-in-progress limits. Originating in the Toyota Production System, it is now a standard practice across operations, IT, and knowledge work.",
-    "url": "https://en.wikipedia.org/wiki/Kanban"
+    "url": "https://en.wikipedia.org/wiki/Kanban",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/entering_the_automotive_business/chapter1/section4/item4.html",
+    "source_review_scope": "Kanban and just-in-time at Toyota; additional details have not been fully verified."
   },
   {
     "id": "karl-popper",
