@@ -42,6 +42,13 @@ footer{border-top:1px solid #d7dcdb;padding:1.5rem 5%;text-align:center;color:#4
 footer nav.legal-links{margin-top:.5rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
 footer a{color:#254a5d;text-decoration:underline;text-underline-offset:.2em}
 footer a:hover{color:#163243}
+
+.search-options{max-width:1040px;margin:.7rem auto 0;padding:0 5%;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;font-size:.9rem}
+.search-options select,.search-options button{font:inherit;color:#163243;background:#fff;border:1px solid #aebdc0;border-radius:.4rem;padding:.4rem .6rem;min-height:44px}
+.search-options button{cursor:pointer}
+.search-options [role=status]{color:#435b68}
+mark{background:#ffdf80;color:inherit}
+@media(max-width:600px){.masthead>div{flex-wrap:wrap}.header-actions{flex:1;min-width:0}.header-actions #search{min-width:0;max-width:100%;width:100%}}
 </style>
 </head>
 <body>
@@ -54,10 +61,11 @@ footer a:hover{color:#163243}
     <a href="/" style="color:#163243;text-decoration:none;font-weight:700;border-left:1px solid #d7dcdb;padding-left:.8rem;font-size:.95rem" aria-label="Proxenos X Startseite">X</a>
     <div class="header-actions">
       <a class="lang-switch" href="/en" hreflang="en">EN</a>
-      <input id="search" type="search" placeholder="Suche …" autofocus>
+      <input id="search" type="search" placeholder="Suche …" aria-label="Wissensgraph durchsuchen" autofocus>
     </div>
   </div>
 </header>
+<div class="search-options"><label for="search-type">Filtern nach</label><select id="search-type"><option value="all">Alle</option><option value="person">Personen</option><option value="company">Unternehmen</option><option value="media">Medien</option><option value="topic">Themen</option><option value="place">Orte & Länder</option><option value="portal">Portale</option></select><button id="clear-search" type="button">Suche zurücksetzen</button><span id="search-status" role="status" aria-live="polite"></span></div>
 <noscript><p style="max-width:1040px;margin:1.5rem auto;padding:0 5%">Die Übersicht benötigt JavaScript. Alle Knoten als statische Seiten: <a href="/k">Alle Knoten</a>.</p></noscript>
 <!-- news-des-tages:start -->
 <style>.news-day{max-width:1040px;margin:1.25rem auto 0;padding:0 5%}.news-day-box{background:#fff;border:1px solid #d7dcdb;border-top:3px solid #D7B35F;border-radius:.5rem;padding:.8rem 1rem .4rem}.news-day h2{font-size:1.15rem;margin:0 0 .4rem;color:#163243}.news-day ol{list-style:none;margin:0;padding:0}.news-day li{padding:.5rem 0;border-top:1px solid #eceff0}.news-day li:first-child{border-top:0}.news-day h3{font-size:.98rem;margin:0 0 .15rem;line-height:1.35}.news-day h3 a{color:#254a5d;text-decoration:underline;text-underline-offset:.2em}.news-day p{margin:0 0 .25rem;font-size:.88rem;color:#435b68;line-height:1.45}.news-meta{font-size:.76rem;color:#5b6f7a;display:flex;flex-wrap:wrap;gap:.2rem .6rem;align-items:center}.news-meta a{color:#254a5d}.news-label{display:inline-block;background:#163243;color:#fff;padding:0 .35rem;border-radius:3px;font-size:.68rem;letter-spacing:.02em}.news-chips{display:flex;flex-wrap:wrap;gap:.25rem;margin-top:.3rem}.news-chips a{display:inline-block;background:#eef4f6;color:#254a5d;padding:.02rem .45rem;border-radius:4px;font-size:.72rem;text-decoration:none}.news-chips a:hover{text-decoration:underline}@media(max-width:600px){.news-day{margin-top:.9rem}.news-day-box{padding:.65rem .75rem .3rem}.news-day h2{font-size:1.05rem}}</style>
@@ -140,17 +148,57 @@ async function load(){
   nodes = await r.json();
   render();
 }
+
+function fold(s) {
+  return String(s || '').toLocaleLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+}
+function variants(s) {
+  const value = fold(s);
+  return [value, value.replace(/ae/g,'a').replace(/oe/g,'o').replace(/ue/g,'u')];
+}
+function matchesSearch(n, q) {
+  const hay = variants([n.title, n.desc, ...(n.tags || [])].join(' '));
+  return variants(q).some(needle => hay.some(text => text.includes(needle)));
+}
+function matchesType(n, type) {
+  const tags = n.tags || [];
+  const any = values => values.some(v => tags.includes(v));
+  return type === 'all' || (
+    type === 'person' ? any(['Person','Jahresauswahl','YearSelection']) :
+    type === 'company' ? any(['Unternehmen','Company','Versorger','Utilities']) :
+    type === 'media' ? any(['Medien','Media']) :
+    type === 'topic' ? any(['Thema','Topic']) :
+    type === 'place' ? any(['Ort','Place','Land','Country']) :
+    type === 'portal' ? any(['Portal']) : false
+  );
+}
+// Highlight literal matches only; normalization is used for matching, not HTML.
+function highlight(value, query) {
+  const text = String(value || '');
+  if (!query) return escape(text);
+  const lower = text.toLocaleLowerCase(), needle = query.toLocaleLowerCase();
+  let out = '', at = 0, pos;
+  while ((pos = lower.indexOf(needle, at)) !== -1) {
+    out += escape(text.slice(at, pos)) + '<mark>' + escape(text.slice(pos, pos + needle.length)) + '</mark>';
+    at = pos + needle.length;
+  }
+  return out + escape(text.slice(at));
+}
 function render(){
-  const q = document.getElementById('search').value.toLowerCase().trim();
+  const raw = document.getElementById('search').value.trim();
+  const type = document.getElementById('search-type').value;
   const root = document.getElementById('results');
-  // Keep the search results beside the search field while preserving input focus.
-  document.querySelector('.news-day').hidden = Boolean(q);
-  if(q){
-    const filtered = nodes.filter(n => (n.title + n.desc + (n.tags||[]).join(' ')).toLowerCase().includes(q))
+  const active = Boolean(raw) || type !== 'all';
+  document.querySelector('.news-day').hidden = active;
+  const status = document.getElementById('search-status');
+  if(active){
+    const filtered = nodes.filter(n => (!raw || matchesSearch(n, raw)) && matchesType(n, type))
       .sort((a,b)=>a.title.localeCompare(b.title,'de'));
-    root.innerHTML = `<div class="group"><h2>Suchergebnisse</h2><div class="group-grid">${filtered.map(card).join('') || '<p>Keine Treffer.</p>'}</div></div>`;
+    status.textContent = `${filtered.length} Treffer`;
+    root.innerHTML = `<div class="group"><h2>Suchergebnisse</h2><div class="group-grid">${filtered.map(n => card(n, raw)).join('') || '<p>Keine Treffer.</p>'}</div></div>`;
     return;
   }
+  status.textContent = '';
   root.innerHTML = groups.map(g => {
     let list = nodes.filter(g.filter);
     if(!list.length) return '';
@@ -169,19 +217,27 @@ function render(){
     return `<section class="group"><h2>${g.title}</h2><div class="group-grid">${list.map(card).join('')}</div></section>`;
   }).join('');
 }
-function card(n){
+function card(n, query = ''){
   const page = '/k/' + encodeURIComponent(n.id);
   return `<article class="node">
-    <h3><a href="${page}">${escape(n.title)}</a></h3>
+    <h3><a href="${page}">${highlight(n.title, query)}</a></h3>
     <div>${(n.tags||[]).map(t=>`<span class="tag">${escape(t)}</span>`).join('')}</div>
-    <p style="margin:.4rem 0 .6rem;font-size:.9rem;color:#435b68">${escape(n.desc||'')}</p>
+    <p style="margin:.4rem 0 .6rem;font-size:.9rem;color:#435b68">${highlight(n.desc||'', query)}</p>
     <a href="${page}">Zum Knoten →</a>
     ${n.url ? ` · <a href="${n.url}" target="_blank" rel="noopener">Quelle ↗</a>` : ''}
     ${n.x ? ` · <a href="${n.x}" target="_blank" rel="noopener">X-Post ↗</a>` : ''}
   </article>`;
 }
 document.getElementById('search').addEventListener('input', render);
-function escape(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&','<':'<','>':'>','"':'"',"'":'&#39;'}[c]))}
+document.getElementById('search-type').addEventListener('change', render);
+document.getElementById('clear-search').addEventListener('click', () => {
+  document.getElementById('search').value = '';
+  document.getElementById('search-type').value = 'all';
+  render();
+  document.getElementById('search').focus();
+});
+
+function escape(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 load();
 </script>
 </body>
