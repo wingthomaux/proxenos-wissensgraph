@@ -1,5 +1,96 @@
 [
   {
+    "id": "news-2026-12-28-tim-gigafactory",
+    "published": "2026-12-28T17:13:25Z",
+    "title_de": "Italienische KI-Gigafactory: TIM sagt Beratungen laut Reuters ab",
+    "title_en": "Italian AI gigafactory: TIM drops review, Reuters reports",
+    "text_de": "TIM hat laut Reuters unter Berufung auf zwei informierte Personen eine geplante Sitzung zur Bewerbung für eine EU-KI-Gigafactory abgesagt. Eine italienische Einreichung gilt dem Bericht zufolge als unsicher; eine offizielle Absage wurde nicht bestätigt.",
+    "text_en": "Citing two people familiar with the matter, Reuters reports that TIM dropped a planned meeting to discuss a bid for an EU-backed AI gigafactory. The report says an Italian submission is in doubt; an official withdrawal has not been confirmed.",
+    "source": "Reuters / MarketScreener",
+    "url": "https://www.marketscreener.com/news/tim-drops-board-review-of-italy-s-bid-for-eu-backed-ai-gigafactory-sources-say-ce7959dbd088fe26",
+    "nodes": [
+      "portal-euaigf",
+      "country-italien"
+    ],
+    "date": "2026-12-28",
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "news-2026-12-28-fervo-geoblocks",
+    "title_de": "Fervo nimmt zwei weitere Geothermieblöcke in Betrieb",
+    "title_en": "Fervo brings two more geothermal units into commercial operation",
+    "text_de": "Fervo Energy meldet die kommerzielle Inbetriebnahme der GeoBlocks 2 und 3 am Standort Cape Station in Utah zum 23. Dezember. Nach Unternehmensangaben beginnt die Vergütung aus dem Stromabnahmevertrag am 1. Januar 2027.",
+    "text_en": "Fervo Energy says GeoBlocks 2 and 3 at Cape Station in Utah reached commercial operation on December 23. According to the company, revenue under their power purchase agreement begins January 1, 2027.",
+    "source": "Fervo Energy",
+    "url": "https://fervoenergy.com/fervo-energy-hits-another-landmark-milestone-at-cape-station-declares-commercial-operation-of-geoblocks-2-and-3-ahead-of-schedule/",
+    "nodes": [
+      "tim-latimer",
+      "ppa-stromliefervertrag"
+    ],
+    "date": "2026-12-28",
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "news-2026-12-28-prysmian-tkh",
+    "title_de": "Prysmian vereinbart Kauf des Glasfasergeschäfts von TKH",
+    "title_en": "Prysmian agrees to acquire TKH's optical fiber business",
+    "text_de": "Prysmian hat die Übernahme der Glasfaseraktivitäten von TKH für einen Unternehmenswert von 225 Millionen Euro vereinbart. Der Abschluss wird für das erste Halbjahr 2027 erwartet und steht noch aus.",
+    "text_en": "Prysmian has agreed to acquire TKH's optical fiber activities at an enterprise value of €225 million. Completion is expected in the first half of 2027 and remains pending.",
+    "source": "Prysmian",
+    "url": "https://www.prysmian.com/sites/www.prysmian.com/files/media/documents/2812_PR_Prysmian%20to%20acquire%20TKH%20Group%E2%80%99s%20optical%20fiber%20activities%20to%20support%20Digital%20Solutions%20gr.pdf",
+    "nodes": [
+      "glasfaser-ftth",
+      "topic-data-centers"
+    ],
+    "date": "2026-12-28",
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "news-2026-12-28-ap-chip-export",
+    "title_de": "US-Chipbeschränkungen: mögliche Folgen für China und Zulieferer",
+    "title_en": "US chip restrictions: potential effects on China and suppliers",
+    "text_de": "Associated Press erläutert die verschärften US-Regeln für Chip- und Fertigungstechnikexporte und mögliche Auswirkungen auf Unternehmen in den USA, den Niederlanden und Asien.",
+    "text_en": "Associated Press examines tightened US restrictions on exports of chips and manufacturing equipment and their potential implications for companies in the US, the Netherlands and Asia.",
+    "source": "Associated Press",
+    "url": "https://apnews.com/article/trump-china-chips-ai-controls-46ae492ad0c609810f270a41f8b913cd",
+    "nodes": [
+      "topic-data-centers",
+      "topic-ai-sovereignty"
+    ],
+    "date": "2026-12-28",
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "news-2026-12-28-iw-verbandsumfrage",
+    "title_de": "IW-Verbandsumfrage: Mehr Produktion erwartet, Beschäftigung unter Druck",
+    "title_en": "German industry survey expects higher output but weaker employment",
+    "text_de": "In einer Umfrage des Instituts der deutschen Wirtschaft rechnen 24 von 50 Branchenverbänden für 2027 mit steigender Produktion. Laut tagesschau erwartet nur etwa ein Zehntel der Verbände mehr Beschäftigung.",
+    "text_en": "In a German Economic Institute survey, 24 of 50 industry associations expect higher output in 2027. Tagesschau reports that only around one in ten associations expects employment to rise.",
+    "source": "tagesschau / Institut der deutschen Wirtschaft",
+    "url": "https://www.tagesschau.de/wirtschaft/konjunktur/iw-verbandsumfrage-100.html",
+    "nodes": [
+      "markt-und-mittelstand",
+      "country-deutschland"
+    ],
+    "date": "2026-12-28",
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "news-2026-12-28-energieverbrauch",
+    "title_de": "Deutscher Energieverbrauch: Mineralöl geht 2026 zurück",
+    "title_en": "German energy use: oil consumption declines in 2026",
+    "text_de": "Das Handelsblatt berichtet unter Berufung auf Zahlen der Arbeitsgemeinschaft Energiebilanzen, dass der Mineralölverbrauch in Deutschland 2026 um rund elf Prozent sank. Der witterungsbereinigte Erdgasverbrauch ging um 0,3 Prozent zurück.",
+    "text_en": "Citing figures from Germany's Working Group on Energy Balances, Handelsblatt reports that mineral oil consumption fell by around 11% in 2026. Weather-adjusted natural gas consumption fell by 0.3%.",
+    "source": "Handelsblatt / AG Energiebilanzen",
+    "url": "https://www.handelsblatt.com/unternehmen/energie/energie-iran-krieg-bremst-oel-und-gasverbrauch-in-deutschland/100273113.html",
+    "nodes": [
+      "gaspreis",
+      "energiewende-deutschland"
+    ],
+    "date": "2026-12-28",
+    "rubrik": "Aktueller Kontext"
+  },
+  {
     "date": "2026-12-27",
     "id": "x-2136821309308907832",
     "title_de": "Systemdebatte über Europas postindustrielle Wettbewerbsfähigkeit",
@@ -95,15 +186,16 @@
     "id": "gnews-2026-12-27-welt-bnetza-bahn-baustellen",
     "title_de": "Bundesnetzagentur kritisiert Baustellen-Management der Deutschen Bahn",
     "title_en": "Federal Network Agency criticizes Deutsche Bahn construction management",
-    "text_de": "Laut Berichten von WELT und Deutschlandfunk übt die Bundesnetzagentur deutliche Kritik am Baustellen-Management der Deutschen Bahn und bemängelt fehlende Verlässlichkeit im Netzbetrieb.",
-    "text_en": "According to reports by WELT and Deutschlandfunk, Germany's Federal Network Agency has sharply criticized Deutsche Bahn's construction management and network reliability.",
-    "source": "WELT / Deutschlandfunk",
+    "text_de": "Bundesnetzagentur-Präsident Klaus Müller kritisiert laut Deutschlandfunk die Kommunikation der Deutschen Bahn zu Baustellen und nennt Probleme bei der Umsetzung im Fahrplan.",
+    "text_en": "According to Deutschlandfunk, Federal Network Agency president Klaus Müller criticized Deutsche Bahn's communication about construction and cited problems incorporating work into timetables.",
+    "source": "Deutschlandfunk",
     "published": "2026-12-27T02:24:06Z",
     "nodes": [
       "bundesnetzagentur",
       "welt"
     ],
-    "rubrik": "Aktueller Kontext"
+    "rubrik": "Aktueller Kontext",
+    "url": "https://www.deutschlandfunk.de/bundesnetzagentur-kritisiert-baustellen-management-der-deutschen-bahn-108.html"
   },
   {
     "date": "2026-12-27",
