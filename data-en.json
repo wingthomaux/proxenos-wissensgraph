@@ -3460,8 +3460,13 @@
       "Business",
       "KI"
     ],
-    "desc": "Anthropic is a US AI company headquartered in San Francisco, founded in January 2021 by Dario Amodei, Daniela Amodei and other former OpenAI employees. It develops the Claude models and introduced the Model Context Protocol (MCP) in November 2024. Anthropic is organized as a public benefit corporation and has been publicly listed since November 2026.",
-    "url": "https://www.anthropic.com/"
+    "desc": "Anthropic is a US AI company headquartered in San Francisco, founded in January 2021 by Dario Amodei, Daniela Amodei and other former OpenAI employees. It develops the Claude models and introduced the Model Context Protocol (MCP) in November 2024. Anthropic is organized as a public benefit corporation and has been publicly listed since November 2026. Salesforce Ventures invested in 2023; this is a corporate investment, not automatically a personal investment by Benioff.",
+    "url": "https://www.anthropic.com/",
+    "related": [
+      "salesforce-ventures",
+      "salesforce",
+      "you-com"
+    ]
   },
   {
     "id": "spacex",
@@ -3474,7 +3479,12 @@
       "KI"
     ],
     "desc": "Space Exploration Technologies Corp. (SpaceX) is a US spaceflight and technology company, founded in 2002 by Elon Musk and publicly listed since June 2026. Besides launch vehicles and the Starlink satellite internet service, SpaceX has owned the AI company xAI since February 2026; xAI develops the Grok models and has operated as SpaceX Super Intelligence (SpaceXSI) since October 2026.",
-    "url": "https://www.spacex.com/"
+    "url": "https://www.spacex.com/",
+    "related": [
+      "benioff-spacex",
+      "marc-benioff",
+      "planet-labs"
+    ]
   },
   {
     "id": "google",
@@ -5349,7 +5359,12 @@
       "Salesforce"
     ],
     "desc": "Salesforce is a US software company headquartered in San Francisco. It provides cloud-based customer relationship management (CRM), sales, service and marketing applications, as well as data and AI platforms. Its portfolio includes Slack, Tableau and MuleSoft.",
-    "url": "https://www.salesforce.com/company/"
+    "url": "https://www.salesforce.com/company/",
+    "related": [
+      "marc-benioff",
+      "salesforce-ventures",
+      "you-com"
+    ]
   },
   {
     "id": "marc-benioff",
@@ -5360,8 +5375,20 @@
       "Business",
       "Salesforce"
     ],
-    "desc": "Chair, Chief Executive Officer (CEO) and co-founder of Salesforce.",
-    "url": "https://www.salesforce.com/company/leadership/"
+    "desc": "Chair, CEO and co-founder of Salesforce; owner and co-chair of TIME and founder of TIME Ventures. Linked nodes distinguish personal investments from Salesforce Ventures.",
+    "url": "https://www.salesforce.com/company/marc-benioff-bio/",
+    "related": [
+      "salesforce",
+      "time-magazine",
+      "time-ventures",
+      "planet-labs",
+      "you-com",
+      "loam-bio",
+      "ncx",
+      "terraformation",
+      "benioff-spacex",
+      "salesforce-ventures"
+    ]
   },
   {
     "id": "parker-harris",
@@ -5494,5 +5521,176 @@
     ],
     "desc": "President and Chief Legal Officer of Salesforce, overseeing legal and corporate affairs.",
     "url": "https://www.salesforce.com/company/leadership/"
+  },
+  {
+    "id": "time-magazine",
+    "title": "TIME",
+    "tags": [
+      "Topic",
+      "Company",
+      "Benioff Network",
+      "Media",
+      "USA"
+    ],
+    "desc": "TIME is a US news magazine. Salesforce identifies Marc Benioff as its owner and co-chair; his personal media interests are distinct from Salesforce as a company.",
+    "url": "https://www.salesforce.com/company/marc-benioff-bio/",
+    "related": [
+      "marc-benioff",
+      "time-ventures"
+    ]
+  },
+  {
+    "id": "time-ventures",
+    "title": "TIME Ventures",
+    "tags": [
+      "Topic",
+      "Company",
+      "Benioff Network",
+      "Investments",
+      "Business"
+    ],
+    "desc": "Marc Benioff's investment firm. Publicly documented financing includes Planet, You.com and climate-focused ventures. Historical funding rounds do not establish an unchanged current holding.",
+    "url": "https://www.salesforce.com/company/marc-benioff-bio/",
+    "related": [
+      "marc-benioff",
+      "time-magazine",
+      "planet-labs",
+      "you-com",
+      "loam-bio",
+      "ncx",
+      "terraformation",
+      "benioff-spacex"
+    ]
+  },
+  {
+    "id": "planet-labs",
+    "title": "Planet Labs",
+    "tags": [
+      "Topic",
+      "Company",
+      "Benioff Network",
+      "Space",
+      "Technology"
+    ],
+    "desc": "US Earth-observation satellite company. TIME Ventures participated in financing announced in 2021 in connection with its planned public listing; this does not establish a current holding.",
+    "url": "https://www.planet.com/pulse/planet-to-become-publicly-traded-company-through-merger-with-dmy-iv/",
+    "related": [
+      "time-ventures",
+      "marc-benioff",
+      "spacex"
+    ]
+  },
+  {
+    "id": "you-com",
+    "title": "You.com",
+    "tags": [
+      "Topic",
+      "Company",
+      "Benioff Network",
+      "AI",
+      "Technology"
+    ],
+    "desc": "AI and search platform. In 2024 the company named both Marc Benioff's TIME Ventures and Salesforce Ventures among its investors; the two investment vehicles are distinct.",
+    "url": "https://you.com/resources/youdotcom-usd50m-series-b-press-release",
+    "related": [
+      "time-ventures",
+      "salesforce-ventures",
+      "marc-benioff",
+      "salesforce"
+    ]
+  },
+  {
+    "id": "loam-bio",
+    "title": "Loam Bio",
+    "tags": [
+      "Topic",
+      "Company",
+      "Benioff Network",
+      "Climate",
+      "Biotechnology"
+    ],
+    "desc": "Australian biotechnology company developing microbial applications for climate and agriculture. TIME Ventures led a 2021 funding round; the current holding is not established.",
+    "url": "https://www.cefc.com.au/media/media-release/using-microbes-to-accelerate-carbon-removal-loam-bio-raises-aud-40m-series-a/",
+    "related": [
+      "time-ventures",
+      "marc-benioff",
+      "ncx"
+    ]
+  },
+  {
+    "id": "ncx",
+    "title": "NCX",
+    "tags": [
+      "Topic",
+      "Company",
+      "Benioff Network",
+      "Climate",
+      "Technology"
+    ],
+    "desc": "US company focused on forest and climate projects. Salesforce named NCX among climate startups previously backed by the Benioffs in 2021; a current holding is not established.",
+    "url": "https://investor.salesforce.com/news/news-details/2021/Marc-and-Lynne-Benioff-Salesforce-Announce-300-Million-in-Investments-to-Accelerate-Ecosystem-Restoration-and-Climate-Justice/default.aspx",
+    "related": [
+      "time-ventures",
+      "marc-benioff",
+      "terraformation",
+      "loam-bio"
+    ]
+  },
+  {
+    "id": "terraformation",
+    "title": "Terraformation",
+    "tags": [
+      "Topic",
+      "Company",
+      "Benioff Network",
+      "Climate",
+      "Technology"
+    ],
+    "desc": "Company focused on reforestation and forest ecosystems. Salesforce named Terraformation among climate startups previously backed by the Benioffs in 2021; a current holding is not established.",
+    "url": "https://investor.salesforce.com/news/news-details/2021/Marc-and-Lynne-Benioff-Salesforce-Announce-300-Million-in-Investments-to-Accelerate-Ecosystem-Restoration-and-Climate-Justice/default.aspx",
+    "related": [
+      "time-ventures",
+      "marc-benioff",
+      "ncx"
+    ]
+  },
+  {
+    "id": "benioff-spacex",
+    "title": "Marc Benioff und SpaceX",
+    "tags": [
+      "Topic",
+      "Company",
+      "Benioff Network",
+      "Investments",
+      "Space"
+    ],
+    "desc": "Benioff publicly stated in 2021 that he had invested in SpaceX. Reporting linked the investment to his investment vehicle; its size and current status are not established.",
+    "url": "https://observer.com/2021/06/salesforce-ceo-marc-benioff-reveal-investment-spacex-startups/",
+    "related": [
+      "marc-benioff",
+      "time-ventures",
+      "spacex"
+    ]
+  },
+  {
+    "id": "salesforce-ventures",
+    "title": "Salesforce Ventures",
+    "tags": [
+      "Topic",
+      "Company",
+      "Benioff Network",
+      "Investments",
+      "AI",
+      "B2B"
+    ],
+    "desc": "Salesforce's venture arm, launched in 2009 and distinct from Marc Benioff's personal TIME Ventures. Salesforce Ventures documents its investment in Anthropic from 2023; You.com named both investment vehicles as investors in 2024.",
+    "url": "https://salesforceventures.com/perspectives/welcome-anthropic/",
+    "related": [
+      "salesforce",
+      "anthropic",
+      "you-com",
+      "marc-benioff",
+      "time-ventures"
+    ]
   }
 ]

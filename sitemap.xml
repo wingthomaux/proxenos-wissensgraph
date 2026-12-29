@@ -7519,4 +7519,148 @@
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/time-magazine</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/time-magazine"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/time-magazine"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/time-magazine</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/time-magazine"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/time-magazine"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/time-ventures</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/time-ventures"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/time-ventures"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/time-ventures</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/time-ventures"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/time-ventures"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/planet-labs</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/planet-labs"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/planet-labs"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/planet-labs</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/planet-labs"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/planet-labs"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/you-com</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/you-com"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/you-com"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/you-com</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/you-com"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/you-com"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/loam-bio</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/loam-bio"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/loam-bio"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/loam-bio</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/loam-bio"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/loam-bio"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/ncx</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/ncx"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/ncx"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/ncx</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/ncx"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/ncx"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/terraformation</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/terraformation"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/terraformation"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/terraformation</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/terraformation"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/terraformation"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/benioff-spacex</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/benioff-spacex"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/benioff-spacex"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/benioff-spacex</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/benioff-spacex"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/benioff-spacex"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/k/salesforce-ventures</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/salesforce-ventures"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/salesforce-ventures"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://x.interaktivierung.net/en/k/salesforce-ventures</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://x.interaktivierung.net/k/salesforce-ventures"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://x.interaktivierung.net/en/k/salesforce-ventures"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

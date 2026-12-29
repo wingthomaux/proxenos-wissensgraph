@@ -145,7 +145,16 @@ def related(node, nodes, freq, limit=8):
         score = sum(1.0 / freq[t] for t in shared)
         scored.append((-score, -len(shared), other["title"].lower(), other))
     scored.sort(key=lambda x: (x[0], x[1], x[2]))
-    return [x[3] for x in scored[:limit]]
+    # Explicit, editorially verified relationships take precedence over tag similarity.
+    by_id = {n["id"]: n for n in nodes}
+    selected = []
+    for nid in node.get("related", []):
+        if nid in by_id and nid != node["id"] and by_id[nid] not in selected:
+            selected.append(by_id[nid])
+    for item in scored:
+        if item[3] not in selected:
+            selected.append(item[3])
+    return selected[:max(limit, len(node.get("related", [])))]
 
 
 def entity_type(node, cfg):
