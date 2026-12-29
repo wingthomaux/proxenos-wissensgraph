@@ -3460,8 +3460,13 @@
       "Business",
       "KI"
     ],
-    "desc": "Anthropic ist ein US-amerikanisches KI-Unternehmen mit Sitz in San Francisco, im Januar 2021 von Dario Amodei, Daniela Amodei und weiteren früheren OpenAI-Mitarbeitenden gegründet. Es entwickelt die Claude-Modelle und hat im November 2024 das Model Context Protocol (MCP) vorgestellt. Anthropic ist als Public Benefit Corporation organisiert und seit November 2026 börsennotiert.",
-    "url": "https://www.anthropic.com/"
+    "desc": "Anthropic ist ein US-amerikanisches KI-Unternehmen mit Sitz in San Francisco, im Januar 2021 von Dario Amodei, Daniela Amodei und weiteren früheren OpenAI-Mitarbeitenden gegründet. Es entwickelt die Claude-Modelle und hat im November 2024 das Model Context Protocol (MCP) vorgestellt. Anthropic ist als Public Benefit Corporation organisiert und seit November 2026 börsennotiert. Salesforce Ventures investierte 2023; dies ist eine Unternehmensbeteiligung, nicht automatisch ein privates Investment Benioffs.",
+    "url": "https://www.anthropic.com/",
+    "related": [
+      "salesforce-ventures",
+      "salesforce",
+      "you-com"
+    ]
   },
   {
     "id": "spacex",
@@ -3474,7 +3479,12 @@
       "KI"
     ],
     "desc": "Space Exploration Technologies Corp. (SpaceX) ist ein US-amerikanisches Raumfahrt- und Technologieunternehmen, 2002 von Elon Musk gegründet und seit Juni 2026 börsennotiert. Neben Trägerraketen und dem Satelliteninternet Starlink gehört seit Februar 2026 das KI-Unternehmen xAI zu SpaceX, das die Grok-Modelle entwickelt und seit Oktober 2026 als SpaceX Super Intelligence (SpaceXSI) firmiert.",
-    "url": "https://www.spacex.com/"
+    "url": "https://www.spacex.com/",
+    "related": [
+      "benioff-spacex",
+      "marc-benioff",
+      "planet-labs"
+    ]
   },
   {
     "id": "google",
@@ -3997,7 +4007,8 @@
     "title": "Tobias Lütke",
     "tags": [
       "Person",
-      "Entscheider",      "Business"
+      "Entscheider",
+      "Business"
     ],
     "desc": "Mitgründer und CEO von Shopify sowie Vorsitzender des Verwaltungsrats. Er gründete das Unternehmen 2006 gemeinsam mit Daniel Weinand und Scott Lake.",
     "url": "https://en.wikipedia.org/wiki/Shopify"
@@ -5333,5 +5344,353 @@
     ],
     "desc": "Langjähriger Chefredakteur der Wochenzeitung Die Zeit und Herausgeber im deutschen Qualitätsjournalismus. Steht für gesellschaftliche, politische und wirtschaftliche Einordnung mit hoher Reichweite bei Entscheidern im DACH-Raum.",
     "url": "https://www.zeit.de/"
+  },
+  {
+    "id": "salesforce",
+    "title": "Salesforce",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Technologie",
+      "Business",
+      "Cloud",
+      "KI",
+      "B2B",
+      "Salesforce"
+    ],
+    "desc": "Salesforce ist ein US-amerikanisches Softwareunternehmen mit Sitz in San Francisco. Es bietet cloudbasierte Anwendungen für Kundenbeziehungsmanagement (CRM), Vertrieb, Service und Marketing sowie Daten- und KI-Plattformen. Zum Portfolio gehören unter anderem Slack, Tableau und MuleSoft.",
+    "url": "https://www.salesforce.com/company/",
+    "related": [
+      "marc-benioff",
+      "salesforce-ventures",
+      "you-com"
+    ]
+  },
+  {
+    "id": "marc-benioff",
+    "title": "Marc Benioff",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Salesforce"
+    ],
+    "desc": "Chair, CEO und Mitgründer von Salesforce; Eigentümer und Co-Chair von TIME sowie Gründer von TIME Ventures. Die verknüpften Knoten unterscheiden persönliche Investments von Salesforce Ventures.",
+    "url": "https://www.salesforce.com/company/marc-benioff-bio/",
+    "related": [
+      "salesforce",
+      "time-magazine",
+      "time-ventures",
+      "planet-labs",
+      "you-com",
+      "loam-bio",
+      "ncx",
+      "terraformation",
+      "benioff-spacex",
+      "salesforce-ventures"
+    ]
+  },
+  {
+    "id": "parker-harris",
+    "title": "Parker Harris",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Salesforce"
+    ],
+    "desc": "Mitgründer von Salesforce und Berater des CEO.",
+    "url": "https://www.salesforce.com/company/leadership/"
+  },
+  {
+    "id": "miguel-milano",
+    "title": "Miguel Milano",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Salesforce"
+    ],
+    "desc": "President und Chief Operating Officer (COO) von Salesforce; verantwortet die kundenorientierten Wachstumsbereiche.",
+    "url": "https://www.salesforce.com/company/leadership/"
+  },
+  {
+    "id": "robin-washington",
+    "title": "Robin Washington",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Salesforce"
+    ],
+    "desc": "President und Chief Operating and Financial Officer von Salesforce sowie Mitglied des Board of Directors.",
+    "url": "https://www.salesforce.com/company/leadership/"
+  },
+  {
+    "id": "alexa-vignone",
+    "title": "Alexa Vignone",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Salesforce"
+    ],
+    "desc": "President und Chief Revenue Officer (CRO) von Salesforce; verantwortet den weltweiten Vertrieb und das Partnerökosystem.",
+    "url": "https://www.salesforce.com/company/leadership/"
+  },
+  {
+    "id": "erin-oles",
+    "title": "Erin Oles",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Salesforce"
+    ],
+    "desc": "President und Chief Marketing Officer (CMO) von Salesforce.",
+    "url": "https://www.salesforce.com/company/leadership/"
+  },
+  {
+    "id": "joe-inzerillo",
+    "title": "Joe Inzerillo",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Salesforce"
+    ],
+    "desc": "President für Enterprise and AI Technology bei Salesforce; verantwortet unter anderem Slack und die Digital-Enterprise-Technologie.",
+    "url": "https://www.salesforce.com/company/leadership/"
+  },
+  {
+    "id": "kendall-collins",
+    "title": "Kendall Collins",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Salesforce"
+    ],
+    "desc": "CEO von Salesforce Government Cloud; verantwortet das Geschäft und Produktportfolio für öffentliche Verwaltungen.",
+    "url": "https://www.salesforce.com/company/leadership/"
+  },
+  {
+    "id": "nathalie-scardino",
+    "title": "Nathalie Scardino",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Salesforce"
+    ],
+    "desc": "Chief People Officer von Salesforce; leitet den Bereich Global Employee Success.",
+    "url": "https://www.salesforce.com/company/leadership/"
+  },
+  {
+    "id": "patrick-stokes",
+    "title": "Patrick Stokes",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Salesforce"
+    ],
+    "desc": "President für Applications and Marketing bei Salesforce.",
+    "url": "https://www.salesforce.com/company/leadership/"
+  },
+  {
+    "id": "rohan-kumar",
+    "title": "Rohan Kumar",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Salesforce"
+    ],
+    "desc": "President und Chief Platform and Engineering Officer von Salesforce; leitet Engineering und Salesforce Platform.",
+    "url": "https://www.salesforce.com/company/leadership/"
+  },
+  {
+    "id": "sabastian-niles",
+    "title": "Sabastian Niles",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Salesforce"
+    ],
+    "desc": "President und Chief Legal Officer von Salesforce; verantwortet Recht und Corporate Affairs.",
+    "url": "https://www.salesforce.com/company/leadership/"
+  },
+  {
+    "id": "time-magazine",
+    "title": "TIME",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Benioff-Umfeld",
+      "Medien",
+      "USA"
+    ],
+    "desc": "TIME ist ein US-amerikanisches Nachrichtenmagazin. Marc Benioff ist laut Salesforce Eigentümer und Co-Chair; seine persönlichen Medieninteressen sind von Salesforce als Unternehmen zu unterscheiden.",
+    "url": "https://www.salesforce.com/company/marc-benioff-bio/",
+    "related": [
+      "marc-benioff",
+      "time-ventures"
+    ]
+  },
+  {
+    "id": "time-ventures",
+    "title": "TIME Ventures",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Benioff-Umfeld",
+      "Investments",
+      "Business"
+    ],
+    "desc": "Investmentgesellschaft von Marc Benioff. Öffentlich dokumentierte Finanzierungen umfassen Planet, You.com und Klimaforschungsvorhaben. Frühere Runden belegen keine unveränderte heutige Beteiligung.",
+    "url": "https://www.salesforce.com/company/marc-benioff-bio/",
+    "related": [
+      "marc-benioff",
+      "time-magazine",
+      "planet-labs",
+      "you-com",
+      "loam-bio",
+      "ncx",
+      "terraformation",
+      "benioff-spacex"
+    ]
+  },
+  {
+    "id": "planet-labs",
+    "title": "Planet Labs",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Benioff-Umfeld",
+      "Raumfahrt",
+      "Technologie"
+    ],
+    "desc": "US-Unternehmen für satellitengestützte Erdbeobachtung. TIME Ventures beteiligte sich 2021 an der im Rahmen des geplanten Börsengangs angekündigten Finanzierung; ein heutiger Beteiligungsstand ist damit nicht belegt.",
+    "url": "https://www.planet.com/pulse/planet-to-become-publicly-traded-company-through-merger-with-dmy-iv/",
+    "related": [
+      "time-ventures",
+      "marc-benioff",
+      "spacex"
+    ]
+  },
+  {
+    "id": "you-com",
+    "title": "You.com",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Benioff-Umfeld",
+      "KI",
+      "Technologie"
+    ],
+    "desc": "KI- und Suchplattform. Das Unternehmen nannte 2024 sowohl Marc Benioffs TIME Ventures als auch Salesforce Ventures unter seinen Investoren; die beiden Investmentvehikel sind zu unterscheiden.",
+    "url": "https://you.com/resources/youdotcom-usd50m-series-b-press-release",
+    "related": [
+      "time-ventures",
+      "salesforce-ventures",
+      "marc-benioff",
+      "salesforce"
+    ]
+  },
+  {
+    "id": "loam-bio",
+    "title": "Loam Bio",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Benioff-Umfeld",
+      "Klima",
+      "Biotechnologie"
+    ],
+    "desc": "Australisches Biotechnologieunternehmen für mikrobielle Anwendungen im Klimaschutz und in der Landwirtschaft. TIME Ventures führte 2021 eine Finanzierungsrunde an; der heutige Beteiligungsstand ist nicht belegt.",
+    "url": "https://www.cefc.com.au/media/media-release/using-microbes-to-accelerate-carbon-removal-loam-bio-raises-aud-40m-series-a/",
+    "related": [
+      "time-ventures",
+      "marc-benioff",
+      "ncx"
+    ]
+  },
+  {
+    "id": "ncx",
+    "title": "NCX",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Benioff-Umfeld",
+      "Klima",
+      "Technologie"
+    ],
+    "desc": "US-Unternehmen für Wald- und Klimaprojekte. Salesforce nannte NCX 2021 unter den zuvor von den Benioffs unterstützten Klimastartups; ein heutiger Beteiligungsstand ist nicht belegt.",
+    "url": "https://investor.salesforce.com/news/news-details/2021/Marc-and-Lynne-Benioff-Salesforce-Announce-300-Million-in-Investments-to-Accelerate-Ecosystem-Restoration-and-Climate-Justice/default.aspx",
+    "related": [
+      "time-ventures",
+      "marc-benioff",
+      "terraformation",
+      "loam-bio"
+    ]
+  },
+  {
+    "id": "terraformation",
+    "title": "Terraformation",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Benioff-Umfeld",
+      "Klima",
+      "Technologie"
+    ],
+    "desc": "Unternehmen für Wiederaufforstung und Waldökosysteme. Salesforce nannte Terraformation 2021 unter den von den Benioffs unterstützten Klimastartups; der heutige Beteiligungsstand ist nicht belegt.",
+    "url": "https://investor.salesforce.com/news/news-details/2021/Marc-and-Lynne-Benioff-Salesforce-Announce-300-Million-in-Investments-to-Accelerate-Ecosystem-Restoration-and-Climate-Justice/default.aspx",
+    "related": [
+      "time-ventures",
+      "marc-benioff",
+      "ncx"
+    ]
+  },
+  {
+    "id": "benioff-spacex",
+    "title": "Marc Benioff und SpaceX",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Benioff-Umfeld",
+      "Investments",
+      "Raumfahrt"
+    ],
+    "desc": "Benioff erklärte 2021 öffentlich, in SpaceX investiert zu sein. Berichtet wurde über eine Beteiligung über sein Investmentvehikel; Umfang und heutiger Beteiligungsstand sind nicht belegt.",
+    "url": "https://observer.com/2021/06/salesforce-ceo-marc-benioff-reveal-investment-spacex-startups/",
+    "related": [
+      "marc-benioff",
+      "time-ventures",
+      "spacex"
+    ]
+  },
+  {
+    "id": "salesforce-ventures",
+    "title": "Salesforce Ventures",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Benioff-Umfeld",
+      "Investments",
+      "KI",
+      "B2B"
+    ],
+    "desc": "Investmentarm von Salesforce, gegründet 2009 und getrennt von Marc Benioffs persönlichem TIME Ventures. Salesforce Ventures dokumentiert eine Beteiligung an Anthropic seit 2023; You.com nannte 2024 beide Investmentvehikel als Investoren.",
+    "url": "https://salesforceventures.com/perspectives/welcome-anthropic/",
+    "related": [
+      "salesforce",
+      "anthropic",
+      "you-com",
+      "marc-benioff",
+      "time-ventures"
+    ]
   }
 ]
