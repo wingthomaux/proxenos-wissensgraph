@@ -48,7 +48,10 @@
     "url": "https://europa.interaktivierung.net/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://europa.interaktivierung.net/",
-    "source_review_scope": "Checked: portal home-page identity and general subject; scope and counts not independently verified. Additional details have not been fully verified."
+    "source_review_scope": "Checked: portal home-page identity and general subject; scope and counts not independently verified. Additional details have not been fully verified.",
+    "related": [
+      "place-augsburg"
+    ]
   },
   {
     "id": "portal-wissen",
@@ -72,7 +75,14 @@
     "url": "https://academy.interaktivierung.net/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://academy.interaktivierung.net/",
-    "source_review_scope": "Checked: portal home-page identity and general subject; scope and counts not independently verified. Additional details have not been fully verified."
+    "source_review_scope": "Checked: portal home-page identity and general subject; scope and counts not independently verified. Additional details have not been fully verified.",
+    "related": [
+      "topic-lead-gen",
+      "x-sales",
+      "wissen-academy",
+      "academy-kompetenz",
+      "b2b-marketing-exchange"
+    ]
   },
   {
     "id": "portal-smarttech",
@@ -436,7 +446,16 @@
     "url": "https://www.b2badgen.com/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://academy.interaktivierung.net/#entscheider",
-    "source_review_scope": "Qualified inquiries in the Academy draft; additional details have not been fully verified."
+    "source_review_scope": "Qualified inquiries in the Academy draft; additional details have not been fully verified.",
+    "related": [
+      "portal-academy",
+      "leads-lab",
+      "scalantec",
+      "data-demand",
+      "sales-engineering",
+      "traditionelle-akquise",
+      "x-sales"
+    ]
   },
   {
     "id": "topic-knowledge-graph",
@@ -536,7 +555,10 @@
     "url": "https://euaigf.b2badgen.com/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://euaigf.b2badgen.com/",
-    "source_review_scope": "Core identity or activity checked; additional details have not been fully verified."
+    "source_review_scope": "Core identity or activity checked; additional details have not been fully verified.",
+    "related": [
+      "place-augsburg"
+    ]
   },
   {
     "id": "place-sines",
@@ -572,7 +594,15 @@
     "url": "https://europa.interaktivierung.net/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://www.augsburg.de/buergerservice-rathaus/rathaus/statistik-stadtforschung/augsburg-in-kuerze",
-    "source_review_scope": "City and location in Bavaria and Swabia; additional details have not been fully verified."
+    "source_review_scope": "City and location in Bavaria and Swabia; additional details have not been fully verified.",
+    "related": [
+      "lechwerke",
+      "bayern-energie",
+      "country-deutschland",
+      "swm",
+      "place-schweinfurt",
+      "portal-europa"
+    ]
   },
   {
     "id": "place-luxembourg",
@@ -608,7 +638,10 @@
     "url": "https://euaigf.b2badgen.com/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://www.bundesbank.de/de/presse/reden/china-und-deutschland-neue-impulse-fuer-finanzen-und-wirtschaft-in-einem-veraenderten-globalen-umfeld-710992",
-    "source_review_scope": "Frankfurt am Main as a financial center according to the Bundesbank in 2017; additional details have not been fully verified."
+    "source_review_scope": "Frankfurt am Main as a financial center according to the Bundesbank in 2017; additional details have not been fully verified.",
+    "related": [
+      "europaeische-zentralbank"
+    ]
   },
   {
     "id": "place-maritsa",
@@ -633,7 +666,10 @@
     "url": "https://europa.interaktivierung.net/en/countries/de/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://europa.interaktivierung.net/en/countries/de/",
-    "source_review_scope": "Checked: country profile and directory attribution; statistics not separately verified. Additional details have not been fully verified."
+    "source_review_scope": "Checked: country profile and directory attribution; statistics not separately verified. Additional details have not been fully verified.",
+    "related": [
+      "place-augsburg"
+    ]
   },
   {
     "id": "country-frankreich",
@@ -789,7 +825,11 @@
     "url": "https://europa.interaktivierung.net/en/countries/ch/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://europa.interaktivierung.net/en/countries/ch/",
-    "source_review_scope": "Checked: country profile and directory attribution; statistics not separately verified. Additional details have not been fully verified."
+    "source_review_scope": "Checked: country profile and directory attribution; statistics not separately verified. Additional details have not been fully verified.",
+    "related": [
+      "judith-wittwer",
+      "neue-zuercher-zeitung"
+    ]
   },
   {
     "id": "country-belgien",
@@ -837,7 +877,7 @@
   },
   {
     "id": "x-tech-stack",
-    "title": "X: Tech-Stack für KI-Projekte",
+    "title": "X: Tech Stack for AI Projects",
     "tags": [
       "X"
     ],
@@ -860,7 +900,12 @@
       "X"
     ],
     "desc": "Selected post by @erloesung.",
-    "x": "https://x.com/erloesung/status/2135857521378349520"
+    "x": "https://x.com/erloesung/status/2135857521378349520",
+    "related": [
+      "sales-engineering",
+      "topic-lead-gen",
+      "portal-academy"
+    ]
   },
   {
     "id": "extra-5",
@@ -902,13 +947,23 @@
     "id": "extra-8",
     "title": "Deutsche Telekom",
     "tags": [
-      "Context"
+      "Context",
+      "Telecommunications",
+      "Company",
+      "Deutschland"
     ],
-    "desc": "Supplementary node from project and world knowledge.",
-    "url": "https://euaigf.b2badgen.com/",
+    "desc": "International telecommunications group headquartered in Bonn, formed in 1995 from Deutsche Bundespost. In addition to its fixed-line and mobile business in Germany, the company operates internationally, including through T-Mobile; the separate Deutsche Telekom node provides another entry point to the graph's German telecommunications cluster.",
+    "url": "https://en.wikipedia.org/wiki/Deutsche_Telekom",
     "source_checked_at": "2026-12-29",
-    "source_review_url": "https://euaigf.b2badgen.com/",
-    "source_review_scope": "Core identity or activity checked; additional details have not been fully verified."
+    "source_review_url": "https://en.wikipedia.org/wiki/Deutsche_Telekom",
+    "source_review_scope": "Checked: basic public information about the company.",
+    "related": [
+      "deutsche-telekom",
+      "extra-14",
+      "glasfaser-ftth",
+      "5g-mobilfunk",
+      "country-deutschland"
+    ]
   },
   {
     "id": "extra-9",
@@ -974,13 +1029,23 @@
     "id": "extra-14",
     "title": "Telefónica",
     "tags": [
-      "Context"
+      "Context",
+      "Telecommunications",
+      "Company",
+      "Global"
     ],
-    "desc": "Supplementary node from project and world knowledge.",
-    "url": "https://euaigf.b2badgen.com/",
+    "desc": "Spanish telecommunications group headquartered in Madrid. Telefónica provides fixed-line, mobile, broadband, and television services in Europe and the Americas, including under the Movistar, O2, and Vivo brands; it is represented in Germany by Telefónica Deutschland.",
+    "url": "https://en.wikipedia.org/wiki/Telef%C3%B3nica",
     "source_checked_at": "2026-12-29",
-    "source_review_url": "https://euaigf.b2badgen.com/",
-    "source_review_scope": "Core identity or activity checked; additional details have not been fully verified."
+    "source_review_url": "https://en.wikipedia.org/wiki/Telef%C3%B3nica",
+    "source_review_scope": "Checked: basic public information about the company.",
+    "related": [
+      "extra-8",
+      "telefonica-deutschland",
+      "country-spanien",
+      "5g-mobilfunk",
+      "glasfaser-ftth"
+    ]
   },
   {
     "id": "extra-15",
@@ -1261,7 +1326,10 @@
     "url": "https://wissen.b2badgen.com/k/1/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://wissen.b2badgen.com/en/k/1/",
-    "source_review_scope": "Identity and subject of the linked knowledge page; additional details have not been fully verified."
+    "source_review_scope": "Identity and subject of the linked knowledge page; additional details have not been fully verified.",
+    "related": [
+      "portal-academy"
+    ]
   },
   {
     "id": "wissen-apac",
@@ -1597,7 +1665,10 @@
     ],
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://www.bayernwerk.de/content/dam/revu-global/bayernwerk/documents/ueber-bayernwerk/gleichbehandlung/gleichbehandlungsbericht-2025.pdf",
-    "source_review_scope": "Bayernwerk grid area according to company report; additional details have not been fully verified."
+    "source_review_scope": "Bayernwerk grid area according to company report; additional details have not been fully verified.",
+    "related": [
+      "place-augsburg"
+    ]
   },
   {
     "id": "tristan-buckmaster",
@@ -2074,6 +2145,9 @@
       "B2B",
       "Marketing",
       "Knowledge"
+    ],
+    "related": [
+      "topic-lead-gen"
     ]
   },
   {
@@ -2135,7 +2209,10 @@
     ],
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://academy.interaktivierung.net/#konzept",
-    "source_review_scope": "Learning paths and workshops as a concept; no proof of outcomes; additional details have not been fully verified."
+    "source_review_scope": "Learning paths and workshops as a concept; no proof of outcomes; additional details have not been fully verified.",
+    "related": [
+      "portal-academy"
+    ]
   },
   {
     "id": "messen-vs-interpretieren",
@@ -2225,7 +2302,10 @@
     ],
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-launch-new-digital-subscription-products-including-cnbc-alpha-retail",
-    "source_review_scope": "CNBC offering according to its December 9, 2026 announcement; launch planned for January 11, 2027; additional details have not been fully verified."
+    "source_review_scope": "CNBC offering according to its December 9, 2026 announcement; launch planned for January 11, 2027; additional details have not been fully verified.",
+    "related": [
+      "reuters"
+    ]
   },
   {
     "id": "daten-tools-entscheider",
@@ -2490,7 +2570,10 @@
     ],
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://www.lae.de/ergebnisse/beteiligte-verlage/digitale-angebote/",
-    "source_review_scope": "Checked: inclusion of the corresponding digital offering in LAE; no unsubstantiated reach comparisons verified. Additional details have not been fully verified."
+    "source_review_scope": "Checked: inclusion of the corresponding digital offering in LAE; no unsubstantiated reach comparisons verified. Additional details have not been fully verified.",
+    "related": [
+      "horst-von-buttlar"
+    ]
   },
   {
     "id": "manager-magazin",
@@ -2506,7 +2589,10 @@
     ],
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://www.lae.de/ergebnisse/beteiligte-verlage/monatliche-zeitschriften/",
-    "source_review_scope": "Checked: monthly magazine included in the LAE. Additional details have not been fully verified."
+    "source_review_scope": "Checked: monthly magazine included in the LAE. Additional details have not been fully verified.",
+    "related": [
+      "dirk-kurbjuweit"
+    ]
   },
   {
     "id": "boersen-zeitung",
@@ -2527,7 +2613,7 @@
   {
     "id": "bloomberg-business",
     "title": "Bloomberg Business & Terminal",
-    "desc": "International standard for financial and business news with data tools and terminal access. Benchmark for premium business media and research.",
+    "desc": "International standard for financial and business news with data tools and terminal access. Benchmark for premium business media and research. This node focuses on financial data and the Terminal; the Bloomberg node provides the main overview.",
     "url": "https://www.bloomberg.com/",
     "tags": [
       "Topic",
@@ -2539,7 +2625,15 @@
     ],
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://professional.bloomberg.com/products/bloomberg-terminal/news/",
-    "source_review_scope": "Checked: Bloomberg Terminal news and data capabilities. Additional details have not been fully verified."
+    "source_review_scope": "Checked: Bloomberg Terminal news and data capabilities. Additional details have not been fully verified.",
+    "related": [
+      "bloomberg",
+      "financial-times",
+      "wall-street-journal",
+      "reuters",
+      "daten-tools-entscheider",
+      "michael-bloomberg"
+    ]
   },
   {
     "id": "capital-magazin",
@@ -2570,7 +2664,11 @@
     ],
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://www.lae.de/ergebnisse/beteiligte-verlage/digitale-angebote/",
-    "source_review_scope": "Checked: inclusion of the corresponding digital offering in LAE; no unsubstantiated reach comparisons verified. Additional details have not been fully verified."
+    "source_review_scope": "Checked: inclusion of the corresponding digital offering in LAE; no unsubstantiated reach comparisons verified. Additional details have not been fully verified.",
+    "related": [
+      "carsten-knop",
+      "neue-zuercher-zeitung"
+    ]
   },
   {
     "id": "andrea-wasmuth",
@@ -2604,7 +2702,10 @@
     ],
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://handelsblattgroup.com/unternehmen/",
-    "source_review_scope": "Checked: role according to Handelsblatt Media Group. Additional details have not been fully verified."
+    "source_review_scope": "Checked: role according to Handelsblatt Media Group. Additional details have not been fully verified.",
+    "related": [
+      "wirtschaftswoche"
+    ]
   },
   {
     "id": "lae-medien",
@@ -2638,7 +2739,10 @@
     ],
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://www.lae.de/ergebnisse/beteiligte-verlage/digitale-angebote/",
-    "source_review_scope": "Checked: inclusion of the corresponding digital offering in LAE; no unsubstantiated reach comparisons verified. Additional details have not been fully verified."
+    "source_review_scope": "Checked: inclusion of the corresponding digital offering in LAE; no unsubstantiated reach comparisons verified. Additional details have not been fully verified.",
+    "related": [
+      "dirk-kurbjuweit"
+    ]
   },
   {
     "id": "zeit",
@@ -2670,7 +2774,11 @@
     ],
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://www.lae.de/ergebnisse/beteiligte-verlage/digitale-angebote/",
-    "source_review_scope": "Checked: inclusion of the corresponding digital offering in LAE; no unsubstantiated reach comparisons verified. Additional details have not been fully verified."
+    "source_review_scope": "Checked: inclusion of the corresponding digital offering in LAE; no unsubstantiated reach comparisons verified. Additional details have not been fully verified.",
+    "related": [
+      "judith-wittwer",
+      "neue-zuercher-zeitung"
+    ]
   },
   {
     "id": "welt",
@@ -2827,7 +2935,7 @@
   {
     "id": "bloomberg",
     "title": "Bloomberg",
-    "desc": "Global premium business and financial medium focused on economy, markets, companies and decision-makers. Strong relevance for executives, investors and B2B topics worldwide and in the DACH region.",
+    "desc": "Global premium business and financial medium focused on economy, markets, companies and decision-makers. Strong relevance for executives, investors and B2B topics worldwide and in the DACH region. Financial data and the Bloomberg Terminal are covered in more detail in the Bloomberg Business & Terminal node.",
     "url": "https://www.bloomberg.com/",
     "tags": [
       "Topic",
@@ -2841,7 +2949,15 @@
     ],
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://professional.bloomberg.com/products/bloomberg-terminal/news/",
-    "source_review_scope": "Checked: Bloomberg Terminal news and data capabilities. Additional details have not been fully verified."
+    "source_review_scope": "Checked: Bloomberg Terminal news and data capabilities. Additional details have not been fully verified.",
+    "related": [
+      "bloomberg-business",
+      "financial-times",
+      "wall-street-journal",
+      "reuters",
+      "daten-tools-entscheider",
+      "michael-bloomberg"
+    ]
   },
   {
     "id": "fox-business",
@@ -2912,7 +3028,10 @@
     ],
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://global.toyota/en/company/vision-and-philosophy/production-system/",
-    "source_review_scope": "Checked: basic principles of the Toyota Production System. Additional details have not been fully verified."
+    "source_review_scope": "Checked: basic principles of the Toyota Production System. Additional details have not been fully verified.",
+    "related": [
+      "poka-yoke"
+    ]
   },
   {
     "id": "wittgenstein",
@@ -3681,7 +3800,10 @@
     "url": "https://de.wikipedia.org/wiki/Stadtwerke",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://de.wikipedia.org/wiki/Stadtwerke",
-    "source_review_scope": "Checked: municipal service role. Additional details have not been fully verified."
+    "source_review_scope": "Checked: municipal service role. Additional details have not been fully verified.",
+    "related": [
+      "grundversorgung-energie"
+    ]
   },
   {
     "id": "bundesnetzagentur",
@@ -3802,7 +3924,11 @@
     "url": "https://de.wikipedia.org/wiki/Vertriebsingenieur",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://de.wikipedia.org/wiki/Vertriebsingenieur",
-    "source_review_scope": "Checked: technical and sales responsibilities. Additional details have not been fully verified."
+    "source_review_scope": "Checked: technical and sales responsibilities. Additional details have not been fully verified.",
+    "related": [
+      "topic-lead-gen",
+      "x-sales"
+    ]
   },
   {
     "id": "model-context-protocol",
@@ -3863,7 +3989,10 @@
     "url": "https://de.wikipedia.org/wiki/Grundversorger",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/Grundversorgung/start.html",
-    "source_review_scope": "Checked: definition and three-year determination of default supplier. Additional details have not been fully verified."
+    "source_review_scope": "Checked: definition and three-year determination of default supplier. Additional details have not been fully verified.",
+    "related": [
+      "stadtwerke"
+    ]
   },
   {
     "id": "vergleichsportale",
@@ -3953,7 +4082,10 @@
     "url": "https://de.wikipedia.org/wiki/Idealo",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://de.wikipedia.org/wiki/Idealo",
-    "source_review_scope": "Checked: price comparison, headquarters and founding. Additional details have not been fully verified."
+    "source_review_scope": "Checked: price comparison, headquarters and founding. Additional details have not been fully verified.",
+    "related": [
+      "martin-sinner"
+    ]
   },
   {
     "id": "axel-springer",
@@ -4075,7 +4207,10 @@
     "url": "https://www.lew.de/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://www.lew.de/",
-    "source_review_scope": "Core identity or activity checked; additional details have not been fully verified."
+    "source_review_scope": "Core identity or activity checked; additional details have not been fully verified.",
+    "related": [
+      "place-augsburg"
+    ]
   },
   {
     "id": "swm",
@@ -4091,7 +4226,10 @@
     "url": "https://www.swm.de/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://www.swm.de/",
-    "source_review_scope": "Core identity or activity checked; additional details have not been fully verified."
+    "source_review_scope": "Core identity or activity checked; additional details have not been fully verified.",
+    "related": [
+      "place-augsburg"
+    ]
   },
   {
     "id": "tradedoubler",
@@ -4166,7 +4304,10 @@
     "url": "https://de.wikipedia.org/wiki/Idealo",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://www.idealo.de/unternehmen/pressemitteilungen/idealo-verschlankt-geschaeftsfuehrung",
-    "source_review_scope": "Announced 2025 change in idealo management; additional details have not been fully verified."
+    "source_review_scope": "Announced 2025 change in idealo management; additional details have not been fully verified.",
+    "related": [
+      "idealo"
+    ]
   },
   {
     "id": "edgar-geffroy",
@@ -5280,7 +5421,10 @@
     "url": "https://leadslab.fr/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://leadslab.fr/",
-    "source_review_scope": "Checked: lead generation offering. Additional details have not been fully verified."
+    "source_review_scope": "Checked: lead generation offering. Additional details have not been fully verified.",
+    "related": [
+      "topic-lead-gen"
+    ]
   },
   {
     "id": "scalantec",
@@ -5296,7 +5440,10 @@
     "url": "https://www.scalantec.com/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://www.scalantec.com/",
-    "source_review_scope": "Checked: B2B acquisition, CRM and sales automation. Additional details have not been fully verified."
+    "source_review_scope": "Checked: B2B acquisition, CRM and sales automation. Additional details have not been fully verified.",
+    "related": [
+      "topic-lead-gen"
+    ]
   },
   {
     "id": "project-networks",
@@ -5328,7 +5475,10 @@
     "url": "https://b2bmarketing.exchange/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://b2bmarketing.exchange/",
-    "source_review_scope": "Checked: B2B marketing event and partnership with Advertising Week. Additional details have not been fully verified."
+    "source_review_scope": "Checked: B2B marketing event and partnership with Advertising Week. Additional details have not been fully verified.",
+    "related": [
+      "portal-academy"
+    ]
   },
   {
     "id": "possible-europe",
@@ -5441,7 +5591,10 @@
     "url": "https://www.datademand.com/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://www.datademand.com/",
-    "source_review_scope": "Checked: B2B lead generation and content syndication. Additional details have not been fully verified."
+    "source_review_scope": "Checked: B2B lead generation and content syndication. Additional details have not been fully verified.",
+    "related": [
+      "topic-lead-gen"
+    ]
   },
   {
     "id": "nlighten",
@@ -5473,7 +5626,10 @@
     "url": "https://www.economist.com/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://www.economistgroup.com/about-us",
-    "source_review_scope": "Checked: 1843 founding and fields of activity. Additional details have not been fully verified."
+    "source_review_scope": "Checked: 1843 founding and fields of activity. Additional details have not been fully verified.",
+    "related": [
+      "zanny-minton-beddoes"
+    ]
   },
   {
     "id": "financial-times",
@@ -5491,7 +5647,13 @@
     "url": "https://www.ft.com/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://indexes.nikkei.co.jp/nkave/archives/news/20171030E_1.pdf",
-    "source_review_scope": "Checked: membership in Nikkei group since 2015. Additional details have not been fully verified."
+    "source_review_scope": "Checked: membership in Nikkei group since 2015. Additional details have not been fully verified.",
+    "related": [
+      "roula-khalaf",
+      "zanny-minton-beddoes",
+      "reuters",
+      "nikkei"
+    ]
   },
   {
     "id": "wall-street-journal",
@@ -5564,7 +5726,10 @@
     "url": "https://en.wikipedia.org/wiki/Donella_Meadows",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://donellameadows.org/about-donella-meadows/",
-    "source_review_scope": "Checked: principal authorship of The Limits to Growth in 1972. Additional details have not been fully verified."
+    "source_review_scope": "Checked: principal authorship of The Limits to Growth in 1972. Additional details have not been fully verified.",
+    "related": [
+      "rueckkopplung"
+    ]
   },
   {
     "id": "lean-kaizen-ohno",
@@ -5581,7 +5746,10 @@
     "url": "https://en.wikipedia.org/wiki/Taiichi_Ohno",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://global.toyota/en/company/vision-and-philosophy/production-system/",
-    "source_review_scope": "Checked: basic principles of the Toyota Production System. Additional details have not been fully verified."
+    "source_review_scope": "Checked: basic principles of the Toyota Production System. Additional details have not been fully verified.",
+    "related": [
+      "wertstromanalyse"
+    ]
   },
   {
     "id": "w-edwards-deming",
@@ -5598,7 +5766,10 @@
     "url": "https://en.wikipedia.org/wiki/W._Edwards_Deming",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://deming.org/explore/pdsa/",
-    "source_review_scope": "Checked: distinction between PDSA and PDCA according to Deming Institute. Additional details have not been fully verified."
+    "source_review_scope": "Checked: distinction between PDSA and PDCA according to Deming Institute. Additional details have not been fully verified.",
+    "related": [
+      "poka-yoke"
+    ]
   },
   {
     "id": "netzentgelte",
@@ -5687,7 +5858,10 @@
     "url": "https://www.telekom.com/de",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://www.telekom.com/de/ueber-uns/konzernprofil",
-    "source_review_scope": "Checked: headquarters and telecommunications business. Additional details have not been fully verified."
+    "source_review_scope": "Checked: headquarters and telecommunications business. Additional details have not been fully verified.",
+    "related": [
+      "extra-8"
+    ]
   },
   {
     "id": "vodafone-deutschland",
@@ -5717,7 +5891,10 @@
     "url": "https://www.telefonica.de/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://www.telefonica.de/unternehmen",
-    "source_review_scope": "Checked: headquarters, group affiliation and O2 offering. Additional details have not been fully verified."
+    "source_review_scope": "Checked: headquarters, group affiliation and O2 offering. Additional details have not been fully verified.",
+    "related": [
+      "extra-14"
+    ]
   },
   {
     "id": "1und1",
@@ -5838,7 +6015,10 @@
     "url": "https://www.bafin.de/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://www.bafin.de/SharedDocs/Downloads/DE/Broschuere/dl_b_bachelorstudium.pdf",
-    "source_review_scope": "Checked: supervision of banks, insurers and securities trading. Additional details have not been fully verified."
+    "source_review_scope": "Checked: supervision of banks, insurers and securities trading. Additional details have not been fully verified.",
+    "related": [
+      "europaeische-zentralbank"
+    ]
   },
   {
     "id": "gdv",
@@ -6511,7 +6691,10 @@
     "url": "https://en.wikipedia.org/wiki/Behavioral_economics",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2017.pdf",
-    "source_review_scope": "Richard Thaler’s behavioral economics research approach; additional details have not been fully verified."
+    "source_review_scope": "Richard Thaler’s behavioral economics research approach; additional details have not been fully verified.",
+    "related": [
+      "diversifikation"
+    ]
   },
   {
     "id": "kybernetik-wiener-beer",
@@ -6528,7 +6711,11 @@
     "url": "https://en.wikipedia.org/wiki/Cybernetics",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://libraries.mit.edu/150books/2011/04/04/1948/",
-    "source_review_scope": "Wiener’s cybernetics and book; no full review of Stafford Beer; additional details have not been fully verified."
+    "source_review_scope": "Wiener’s cybernetics and book; no full review of Stafford Beer; additional details have not been fully verified.",
+    "related": [
+      "rueckkopplung",
+      "niklas-luhmann"
+    ]
   },
   {
     "id": "kanban-flow",
@@ -6546,7 +6733,10 @@
     "url": "https://en.wikipedia.org/wiki/Kanban",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/entering_the_automotive_business/chapter1/section4/item4.html",
-    "source_review_scope": "Kanban and just-in-time at Toyota; additional details have not been fully verified."
+    "source_review_scope": "Kanban and just-in-time at Toyota; additional details have not been fully verified.",
+    "related": [
+      "theory-of-constraints"
+    ]
   },
   {
     "id": "karl-popper",
@@ -6578,7 +6768,10 @@
     "url": "https://en.wikipedia.org/wiki/Stoicism",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://plato.stanford.edu/entries/stoicism/",
-    "source_review_scope": "Checked: Stoicism as an ancient philosophical school. Additional details have not been fully verified."
+    "source_review_scope": "Checked: Stoicism as an ancient philosophical school. Additional details have not been fully verified.",
+    "related": [
+      "aristoteles"
+    ]
   },
   {
     "id": "immanuel-kant",
@@ -6594,7 +6787,10 @@
     "url": "https://en.wikipedia.org/wiki/Immanuel_Kant",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://plato.stanford.edu/entries/kant/",
-    "source_review_scope": "Checked: epistemology and ethics. Additional details have not been fully verified."
+    "source_review_scope": "Checked: epistemology and ethics. Additional details have not been fully verified.",
+    "related": [
+      "hannah-arendt"
+    ]
   },
   {
     "id": "sebastian-matthes",
@@ -7043,5 +7239,388 @@
       "spacex": "Spaceflight company founded by Elon Musk"
     },
     "source_checked_at": "2026-12-29"
+  },
+  {
+    "id": "carsten-knop",
+    "title": "Carsten Knop (Frankfurter Allgemeine Zeitung)",
+    "tags": [
+      "Person",
+      "Media",
+      "Business",
+      "Decision-Makers",
+      "Premium Media",
+      "DACH"
+    ],
+    "desc": "German journalist and one of the editorial publishers of the Frankfurter Allgemeine Zeitung since April 2020; previously, he was responsible for business news, among other areas. The F.A.Z. is led by a board of editorial publishers rather than a single editor-in-chief; as of December 2026, this board also includes Jürgen Kaube and Berthold Kohler.",
+    "url": "https://en.wikipedia.org/wiki/Carsten_Knop",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://de.wikipedia.org/wiki/Frankfurter_Allgemeine_Zeitung",
+    "source_review_scope": "Checked: basic public information on identity and subject; roles as of December 2026.",
+    "related": [
+      "faz-wirtschaft",
+      "place-frankfurt",
+      "sebastian-matthes"
+    ]
+  },
+  {
+    "id": "dirk-kurbjuweit",
+    "title": "Dirk Kurbjuweit (Der Spiegel)",
+    "tags": [
+      "Person",
+      "Media",
+      "Business",
+      "Decision-Makers",
+      "Premium Media",
+      "DACH"
+    ],
+    "desc": "German journalist and writer. He has been editor-in-chief of the Hamburg news magazine Der Spiegel since May 25, 2023.",
+    "url": "https://en.wikipedia.org/wiki/Dirk_Kurbjuweit",
+    "source_checked_at": "2026-12-29",
+    "source_review_scope": "Checked: basic public information on identity and subject; roles as of December 2026.",
+    "related": [
+      "spiegel",
+      "manager-magazin",
+      "giovanni-di-lorenzo"
+    ]
+  },
+  {
+    "id": "judith-wittwer",
+    "title": "Judith Wittwer (Süddeutsche Zeitung)",
+    "tags": [
+      "Person",
+      "Media",
+      "Business",
+      "Decision-Makers",
+      "Premium Media",
+      "DACH"
+    ],
+    "desc": "Swiss journalist. She has led the editorial team of the Süddeutsche Zeitung since summer 2020 and has been its sole editor-in-chief since 2026.",
+    "url": "https://de.wikipedia.org/wiki/Judith_Wittwer",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sueddeutsche.de/autoren/judith-wittwer-1.4968286",
+    "source_review_scope": "Checked: basic public information on identity and subject; roles as of December 2026.",
+    "related": [
+      "sueddeutsche-zeitung",
+      "dirk-kurbjuweit",
+      "country-schweiz"
+    ]
+  },
+  {
+    "id": "roula-khalaf",
+    "title": "Roula Khalaf (Financial Times)",
+    "tags": [
+      "Person",
+      "Media",
+      "Business",
+      "Decision-Makers",
+      "Premium Media",
+      "Global",
+      "Finance"
+    ],
+    "desc": "British-Lebanese journalist and editor of the Financial Times since January 2020. She was previously the newspaper's deputy editor and foreign editor and succeeded Lionel Barber.",
+    "url": "https://en.wikipedia.org/wiki/Roula_Khalaf",
+    "source_checked_at": "2026-12-29",
+    "source_review_scope": "Checked: basic public information on identity and subject; roles as of December 2026.",
+    "related": [
+      "financial-times",
+      "wall-street-journal",
+      "zanny-minton-beddoes"
+    ]
+  },
+  {
+    "id": "zanny-minton-beddoes",
+    "title": "Zanny Minton Beddoes (The Economist)",
+    "tags": [
+      "Person",
+      "Media",
+      "Business",
+      "Decision-Makers",
+      "Premium Media",
+      "Global",
+      "Finance"
+    ],
+    "desc": "British journalist and editor-in-chief of The Economist since February 2015, the first woman to hold the position. She joined the publication in 1994 as its emerging markets correspondent.",
+    "url": "https://en.wikipedia.org/wiki/Zanny_Minton_Beddoes",
+    "source_checked_at": "2026-12-29",
+    "source_review_scope": "Checked: basic public information on identity and subject; roles as of December 2026.",
+    "related": [
+      "the-economist",
+      "roula-khalaf",
+      "financial-times"
+    ]
+  },
+  {
+    "id": "reuters",
+    "title": "Reuters",
+    "tags": [
+      "Topic",
+      "Media",
+      "Business",
+      "Premium Media",
+      "Global",
+      "Data",
+      "Finance"
+    ],
+    "desc": "International news agency of British origin, owned by Thomson Reuters. Reuters supplies news and financial information used by newsrooms, companies, and financial market participants around the world.",
+    "url": "https://en.wikipedia.org/wiki/Reuters",
+    "source_checked_at": "2026-12-29",
+    "source_review_scope": "Checked: basic public information on identity and subject.",
+    "related": [
+      "bloomberg",
+      "financial-times",
+      "premium-business-medien",
+      "daten-tools-entscheider"
+    ]
+  },
+  {
+    "id": "neue-zuercher-zeitung",
+    "title": "Neue Zürcher Zeitung",
+    "tags": [
+      "Topic",
+      "Media",
+      "Business",
+      "Premium Media",
+      "DACH"
+    ],
+    "desc": "German-language daily newspaper based in Zurich, founded in 1780. The NZZ is regarded as the leading German-language newspaper in Switzerland and covers politics, business, culture, and international affairs.",
+    "url": "https://en.wikipedia.org/wiki/Neue_Z%C3%BCrcher_Zeitung",
+    "source_checked_at": "2026-12-29",
+    "source_review_scope": "Checked: basic public information on identity and subject.",
+    "related": [
+      "country-schweiz",
+      "faz-wirtschaft",
+      "sueddeutsche-zeitung",
+      "handelsblatt"
+    ]
+  },
+  {
+    "id": "nikkei",
+    "title": "Nikkei",
+    "tags": [
+      "Topic",
+      "Media",
+      "Business",
+      "Premium Media",
+      "Global",
+      "Company",
+      "Finance"
+    ],
+    "desc": "Japanese media company whose first publication appeared in 1876. Nikkei publishes the business newspaper Nihon Keizai Shimbun and owns the Financial Times.",
+    "url": "https://en.wikipedia.org/wiki/Nikkei,_Inc.",
+    "source_checked_at": "2026-12-29",
+    "source_review_scope": "Checked: basic public information on identity and subject.",
+    "related": [
+      "financial-times",
+      "roula-khalaf",
+      "wall-street-journal",
+      "premium-business-medien"
+    ]
+  },
+  {
+    "id": "michael-bloomberg",
+    "title": "Michael Bloomberg",
+    "tags": [
+      "Person",
+      "Media",
+      "Business",
+      "Decision-Makers",
+      "USA"
+    ],
+    "desc": "American businessman and co-founder of Bloomberg L.P. He served as mayor of New York City from 2002 to 2013.",
+    "url": "https://en.wikipedia.org/wiki/Michael_Bloomberg",
+    "source_checked_at": "2026-12-29",
+    "source_review_scope": "Checked: basic public information on identity and subject; roles as of December 2026.",
+    "related": [
+      "bloomberg",
+      "bloomberg-business"
+    ]
+  },
+  {
+    "id": "aristoteles",
+    "title": "Aristotle",
+    "tags": [
+      "Knowledge",
+      "Philosophy",
+      "Thinking"
+    ],
+    "desc": "Ancient Greek philosopher (384–322 BC) and founder of the Peripatetic school at the Lyceum in Athens. His writings cover logic, natural philosophy, metaphysics, ethics, politics, and economics; his ethics centers on living well through virtue.",
+    "url": "https://en.wikipedia.org/wiki/Aristotle",
+    "source_checked_at": "2026-12-29",
+    "source_review_scope": "Checked: basic public information on identity and subject.",
+    "related": [
+      "stoizismus-marc-aurel",
+      "immanuel-kant",
+      "country-griechenland"
+    ]
+  },
+  {
+    "id": "hannah-arendt",
+    "title": "Hannah Arendt",
+    "tags": [
+      "Knowledge",
+      "Philosophy",
+      "Thinking",
+      "Politics"
+    ],
+    "desc": "German-American political philosopher (1906–1975). Her best-known works include The Origins of Totalitarianism, The Human Condition, and Eichmann in Jerusalem; she examined power, totalitarianism, the public sphere, and political judgment, among other subjects.",
+    "url": "https://en.wikipedia.org/wiki/Hannah_Arendt",
+    "source_checked_at": "2026-12-29",
+    "source_review_scope": "Checked: basic public information on identity and subject.",
+    "related": [
+      "immanuel-kant",
+      "karl-popper",
+      "aristoteles",
+      "topic-truth-seeking"
+    ]
+  },
+  {
+    "id": "niklas-luhmann",
+    "title": "Niklas Luhmann",
+    "tags": [
+      "Knowledge",
+      "Systems",
+      "Thinking",
+      "Science"
+    ],
+    "desc": "German sociologist and systems theorist (1927–1998). He described social systems as self-referential systems that reproduce themselves through communication, viewing the economy, politics, science, and mass media as differentiated parts of society.",
+    "url": "https://en.wikipedia.org/wiki/Niklas_Luhmann",
+    "source_checked_at": "2026-12-29",
+    "source_review_scope": "Checked: basic public information on identity and subject.",
+    "related": [
+      "kybernetik-wiener-beer",
+      "systemdenken-peter-senge",
+      "donella-meadows"
+    ]
+  },
+  {
+    "id": "rueckkopplung",
+    "title": "Feedback loops",
+    "tags": [
+      "Knowledge",
+      "Systems",
+      "Thinking"
+    ],
+    "desc": "Feedback occurs when the outputs of a process influence how that same process continues. Reinforcing feedback amplifies change, while balancing feedback counteracts it; the concept is central to cybernetics, ecology, economics, and business management.",
+    "url": "https://en.wikipedia.org/wiki/Feedback",
+    "source_checked_at": "2026-12-29",
+    "source_review_scope": "Checked: basic public information on identity and subject.",
+    "related": [
+      "kybernetik-wiener-beer",
+      "donella-meadows",
+      "systemdenken-peter-senge",
+      "w-edwards-deming"
+    ]
+  },
+  {
+    "id": "wertstromanalyse",
+    "title": "Value stream mapping",
+    "tags": [
+      "Knowledge",
+      "Lean",
+      "Management"
+    ],
+    "desc": "Lean management method that maps the material and information flows of a product or service from the start of a process to the customer. Comparing the current and desired states helps identify waiting time, excess inventory, and other forms of waste.",
+    "url": "https://en.wikipedia.org/wiki/Value-stream_mapping",
+    "source_checked_at": "2026-12-29",
+    "source_review_scope": "Checked: basic public information on identity and subject.",
+    "related": [
+      "lean-kaizen-ohno",
+      "toyota-prinzip",
+      "kanban-flow"
+    ]
+  },
+  {
+    "id": "theory-of-constraints",
+    "title": "Theory of Constraints",
+    "tags": [
+      "Knowledge",
+      "Lean",
+      "Management",
+      "Systems"
+    ],
+    "desc": "Management approach developed by Eliyahu M. Goldratt. It holds that a small number of constraints limit the performance of an entire system; these constraints are identified, used as effectively as possible, and then expanded or removed.",
+    "url": "https://en.wikipedia.org/wiki/Theory_of_constraints",
+    "source_checked_at": "2026-12-29",
+    "source_review_scope": "Checked: basic public information on identity and subject.",
+    "related": [
+      "wertstromanalyse",
+      "kanban-flow",
+      "lean-kaizen-ohno",
+      "systemdenken-peter-senge"
+    ]
+  },
+  {
+    "id": "poka-yoke",
+    "title": "Poka-yoke",
+    "tags": [
+      "Knowledge",
+      "Lean",
+      "Management"
+    ],
+    "desc": "Poka-yoke refers to preventing human error through the design of products and work processes. The concept, associated with Shigeo Shingo, uses simple devices and procedures that prevent errors or make them immediately apparent, such as connectors that only fit together in the correct direction.",
+    "url": "https://en.wikipedia.org/wiki/Poka-yoke",
+    "source_checked_at": "2026-12-29",
+    "source_review_scope": "Checked: basic public information on identity and subject.",
+    "related": [
+      "toyota-prinzip",
+      "lean-kaizen-ohno",
+      "w-edwards-deming"
+    ]
+  },
+  {
+    "id": "europaeische-zentralbank",
+    "title": "European Central Bank",
+    "tags": [
+      "Knowledge",
+      "Finance",
+      "Business",
+      "Europe"
+    ],
+    "desc": "Central bank for the European Union member states that use the euro, headquartered in Frankfurt am Main. Its primary objective is price stability; it conducts monetary policy through key interest rates, among other tools, and supervises significant banks in the euro area.",
+    "url": "https://en.wikipedia.org/wiki/European_Central_Bank",
+    "source_checked_at": "2026-12-29",
+    "source_review_scope": "Checked: basic public information on identity and subject.",
+    "related": [
+      "place-frankfurt",
+      "bafin",
+      "inflation"
+    ]
+  },
+  {
+    "id": "inflation",
+    "title": "Inflation",
+    "tags": [
+      "Knowledge",
+      "Finance",
+      "Business"
+    ],
+    "desc": "A sustained increase in the general level of prices for goods and services, which reduces the purchasing power of money. Inflation is usually measured using consumer price indexes and affects savings, wages, interest rates, and investment decisions.",
+    "url": "https://en.wikipedia.org/wiki/Inflation",
+    "source_checked_at": "2026-12-29",
+    "source_review_scope": "Checked: basic public information on identity and subject.",
+    "related": [
+      "europaeische-zentralbank",
+      "strompreis",
+      "betriebliche-altersversorgung"
+    ]
+  },
+  {
+    "id": "diversifikation",
+    "title": "Diversification (finance)",
+    "tags": [
+      "Knowledge",
+      "Finance",
+      "Business"
+    ],
+    "desc": "Allocation of capital across different investments, industries, or regions to reduce exposure to individual risks. Broader diversification can reduce fluctuations in value but does not eliminate the possibility of losses.",
+    "url": "https://en.wikipedia.org/wiki/Diversification_(finance)",
+    "source_checked_at": "2026-12-29",
+    "source_review_scope": "Checked: basic public information on identity and subject.",
+    "related": [
+      "behavioral-finance",
+      "nassim-nicholas-taleb",
+      "mandelbrot-fraktale-finanzen",
+      "betriebliche-altersversorgung"
+    ]
   }
 ]

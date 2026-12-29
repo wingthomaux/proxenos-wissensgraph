@@ -1,6 +1,6 @@
 # Dubletten-Prüfbericht – Proxenos X
 
-Stand: 29.12.2026 · 477 Knoten · 12 Kandidatengruppen.
+Stand: 29.12.2026 · 496 Knoten · 12 Kandidatengruppen.
 
 Die Liste vergleicht normalisierte Titel (Groß-/Kleinschreibung, Akzente und Satzzeichen). Sie ist keine Identitätsprüfung und ist nicht vollständig. Gleiche Namen können verschiedene Personen bezeichnen.
 Keine Knoten wurden zusammengeführt oder gelöscht. Vor einer Entscheidung Quellen, URLs und Inhalte prüfen; bei Zusammenführung alte URLs dauerhaft weiterleiten und DE/EN, Verweise und Sitemap abgleichen.
@@ -12,13 +12,13 @@ Keine Knoten wurden zusammengeführt oder gelöscht. Vor einer Entscheidung Quel
 
 ## Deutsche Telekom
 
-- [extra-8](https://x.interaktivierung.net/k/extra-8) – Ergänzender Knoten aus Projekt- und Weltwissen.
+- [extra-8](https://x.interaktivierung.net/k/extra-8) – Internationaler Telekommunikationskonzern mit Sitz in Bonn, 1995 aus der Deutschen Bundespost hervorgegangen. Neben dem deutschen Festnetz- und Mobilfunkgeschäft ist das Unternehmen international tätig, unter anderem mit T-Mobile; im Wissensgraph bietet der Knoten Deutsche Telekom einen weiteren Einstieg in den deutschen Telekommunikationscluster.
 - [deutsche-telekom](https://x.interaktivierung.net/k/deutsche-telekom) – Telekommunikationskonzern mit Sitz in Bonn, hervorgegangen aus der Deutschen Bundespost. Die Deutsche Telekom betreibt Mobilfunk- und Festnetze, baut Glasfaser aus und bietet unter der Marke Telekom Anschlüsse und Tarife für Privat- und Geschäftskunden an; international ist sie unter anderem mit T-Mobile US tätig.
 
 ## Juliet Rothenberg
 
 - [person-juliet-rothenberg](https://x.interaktivierung.net/k/person-juliet-rothenberg) – Jahresauswahl 2026 Profil.
-- [juliet-rothenberg](https://x.interaktivierung.net/k/juliet-rothenberg) – Unternehmerin im Bereich erneuerbare Energien und Innovation. Teil der Jahresauswahl 2026.
+- [juliet-rothenberg](https://x.interaktivierung.net/k/juliet-rothenberg) – Juliet Rothenberg leitet laut ITU-Profil das Produktmanagement für Googles KI-Initiativen zu Klima, Erde und Krisenresilienz. Zuvor arbeitete sie bei DeepMind unter anderem an Anwendungen für erneuerbare Energien.
 
 ## Kirsten Schuijt
 
@@ -48,7 +48,7 @@ Keine Knoten wurden zusammengeführt oder gelöscht. Vor einer Entscheidung Quel
 ## Santiago Gowland
 
 - [person-santiago-gowland](https://x.interaktivierung.net/k/person-santiago-gowland) – Jahresauswahl 2026 Profil.
-- [santiago-gowland](https://x.interaktivierung.net/k/santiago-gowland) – CEO von The Nature Conservancy. Fokus auf Biodiversität und naturbasierte Lösungen. Jahresauswahl 2026.
+- [santiago-gowland](https://x.interaktivierung.net/k/santiago-gowland) – Santiago Gowland ist seit 2021 CEO der Rainforest Alliance. Zuvor arbeitete er in leitender Funktion für The Nature Conservancy. Teil der Jahresauswahl 2026.
 
 ## Tim Latimer
 
