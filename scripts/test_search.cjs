@@ -23,6 +23,7 @@ const assert = require('assert');
     const context = { document, fetch: async () => ({ json: async () => nodes }) };
     vm.runInNewContext(code, context);
     await new Promise(resolve => setImmediate(resolve));
+    assert.match(objects.results.innerHTML, /<details class="group">/, file + ': collapsed browse groups');
     objects.search.value = 'mueller';
     objects.search.input();
     assert.equal(news.hidden, true, file);

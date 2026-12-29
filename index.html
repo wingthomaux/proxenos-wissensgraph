@@ -28,8 +28,9 @@ body{margin:0;color:#163243;background:#F5F3F0;font:1rem/1.6 Inter,system-ui,-ap
 .lang-switch{font-weight:600;color:#254a5d;text-decoration:none;padding:.4rem .7rem;border:1px solid #d7dcdb;border-radius:.4rem;font-size:.9rem}
 .lang-switch:hover{background:#f8f9fa}
 main{max-width:1040px;margin:2rem auto;padding:0 5%}
-.group{margin:2.5rem 0}
+.group{margin:1.2rem 0}
 .group h2{font-size:1.35rem;margin:0 0 1rem;border-bottom:2px solid #D7B35F;padding-bottom:.3rem}
+.group>summary{cursor:pointer;font-size:1.1rem;font-weight:600;border-bottom:2px solid #D7B35F;padding:.45rem 0}.group[open]>summary{margin-bottom:1rem}
 .subgroup{margin:1.2rem 0 .8rem}
 .subgroup h3{font-size:1.05rem;margin:0 0 .6rem;color:#435b68;font-weight:600}
 .group-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:.75rem}
@@ -66,7 +67,8 @@ mark{background:#ffdf80;color:inherit}
   </div>
 </header>
 <div class="search-options"><label for="search-type">Filtern nach</label><select id="search-type"><option value="all">Alle</option><option value="person">Personen</option><option value="company">Unternehmen</option><option value="media">Medien</option><option value="topic">Themen</option><option value="place">Orte & Länder</option><option value="portal">Portale</option></select><button id="clear-search" type="button">Suche zurücksetzen</button><span id="search-status" role="status" aria-live="polite"></span></div>
-<noscript><p style="max-width:1040px;margin:1.5rem auto;padding:0 5%">Die Übersicht benötigt JavaScript. Alle Knoten als statische Seiten: <a href="/k">Alle Knoten</a>.</p></noscript>
+<noscript><p style="max-width:1040px;margin:1.5rem auto;padding:0 5%">Die Übersicht benötigt JavaScript. Alle Knoten als statische Seiten: <a href="/k">Alle Knoten</a>
+    <a href="/archiv">Nachrichtenarchiv</a>.</p></noscript>
 <!-- news-des-tages:start -->
 <style>.news-day{max-width:1040px;margin:1.25rem auto 0;padding:0 5%}.news-day-box{background:#fff;border:1px solid #d7dcdb;border-top:3px solid #D7B35F;border-radius:.5rem;padding:.8rem 1rem .4rem}.news-day h2{font-size:1.15rem;margin:0 0 .4rem;color:#163243}.news-day ol{list-style:none;margin:0;padding:0}.news-day li{padding:.5rem 0;border-top:1px solid #eceff0}.news-day li:first-child{border-top:0}.news-day h3{font-size:.98rem;margin:0 0 .15rem;line-height:1.35}.news-day h3 a{color:#254a5d;text-decoration:underline;text-underline-offset:.2em}.news-day p{margin:0 0 .25rem;font-size:.88rem;color:#435b68;line-height:1.45}.news-meta{font-size:.76rem;color:#5b6f7a;display:flex;flex-wrap:wrap;gap:.2rem .6rem;align-items:center}.news-meta a{color:#254a5d}.news-label{display:inline-block;background:#163243;color:#fff;padding:0 .35rem;border-radius:3px;font-size:.68rem;letter-spacing:.02em}.news-chips{display:flex;flex-wrap:wrap;gap:.25rem;margin-top:.3rem}.news-chips a{display:inline-block;background:#eef4f6;color:#254a5d;padding:.02rem .45rem;border-radius:4px;font-size:.72rem;text-decoration:none}.news-chips a:hover{text-decoration:underline}@media(max-width:600px){.news-day{margin-top:.9rem}.news-day-box{padding:.65rem .75rem .3rem}.news-day h2{font-size:1.05rem}}</style>
 <section class="news-day" aria-labelledby="news-day-title">
@@ -210,11 +212,11 @@ function render(){
         (buckets[key] ||= []).push(n);
       });
       const order = ["Männer","Frauen","Weitere"];
-      return `<section class="group"><h2>${g.title}</h2>${order.filter(k=>buckets[k]).map(k=>`
+      return `<details class="group"><summary>${escape(g.title)} · ${list.length}</summary>${order.filter(k=>buckets[k]).map(k=>`
         <div class="subgroup"><h3>${k}</h3><div class="group-grid">${buckets[k].map(card).join('')}</div></div>
-      `).join('')}</section>`;
+      `).join('')}</details>`;
     }
-    return `<section class="group"><h2>${g.title}</h2><div class="group-grid">${list.map(card).join('')}</div></section>`;
+    return `<details class="group"><summary>${escape(g.title)} · ${list.length}</summary><div class="group-grid">${list.map(card).join('')}</div></details>`;
   }).join('');
 }
 function card(n, query = ''){

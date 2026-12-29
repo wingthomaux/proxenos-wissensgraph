@@ -26,7 +26,10 @@
       "Europa"
     ],
     "desc": "Öffentlicher Research-Monitor zu europäischen AI Factories und AI Gigafactories mit strukturiertem Überblick über Standorte, Konsortien, Rechenkapazitäten und europäische KI-Infrastruktur.",
-    "url": "https://euaigf.b2badgen.com/"
+    "url": "https://euaigf.b2badgen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://euaigf.b2badgen.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "portal-europa",
@@ -72,7 +75,10 @@
       "Portal"
     ],
     "desc": "Interaktiver Themen-Atlas mit strukturierten Karten, Übersichten und visuellen Einstiegen in komplexe Wirtschafts-, Technologie- und Medienlandschaften.",
-    "url": "https://atlas.b2badgen.com/"
+    "url": "https://atlas.b2badgen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://atlas.b2badgen.com/",
+    "source_review_scope": "Geprüft: Vorhandensein und Gegenstand des Themenatlas. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "portal-americas",
@@ -355,7 +361,10 @@
       "Thema"
     ],
     "desc": "Thema aus Proxenos-Kontext.",
-    "url": "https://euaigf.b2badgen.com/"
+    "url": "https://euaigf.b2badgen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://euaigf.b2badgen.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "topic-data-centers",
@@ -419,7 +428,10 @@
       "Ort"
     ],
     "desc": "Standort oder Bezugsort.",
-    "url": "https://euaigf.b2badgen.com/"
+    "url": "https://euaigf.b2badgen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://euaigf.b2badgen.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "place-sines",
@@ -428,7 +440,10 @@
       "Ort"
     ],
     "desc": "Standort oder Bezugsort.",
-    "url": "https://euaigf.b2badgen.com/"
+    "url": "https://euaigf.b2badgen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://euaigf.b2badgen.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "place-mora-la-nova",
@@ -437,7 +452,10 @@
       "Ort"
     ],
     "desc": "Standort oder Bezugsort.",
-    "url": "https://euaigf.b2badgen.com/"
+    "url": "https://euaigf.b2badgen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://euaigf.b2badgen.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "place-augsburg",
@@ -713,7 +731,10 @@
       "Kontext"
     ],
     "desc": "Ergänzender Knoten aus Projekt- und Weltwissen.",
-    "url": "https://euaigf.b2badgen.com/"
+    "url": "https://euaigf.b2badgen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://euaigf.b2badgen.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "extra-9",
@@ -722,7 +743,10 @@
       "Kontext"
     ],
     "desc": "Ergänzender Knoten aus Projekt- und Weltwissen.",
-    "url": "https://euaigf.b2badgen.com/"
+    "url": "https://euaigf.b2badgen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://euaigf.b2badgen.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "extra-10",
@@ -731,7 +755,10 @@
       "Kontext"
     ],
     "desc": "Ergänzender Knoten aus Projekt- und Weltwissen.",
-    "url": "https://euaigf.b2badgen.com/"
+    "url": "https://euaigf.b2badgen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://euaigf.b2badgen.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "extra-11",
@@ -740,7 +767,10 @@
       "Kontext"
     ],
     "desc": "Ergänzender Knoten aus Projekt- und Weltwissen.",
-    "url": "https://euaigf.b2badgen.com/"
+    "url": "https://euaigf.b2badgen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://euaigf.b2badgen.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "extra-12",
@@ -749,7 +779,10 @@
       "Kontext"
     ],
     "desc": "Ergänzender Knoten aus Projekt- und Weltwissen.",
-    "url": "https://euaigf.b2badgen.com/"
+    "url": "https://euaigf.b2badgen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://euaigf.b2badgen.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "extra-13",
@@ -758,7 +791,10 @@
       "Kontext"
     ],
     "desc": "Ergänzender Knoten aus Projekt- und Weltwissen.",
-    "url": "https://euaigf.b2badgen.com/"
+    "url": "https://euaigf.b2badgen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://euaigf.b2badgen.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "extra-14",
@@ -767,7 +803,10 @@
       "Kontext"
     ],
     "desc": "Ergänzender Knoten aus Projekt- und Weltwissen.",
-    "url": "https://euaigf.b2badgen.com/"
+    "url": "https://euaigf.b2badgen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://euaigf.b2badgen.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "extra-15",
@@ -776,7 +815,10 @@
       "Kontext"
     ],
     "desc": "Ergänzender Knoten aus Projekt- und Weltwissen.",
-    "url": "https://euaigf.b2badgen.com/"
+    "url": "https://euaigf.b2badgen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://euaigf.b2badgen.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "extra-16",
@@ -1136,7 +1178,10 @@
       "AI"
     ],
     "desc": "Cloud- und KI-Infrastruktur von Oracle. Relevant für die Geschäftsbeziehung mit Skydance.",
-    "url": "https://www.oracle.com/cloud/"
+    "url": "https://www.oracle.com/cloud/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.oracle.com/cloud/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "larry-ellison",
@@ -1145,7 +1190,10 @@
       "Person"
     ],
     "desc": "Gründer und CTO von Oracle. Personelle Verbindung zur Familie Ellison und Skydance.",
-    "url": "https://www.oracle.com/corporate/executives/larry-ellison/"
+    "url": "https://www.oracle.com/corporate/executives/larry-ellison/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.oracle.com/corporate/executives/larry-ellison/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "david-ellison",
@@ -1159,7 +1207,7 @@
   {
     "id": "n-ergie",
     "title": "N-ERGIE",
-    "desc": "Regionaler Energieversorger mit Sitz in Nürnberg. Versorgt große Teile Nordbayerns mit Strom, Gas, Fernwärme und Trinkwasser. Kommunal geprägt (Städtische Werke Nürnberg + Thüga).",
+    "desc": "Regionaler Energieversorger mit Sitz in Nürnberg. Er versorgt große Teile Mittelfrankens und angrenzende Gebiete mit Strom und Erdgas; Trinkwasser und Fernwärme liefert er zusätzlich in Nürnberg. Anteilseigner sind die Städtischen Werke Nürnberg und Thüga.",
     "url": "https://www.n-ergie.de/",
     "tags": [
       "Energie",
@@ -1168,19 +1216,25 @@
       "Nürnberg",
       "Versorger",
       "Thema"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.n-ergie.de/n-ergie/unternehmen/wer-wir-sind/ueberblick/!ut/p/z0/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zifT2dDQyd_A18_Q3cjQwczd0CLUxdLYw8Ak31C7IdFQF0mQ2z/",
+    "source_review_scope": "Geprüft: Versorgungsgebiet und Anteilseigner. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "eon",
     "title": "E.ON",
-    "desc": "Größter deutscher Energieversorger nach Umsatz (Essen). Betreibt Verteilnetze und beliefert Endkunden in mehreren europäischen Ländern.",
+    "desc": "E.ON ist ein Energieunternehmen mit Sitz in Essen. Der Konzern betreibt Energienetze und beliefert Kunden in mehreren europäischen Ländern.",
     "url": "https://www.eon.de/",
     "tags": [
       "Energie",
       "Deutschland",
       "Versorger",
       "Thema"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://annualreport.eon.com/content/dam/eon-annualreport/documents/de/GB25-gesamt-DE_final.pdf",
+    "source_review_scope": "Geprüft: Unternehmenssitz und Kerngeschäft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "enbw",
@@ -1192,7 +1246,10 @@
       "Deutschland",
       "Versorger",
       "Thema"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.enbw.com/unternehmen/fakten/",
+    "source_review_scope": "Geprüft: Tätigkeit in Erzeugung, Netzen und Vertrieb. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "rwe",
@@ -1204,7 +1261,10 @@
       "Deutschland",
       "Versorger",
       "Thema"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.rwe.com/der-konzern/rwe-ag/",
+    "source_review_scope": "Geprüft: Konzernsitz und Kerngeschäft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "cnbc-dach",
@@ -1217,7 +1277,10 @@
       "DACH",
       "Business",
       "Thema"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://presse.skills.at/News_Detail.aspx?id=237869&menueid=34471",
+    "source_review_scope": "Geprüft: angekündigter Start und Standorte. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "ziff-davis",
@@ -1229,7 +1292,10 @@
       "Tech",
       "B2B",
       "Thema"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://world.ziffdavis.com/",
+    "source_review_scope": "Geprüft: Zuordnung der genannten Medienmarken. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "energiewende-deutschland",
@@ -1253,7 +1319,10 @@
       "Nürnberg",
       "Bayern",
       "Thema"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.n-ergie.de/n-ergie/unternehmen/wer-wir-sind/ueberblick/!ut/p/z0/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zifT2dDQyd_A18_Q3cjQwczd0CLUxdLYw8Ak31C7IdFQF0mQ2z/",
+    "source_review_scope": "Geprüft: Beteiligung an N-ERGIE. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "thuega",
@@ -1264,7 +1333,10 @@
       "Energie",
       "Deutschland",
       "Thema"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.n-ergie.de/n-ergie/unternehmen/wer-wir-sind/ueberblick/!ut/p/z0/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zifT2dDQyd_A18_Q3cjQwczd0CLUxdLYw8Ak31C7IdFQF0mQ2z/",
+    "source_review_scope": "Geprüft: Beteiligung an N-ERGIE. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "bayern-energie",
@@ -1455,7 +1527,10 @@
       "KI",
       "Souveränität",
       "Deutschland"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.b2badgen.com/2026/08/soofi-als-souverane-basisschicht-fur.html",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "denny-vrandecic",
@@ -1524,7 +1599,10 @@
       "Thema",
       "Interaktivierung",
       "Games"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://atlas.b2badgen.com/artikel/gta-vi-reaktive-fahndung/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "messen-interpretieren",
@@ -1571,7 +1649,10 @@
       "Thema",
       "Interaktivierung",
       "Mobilität"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://atlas.b2badgen.com/en/articles/blablacar-zen/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "trade-desk-koa",
@@ -1584,7 +1665,10 @@
       "Interaktivierung",
       "B2B",
       "Marketing"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://atlas.b2badgen.com/en/articles/trade-desk-koa-next-wave/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "skydance-oracle-kontext",
@@ -1856,7 +1940,10 @@
       "B2B",
       "Events",
       "Premium-Medien"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.cnbcdach.com/",
+    "source_review_scope": "Geprüft: Gründer- und CEO-Funktion bei CNBC DACH. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "alexander-schuetz",
@@ -1870,7 +1957,10 @@
       "DACH",
       "B2B",
       "Premium-Medien"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.cnbcdach.com/",
+    "source_review_scope": "Geprüft: Nennung als Gründer und Investor bei CNBC DACH. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "benjamin-lakatos",
@@ -1884,7 +1974,10 @@
       "DACH",
       "Energie",
       "Events"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.cnbcdach.com/",
+    "source_review_scope": "Geprüft: Nennung als Gründer und Investor bei CNBC DACH. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "martin-fleischhacker",
@@ -1898,7 +1991,10 @@
       "DACH",
       "B2B",
       "Premium-Medien"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.cnbcdach.com/",
+    "source_review_scope": "Geprüft: Nennung im CNBC-DACH-Team; konkrete Funktion nicht anhand der öffentlich lesbaren Teamübersicht geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "michael-radner",
@@ -1912,7 +2008,10 @@
       "DACH",
       "B2B",
       "Events"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.cnbcdach.com/",
+    "source_review_scope": "Geprüft: Nennung im CNBC-DACH-Team; konkrete Funktion nicht anhand der öffentlich lesbaren Teamübersicht geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "jelisaveta-lazarevic",
@@ -1927,7 +2026,10 @@
       "B2B",
       "Daten",
       "Tools"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.cnbcdach.com/",
+    "source_review_scope": "Geprüft: Nennung im CNBC-DACH-Team; konkrete Funktion nicht anhand der öffentlich lesbaren Teamübersicht geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "selma-stern",
@@ -1941,7 +2043,10 @@
       "DACH",
       "B2B",
       "Events"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.cnbcdach.com/",
+    "source_review_scope": "Geprüft: Nennung im CNBC-DACH-Team; konkrete Funktion nicht anhand der öffentlich lesbaren Teamübersicht geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "tim-hoefinghoff",
@@ -1955,7 +2060,10 @@
       "DACH",
       "B2B",
       "Redaktion"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.cnbcdach.com/",
+    "source_review_scope": "Geprüft: Nennung im CNBC-DACH-Team; konkrete Funktion nicht anhand der öffentlich lesbaren Teamübersicht geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "filip-komnenovic",
@@ -1970,7 +2078,10 @@
       "Technologie",
       "Daten",
       "Tools"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.cnbcdach.com/",
+    "source_review_scope": "Geprüft: Nennung im CNBC-DACH-Team; konkrete Funktion nicht anhand der öffentlich lesbaren Teamübersicht geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "marie-hoffmann",
@@ -1984,7 +2095,10 @@
       "DACH",
       "B2B",
       "Team"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.cnbcdach.com/",
+    "source_review_scope": "Geprüft: Nennung im CNBC-DACH-Team; konkrete Funktion nicht anhand der öffentlich lesbaren Teamübersicht geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "handelsblatt",
@@ -2551,7 +2665,10 @@
       "Business"
     ],
     "desc": "Notiz- und Aufgaben-App für Privatpersonen und Teams. Bending Spoons vereinbarte die Übernahme 2022 und schloss sie im Januar 2023 ab.",
-    "url": "https://evernote.com/"
+    "url": "https://evernote.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bendingspoons.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "remini",
@@ -2562,7 +2679,10 @@
       "Business"
     ],
     "desc": "KI-App zur Verbesserung und Bearbeitung von Fotos. Bending Spoons übernahm Remini 2021.",
-    "url": "https://remini.ai/"
+    "url": "https://remini.ai/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bendingspoons.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "splice",
@@ -2616,7 +2736,10 @@
       "Business"
     ],
     "desc": "Plattform zum Organisieren von Gruppen und Treffen vor Ort oder online. Bending Spoons übernahm Meetup im Januar 2024.",
-    "url": "https://www.meetup.com/"
+    "url": "https://www.meetup.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bendingspoons.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "clime",
@@ -2660,8 +2783,11 @@
       "Business",
       "B2B"
     ],
-    "desc": "Browserbasiertes Studio für Livestreams und Aufnahmen, früher Teil von Hopin. Bending Spoons übernahm StreamYard 2024 mit dem Kauf von Hopin.",
-    "url": "https://streamyard.com/"
+    "desc": "Browserstudio für Livestreams und Aufzeichnungen. Bending Spoons übernahm StreamYard im April 2024.",
+    "url": "https://streamyard.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bendingspoons.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "issuu",
@@ -2683,7 +2809,10 @@
       "Business"
     ],
     "desc": "Niederländischer Dienst zum Versenden großer Dateien. Bending Spoons vereinbarte die Übernahme im Juli 2024.",
-    "url": "https://wetransfer.com/"
+    "url": "https://wetransfer.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bendingspoons.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "loomly",
@@ -2707,7 +2836,10 @@
       "B2B"
     ],
     "desc": "US-Anbieter für Video-Hosting, -Management und -Streaming, vor allem für Unternehmen. Bending Spoons vereinbarte die Übernahme im November 2024 und schloss sie im Februar 2025 ab.",
-    "url": "https://www.brightcove.com/"
+    "url": "https://www.brightcove.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bendingspoons.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "komoot",
@@ -2719,7 +2851,10 @@
       "Deutschland"
     ],
     "desc": "Deutsche App zur Planung von Wander-, Rad- und Tourenrouten. Bending Spoons übernahm komoot im März 2025.",
-    "url": "https://www.komoot.com/"
+    "url": "https://www.komoot.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bendingspoons.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "harvest",
@@ -2753,7 +2888,10 @@
       "Business"
     ],
     "desc": "Videoplattform für Hosting, Präsentation und Vermarktung von Videos. Bending Spoons übernahm Vimeo 2025 für rund 1,38 Milliarden US-Dollar.",
-    "url": "https://vimeo.com/"
+    "url": "https://vimeo.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bendingspoons.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "aol",
@@ -2765,7 +2903,10 @@
       "Medien"
     ],
     "desc": "US-Internetmarke mit E-Mail-Dienst, Nachrichtenangeboten und Werbegeschäft, zuvor Teil von Yahoo. Bending Spoons kündigte die Übernahme im Oktober 2025 an und vollzog sie im Januar 2026.",
-    "url": "https://www.aol.com/"
+    "url": "https://www.aol.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bendingspoons.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "eventbrite",
@@ -2777,7 +2918,10 @@
       "Events"
     ],
     "desc": "Plattform für Ticketverkauf und Eventmanagement. Bending Spoons kündigte die Übernahme im Dezember 2025 an und schloss sie am 10. März 2026 ab.",
-    "url": "https://www.eventbrite.com/"
+    "url": "https://www.eventbrite.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bendingspoons.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "tractive",
@@ -2825,7 +2969,10 @@
       "Deutschland"
     ],
     "desc": "Einstieg in den Energie-Cluster des Wissensgraphs. Er bündelt öffentliche Themen der Energiewende wie kommunale Wärmeplanung, Wärmepumpe, Photovoltaik, Mieterstrom, Smart-Meter-Rollout, dynamische Stromtarife, Fernwärme, Ladeinfrastruktur und Speicher und verbindet sie mit den bestehenden Versorger-Knoten (N-ERGIE, E.ON, EnBW, RWE, Thüga) und der Energiewende Deutschland. Im SmartTech-Katalog ist die Energiewirtschaft eine eigene Branche mit Funktionen wie Energiewirtschaftliche IT, Energieprognose und Kommunaler Vertrieb.",
-    "url": "https://www.b2badgen.com/smarttech/branchen/energie"
+    "url": "https://www.b2badgen.com/smarttech/branchen/energie",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.b2badgen.com/smarttech/branchen/energie",
+    "source_review_scope": "Geprüft: Vorhandensein und Thema der Energieseite. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "kommunale-waermeplanung",
@@ -2837,7 +2984,10 @@
       "Politik"
     ],
     "desc": "Strategische Planung, mit der Kommunen festlegen, wie ihr Gebiet bis 2045 treibhausgasneutral mit Wärme versorgt werden soll, etwa über Wärmenetze oder dezentrale Lösungen wie die Wärmepumpe. Grundlage ist das Wärmeplanungsgesetz, in Kraft seit 1. Januar 2024. Gemeindegebiete mit mehr als 100.000 Einwohnern müssen ihren Wärmeplan bis zum 30. Juni 2026 vorlegen, kleinere Gemeinden bis zum 30. Juni 2028. Die Pläne geben Stadtwerken, Fernwärmebetreibern und Gebäudeeigentümern Orientierung.",
-    "url": "https://www.bmwsb.bund.de/SharedDocs/faqs/DE/kwp/kwp.html"
+    "url": "https://www.bmwsb.bund.de/SharedDocs/faqs/DE/kwp/kwp.html",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://bundesnetzagentur.de/DE/Vportal/Energie/Netzanschluss/start.html",
+    "source_review_scope": "Geprüft: Zweck der Wärmeplanung; Fristen und Einzelregelungen gesondert prüfen. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "gebaeudemodernisierungsgesetz",
@@ -2861,7 +3011,10 @@
       "Deutschland"
     ],
     "desc": "Heizsystem, das Umweltwärme aus Luft, Erdreich oder Grundwasser mit elektrischer Energie auf ein nutzbares Temperaturniveau bringt. Wärmepumpen sind eine zentrale dezentrale Option der Wärmewende und werden häufig mit Photovoltaik und Speichern kombiniert. Als steuerbare Verbrauchseinrichtungen sind sie mit dem Smart-Meter-Rollout, dynamischen Stromtarifen und dem Lastmanagement verbunden.",
-    "url": "https://de.wikipedia.org/wiki/W%C3%A4rmepumpe"
+    "url": "https://de.wikipedia.org/wiki/W%C3%A4rmepumpe",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/SteuerbareVBE/WeitereInformationen.html",
+    "source_review_scope": "Geprüft: Wärmepumpen als steuerbare Verbraucher. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "photovoltaik",
@@ -2873,7 +3026,10 @@
       "Deutschland"
     ],
     "desc": "Direkte Umwandlung von Sonnenlicht in elektrischen Strom mit Solarzellen, auf Dächern, an Fassaden oder auf Freiflächen. Photovoltaik ist eine tragende Säule der Energiewende in Deutschland und Grundlage von Mieterstrom, Eigenverbrauch mit Batteriespeichern und der dezentralen Einspeisung in Verteilnetze.",
-    "url": "https://de.wikipedia.org/wiki/Photovoltaik"
+    "url": "https://de.wikipedia.org/wiki/Photovoltaik",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.umweltbundesamt.de/sites/default/files/medien/11850/publikationen/factsheet_pv-ackerflaechen.pdf",
+    "source_review_scope": "Geprüft: Solarstrom und Anlagenstandorte. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "mieterstrom",
@@ -2885,7 +3041,10 @@
       "Versorger"
     ],
     "desc": "Modell, bei dem Strom aus einer Anlage auf oder an einem Wohngebäude, meist Photovoltaik, ohne Netzdurchleitung an die Bewohnerinnen und Bewohner geliefert wird. Mieterstrom verbindet Photovoltaik, Wohnungswirtschaft und Stadtwerke und stellt besondere Anforderungen an Messung und Abrechnung. Der SmartTech-Katalog führt „Mieterstrom und Abrechnung“ als Lösungsthema der Energiewirtschaft.",
-    "url": "https://de.wikipedia.org/wiki/Mieterstrom"
+    "url": "https://de.wikipedia.org/wiki/Mieterstrom",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Solar_Mehrparteien/start.html",
+    "source_review_scope": "Geprüft: lokale Erzeugung und Direktbelieferung. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "smart-meter-rollout",
@@ -2897,7 +3056,10 @@
       "Deutschland"
     ],
     "desc": "Einbau intelligenter Messsysteme, die einen digitalen Stromzähler mit einem Smart-Meter-Gateway verbinden und Verbrauchs- und Einspeisedaten sicher übertragen. Rechtsgrundlage ist das Messstellenbetriebsgesetz, neu gefasst durch das Gesetz zum Neustart der Digitalisierung der Energiewende (GNDEW) von 2023. Die Bundesnetzagentur überwacht den Rollout: Zum 30. Juni 2026 waren 26,1 Prozent der Pflichteinbaufälle (Verbrauch 6.000 bis 100.000 kWh sowie steuerbare Verbrauchseinrichtungen nach § 14a EnWG) ausgestattet. Intelligente Messsysteme sind Voraussetzung für dynamische Stromtarife.",
-    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/NetzzugangMesswesen/Mess-undZaehlwesen/iMSys/start.html"
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/NetzzugangMesswesen/Mess-undZaehlwesen/iMSys/start.html",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/NetzzugangMesswesen/Mess-undZaehlwesen/iMSys/start.html",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "dynamische-stromtarife",
@@ -2908,7 +3070,10 @@
       "Deutschland"
     ],
     "desc": "Stromtarife, deren Arbeitspreis sich am Börsenstrompreis orientiert und sich mehrfach täglich ändern kann. Rechtsgrundlagen sind § 3 Nr. 95 und § 41a EnWG; seit 2025 müssen alle Stromlieferanten dynamische Tarife anbieten. Voraussetzung ist ein intelligentes Messsystem. Dynamische Tarife schaffen Anreize, den Verbrauch von Wärmepumpen, Ladevorgängen oder Speichern in Zeiten niedriger Börsenpreise zu verlagern.",
-    "url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/DynStromtarife/start.html"
+    "url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/DynStromtarife/start.html",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/DynStromtarife/start.html",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "fernwaerme-netzverdichtung",
@@ -2920,7 +3085,10 @@
       "Versorger"
     ],
     "desc": "Fernwärme versorgt Gebäude über Leitungsnetze mit Wärme aus Heizkraftwerken, Heizwerken, erneuerbaren Quellen oder unvermeidbarer Abwärme. Netzverdichtung bedeutet, in bestehenden Netzgebieten weitere Gebäude anzuschließen. Laut Bundesbauministerium sind in Ostdeutschland rund 30 Prozent der Haushalte an ein Fernwärmenetz angeschlossen, in Westdeutschland knapp 10 Prozent. Die kommunale Wärmeplanung zeigt, wo Wärmenetze ausgebaut oder verdichtet werden sollen; Stadtwerke sind häufig Betreiber.",
-    "url": "https://de.wikipedia.org/wiki/Fernw%C3%A4rme"
+    "url": "https://de.wikipedia.org/wiki/Fernw%C3%A4rme",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://de.wikipedia.org/wiki/Fernw%C3%A4rme",
+    "source_review_scope": "Geprüft: Grundprinzip der Fernwärme; regionale Prozentwerte nicht geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "ladeinfrastruktur",
@@ -2933,7 +3101,10 @@
       "Deutschland"
     ],
     "desc": "Öffentliche und private Ladepunkte für Elektrofahrzeuge, von der Wallbox im Wohngebäude bis zum Schnellladepark. Ladeinfrastruktur verbindet Mobilität und Stromnetz und betrifft Netzanschlüsse, Lastmanagement und Abrechnung. Ladepunkte können als steuerbare Verbrauchseinrichtungen in das Energiemanagement, dynamische Stromtarife und den Smart-Meter-Rollout eingebunden werden.",
-    "url": "https://de.wikipedia.org/wiki/Ladestation_(Elektrofahrzeug)"
+    "url": "https://de.wikipedia.org/wiki/Ladestation_(Elektrofahrzeug)",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Netzanschluss/start.html",
+    "source_review_scope": "Geprüft: Ladeeinrichtungen und Netzanschluss. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "batterie-grossspeicher",
@@ -2945,7 +3116,10 @@
       "Deutschland"
     ],
     "desc": "Batteriespeicher nehmen Strom auf und geben ihn zeitversetzt wieder ab, vom Heimspeicher an Photovoltaikanlagen bis zu Großbatteriespeichern, die Netzdienstleistungen erbringen und zur Netzstabilität beitragen. Speicher gleichen schwankende Einspeisung aus erneuerbaren Energien aus und werden mit Photovoltaik, dynamischen Tarifen und Energiemanagement kombiniert. Auch Wärmespeicher an Heizkraftwerken unterstützen Fernwärmenetze.",
-    "url": "https://de.wikipedia.org/wiki/Batterie-Speicherkraftwerk"
+    "url": "https://de.wikipedia.org/wiki/Batterie-Speicherkraftwerk",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://de.wikipedia.org/wiki/Batterie-Speicherkraftwerk",
+    "source_review_scope": "Geprüft: Grundprinzip von Batteriespeicherkraftwerken. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "energiemanagement-lastspitzen",
@@ -2970,7 +3144,10 @@
       "Versorger"
     ],
     "desc": "Kommunale Unternehmen, die Städte und Gemeinden mit Strom, Gas, Wärme, Wasser und häufig auch Nahverkehr oder Telekommunikation versorgen. Stadtwerke betreiben Verteilnetze und Fernwärmenetze, setzen die kommunale Wärmeplanung mit um und sind oft grundzuständige Messstellenbetreiber beim Smart-Meter-Rollout. Im Wissensgraph stehen bereits die N-ERGIE, die Städtischen Werke Nürnberg und der Stadtwerke-Verbund Thüga.",
-    "url": "https://de.wikipedia.org/wiki/Stadtwerke"
+    "url": "https://de.wikipedia.org/wiki/Stadtwerke",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://de.wikipedia.org/wiki/Stadtwerke",
+    "source_review_scope": "Geprüft: kommunaler Versorgungsauftrag. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "bundesnetzagentur",
@@ -2983,7 +3160,10 @@
       "Telekommunikation"
     ],
     "desc": "Bundesbehörde mit Sitz in Bonn, die unter anderem die Strom- und Gasnetze reguliert. Sie überwacht den Smart-Meter-Rollout und veröffentlicht dessen Einbauquoten, informiert Verbraucherinnen und Verbraucher über dynamische Stromtarife und stellt mit der Plattform SMARD Daten zum Strommarkt bereit. Die Bundesnetzagentur reguliert außerdem den Telekommunikations- und den Postmarkt, vergibt Mobilfunkfrequenzen und informiert Verbraucherinnen und Verbraucher zu Anbieterwechsel und Breitband.",
-    "url": "https://www.bundesnetzagentur.de/DE/Home/home_node.html"
+    "url": "https://www.bundesnetzagentur.de/DE/Home/home_node.html",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bundesnetzagentur.de/DE/Home/home_node.html",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "dena",
@@ -2994,7 +3174,10 @@
       "Deutschland"
     ],
     "desc": "Kompetenzzentrum für angewandte Energiewende mit Sitz in Berlin. Die dena arbeitet zu Energieeffizienz, Gebäuden, erneuerbaren Energien und Energiesystemen und veröffentlicht Studien und Fachinformationen für Politik, Wirtschaft und Kommunen.",
-    "url": "https://www.dena.de/"
+    "url": "https://www.dena.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.dena.de/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "bdew",
@@ -3006,7 +3189,10 @@
       "Versorger"
     ],
     "desc": "Branchenverband der Unternehmen der Energie- und Wasserwirtschaft in Deutschland mit Sitz in Berlin. Der BDEW vertritt Strom-, Gas-, Fernwärme- und Wasserversorger, darunter viele Stadtwerke, und veröffentlicht Statistiken und Anwendungshilfen, etwa zum Gebäudemodernisierungsgesetz.",
-    "url": "https://www.bdew.de/"
+    "url": "https://www.bdew.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bdew.de/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "solarpotenzialkataster",
@@ -3018,7 +3204,10 @@
       "Deutschland"
     ],
     "desc": "Digitale Karten, auch Solarkataster oder Solaratlas genannt, die auf Grundlage georeferenzierter Daten zeigen, welche Dach- und Freiflächen sich für Photovoltaik oder Solarthermie eignen, meist bewertet nach Ausrichtung, Neigung und Einstrahlung. Städte, Landkreise und Bundesländer stellen solche Kataster in der Regel öffentlich im Internet bereit. Sie dienen Gebäudeeigentümern, Kommunen und Stadtwerken als Planungsgrundlage und ergänzen Photovoltaik und kommunale Wärmeplanung.",
-    "url": "https://de.wikipedia.org/wiki/Solarkataster"
+    "url": "https://de.wikipedia.org/wiki/Solarkataster",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.umweltbundesamt.de/solargruendach-weiterbildung-fachkraefte-fuer",
+    "source_review_scope": "Geprüft: Nutzung von Solarkatastern zur Dachflächenorientierung. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "dooh",
@@ -3030,7 +3219,10 @@
       "Technologie"
     ],
     "desc": "Digitale Außenwerbung: Werbung im öffentlichen oder halböffentlichen Raum, etwa auf Straßen, Plätzen, in Bahnhöfen, Flughäfen und Einkaufszentren, die auf digitalen Bildschirmen statt auf gedruckten Plakaten ausgespielt wird. Inhalte lassen sich zentral steuern und zeitlich oder nach Standort anpassen. DOOH ist der digitale Teil der Außenwerbung (Out-of-Home) und wird zunehmend programmatisch gebucht und mit anderen Medienkanälen kombiniert.",
-    "url": "https://de.wikipedia.org/wiki/Au%C3%9Fenwerbung"
+    "url": "https://de.wikipedia.org/wiki/Au%C3%9Fenwerbung",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://de.wikipedia.org/wiki/Au%C3%9Fenwerbung",
+    "source_review_scope": "Geprüft: digitale Bildschirme als Außenwerbung. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "regionalverlage-lokalmedien",
@@ -3067,7 +3259,10 @@
       "Wissen"
     ],
     "desc": "Vertriebsform, bei der technisches Fachwissen und Verkaufskompetenz zusammenkommen. Sales Engineers, im Deutschen oft Vertriebsingenieure, beraten Kunden zu technisch erklärungsbedürftigen Produkten und Lösungen, verbinden technische, wirtschaftliche und kaufmännische Anforderungen und sind das Bindeglied zwischen Kunden und eigenem Unternehmen. Das Berufsbild ist vor allem im Industriegütergeschäft verbreitet und wird zunehmend auch im Software- und Technologievertrieb verwendet.",
-    "url": "https://de.wikipedia.org/wiki/Vertriebsingenieur"
+    "url": "https://de.wikipedia.org/wiki/Vertriebsingenieur",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://de.wikipedia.org/wiki/Vertriebsingenieur",
+    "source_review_scope": "Geprüft: Verbindung von Technik und Vertrieb. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "model-context-protocol",
@@ -3103,7 +3298,10 @@
       "Wissen"
     ],
     "desc": "Persönlicher Verkauf von Waren und Dienstleistungen an Verbraucher außerhalb ständiger Geschäftsräume, etwa in der Wohnung oder am Arbeitsplatz, nach persönlicher Beratung oder Vorführung durch einen Vertriebspartner. Dazu zählen auch digitale Formen mit gleichzeitigem Sicht- und Hörkontakt wie Online-Partys oder Live-Shopping. Der Direktvertrieb über selbständige Berater unterscheidet sich vom Direktverkauf, bei dem Unternehmen ohne Zwischenhändler verkaufen.",
-    "url": "https://de.wikipedia.org/wiki/Direktvertrieb"
+    "url": "https://de.wikipedia.org/wiki/Direktvertrieb",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://de.wikipedia.org/wiki/Direktvertrieb",
+    "source_review_scope": "Geprüft: Grundbegriffe und Abgrenzung zum Direktverkauf. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "grundversorgung-energie",
@@ -3116,7 +3314,10 @@
       "Politik"
     ],
     "desc": "Grundversorger ist nach § 36 Energiewirtschaftsgesetz das Energieversorgungsunternehmen, das in einem Netzgebiet der allgemeinen Versorgung die Mehrzahl der Haushaltskunden beliefert. Welcher Lieferant dies ist, wird alle drei Jahre zum 1. Juli festgestellt. Haushaltskunden, die keinen Liefervertrag abgeschlossen haben, werden vom Grundversorger zu dessen allgemeinen Preisen und Bedingungen beliefert.",
-    "url": "https://de.wikipedia.org/wiki/Grundversorger"
+    "url": "https://de.wikipedia.org/wiki/Grundversorger",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/Grundversorgung/start.html",
+    "source_review_scope": "Geprüft: Definition und dreijährige Feststellung des Grundversorgers. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "vergleichsportale",
@@ -3128,7 +3329,10 @@
       "Medien"
     ],
     "desc": "Websites, auf denen Verbraucher zu einem gesuchten Produkt oder Tarif Angebote mehrerer Anbieter auf einer Seite finden und vergleichen können. Preisvergleichsportale sind vor allem im Onlinehandel verbreitet; Vergleichsportale gibt es auch für Strom- und Gastarife, Versicherungen, Kredite und Telekommunikation. Sie finanzieren sich meist über Provisionen oder Werbeerlöse.",
-    "url": "https://de.wikipedia.org/wiki/Vergleichsportal"
+    "url": "https://de.wikipedia.org/wiki/Vergleichsportal",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://de.wikipedia.org/wiki/Vergleichsportal",
+    "source_review_scope": "Geprüft: Grundprinzip von Preisvergleichsportalen. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "affiliate-marketing",
@@ -3140,7 +3344,10 @@
       "Wissen"
     ],
     "desc": "Internetgestützte Vertriebsform, bei der ein Anbieter (Merchant oder Advertiser) seinen Vertriebspartnern (Affiliates oder Publisher) Provisionen zahlt, meist für vermittelte Verkäufe oder Leads. Der Anbieter stellt Werbemittel bereit, die Affiliates auf Websites oder über andere Kanäle einsetzen. Affiliate-Netzwerke vermitteln zwischen Anbietern und Publishern und übernehmen Tracking und Abrechnung.",
-    "url": "https://de.wikipedia.org/wiki/Affiliate-Marketing"
+    "url": "https://de.wikipedia.org/wiki/Affiliate-Marketing",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://de.wikipedia.org/wiki/Affiliate-Marketing",
+    "source_review_scope": "Geprüft: Partnervermarktung und erfolgsabhängige Provision. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "location-based-marketing",
@@ -3152,7 +3359,10 @@
       "Technologie"
     ],
     "desc": "Marketing, das den Standort von Nutzern einbezieht, um ortsbezogene Informationen oder Werbung auszuspielen. Grundlage sind standortbezogene Dienste (Location-based Services), die mit positionsabhängigen Daten arbeiten, etwa über GPS, Mobilfunk oder WLAN. Location-based Advertising verbindet mobile Werbung mit solchen Standortdaten und richtet Anzeigen auf den Ort aus, an dem Nutzer ein Medium nutzen.",
-    "url": "https://en.wikipedia.org/wiki/Location-based_advertising"
+    "url": "https://en.wikipedia.org/wiki/Location-based_advertising",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://en.wikipedia.org/wiki/Location-based_advertising",
+    "source_review_scope": "Geprüft: Grundprinzip ortsbezogener Werbung. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "vattenfall",
@@ -3164,7 +3374,10 @@
       "Thema"
     ],
     "desc": "Schwedischer Energiekonzern im Eigentum des schwedischen Staates mit Sitz in Solna bei Stockholm. Vattenfall erzeugt Strom und Wärme und beliefert Kunden in mehreren europäischen Ländern. In Deutschland ist Vattenfall unter anderem als Strom- und Gasanbieter sowie als Betreiber von Wärmenetzen tätig.",
-    "url": "https://www.vattenfall.de/"
+    "url": "https://www.vattenfall.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.vattenfall.de/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "check24",
@@ -3176,7 +3389,10 @@
       "B2B"
     ],
     "desc": "Deutsches Vergleichsportal mit Sitz in München, gegründet 1999. CHECK24 vergleicht Angebote unter anderem für Versicherungen, Strom- und Gastarife, Kredite, Reisen, Telekommunikation und Finanzprodukte und vermittelt Vertragsabschlüsse online oder telefonisch.",
-    "url": "https://de.wikipedia.org/wiki/Check24"
+    "url": "https://de.wikipedia.org/wiki/Check24",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://de.wikipedia.org/wiki/Check24",
+    "source_review_scope": "Geprüft: Tätigkeit als Vergleichsportal. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "idealo",
@@ -3188,7 +3404,10 @@
       "B2B"
     ],
     "desc": "Deutsches Preisvergleichsportal mit Sitz in Berlin, im Jahr 2000 unter anderem von Martin Sinner gegründet. idealo vergleicht Angebote von Onlineshops für Verbraucher. Seit 2006 gehört die Mehrheit an idealo zu Axel Springer.",
-    "url": "https://de.wikipedia.org/wiki/Idealo"
+    "url": "https://de.wikipedia.org/wiki/Idealo",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://de.wikipedia.org/wiki/Idealo",
+    "source_review_scope": "Geprüft: Preisvergleich, Sitz und Gründung. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "axel-springer",
@@ -3225,7 +3444,10 @@
       "Deutschland"
     ],
     "desc": "Direktvertriebsunternehmen, das Verbraucher persönlich berät, unter anderem an der Haustür, und Teil der Ströer SE & Co. KGaA ist. Ranger arbeitet für Auftraggeber aus Bereichen wie Energie und Telekommunikation und verbindet persönliche Beratung mit digitalen Prozessen.",
-    "url": "https://www.ranger.de/"
+    "url": "https://www.ranger.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.ranger.de/ueber-ranger",
+    "source_review_scope": "Geprüft: Direktvertrieb und Zugehörigkeit zu Ströer. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "sovendus",
@@ -3237,7 +3459,10 @@
       "B2B"
     ],
     "desc": "Unternehmen für Checkout-Marketing und Markenpartnerschaften mit Sitz in Karlsruhe. Sovendus blendet nach einem Online-Kauf Dankeschön-Angebote und Gutscheine von Partnern ein und verbindet so Onlineshops mit werbenden Marken und Medien.",
-    "url": "https://web.sovendus.com/"
+    "url": "https://web.sovendus.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://web.sovendus.com/",
+    "source_review_scope": "Geprüft: Geschäftstätigkeit im Bereich Markenpartnerschaften. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "mediaplus",
@@ -3249,7 +3474,10 @@
       "Marketing"
     ],
     "desc": "Partnergeführte Mediaagenturgruppe der Serviceplan Group mit Sitz im House of Communication in München. Die Mediaplus Group plant und steuert Media-Kampagnen für Werbekunden und setzt dabei auf datengetriebene und KI-gestützte Verfahren zur Zielgruppenansprache.",
-    "url": "https://www.house-of-communication.com/de/de/brands/mediaplus.html"
+    "url": "https://www.house-of-communication.com/de/de/brands/mediaplus.html",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.house-of-communication.com/de/de/newsroom/2026/12/mediaplus-international-account-provinzial.html",
+    "source_review_scope": "Geprüft: Mediaagentur und Zugehörigkeit zur Serviceplan Group. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "eworld",
@@ -3261,7 +3489,10 @@
       "Deutschland"
     ],
     "desc": "Internationale Fachmesse der Energie- und Wasserwirtschaft in Essen, erstmals 2001 veranstaltet. Die E-world bringt Energieversorger, Stadtwerke, Technologieanbieter und Dienstleister zusammen und gilt als eine der führenden Energiemessen Europas. Die nächste Ausgabe findet vom 16. bis 18. Februar 2027 statt.",
-    "url": "https://e-world-essen.com/"
+    "url": "https://e-world-essen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://e-world-essen.com/besuchen/preise-oeffnungszeiten/",
+    "source_review_scope": "Geprüft: Messeort und Termin 2027. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "m-net",
@@ -3273,7 +3504,10 @@
       "Deutschland"
     ],
     "desc": "Regionaler Telekommunikationsanbieter mit Sitz in München. M-net betreibt eigene Glasfaser- und Breitbandnetze in Bayern und bietet Internet-, Telefon- und Fernsehdienste für Privat- und Geschäftskunden an. Das Unternehmen gehört mehrheitlich den Stadtwerken München.",
-    "url": "https://de.wikipedia.org/wiki/M-net"
+    "url": "https://de.wikipedia.org/wiki/M-net",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://de.wikipedia.org/wiki/M-net",
+    "source_review_scope": "Geprüft: Standort und regionales Glasfasernetz. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "lechwerke",
@@ -3286,7 +3520,10 @@
       "Thema"
     ],
     "desc": "Regionaler Energieversorger mit Sitz in Augsburg. Die Lechwerke erzeugen Strom, unter anderem aus Wasserkraft, betreiben Verteilnetze und beliefern Kunden in Bayerisch-Schwaben mit Strom, Gas und Energielösungen. Mehrheitsaktionär ist E.ON.",
-    "url": "https://www.lew.de/"
+    "url": "https://www.lew.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.lew.de/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "swm",
@@ -3299,7 +3536,10 @@
       "Bayern"
     ],
     "desc": "Kommunales Versorgungs- und Dienstleistungsunternehmen der Landeshauptstadt München. Die SWM versorgen München mit Strom, Erdgas, Fernwärme und Trinkwasser, betreiben den öffentlichen Nahverkehr mit U-Bahn, Bus und Tram sowie Bäder und bauen erneuerbare Energien aus.",
-    "url": "https://www.swm.de/"
+    "url": "https://www.swm.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.swm.de/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "tradedoubler",
@@ -3311,7 +3551,10 @@
       "B2B"
     ],
     "desc": "Internationales Affiliate- und Partner-Marketing-Netzwerk mit Sitz in Stockholm, 1999 gegründet und an der Nasdaq Stockholm notiert. Tradedoubler verbindet Werbetreibende mit Publishern und Partnern und bietet Technologie und Dienstleistungen für performancebasiertes Marketing.",
-    "url": "https://de.wikipedia.org/wiki/Tradedoubler"
+    "url": "https://de.wikipedia.org/wiki/Tradedoubler",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://de.wikipedia.org/wiki/Tradedoubler",
+    "source_review_scope": "Geprüft: Affiliate-Marketing als Tätigkeit. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "twilio",
@@ -3324,7 +3567,10 @@
       "Cloud"
     ],
     "desc": "US-amerikanisches Cloud-Kommunikationsunternehmen mit Sitz in San Francisco, 2008 gegründet und an der New Yorker Börse notiert. Twilio bietet Programmierschnittstellen für SMS, Sprache, E-Mail und Messaging, über die Unternehmen Kommunikation in ihre Anwendungen einbinden, sowie Lösungen für konversationelle KI.",
-    "url": "https://www.twilio.com/"
+    "url": "https://www.twilio.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.twilio.com/en-us",
+    "source_review_scope": "Geprüft: Kommunikationsplattform und Schnittstellen. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "omterra",
@@ -3336,7 +3582,10 @@
       "Deutschland"
     ],
     "desc": "Neue Marke von Siemens Energy und Siemens Gamesa. Siemens Energy kündigte am 14. Juli 2026 den Wechsel zu einer eigenständigen Marke an, nachdem die Lizenz zur Nutzung der Marke Siemens zeitlich begrenzt war. Unter Omterra werden die Bereiche Kraftwerkstechnik, Windenergie und Stromübertragung zusammengeführt; Menschen, Produkte, Dienstleistungen und Verträge bleiben gleich, und die börsennotierte Gesellschaft heißt vorerst weiterhin Siemens Energy AG.",
-    "url": "https://www.omterra.com/global/en/home/company/siemens-energy-siemens-gamesa.html"
+    "url": "https://www.omterra.com/global/en/home/company/siemens-energy-siemens-gamesa.html",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.omterra.com/global/en/home/company/siemens-energy-siemens-gamesa.html",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "lbma",
@@ -3396,7 +3645,10 @@
       "Cloud"
     ],
     "desc": "Vercel Inc. ist ein US-amerikanisches Cloud-Unternehmen für Webentwicklung und Hosting, 2015 von Guillermo Rauch als ZEIT gegründet und im April 2020 in Vercel umbenannt. Es betreibt eine Plattform für das Deployment von Webanwendungen und entwickelt das Open-Source-Framework Next.js sowie Werkzeuge für KI-Anwendungen wie das AI SDK. Auf Vercel wird auch der statische Wissensgraph x.interaktivierung.net gehostet.",
-    "url": "https://vercel.com/"
+    "url": "https://vercel.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://vercel.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "cloudflare",
@@ -3409,7 +3661,10 @@
       "Cloud"
     ],
     "desc": "Cloudflare, Inc. ist ein US-amerikanisches Technologieunternehmen mit Sitz in San Francisco, 2009 von Matthew Prince, Lee Holloway und Michelle Zatlyn gegründet und seit 2019 an der New Yorker Börse notiert (NET). Es bietet unter anderem Content Delivery, Schutz vor DDoS-Angriffen, DNS, Domain-Registrierung, E-Mail-Dienste und die Edge-Computing-Plattform Workers. Beim Wissensgraph x.interaktivierung.net läuft die Domain über Cloudflare.",
-    "url": "https://www.cloudflare.com/"
+    "url": "https://www.cloudflare.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.cloudflare.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "github",
@@ -3421,7 +3676,10 @@
       "Business"
     ],
     "desc": "GitHub ist eine Entwicklerplattform für Versionsverwaltung mit Git, Code-Review und Zusammenarbeit, 2008 gestartet und mit Sitz in San Francisco. Seit 2018 ist GitHub, Inc. eine Tochtergesellschaft von Microsoft. Zur Plattform gehören unter anderem GitHub Copilot und GitHub Actions. Der Quellcode des Wissensgraphs x.interaktivierung.net liegt in einem öffentlichen GitHub-Repository.",
-    "url": "https://github.com/"
+    "url": "https://github.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://github.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "microsoft",
@@ -3435,7 +3693,10 @@
       "KI"
     ],
     "desc": "Microsoft Corporation ist ein US-amerikanischer Technologiekonzern mit Sitz in Redmond, Washington, 1975 von Bill Gates und Paul Allen gegründet. Zum Angebot gehören unter anderem die Betriebssysteme Windows, Microsoft 365, die Cloud-Plattform Azure und KI-Dienste. Microsoft übernahm 2018 GitHub und ist seit 2016 Eigentümer von LinkedIn. Windows 11 wird auch als Betriebssystem für lokale KI-Arbeitsumgebungen genannt.",
-    "url": "https://www.microsoft.com/"
+    "url": "https://www.microsoft.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.microsoft.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "openai",
@@ -3448,7 +3709,10 @@
       "KI"
     ],
     "desc": "OpenAI ist ein US-amerikanisches KI-Unternehmen, 2015 in San Francisco gegründet. Es entwickelt die GPT-Sprachmodelle und den Chatbot ChatGPT sowie den KI-Programmierassistenten Codex. 2025 wurde die Unternehmensstruktur neu geordnet; die gemeinnützige OpenAI Foundation kontrolliert die Public Benefit Corporation OpenAI Group.",
-    "url": "https://openai.com/"
+    "url": "https://openai.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://openai.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "anthropic",
@@ -3466,7 +3730,10 @@
       "salesforce-ventures",
       "salesforce",
       "you-com"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.anthropic.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "spacex",
@@ -3498,7 +3765,10 @@
       "Cloud"
     ],
     "desc": "Google LLC ist ein US-amerikanisches Technologieunternehmen mit Sitz in Mountain View, Kalifornien, 1998 von Larry Page und Sergey Brin gegründet und seit 2015 Tochtergesellschaft der Holding Alphabet Inc. Google betreibt unter anderem die gleichnamige Suchmaschine, Android, Google Cloud und die Gemini-Modelle; Google AI Studio ist die Entwicklungsumgebung von Google für Gemini-Modelle.",
-    "url": "https://about.google/"
+    "url": "https://about.google/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://about.google/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "meta",
@@ -3511,7 +3781,10 @@
       "KI"
     ],
     "desc": "Meta Platforms, Inc. ist ein US-amerikanischer Technologiekonzern mit Sitz in Menlo Park, Kalifornien, 2004 von Mark Zuckerberg als Facebook gegründet und 2021 in Meta umbenannt. Zum Konzern gehören Facebook, Instagram, WhatsApp und Threads. Meta entwickelt die Llama-Modelle und bietet KI-Assistenten unter der Marke Meta AI an.",
-    "url": "https://www.meta.com/about/"
+    "url": "https://www.meta.com/about/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.meta.com/about/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "zapier",
@@ -3524,7 +3797,10 @@
       "B2B"
     ],
     "desc": "Zapier ist ein US-amerikanisches Softwareunternehmen, 2011 von Wade Foster, Bryan Helmig und Mike Knoop gegründet. Seine Plattform verbindet Webanwendungen über Schnittstellen und automatisiert Abläufe zwischen ihnen ohne Programmierung; ergänzend gibt es unter anderem Zapier Tables und Werkzeuge für KI-Automatisierung.",
-    "url": "https://zapier.com/"
+    "url": "https://zapier.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://zapier.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "shopify",
@@ -3537,7 +3813,10 @@
       "B2B"
     ],
     "desc": "Shopify Inc. ist ein kanadisches E-Commerce-Unternehmen mit Sitz in Ottawa, 2006 von Tobias Lütke, Daniel Weinand und Scott Lake gegründet. Seine Plattform ermöglicht Händlern, Onlineshops aufzubauen und online wie im Laden zu verkaufen, einschließlich Zahlungsabwicklung und Anbindung an Marktplätze.",
-    "url": "https://www.shopify.com/"
+    "url": "https://www.shopify.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.shopify.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "atlassian",
@@ -3550,7 +3829,10 @@
       "B2B"
     ],
     "desc": "Atlassian Corporation ist ein Softwareunternehmen für Teamzusammenarbeit, 2002 in Sydney von Mike Cannon-Brookes und Scott Farquhar gegründet. Zu den Produkten gehören Jira für Projektmanagement, Confluence für Dokumentation und strukturiertes Wissen sowie Trello und Jira Service Management.",
-    "url": "https://www.atlassian.com/"
+    "url": "https://www.atlassian.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.atlassian.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "figma",
@@ -3563,7 +3845,10 @@
       "B2B"
     ],
     "desc": "Figma, Inc. ist ein US-amerikanisches Softwareunternehmen mit Sitz in San Francisco, 2012 von Dylan Field und Evan Wallace gegründet. Seine browserbasierte Plattform dient dem kollaborativen Design von Benutzeroberflächen, Prototypen und Whiteboards; seit 2025 ist Figma börsennotiert.",
-    "url": "https://www.figma.com/"
+    "url": "https://www.figma.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.figma.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "elevenlabs",
@@ -3576,7 +3861,10 @@
       "KI"
     ],
     "desc": "ElevenLabs ist ein KI-Unternehmen für Sprach- und Audiotechnologie, 2022 in London von Piotr Dąbkowski und Mati Staniszewski gegründet und in den USA eingetragen. Es entwickelt Modelle für Sprachsynthese, Stimmklonen und Synchronisation sowie ElevenLabs Agents für konversationelle Sprachagenten.",
-    "url": "https://elevenlabs.io/"
+    "url": "https://elevenlabs.io/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://elevenlabs.io/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "n8n",
@@ -3590,7 +3878,10 @@
       "Deutschland"
     ],
     "desc": "n8n ist eine Workflow-Automatisierungsplattform der Berliner n8n GmbH, von Jan Oberhauser gegründet und 2019 erstmals veröffentlicht. Mit einem visuellen, knotenbasierten Editor lassen sich Anwendungen, Dienste und KI-Modelle zu Abläufen verbinden; n8n kann selbst gehostet oder als Cloud-Dienst genutzt werden.",
-    "url": "https://n8n.io/"
+    "url": "https://n8n.io/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://n8n.io/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "onesignal",
@@ -3604,7 +3895,10 @@
       "B2B"
     ],
     "desc": "OneSignal ist ein US-amerikanisches Softwareunternehmen aus San Francisco, das eine Plattform für Kundenkommunikation über Push-Benachrichtigungen, In-App-Nachrichten, E-Mail und SMS anbietet. Unternehmen und App-Entwickler nutzen sie, um Nutzer kanalübergreifend und personalisiert anzusprechen.",
-    "url": "https://onesignal.com/"
+    "url": "https://onesignal.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://onesignal.com/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "logto",
@@ -3617,7 +3911,10 @@
       "Tools"
     ],
     "desc": "Logto ist eine Open-Source-Plattform für Identitäts- und Zugangsmanagement, entwickelt vom Unternehmen Silverhand. Sie stellt Anmeldung, Registrierung und Benutzerverwaltung für Anwendungen bereit und wird als Open-Source-Software sowie als Cloud-Dienst angeboten.",
-    "url": "https://logto.io/"
+    "url": "https://logto.io/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://logto.io/",
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "adops-online",
@@ -3632,7 +3929,10 @@
       "Deutschland"
     ],
     "desc": "ADOPS.online ist eine B2B-SaaS-Plattform für KI-gestützte Automatisierung von Advertising Operations und Marketing-Kampagnen. Sie verbindet Werbe- und Marketingplattformen, vereinheitlicht Kampagnenabläufe, überwacht die Ausführung und hält kritische Aktionen hinter Freigaben. Als Anbieter wird die RODE solutions GmbH i.G. in Berlin genannt.",
-    "url": "https://adops.online/"
+    "url": "https://adops.online/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://adops.online/accessibility",
+    "source_review_scope": "Geprüft: Plattformbeschreibung und genannter Dienstleistungserbringer. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "althaller-communication",
@@ -3646,7 +3946,10 @@
       "Deutschland"
     ],
     "desc": "Althaller Communication – Gesellschaft für Marktkommunikation mbH ist eine B2B-Agentur für PR, Social Media und Content-Marketing mit Sitz in München. Sie bietet mit AlthallerAssist eine browserbasierte KI-Assistenz für B2B-Kommunikation und Social-Media-Strategie an.",
-    "url": "https://althallercommunication.de/"
+    "url": "https://althallercommunication.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://althallercommunication.de/",
+    "source_review_scope": "Geprüft: Agenturangebot für B2B-Kommunikation. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "eu-frontier-anbieter-index",
@@ -3659,7 +3962,10 @@
       "Wissen"
     ],
     "desc": "Verzeichnis im Interaktivierungs-Atlas mit 1403 Anbieterprofilen, die EU Frontier (EU Frontier Tech Map), eine Karte europäischer Frontier-Tech-Ökosysteme, als Unternehmen führt und die am 29. Oktober 2026 erreichbar waren. Der Index lässt sich nach Name, Technologie und Standort durchsuchen und ist ein quellengebundener Rechercheindex, keine Empfehlung.",
-    "url": "https://atlas.b2badgen.com/anbieter/eu-frontier/"
+    "url": "https://atlas.b2badgen.com/anbieter/eu-frontier/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://atlas.b2badgen.com/anbieter/eu-frontier/",
+    "source_review_scope": "Geprüft: Indexumfang und dokumentierter Stichtag. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "guillermo-rauch",
@@ -3670,7 +3976,10 @@
       "Business"
     ],
     "desc": "Gründer und CEO von Vercel, das er 2015 als ZEIT gründete. Er ist außerdem der Entwickler der Bibliothek Socket.IO und des Web-Frameworks Next.js.",
-    "url": "https://vercel.com/about"
+    "url": "https://vercel.com/about",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://rauchg.com/about",
+    "source_review_scope": "Geprüft: Vercel-CEO und Beteiligung an Socket.IO und Next.js. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "jeanne-dewitt-grosser",
@@ -3681,7 +3990,10 @@
       "Business"
     ],
     "desc": "Chief Operating Officer (COO) von Vercel seit März 2025, zuständig für den Vertrieb. Zuvor war sie Chief Business Officer bei Stripe und arbeitete bei Google.",
-    "url": "https://vercel.com/blog/jeanne-dewitt-grosser-joins-vercel-as-coo"
+    "url": "https://vercel.com/blog/jeanne-dewitt-grosser-joins-vercel-as-coo",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://vercel.com/blog/jeanne-dewitt-grosser-joins-vercel-as-coo",
+    "source_review_scope": "Geprüft: COO-Ernennung und vorherige Funktionen. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "matthew-prince",
@@ -3692,7 +4004,10 @@
       "Business"
     ],
     "desc": "Mitgründer und CEO von Cloudflare sowie Co-Vorsitzender des Verwaltungsrats. Er gründete das Unternehmen 2009 gemeinsam mit Lee Holloway und Michelle Zatlyn.",
-    "url": "https://en.wikipedia.org/wiki/Cloudflare"
+    "url": "https://en.wikipedia.org/wiki/Cloudflare",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.cloudflare.com/de-de/press/press-kit/",
+    "source_review_scope": "Geprüft: Funktion als Mitgründer und CEO. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "michelle-zatlyn",
@@ -3703,7 +4018,10 @@
       "Business"
     ],
     "desc": "Mitgründerin und President von Cloudflare sowie Co-Vorsitzende des Verwaltungsrats. Sie war von 2016 bis Februar 2025 Chief Operating Officer des Unternehmens.",
-    "url": "https://cloudflare.net/governance/leadership/default.aspx"
+    "url": "https://cloudflare.net/governance/leadership/default.aspx",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.cloudflare.com/de-de/press/press-kit/",
+    "source_review_scope": "Geprüft: Mitgründerin und President. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "thomas-seifert",
@@ -3714,7 +4032,10 @@
       "Business"
     ],
     "desc": "Chief Financial Officer (CFO) von Cloudflare seit Juni 2017.",
-    "url": "https://cloudflare.net/governance/leadership/default.aspx"
+    "url": "https://cloudflare.net/governance/leadership/default.aspx",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.cloudflare.com/de-de/press/press-kit/",
+    "source_review_scope": "Geprüft: Funktion als CFO. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "dane-knecht",
@@ -3725,7 +4046,10 @@
       "Business"
     ],
     "desc": "Chief Technology Officer (CTO) von Cloudflare.",
-    "url": "https://en.wikipedia.org/wiki/Cloudflare"
+    "url": "https://en.wikipedia.org/wiki/Cloudflare",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.cloudflare.com/de-de/press/press-kit/",
+    "source_review_scope": "Geprüft: Funktion als CTO. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "kyle-daigle",
@@ -3769,7 +4093,10 @@
       "Business"
     ],
     "desc": "Vorsitzender und CEO von Microsoft seit 2014, als er Steve Ballmer nachfolgte. Zuvor leitete er den Cloud- und Unternehmensbereich von Microsoft.",
-    "url": "https://en.wikipedia.org/wiki/Satya_Nadella"
+    "url": "https://en.wikipedia.org/wiki/Satya_Nadella",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://news.microsoft.com/source/leadership/",
+    "source_review_scope": "Geprüft: Funktion als Chairman und CEO. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "amy-hood",
@@ -3780,7 +4107,10 @@
       "Business"
     ],
     "desc": "Executive Vice President und Chief Financial Officer (CFO) von Microsoft.",
-    "url": "https://en.wikipedia.org/wiki/Microsoft"
+    "url": "https://en.wikipedia.org/wiki/Microsoft",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://news.microsoft.com/source/leadership/",
+    "source_review_scope": "Geprüft: Funktion als Finanzvorständin. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "brad-smith",
@@ -3791,7 +4121,10 @@
       "Business"
     ],
     "desc": "Vice Chair und President von Microsoft. Er verantwortet unter anderem Rechtsfragen, Unternehmensangelegenheiten und die Arbeit mit Regierungen.",
-    "url": "https://en.wikipedia.org/wiki/Brad_Smith_(American_lawyer)"
+    "url": "https://en.wikipedia.org/wiki/Brad_Smith_(American_lawyer)",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://news.microsoft.com/source/leadership/",
+    "source_review_scope": "Geprüft: Funktion als Vice Chair und President. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "sam-altman",
@@ -3835,7 +4168,10 @@
       "Business"
     ],
     "desc": "Mitgründer und CEO von Anthropic, das er im Januar 2021 mitgründete. Zuvor war er unter anderem Vice President of Research bei OpenAI.",
-    "url": "https://www.anthropic.com/company"
+    "url": "https://www.anthropic.com/company",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://investor.anthropic.com/leadership-governance/co-founders-executives/default.aspx",
+    "source_review_scope": "Geprüft: Mitgründer- und CEO-Funktion. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "daniela-amodei",
@@ -3846,7 +4182,10 @@
       "Business"
     ],
     "desc": "Mitgründerin, President und Vorsitzende des Verwaltungsrats von Anthropic.",
-    "url": "https://www.anthropic.com/company"
+    "url": "https://www.anthropic.com/company",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://investor.anthropic.com/leadership-governance/co-founders-executives/default.aspx",
+    "source_review_scope": "Geprüft: Mitgründerin, President und Board Chair. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "krishna-rao",
@@ -3857,7 +4196,10 @@
       "Business"
     ],
     "desc": "Chief Financial Officer (CFO) von Anthropic seit April 2024. Zuvor war er CFO von Fanatics Commerce und Cedar sowie bei Airbnb tätig.",
-    "url": "https://www.anthropic.com/company"
+    "url": "https://www.anthropic.com/company",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://investor.anthropic.com/leadership-governance/co-founders-executives/default.aspx",
+    "source_review_scope": "Geprüft: CFO-Funktion und frühere Arbeitgeber. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "elon-musk",
@@ -4583,7 +4925,10 @@
       "DACH"
     ],
     "desc": "Telekommunikationskonzern mit Sitz in Bonn, hervorgegangen aus der Deutschen Bundespost. Die Deutsche Telekom betreibt Mobilfunk- und Festnetze, baut Glasfaser aus und bietet unter der Marke Telekom Anschlüsse und Tarife für Privat- und Geschäftskunden an; international ist sie unter anderem mit T-Mobile US tätig.",
-    "url": "https://www.telekom.com/de"
+    "url": "https://www.telekom.com/de",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.telekom.com/de/ueber-uns/konzernprofil",
+    "source_review_scope": "Geprüft: Konzernsitz und Telekommunikationsgeschäft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "vodafone-deutschland",
@@ -4607,7 +4952,10 @@
       "Deutschland"
     ],
     "desc": "Deutscher Telekommunikationsanbieter mit Sitz in München und Teil der spanischen Telefónica-Gruppe. Das Unternehmen betreibt ein eigenes Mobilfunknetz und vermarktet Mobilfunk- und Festnetztarife vor allem unter der Marke O2 sowie über weitere Marken und Partner.",
-    "url": "https://www.telefonica.de/"
+    "url": "https://www.telefonica.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.telefonica.de/unternehmen",
+    "source_review_scope": "Geprüft: Sitz, Zugehörigkeit und O2-Angebot. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "1und1",
@@ -4619,7 +4967,10 @@
       "Deutschland"
     ],
     "desc": "Telekommunikationsanbieter mit Sitz in Montabaur und Teil der United Internet AG. 1&1 bietet DSL-, Glasfaser- und Mobilfunktarife für Privat- und Geschäftskunden an und baut ein eigenes Mobilfunknetz auf; zuvor nutzte das Unternehmen als Dienstleister Netze anderer Betreiber.",
-    "url": "https://www.1und1.ag/"
+    "url": "https://www.1und1.ag/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.1und1.ag/",
+    "source_review_scope": "Geprüft: Mobilfunk- und Breitbandgeschäft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "glasfaser-ftth",
@@ -4631,7 +4982,10 @@
       "Deutschland"
     ],
     "desc": "Breitbandanschluss über Lichtwellenleiter, der hohe Datenraten ermöglicht. FTTH (Fibre to the Home) bezeichnet Glasfaser bis in die Wohnung, FTTB bis ins Gebäude. Der Glasfaserausbau wird von Telekommunikationsunternehmen, Stadtwerken und Investoren vorangetrieben und ist ein zentrales Thema für Kunden, Netzbetreiber und Regulierung.",
-    "url": "https://de.wikipedia.org/wiki/Glasfasernetz"
+    "url": "https://de.wikipedia.org/wiki/Glasfasernetz",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/GlasfaserStattKupfer/artikel.html",
+    "source_review_scope": "Geprüft: Definition von FTTH. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "5g-mobilfunk",
@@ -4643,7 +4997,10 @@
       "Deutschland"
     ],
     "desc": "Fünfte Generation des Mobilfunks, die höhere Datenraten, geringere Latenz und mehr gleichzeitige Verbindungen als frühere Standards ermöglicht. In Deutschland bauen die Netzbetreiber 5G seit 2019 aus; Frequenzen werden von der Bundesnetzagentur vergeben. 5G ist Grundlage für mobile Datennutzung, Industrieanwendungen und neue Tarifangebote.",
-    "url": "https://de.wikipedia.org/wiki/5G"
+    "url": "https://de.wikipedia.org/wiki/5G",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bundesnetzagentur.de/SharedDocs/A_Z_Glossar/G/5G.html",
+    "source_review_scope": "Geprüft: Einordnung als fünfte Mobilfunkgeneration. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "breitbandausbau",
@@ -4655,7 +5012,10 @@
       "Politik"
     ],
     "desc": "Ausbau leistungsfähiger Internetanschlüsse über Glasfaser, Kabel, DSL oder Mobilfunk. In Deutschland wird der Breitbandausbau durch eigenwirtschaftlichen Ausbau der Anbieter, Förderprogramme von Bund und Ländern und Regulierung vorangetrieben. Er betrifft Versorgung im ländlichen Raum, Wettbewerb zwischen Netzbetreibern und die Verfügbarkeit schneller Anschlüsse für Haushalte und Unternehmen.",
-    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/start.html"
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/start.html",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.berec.europa.eu/en/all-topics/what-are-very-high-capacity-networks",
+    "source_review_scope": "Geprüft: Glasfaser als Technologie leistungsfähiger Zugangsnetze. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "telekommunikationsgesetz",
@@ -4667,7 +5027,10 @@
       "Politik"
     ],
     "desc": "Zentrales Gesetz für den Telekommunikationsmarkt in Deutschland, 2021 neu gefasst. Es regelt unter anderem Wettbewerb und Netzzugang, Frequenzen, Kundenschutz, Vertragslaufzeiten und Anbieterwechsel sowie öffentliche Sicherheit. Das TKG ist Grundlage vieler Entscheidungen der Bundesnetzagentur und betrifft Anbieter, Vermittler und Kunden.",
-    "url": "https://www.gesetze-im-internet.de/tkg_2021/"
+    "url": "https://www.gesetze-im-internet.de/tkg_2021/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Unternehmenspflichten/Transparenzmassnahmen/start.html",
+    "source_review_scope": "Geprüft: Inkrafttreten des neuen TKG 2021 und Kundenschutz. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "breko",
@@ -4679,7 +5042,10 @@
       "Unternehmen"
     ],
     "desc": "Branchenverband mit Sitz in Bonn, der überwiegend wettbewerbsorientierte Telekommunikationsunternehmen im deutschen Breitband- und Glasfasermarkt vertritt, darunter viele regionale Netzbetreiber und Stadtwerke-Töchter. Der BREKO veröffentlicht Marktdaten zum Glasfaserausbau und nimmt zu Regulierung und Förderung Stellung.",
-    "url": "https://www.brekoverband.de/"
+    "url": "https://www.brekoverband.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://brekoverband.de/",
+    "source_review_scope": "Geprüft: Interessenvertretung von Festnetzwettbewerbern. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "vatm",
@@ -4691,7 +5057,10 @@
       "Unternehmen"
     ],
     "desc": "Branchenverband mit Sitz in Köln, der Telekommunikations- und Mehrwertdiensteanbieter im Wettbewerb zur Deutschen Telekom vertritt, darunter Netzbetreiber, Serviceprovider und Wiederverkäufer. Der VATM veröffentlicht Marktstudien und äußert sich zu Regulierung, Wettbewerb und Verbraucherfragen im Telekommunikationsmarkt.",
-    "url": "https://www.vatm.de/"
+    "url": "https://www.vatm.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.vatm.de/der-verband/",
+    "source_review_scope": "Geprüft: Interessenvertretung im Telekommunikationsmarkt. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "bafin",
@@ -4704,7 +5073,10 @@
       "Politik"
     ],
     "desc": "Deutsche Allfinanzaufsicht mit Sitz in Bonn und Frankfurt am Main. Die BaFin beaufsichtigt Banken, Versicherer, Pensionsfonds und den Wertpapierhandel und achtet auf die Stabilität des Finanzsystems sowie den Schutz von Kundinnen und Kunden. Für Versicherer und Vermittler sind ihre Vorgaben zu Solvenz, Vertrieb und Beschwerden maßgeblich.",
-    "url": "https://www.bafin.de/"
+    "url": "https://www.bafin.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bafin.de/SharedDocs/Downloads/DE/Broschuere/dl_b_bachelorstudium.pdf",
+    "source_review_scope": "Geprüft: Aufsicht über Banken, Versicherungen und Wertpapierhandel. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "gdv",
@@ -4716,7 +5088,10 @@
       "Unternehmen"
     ],
     "desc": "Spitzenverband der privaten Versicherer in Deutschland mit Sitz in Berlin. Der GDV vertritt die Interessen seiner Mitgliedsunternehmen, veröffentlicht Statistiken und Positionen zu Schaden-, Unfall-, Lebens-, Kranken- und Rückversicherung und äußert sich zu Regulierung, Naturgefahren und Altersvorsorge.",
-    "url": "https://www.gdv.de/"
+    "url": "https://www.gdv.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.gdv.de/gdv",
+    "source_review_scope": "Geprüft: Identität und Themenfeld des Versicherungsverbands. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "allianz",
@@ -4819,7 +5194,10 @@
       "Politik"
     ],
     "desc": "EU-Richtlinie über den Versicherungsvertrieb (Insurance Distribution Directive), die seit 2018 gilt. Sie regelt Anforderungen an Vermittler und Versicherer, etwa Registrierung, Weiterbildung, Beratung, Informationspflichten und den Umgang mit Interessenkonflikten und Vergütung. In Deutschland ist sie unter anderem in der Gewerbeordnung umgesetzt und prägt die Arbeit von Maklern und Vertretern.",
-    "url": "https://www.eiopa.europa.eu/browse/regulation-and-policy/insurance-distribution-directive-idd_en"
+    "url": "https://www.eiopa.europa.eu/browse/regulation-and-policy/insurance-distribution-directive-idd_en",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.eiopa.europa.eu/browse/regulation-and-policy/insurance-distribution-directive-idd_en",
+    "source_review_scope": "Geprüft: EU-Richtlinie zum Versicherungsvertrieb und Verbraucherschutz. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "versicherungsvermittler",
@@ -4831,7 +5209,10 @@
       "Marketing"
     ],
     "desc": "Personen und Unternehmen, die Versicherungen vermitteln oder Kunden beim Abschluss beraten. Versicherungsvertreter arbeiten im Auftrag eines oder mehrerer Versicherer, Versicherungsmakler stehen im Lager des Kunden. In Deutschland benötigen gewerbsmäßige Vermittler in der Regel eine Erlaubnis nach § 34d Gewerbeordnung und eine Registrierung im Vermittlerregister.",
-    "url": "https://www.gesetze-im-internet.de/gewo/__34d.html"
+    "url": "https://www.gesetze-im-internet.de/gewo/__34d.html",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.gesetze-im-internet.de/gewo/__34d.html",
+    "source_review_scope": "Geprüft: gesetzliche Regelung der Vermittlung nach § 34d GewO. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "private-krankenversicherung",
@@ -4843,7 +5224,10 @@
       "Deutschland"
     ],
     "desc": "Krankenversicherung, die von privaten Versicherungsunternehmen angeboten wird und Leistungen nach Vertragstarif erstattet. In Deutschland können sich vor allem Beamte, Selbständige und Angestellte oberhalb der Versicherungspflichtgrenze privat versichern. Beiträge richten sich nach Eintrittsalter, Gesundheitszustand und Tarif; der Verband der Privaten Krankenversicherung vertritt die Branche.",
-    "url": "https://www.pkv.de/"
+    "url": "https://www.pkv.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.pkv.de/wissen/private-krankenversicherung",
+    "source_review_scope": "Geprüft: private Organisation und Tarifgrundlagen der PKV. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "betriebliche-altersversorgung",
@@ -4855,7 +5239,10 @@
       "Deutschland"
     ],
     "desc": "Altersvorsorge, die Arbeitgeber ihren Beschäftigten zusagen, etwa über Direktversicherung, Pensionskasse, Pensionsfonds, Unterstützungskasse oder Direktzusage. Beschäftigte haben in Deutschland einen Anspruch auf Entgeltumwandlung. Die bAV ist ein wichtiges Geschäftsfeld für Lebensversicherer und ein Beratungsthema für Vermittler und Unternehmen.",
-    "url": "https://www.bmas.de/DE/Soziales/Rente-und-Altersvorsorge/Betriebliche-Altersversorgung/betriebliche-altersversorgung.html"
+    "url": "https://www.bmas.de/DE/Soziales/Rente-und-Altersvorsorge/Betriebliche-Altersversorgung/betriebliche-altersversorgung.html",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bmas.de/DE/Soziales/Rente-und-Altersvorsorge/Betriebliche-Altersversorgung/betriebliche-altersvorsorge.html",
+    "source_review_scope": "Geprüft: Einordnung als betriebliche Altersvorsorge; Detailregeln gesondert prüfen. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "kfz-versicherung",
@@ -4882,7 +5269,10 @@
       "US-Medienkonzerne"
     ],
     "desc": "US-amerikanischer Medien- und Telekommunikationskonzern mit Sitz in Philadelphia, geführt von Chairman und Co-CEO Brian L. Roberts und Co-CEO Michael J. Cavanagh. Zu Comcast gehören das Breitband- und Konnektivitätsgeschäft sowie NBCUniversal und Sky. Im Januar 2026 gliederte Comcast die Kabelsender um CNBC als Versant Media Group aus; die Abspaltung von NBCUniversal samt Sky als eigenständiges Unternehmen ist für Mitte 2027 geplant.",
-    "url": "https://corporate.comcast.com/"
+    "url": "https://corporate.comcast.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://corporate.comcast.com/company/people/leadership",
+    "source_review_scope": "Geprüft: Unternehmensidentität und Führungsteam. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "nbcuniversal",
@@ -4897,7 +5287,10 @@
       "US-Medienkonzerne"
     ],
     "desc": "Medien- und Entertainmentunternehmen von Comcast mit den NBC- und Telemundo-Sendern, den Universal-Film- und Fernsehstudios, dem Streamingdienst Peacock und den Universal-Themenparks; auch das europäische Mediengeschäft Sky gehört dazu. Die Abspaltung von Comcast als eigenständiges börsennotiertes Unternehmen ist für Mitte 2027 geplant, danach soll Michael J. Cavanagh NBCUniversal als CEO führen.",
-    "url": "https://www.nbcuniversal.com/"
+    "url": "https://www.nbcuniversal.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.nbcuniversal.com/",
+    "source_review_scope": "Geprüft: Unternehmensidentität und aufgeführte Medienmarken. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "versant-media-group",
@@ -4912,7 +5305,10 @@
       "US-Medienkonzerne"
     ],
     "desc": "US-amerikanisches Medienunternehmen (Nasdaq: VSNT), das im Januar 2026 von Comcast abgespalten wurde und seitdem eigenständig an der Börse notiert ist. Zum Portfolio gehören CNBC, MS NOW, USA Network, Golf Channel, E!, Oxygen, SYFY sowie Fandango und Rotten Tomatoes. CEO ist Mark Lazarus, CFO und COO ist Anand M. Kini. Im Dezember 2026 vereinbarte Brian Roberts den Verkauf seines Versant-Stimmrechtsanteils an AI Media Investments von Len Blavatnik.",
-    "url": "https://www.versantmedia.com/"
+    "url": "https://www.versantmedia.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://investors.versantmedia.com/news-releases/news-release-details/versant-begins-trading-nasdaq-today-independent-company",
+    "source_review_scope": "Geprüft: Abspaltung und Börsenaufnahme im Januar 2026. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "access-industries",
@@ -4929,7 +5325,10 @@
       "Access-Beteiligungen"
     ],
     "desc": "Internationale Industrie- und Investmentholding, 1986 von Len Blavatnik gegründet, mit Schwerpunkten in Industrie, Medien, Technologie und Immobilien. Zu den Beteiligungen zählen Warner Music Group, der Sport-Streamingdienst DAZN und das Filmstudio A24. CEO ist Lincoln Benet. Über die Tochter AI Media Investments übernimmt Access einen Anteil von 33,3 Prozent der Stimmrechte an der Versant Media Group, ohne operative Rolle. Weitere wesentliche Beteiligungen sind LyondellBasell, bei der Access größter Aktionär ist, und DigitalOcean.",
-    "url": "https://www.accessindustries.com/"
+    "url": "https://www.accessindustries.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.accessindustries.com/",
+    "source_review_scope": "Geprüft: Identität als Investmentholding und aufgeführte Beteiligungen. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "brian-roberts",
@@ -4943,7 +5342,10 @@
       "US-Medienkonzerne"
     ],
     "desc": "Chairman und Co-CEO der Comcast Corporation. Im Dezember 2026 vereinbarte er den Verkauf seines Anteils an stimmberechtigten Class-B-Aktien der Versant Media Group an AI Media Investments von Len Blavatnik, um sich auf Comcast und die für Mitte 2027 geplante Abspaltung von NBCUniversal zu konzentrieren; in beiden Unternehmen will er danach aktiv beteiligt bleiben.",
-    "url": "https://corporate.comcast.com/company/leadership"
+    "url": "https://corporate.comcast.com/company/leadership",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://corporate.comcast.com/company/people/leadership",
+    "source_review_scope": "Geprüft: Funktion als Chairman und Co-CEO. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "michael-cavanagh",
@@ -4957,7 +5359,10 @@
       "US-Medienkonzerne"
     ],
     "desc": "Co-CEO der Comcast Corporation an der Seite von Brian L. Roberts. Nach der für Mitte 2027 geplanten Abspaltung von NBCUniversal samt Sky soll er NBCUniversal als CEO führen.",
-    "url": "https://corporate.comcast.com/company/leadership"
+    "url": "https://corporate.comcast.com/company/leadership",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://corporate.comcast.com/company/people/leadership",
+    "source_review_scope": "Geprüft: Funktion als Co-CEO. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "mark-lazarus",
@@ -4971,7 +5376,10 @@
       "US-Medienkonzerne"
     ],
     "desc": "Chief Executive Officer der Versant Media Group und Mitglied ihres Board of Directors. Zuvor war er Chairman der NBCUniversal Media Group. Zum Verkauf des Versant-Anteils von Brian Roberts an Access Industries erklärte er, es handle sich um einen Wechsel bei einem Aktionär, nicht um eine Änderung der Ausrichtung.",
-    "url": "https://investors.versantmedia.com/board-member/mark-lazarus"
+    "url": "https://investors.versantmedia.com/board-member/mark-lazarus",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.versantmedia.com/leadership",
+    "source_review_scope": "Geprüft: Funktion als CEO von Versant. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "anand-kini",
@@ -4986,7 +5394,10 @@
       "US-Medienkonzerne"
     ],
     "desc": "Chief Financial Officer und Chief Operating Officer der Versant Media Group, zuständig für Finanzen, Strategie und operative Abläufe. Zuvor war er Executive Vice President Corporate Strategy bei Comcast und von 2015 bis 2025 Chief Financial Officer von NBCUniversal.",
-    "url": "https://investors.versantmedia.com/"
+    "url": "https://investors.versantmedia.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.versantmedia.com/leadership",
+    "source_review_scope": "Geprüft: Funktionen als CFO und COO von Versant. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "len-blavatnik",
@@ -5004,7 +5415,10 @@
       "Blavatnik Family Foundation"
     ],
     "desc": "Gründer von Access Industries, einer internationalen Industrie- und Investmentholding mit Beteiligungen unter anderem an Warner Music Group, DAZN und A24. Im Dezember 2026 vereinbarte seine Gesellschaft AI Media Investments den Kauf des Versant-Anteils von Brian Roberts; nach Abschluss soll sie 33,3 Prozent der Stimmrechte an der Versant Media Group halten. Er ist außerdem Gründer der Blavatnik Family Foundation.",
-    "url": "https://www.accessindustries.com/leadership/"
+    "url": "https://www.accessindustries.com/leadership/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.accessindustries.com/leadership/",
+    "source_review_scope": "Geprüft: Gründerfunktion bei Access Industries. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "lincoln-benet",
@@ -5017,7 +5431,10 @@
       "USA"
     ],
     "desc": "Chief Executive Officer von Access Industries, der von Len Blavatnik gegründeten Industrie- und Investmentholding.",
-    "url": "https://www.accessindustries.com/leadership/"
+    "url": "https://www.accessindustries.com/leadership/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.accessindustries.com/leadership/",
+    "source_review_scope": "Geprüft: CEO-Funktion bei Access Industries. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "warner-music-group",
@@ -5033,7 +5450,10 @@
       "Warner Music"
     ],
     "desc": "Warner Music Group Corp. (Nasdaq: WMG) ist eines der drei großen Musikunternehmen weltweit, mit Tonträgerlabels wie Atlantic, Warner Records und Warner Music und dem Musikverlag Warner Chappell Music. Access Industries übernahm das Unternehmen 2011 und hält laut Geschäftsbericht 2026 sämtliche Class-B-Aktien, was rund 98 Prozent der Stimmrechte und etwa 71 Prozent des wirtschaftlichen Anteils entspricht. CEO ist Robert Kyncl, amtierender CFO ist Lou Dickler; Chairman des Board of Directors ist Michael Lynton, Vice Chairman ist Len Blavatnik.",
-    "url": "https://www.wmg.com/"
+    "url": "https://www.wmg.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.accessindustries.com/",
+    "source_review_scope": "Geprüft: Warner Music Group als aufgeführte Beteiligung. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "robert-kyncl",
@@ -5047,7 +5467,10 @@
       "Warner Music"
     ],
     "desc": "Chief Executive Officer der Warner Music Group, die mehrheitlich von Access Industries kontrolliert wird. Er gehört außerdem dem Board of Directors des Unternehmens an.",
-    "url": "https://www.wmg.com/leadership"
+    "url": "https://www.wmg.com/leadership",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.wmg.com/leadership",
+    "source_review_scope": "Geprüft: CEO-Funktion bei Warner Music Group. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "lou-dickler",
@@ -5061,7 +5484,10 @@
       "Warner Music"
     ],
     "desc": "Amtierender Chief Financial Officer (Acting CFO) der Warner Music Group, einer Mehrheitsbeteiligung von Access Industries.",
-    "url": "https://www.wmg.com/leadership"
+    "url": "https://www.wmg.com/leadership",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.wmg.com/leadership",
+    "source_review_scope": "Geprüft: amtierende CFO-Funktion bei Warner Music Group. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "michael-lynton",
@@ -5089,7 +5515,10 @@
       "LyondellBasell"
     ],
     "desc": "LyondellBasell Industries N.V. (NYSE: LYB) ist ein internationaler Chemiekonzern und einer der weltweit größten Hersteller von Kunststoffen wie Polyethylen und Polypropylen. Das Unternehmen entstand 2007 aus der Übernahme von Lyondell durch Basell, das Access Industries 2005 erworben hatte. Access Industries ist mit rund 19,6 Prozent der Aktien (Stand November 2026) größter Aktionär. CEO ist Peter Vanacker, CFO ist Agustin Izquierdo, Vorsitzender des Verwaltungsrats ist Jacques Aigrain.",
-    "url": "https://www.lyondellbasell.com/"
+    "url": "https://www.lyondellbasell.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.accessindustries.com/",
+    "source_review_scope": "Geprüft: Tätigkeit als Chemieunternehmen und Access-Beteiligung. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "peter-vanacker",
@@ -5102,7 +5531,10 @@
       "LyondellBasell"
     ],
     "desc": "Chief Executive Officer von LyondellBasell und Mitglied des Verwaltungsrats. Größter Aktionär des Chemiekonzerns ist Access Industries.",
-    "url": "https://www.lyondellbasell.com/en/who-we-are/leadership/executive-committee-and-board/"
+    "url": "https://www.lyondellbasell.com/en/who-we-are/leadership/executive-committee-and-board/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.lyondellbasell.com/en/who-we-are/leadership/executive-committee-and-board/",
+    "source_review_scope": "Geprüft: CEO-Funktion bei LyondellBasell. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "agustin-izquierdo",
@@ -5116,7 +5548,10 @@
       "LyondellBasell"
     ],
     "desc": "Executive Vice President und Chief Financial Officer von LyondellBasell. Er verantwortet unter anderem Steuern, Investor Relations, Rechnungswesen, Treasury, Corporate Development und Risikomanagement.",
-    "url": "https://www.lyondellbasell.com/en/who-we-are/leadership/executive-committee-and-board/agustin-izquierdo/"
+    "url": "https://www.lyondellbasell.com/en/who-we-are/leadership/executive-committee-and-board/agustin-izquierdo/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.lyondellbasell.com/en/who-we-are/leadership/executive-committee-and-board/",
+    "source_review_scope": "Geprüft: CFO-Funktion bei LyondellBasell. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "jacques-aigrain",
@@ -5129,7 +5564,10 @@
       "LyondellBasell"
     ],
     "desc": "Unabhängiger Vorsitzender des Verwaltungsrats (Chair of the Board) von LyondellBasell, dessen größter Aktionär Access Industries ist.",
-    "url": "https://www.lyondellbasell.com/en/who-we-are/leadership/executive-committee-and-board/"
+    "url": "https://www.lyondellbasell.com/en/who-we-are/leadership/executive-committee-and-board/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.lyondellbasell.com/en/who-we-are/leadership/executive-committee-and-board/",
+    "source_review_scope": "Geprüft: Vorsitz des LyondellBasell-Verwaltungsrats. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "dazn",
@@ -5144,7 +5582,10 @@
       "DAZN"
     ],
     "desc": "DAZN ist ein globaler Sport-Streamingdienst der DAZN Group mit Sitz in London, der Live-Sport und Sportinhalte in mehr als 200 Märkten anbietet. Die Gruppe ging aus der Perform Group hervor und gehört mehrheitlich Access Industries. CEO ist Shay Segev, CFO ist seit September 2026 Alex Gersh.",
-    "url": "https://dazngroup.com/"
+    "url": "https://dazngroup.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.accessindustries.com/",
+    "source_review_scope": "Geprüft: Sportstreaming-Angebot und Access-Beteiligung. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "shay-segev",
@@ -5158,7 +5599,10 @@
       "DAZN"
     ],
     "desc": "Chief Executive Officer der DAZN Group, des Sport-Streamingunternehmens, das mehrheitlich zu Access Industries gehört.",
-    "url": "https://dazngroup.com/press-room/dazn-strengthens-leadership-team-to-accelerate-profitable-growth/"
+    "url": "https://dazngroup.com/press-room/dazn-strengthens-leadership-team-to-accelerate-profitable-growth/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://dazngroup.com/press-room/dazn-strengthens-leadership-team-to-accelerate-profitable-growth/",
+    "source_review_scope": "Geprüft: CEO-Funktion bei DAZN laut Mitteilung vom September 2026. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "alex-gersh",
@@ -5172,7 +5616,10 @@
       "DAZN"
     ],
     "desc": "Chief Financial Officer von DAZN seit September 2026, zuständig für Finanzstrategie, Kapitalallokation und Konzernsteuerung. Zuvor war er CFO von Sportradar sowie von Betfair und Paddy Power Betfair.",
-    "url": "https://dazngroup.com/press-room/dazn-strengthens-leadership-team-to-accelerate-profitable-growth/"
+    "url": "https://dazngroup.com/press-room/dazn-strengthens-leadership-team-to-accelerate-profitable-growth/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://dazngroup.com/press-room/dazn-strengthens-leadership-team-to-accelerate-profitable-growth/",
+    "source_review_scope": "Geprüft: CFO-Ernennung laut DAZN-Mitteilung vom September 2026. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "digitalocean",
@@ -5188,7 +5635,10 @@
       "DigitalOcean"
     ],
     "desc": "DigitalOcean Holdings, Inc. (NYSE: DOCN) ist ein US-amerikanischer Cloud-Anbieter, der sich als KI-native Cloud für Inferenz- und Agenten-Workloads positioniert und sich vor allem an Entwickler, Start-ups und kleinere Unternehmen richtet. Access Industries ist größter Aktionär mit rund 15,9 Prozent der Aktien (Stand August 2026). CEO ist Paddy Srinivasan, CFO ist Matt Steinfort.",
-    "url": "https://www.digitalocean.com/"
+    "url": "https://www.digitalocean.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.digitalocean.com/",
+    "source_review_scope": "Geprüft: Cloud-Angebot. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "paddy-srinivasan",
@@ -5203,7 +5653,10 @@
       "DigitalOcean"
     ],
     "desc": "Chief Executive Officer von DigitalOcean. Vor seinem Wechsel zu DigitalOcean war er CEO des Softwareunternehmens GoTo und hatte Führungspositionen bei Microsoft, Amazon und Oracle inne.",
-    "url": "https://www.digitalocean.com/about/leadership"
+    "url": "https://www.digitalocean.com/about/leadership",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.digitalocean.com/leadership/executive-management",
+    "source_review_scope": "Geprüft: CEO-Funktion bei DigitalOcean. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "matt-steinfort",
@@ -5218,7 +5671,10 @@
       "DigitalOcean"
     ],
     "desc": "Chief Financial Officer von DigitalOcean, verantwortlich für die weltweite Finanzorganisation des Cloud-Anbieters. Zuvor war er CFO von Zayo Group.",
-    "url": "https://www.digitalocean.com/about/leadership"
+    "url": "https://www.digitalocean.com/about/leadership",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.digitalocean.com/leadership/executive-management",
+    "source_review_scope": "Geprüft: CFO-Funktion bei DigitalOcean. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "blavatnik-family-foundation",
@@ -5233,7 +5689,10 @@
       "Blavatnik Family Foundation"
     ],
     "desc": "Private gemeinnützige Stiftung (501(c)(3)) der Familie Blavatnik, die Wissenschaft, Bildung, Kunst und Kultur sowie jüdische Geschichte fördert. Nach eigenen Angaben hat sie im vergangenen Jahrzehnt mehr als 1,5 Milliarden US-Dollar an über 300 Institutionen und Organisationen gegeben; zu ihren Programmen gehören die Blavatnik Awards for Young Scientists. Gründer ist Sir Leonard Blavatnik, Co-Chair ist Lady Emily Blavatnik.",
-    "url": "https://blavatnikfoundation.org/"
+    "url": "https://blavatnikfoundation.org/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://blavatnikfoundation.org/about-us/",
+    "source_review_scope": "Geprüft: Stiftung und genannte Förderfelder. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "emily-blavatnik",
@@ -5244,7 +5703,10 @@
       "Blavatnik Family Foundation"
     ],
     "desc": "Co-Chair der Blavatnik Family Foundation. Sie engagiert sich als Mäzenin für Kulturinstitutionen wie das New York City Ballet, Alvin Ailey, American Ballet Theatre und Carnegie Hall sowie für soziale Projekte.",
-    "url": "https://blavatnikfoundation.org/about-us/"
+    "url": "https://blavatnikfoundation.org/about-us/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://blavatnikfoundation.org/about-us/",
+    "source_review_scope": "Geprüft: Co-Chair-Funktion bei der Stiftung. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "behavioral-finance",
@@ -5379,7 +5841,8 @@
       "marc-benioff": "Mitgründer und CEO",
       "salesforce-ventures": "Investmentarm des Unternehmens",
       "you-com": "You.com nannte Salesforce Ventures 2024 als Investor"
-    }
+    },
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "marc-benioff",
@@ -5419,7 +5882,8 @@
       "terraformation": "Früheres Klimainvestment laut Salesforce 2021",
       "benioff-spacex": "Berichtete SpaceX-Beteiligung 2021",
       "salesforce-ventures": "Investmentarm von Salesforce"
-    }
+    },
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "parker-harris",
@@ -5431,7 +5895,8 @@
       "Salesforce"
     ],
     "desc": "Mitgründer von Salesforce und Berater des CEO.",
-    "url": "https://www.salesforce.com/company/leadership/"
+    "url": "https://www.salesforce.com/company/leadership/",
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "miguel-milano",
@@ -5443,7 +5908,8 @@
       "Salesforce"
     ],
     "desc": "President und Chief Operating Officer (COO) von Salesforce; verantwortet die kundenorientierten Wachstumsbereiche.",
-    "url": "https://www.salesforce.com/company/leadership/"
+    "url": "https://www.salesforce.com/company/leadership/",
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "robin-washington",
@@ -5455,7 +5921,8 @@
       "Salesforce"
     ],
     "desc": "President und Chief Operating and Financial Officer von Salesforce sowie Mitglied des Board of Directors.",
-    "url": "https://www.salesforce.com/company/leadership/"
+    "url": "https://www.salesforce.com/company/leadership/",
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "alexa-vignone",
@@ -5467,7 +5934,8 @@
       "Salesforce"
     ],
     "desc": "President und Chief Revenue Officer (CRO) von Salesforce; verantwortet den weltweiten Vertrieb und das Partnerökosystem.",
-    "url": "https://www.salesforce.com/company/leadership/"
+    "url": "https://www.salesforce.com/company/leadership/",
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "erin-oles",
@@ -5479,7 +5947,8 @@
       "Salesforce"
     ],
     "desc": "President und Chief Marketing Officer (CMO) von Salesforce.",
-    "url": "https://www.salesforce.com/company/leadership/"
+    "url": "https://www.salesforce.com/company/leadership/",
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "joe-inzerillo",
@@ -5491,7 +5960,8 @@
       "Salesforce"
     ],
     "desc": "President für Enterprise and AI Technology bei Salesforce; verantwortet unter anderem Slack und die Digital-Enterprise-Technologie.",
-    "url": "https://www.salesforce.com/company/leadership/"
+    "url": "https://www.salesforce.com/company/leadership/",
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "kendall-collins",
@@ -5503,7 +5973,8 @@
       "Salesforce"
     ],
     "desc": "CEO von Salesforce Government Cloud; verantwortet das Geschäft und Produktportfolio für öffentliche Verwaltungen.",
-    "url": "https://www.salesforce.com/company/leadership/"
+    "url": "https://www.salesforce.com/company/leadership/",
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "nathalie-scardino",
@@ -5515,7 +5986,8 @@
       "Salesforce"
     ],
     "desc": "Chief People Officer von Salesforce; leitet den Bereich Global Employee Success.",
-    "url": "https://www.salesforce.com/company/leadership/"
+    "url": "https://www.salesforce.com/company/leadership/",
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "patrick-stokes",
@@ -5527,7 +5999,8 @@
       "Salesforce"
     ],
     "desc": "President für Applications and Marketing bei Salesforce.",
-    "url": "https://www.salesforce.com/company/leadership/"
+    "url": "https://www.salesforce.com/company/leadership/",
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "rohan-kumar",
@@ -5539,7 +6012,8 @@
       "Salesforce"
     ],
     "desc": "President und Chief Platform and Engineering Officer von Salesforce; leitet Engineering und Salesforce Platform.",
-    "url": "https://www.salesforce.com/company/leadership/"
+    "url": "https://www.salesforce.com/company/leadership/",
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "sabastian-niles",
@@ -5551,7 +6025,8 @@
       "Salesforce"
     ],
     "desc": "President und Chief Legal Officer von Salesforce; verantwortet Recht und Corporate Affairs.",
-    "url": "https://www.salesforce.com/company/leadership/"
+    "url": "https://www.salesforce.com/company/leadership/",
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "time-magazine",
@@ -5568,7 +6043,8 @@
     "related": [
       "marc-benioff",
       "time-ventures"
-    ]
+    ],
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "time-ventures",
@@ -5591,7 +6067,8 @@
       "ncx",
       "terraformation",
       "benioff-spacex"
-    ]
+    ],
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "planet-labs",
@@ -5609,7 +6086,8 @@
       "time-ventures",
       "marc-benioff",
       "spacex"
-    ]
+    ],
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "you-com",
@@ -5628,7 +6106,8 @@
       "salesforce-ventures",
       "marc-benioff",
       "salesforce"
-    ]
+    ],
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "loam-bio",
@@ -5646,7 +6125,8 @@
       "time-ventures",
       "marc-benioff",
       "ncx"
-    ]
+    ],
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "ncx",
@@ -5665,7 +6145,8 @@
       "marc-benioff",
       "terraformation",
       "loam-bio"
-    ]
+    ],
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "terraformation",
@@ -5683,7 +6164,8 @@
       "time-ventures",
       "marc-benioff",
       "ncx"
-    ]
+    ],
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "benioff-spacex",
@@ -5702,7 +6184,8 @@
       "elon-musk",
       "time-ventures",
       "spacex"
-    ]
+    ],
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "salesforce-ventures",
@@ -5723,7 +6206,8 @@
       "you-com",
       "marc-benioff",
       "time-ventures"
-    ]
+    ],
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "benioff-musk-x",
@@ -5744,6 +6228,7 @@
       "elon-musk": "In der Erklärung genannter Account",
       "benioff-spacex": "Weitere dokumentierte Verbindung",
       "spacex": "Raumfahrtunternehmen von Elon Musk"
-    }
+    },
+    "source_checked_at": "2026-12-29"
   }
 ]
