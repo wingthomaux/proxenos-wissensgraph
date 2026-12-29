@@ -2,7 +2,7 @@
 
 Die Prüfung umfasst ausschließlich die angegebenen Aussagen. Historische Unternehmensmeldungen belegen Funktionen zum jeweiligen Meldungszeitpunkt, nicht automatisch die Gegenwart. Aufnahme digitaler Angebote in die LAE belegt keine pauschalen Reichweitenrankings. Andere Aussagen bleiben ungeprüft.
 
-Kris Rasmussen: Die veraltete CTO-Angabe wurde anhand des Figma-Quartalsberichts korrigiert. Die Europaportalseiten waren über das Recherchewerkzeug nicht erreichbar und wurden nicht als geprüft markiert.
+Shopify: Der Gründungszeitpunkt 2004 wurde anhand des Geschäftsberichts präzisiert; der öffentliche Start erfolgte 2006 (https://www.shopify.com/blog/3026632-shopify-is-live). Kris Rasmussen: Die veraltete CTO-Angabe wurde anhand des Figma-Quartalsberichts korrigiert. Die Europaportalseiten waren über das Recherchewerkzeug nicht erreichbar und wurden nicht als geprüft markiert.
 
 | Knoten | Geprüft | Quelle |
 | --- | --- | --- |
