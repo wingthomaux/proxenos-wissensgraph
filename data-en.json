@@ -3873,7 +3873,12 @@
       "marc-benioff",
       "benioff-musk-x",
       "spacex"
-    ]
+    ],
+    "relationship_labels": {
+      "marc-benioff": "X connection per Benioff's statement",
+      "benioff-musk-x": "Public statement on the X connection",
+      "spacex": "Founder and CEO"
+    }
   },
   {
     "id": "gwynne-shotwell",
@@ -5369,7 +5374,12 @@
       "marc-benioff",
       "salesforce-ventures",
       "you-com"
-    ]
+    ],
+    "relationship_labels": {
+      "marc-benioff": "Co-founder and CEO",
+      "salesforce-ventures": "Company's venture arm",
+      "you-com": "You.com named Salesforce Ventures as an investor in 2024"
+    }
   },
   {
     "id": "marc-benioff",
@@ -5395,7 +5405,21 @@
       "terraformation",
       "benioff-spacex",
       "salesforce-ventures"
-    ]
+    ],
+    "relationship_labels": {
+      "salesforce": "Co-founder and CEO",
+      "elon-musk": "X connection per Benioff's statement",
+      "benioff-musk-x": "Public statement on the X connection",
+      "time-magazine": "Owner and co-chair",
+      "time-ventures": "Founder of the investment firm",
+      "planet-labs": "Financing via TIME Ventures announced in 2021",
+      "you-com": "TIME Ventures named as an investor in 2024",
+      "loam-bio": "TIME Ventures led a 2021 funding round",
+      "ncx": "Earlier climate investment reported by Salesforce in 2021",
+      "terraformation": "Earlier climate investment reported by Salesforce in 2021",
+      "benioff-spacex": "Reported SpaceX investment in 2021",
+      "salesforce-ventures": "Salesforce's venture arm"
+    }
   },
   {
     "id": "parker-harris",
@@ -5714,6 +5738,12 @@
       "elon-musk",
       "benioff-spacex",
       "spacex"
-    ]
+    ],
+    "relationship_labels": {
+      "marc-benioff": "Author of the public statement",
+      "elon-musk": "Account named in the statement",
+      "benioff-spacex": "Another documented connection",
+      "spacex": "Spaceflight company founded by Elon Musk"
+    }
   }
 ]

@@ -244,6 +244,18 @@ def chips(node, cfg):
     )
 
 
+def connection_label(node, target, lang):
+    """Label curated connections and tag-based suggestions on opted-in nodes."""
+    labels = node.get("relationship_labels")
+    if not isinstance(labels, dict):
+        return ""
+    text = labels.get(target["id"])
+    if not text:
+        explicit = target["id"] in (node.get("related") or [])
+        text = ("Redaktionell verknüpft" if explicit else "Thematisch ähnlich · Vorschlag") if lang == "de" else ("Editorial connection" if explicit else "Related topic · suggestion")
+    return f'<p class="connection-label">{e(text)}</p>'
+
+
 def node_page(lang, cfg, node, nodes, freq, has_other):
     nid = node["id"]
     url = f"{BASE}{cfg['prefix']}/{nid}"
@@ -265,7 +277,7 @@ def node_page(lang, cfg, node, nodes, freq, has_other):
     if rel:
         cards = "\n".join(
             f'<div class="node"><h3><a href="{cfg["prefix"]}/{e(r["id"])}">{e(r["title"])}</a></h3>'
-            f'<div>{chips(r, cfg)}</div><p>{e(meta_desc(r.get("desc") or "", 180))}</p></div>'
+            f'{connection_label(node, r, lang)}<div>{chips(r, cfg)}</div><p>{e(meta_desc(r.get("desc") or "", 180))}</p></div>'
             for r in rel
         )
         rel_html = f'<div class="group-grid">\n{cards}\n</div>'
