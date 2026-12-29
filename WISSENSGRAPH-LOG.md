@@ -2,6 +2,21 @@
 
 Fortschrittslog der täglichen Erweiterung des öffentlichen Wissensgraphs x.interaktivierung.net und der verknüpften Portale. Neueste Einträge oben.
 
+## 2026-12-29 – Nachgeholte Erweiterung für 28. und 29. Dezember
+
+### Hinzugefügt (DE und EN, gleiche IDs)
+- 19 neue Knoten zu redaktioneller Leitung, Wirtschaftsmedien, Entscheidern, Philosophie, Systemen, Lean Management und Finanzen: carsten-knop, dirk-kurbjuweit, judith-wittwer, roula-khalaf, zanny-minton-beddoes, reuters, neue-zuercher-zeitung, nikkei, michael-bloomberg, aristoteles, hannah-arendt, niklas-luhmann, rueckkopplung, wertstromanalyse, theory-of-constraints, poka-yoke, europaeische-zentralbank, inflation, diversifikation.
+
+### Qualitätsverbesserungen
+- Englischen Titel von x-tech-stack auf „X: Tech Stack for AI Projects“ korrigiert.
+- Redaktionelle Profile mit ihren Medienknoten verbunden; den bestehenden Knoten horst-von-buttlar mit wirtschaftswoche verknüpft. Die F.A.Z. wird von Herausgebern geleitet; Carsten Knop wurde als Mitglied dieses Gremiums aufgenommen.
+- bloomberg und bloomberg-business gegenseitig verbunden und auf gemeinsame verwandte Themen ausgerichtet; beide IDs und URLs bleiben erhalten.
+- topic-lead-gen, x-sales, portal-academy und place-augsburg thematisch vernetzt; martin-sinner ↔ idealo und grundversorgung-energie ↔ stadtwerke ergänzt.
+- extra-8 (Deutsche Telekom) und extra-14 (Telefónica) inhaltlich ergänzt, mit Quellen versehen und mit den bestehenden Telekommunikationsknoten verbunden.
+
+### Bestand
+- Vorher: 477 Knoten. Nachher: 496 Knoten (DE und EN). Sitemap: 1.000 URLs.
+
 ## 2026-12-27 – Behavioral Finance, Kybernetik, Kanban, Philosophie, Chefredaktionen & Aktueller Kontext
 
 ### Hinzugefügt (DE und EN, gleiche IDs)
