@@ -6,7 +6,10 @@
       "Portal"
     ],
     "desc": "Kuratierter Leseraum und redaktionelle Porträts zu modernen männlichen Rollenbildern aus Wirtschaft, Wissenschaft, Gesellschaft und Kultur im Rahmen der Jahresauswahl 2026.",
-    "url": "https://maenner.interaktivierung.net/"
+    "url": "https://maenner.interaktivierung.net/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://maenner.interaktivierung.net/",
+    "source_review_scope": "Geprüft: Identität und grundsätzliches Thema der Portalstartseite; Umfang und Kennzahlen nicht unabhängig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "portal-frauen",
@@ -15,7 +18,10 @@
       "Portal"
     ],
     "desc": "Leseraum und Porträts. Jahresauswahl 2026.",
-    "url": "https://frauen.interaktivierung.net/"
+    "url": "https://frauen.interaktivierung.net/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://frauen.interaktivierung.net/",
+    "source_review_scope": "Geprüft: Identität und grundsätzliches Thema der Portalstartseite; Umfang und Kennzahlen nicht unabhängig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "portal-euaigf",
@@ -39,7 +45,10 @@
       "Europa"
     ],
     "desc": "Europäisches Länder- und Hauptstadtverzeichnis für strukturierte Marktrecherche, Standortvergleiche und wirtschaftliche Einordnung ausgewählter Märkte in Europa.",
-    "url": "https://europa.interaktivierung.net/"
+    "url": "https://europa.interaktivierung.net/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://europa.interaktivierung.net/",
+    "source_review_scope": "Geprüft: Identität und grundsätzliches Thema der Portalstartseite; Umfang und Kennzahlen nicht unabhängig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "portal-wissen",
@@ -48,7 +57,10 @@
       "Portal"
     ],
     "desc": "Bestehender öffentlicher Wissensgraph mit rund 8.900 vernetzten Knoten zu Unternehmen, Technologien, Branchen und Themen als Referenzbasis für strukturierte Recherche.",
-    "url": "https://wissen.b2badgen.com/"
+    "url": "https://wissen.b2badgen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://wissen.b2badgen.com/",
+    "source_review_scope": "Geprüft: Identität und grundsätzliches Thema der Portalstartseite; Umfang und Kennzahlen nicht unabhängig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "portal-academy",
@@ -57,7 +69,10 @@
       "Portal"
     ],
     "desc": "Praxisorientierte Wissens- und Lernplattform zu B2B-Marketing, Media-Planung und Go-To-Market-Methodik für Markenteams und Entscheider.",
-    "url": "https://academy.interaktivierung.net/"
+    "url": "https://academy.interaktivierung.net/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://academy.interaktivierung.net/",
+    "source_review_scope": "Geprüft: Identität und grundsätzliches Thema der Portalstartseite; Umfang und Kennzahlen nicht unabhängig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "portal-smarttech",
@@ -90,7 +105,10 @@
       "Portal"
     ],
     "desc": "Regionales Portal Americas.",
-    "url": "https://americas.interaktivierung.net/"
+    "url": "https://americas.interaktivierung.net/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://americas.interaktivierung.net/",
+    "source_review_scope": "Geprüft: Identität und grundsätzliches Thema der Portalstartseite; Umfang und Kennzahlen nicht unabhängig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "portal-apac",
@@ -99,7 +117,10 @@
       "Portal"
     ],
     "desc": "Regionales Portal APAC.",
-    "url": "https://caleb.interaktivierung.net/"
+    "url": "https://caleb.interaktivierung.net/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://caleb.interaktivierung.net/",
+    "source_review_scope": "Geprüft: Identität und grundsätzliches Thema der Portalstartseite; Umfang und Kennzahlen nicht unabhängig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "portal-boomer",
@@ -108,7 +129,10 @@
       "Portal"
     ],
     "desc": "Redaktioneller Leseraum mit Porträts, Perspektiven und gesellschaftlichen Einordnungen rund um die Generation der Babyboomer in Wirtschaft, Kultur und Alltag.",
-    "url": "https://karl.interaktivierung.net/"
+    "url": "https://karl.interaktivierung.net/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://karl.interaktivierung.net/",
+    "source_review_scope": "Geprüft: Identität und grundsätzliches Thema der Portalstartseite; Umfang und Kennzahlen nicht unabhängig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "person-luis-von-ahn",
@@ -119,7 +143,10 @@
       "Jahresauswahl"
     ],
     "desc": "Jahresauswahl 2026 Profil.",
-    "url": "https://maenner.interaktivierung.net/profile/luis-von-ahn/"
+    "url": "https://maenner.interaktivierung.net/profile/luis-von-ahn/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://maenner.interaktivierung.net/profile/luis-von-ahn/",
+    "source_review_scope": "Geprüft: deutsches Profil und Verlinkung aus der Tagesauswahl vom 21.12.2026; biografische Angaben nicht vollständig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "person-greg-jackson",
@@ -130,7 +157,10 @@
       "Jahresauswahl"
     ],
     "desc": "Jahresauswahl 2026 Profil.",
-    "url": "https://maenner.interaktivierung.net/profile/greg-jackson/"
+    "url": "https://maenner.interaktivierung.net/profile/greg-jackson/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://maenner.interaktivierung.net/profile/greg-jackson/",
+    "source_review_scope": "Geprüft: deutsches Profil und Verlinkung aus der Tagesauswahl vom 23.12.2026; biografische Angaben nicht vollständig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "person-chris-lintott",
@@ -141,7 +171,10 @@
       "Jahresauswahl"
     ],
     "desc": "Jahresauswahl 2026 Profil.",
-    "url": "https://maenner.interaktivierung.net/profile/chris-lintott/"
+    "url": "https://maenner.interaktivierung.net/profile/chris-lintott/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://maenner.interaktivierung.net/profile/chris-lintott/",
+    "source_review_scope": "Geprüft: deutsches Profil und Verlinkung aus der Tagesauswahl vom 22.12.2026; biografische Angaben nicht vollständig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "person-benedict-cumberbatch",
@@ -152,7 +185,10 @@
       "Jahresauswahl"
     ],
     "desc": "Jahresauswahl 2026 Profil.",
-    "url": "https://maenner.interaktivierung.net/profile/benedict-cumberbatch/"
+    "url": "https://maenner.interaktivierung.net/profile/benedict-cumberbatch/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://maenner.interaktivierung.net/profile/benedict-cumberbatch/",
+    "source_review_scope": "Geprüft: deutsches Profil und Verlinkung aus der Tagesauswahl vom 29.12.2026; biografische Angaben nicht vollständig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "person-antonio-guterres",
@@ -163,7 +199,10 @@
       "Jahresauswahl"
     ],
     "desc": "Jahresauswahl 2026 Profil.",
-    "url": "https://maenner.interaktivierung.net/profile/antonio-guterres/"
+    "url": "https://maenner.interaktivierung.net/profile/antonio-guterres/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://maenner.interaktivierung.net/profile/antonio-guterres/",
+    "source_review_scope": "Geprüft: deutsches Profil und Verlinkung aus der Tagesauswahl vom 25.12.2026; biografische Angaben nicht vollständig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "person-tim-latimer",
@@ -174,7 +213,10 @@
       "Jahresauswahl"
     ],
     "desc": "Jahresauswahl 2026 Profil.",
-    "url": "https://maenner.interaktivierung.net/profile/tim-latimer/"
+    "url": "https://maenner.interaktivierung.net/profile/tim-latimer/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://maenner.interaktivierung.net/profile/tim-latimer/",
+    "source_review_scope": "Geprüft: deutsches Profil und Verlinkung aus der Tagesauswahl vom 26.12.2026; biografische Angaben nicht vollständig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "person-tristan-buckmaster",
@@ -185,7 +227,10 @@
       "Jahresauswahl"
     ],
     "desc": "Jahresauswahl 2026 Profil.",
-    "url": "https://maenner.interaktivierung.net/profile/tristan-buckmaster/"
+    "url": "https://maenner.interaktivierung.net/profile/tristan-buckmaster/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://maenner.interaktivierung.net/profile/tristan-buckmaster/",
+    "source_review_scope": "Geprüft: deutsches Profil und Verlinkung aus der Tagesauswahl vom 24.12.2026; biografische Angaben nicht vollständig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "person-santiago-gowland",
@@ -196,7 +241,10 @@
       "Jahresauswahl"
     ],
     "desc": "Jahresauswahl 2026 Profil.",
-    "url": "https://maenner.interaktivierung.net/profile/santiago-gowland/"
+    "url": "https://maenner.interaktivierung.net/profile/santiago-gowland/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://maenner.interaktivierung.net/profile/santiago-gowland/",
+    "source_review_scope": "Geprüft: deutsches Profil und Verlinkung aus der Tagesauswahl vom 28.12.2026; biografische Angaben nicht vollständig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "person-lucas-chancel",
@@ -207,7 +255,10 @@
       "Jahresauswahl"
     ],
     "desc": "Jahresauswahl 2026 Profil.",
-    "url": "https://maenner.interaktivierung.net/profile/lucas-chancel/"
+    "url": "https://maenner.interaktivierung.net/profile/lucas-chancel/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://maenner.interaktivierung.net/profile/lucas-chancel/",
+    "source_review_scope": "Geprüft: deutsches Profil und Verlinkung aus der Tagesauswahl vom 30.12.2026; biografische Angaben nicht vollständig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "person-michael-osterholm",
@@ -218,7 +269,10 @@
       "Jahresauswahl"
     ],
     "desc": "Jahresauswahl 2026 Profil.",
-    "url": "https://maenner.interaktivierung.net/profile/michael-osterholm/"
+    "url": "https://maenner.interaktivierung.net/profile/michael-osterholm/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://maenner.interaktivierung.net/profile/michael-osterholm/",
+    "source_review_scope": "Geprüft: deutsches Profil und Verlinkung aus der Tagesauswahl vom 27.12.2026; biografische Angaben nicht vollständig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "person-joy-buolamwini",
@@ -229,7 +283,10 @@
       "Jahresauswahl"
     ],
     "desc": "Jahresauswahl 2026 Profil.",
-    "url": "https://frauen.interaktivierung.net/profile/joy-buolamwini/"
+    "url": "https://frauen.interaktivierung.net/profile/joy-buolamwini/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://frauen.interaktivierung.net/profile/joy-buolamwini/",
+    "source_review_scope": "Geprüft: deutsches Profil und Verlinkung aus der Tagesauswahl vom 21.12.2026; biografische Angaben nicht vollständig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "person-katalin-kariko",
@@ -240,7 +297,10 @@
       "Jahresauswahl"
     ],
     "desc": "Jahresauswahl 2026 Profil.",
-    "url": "https://frauen.interaktivierung.net/profile/katalin-kariko/"
+    "url": "https://frauen.interaktivierung.net/profile/katalin-kariko/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://frauen.interaktivierung.net/profile/katalin-kariko/",
+    "source_review_scope": "Geprüft: deutsches Profil und Verlinkung aus der Tagesauswahl vom 22.12.2026; biografische Angaben nicht vollständig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "person-mary-robinson",
@@ -251,7 +311,10 @@
       "Jahresauswahl"
     ],
     "desc": "Jahresauswahl 2026 Profil.",
-    "url": "https://frauen.interaktivierung.net/profile/mary-robinson/"
+    "url": "https://frauen.interaktivierung.net/profile/mary-robinson/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://frauen.interaktivierung.net/profile/mary-robinson/",
+    "source_review_scope": "Geprüft: deutsches Profil und Verlinkung aus der Tagesauswahl vom 23.12.2026; biografische Angaben nicht vollständig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "person-samantha-burgess",
@@ -262,7 +325,10 @@
       "Jahresauswahl"
     ],
     "desc": "Jahresauswahl 2026 Profil.",
-    "url": "https://frauen.interaktivierung.net/profile/samantha-burgess/"
+    "url": "https://frauen.interaktivierung.net/profile/samantha-burgess/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://frauen.interaktivierung.net/profile/samantha-burgess/",
+    "source_review_scope": "Geprüft: deutsches Profil und Verlinkung aus der Tagesauswahl vom 24.12.2026; biografische Angaben nicht vollständig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "person-laurence-tubiana",
@@ -273,7 +339,10 @@
       "Jahresauswahl"
     ],
     "desc": "Jahresauswahl 2026 Profil.",
-    "url": "https://frauen.interaktivierung.net/profile/laurence-tubiana/"
+    "url": "https://frauen.interaktivierung.net/profile/laurence-tubiana/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://frauen.interaktivierung.net/profile/laurence-tubiana/",
+    "source_review_scope": "Geprüft: deutsches Profil und Verlinkung aus der Tagesauswahl vom 25.12.2026; biografische Angaben nicht vollständig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "person-juliet-rothenberg",
@@ -284,7 +353,10 @@
       "Jahresauswahl"
     ],
     "desc": "Jahresauswahl 2026 Profil.",
-    "url": "https://frauen.interaktivierung.net/profile/juliet-rothenberg/"
+    "url": "https://frauen.interaktivierung.net/profile/juliet-rothenberg/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://frauen.interaktivierung.net/profile/juliet-rothenberg/",
+    "source_review_scope": "Geprüft: deutsches Profil und Verlinkung aus der Tagesauswahl vom 26.12.2026; biografische Angaben nicht vollständig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "person-marie-roseline-belizaire",
@@ -295,7 +367,10 @@
       "Jahresauswahl"
     ],
     "desc": "Jahresauswahl 2026 Profil.",
-    "url": "https://frauen.interaktivierung.net/profile/marie-roseline-belizaire/"
+    "url": "https://frauen.interaktivierung.net/profile/marie-roseline-belizaire/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://frauen.interaktivierung.net/profile/marie-roseline-belizaire/",
+    "source_review_scope": "Geprüft: deutsches Profil und Verlinkung aus der Tagesauswahl vom 27.12.2026; biografische Angaben nicht vollständig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "person-kirsten-schuijt",
@@ -306,7 +381,10 @@
       "Jahresauswahl"
     ],
     "desc": "Jahresauswahl 2026 Profil.",
-    "url": "https://frauen.interaktivierung.net/profile/kirsten-schuijt/"
+    "url": "https://frauen.interaktivierung.net/profile/kirsten-schuijt/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://frauen.interaktivierung.net/profile/kirsten-schuijt/",
+    "source_review_scope": "Geprüft: deutsches Profil und Verlinkung aus der Tagesauswahl vom 28.12.2026; biografische Angaben nicht vollständig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "person-fiame-naomi-mataafa",
@@ -317,7 +395,10 @@
       "Jahresauswahl"
     ],
     "desc": "Jahresauswahl 2026 Profil.",
-    "url": "https://frauen.interaktivierung.net/profile/fiame-naomi-mataafa/"
+    "url": "https://frauen.interaktivierung.net/profile/fiame-naomi-mataafa/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://frauen.interaktivierung.net/profile/fiame-naomi-mataafa/",
+    "source_review_scope": "Geprüft: deutsches Profil und Verlinkung aus der Tagesauswahl vom 29.12.2026; biografische Angaben nicht vollständig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "person-tenzin-seldon",
@@ -328,7 +409,10 @@
       "Jahresauswahl"
     ],
     "desc": "Jahresauswahl 2026 Profil.",
-    "url": "https://frauen.interaktivierung.net/profile/tenzin-seldon/"
+    "url": "https://frauen.interaktivierung.net/profile/tenzin-seldon/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://frauen.interaktivierung.net/profile/tenzin-seldon/",
+    "source_review_scope": "Geprüft: deutsches Profil und Verlinkung aus der Tagesauswahl vom 30.12.2026; biografische Angaben nicht vollständig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "topic-ai-sovereignty",
@@ -476,7 +560,10 @@
       "Ort"
     ],
     "desc": "Standort oder Bezugsort.",
-    "url": "https://europa.interaktivierung.net/hauptstaedte/lu/luxembourg-city/"
+    "url": "https://europa.interaktivierung.net/hauptstaedte/lu/luxembourg-city/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://europa.interaktivierung.net/hauptstaedte/lu/luxembourg-city/",
+    "source_review_scope": "Geprüft: deutsches Profil der Stadt Luxemburg und Zuordnung zum Land. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "place-berlin",
@@ -485,7 +572,10 @@
       "Ort"
     ],
     "desc": "Standort oder Bezugsort.",
-    "url": "https://europa.interaktivierung.net/hauptstaedte/de/berlin/"
+    "url": "https://europa.interaktivierung.net/hauptstaedte/de/berlin/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://europa.interaktivierung.net/hauptstaedte/de/berlin/",
+    "source_review_scope": "Geprüft: deutsches Profil Berlin und Zuordnung zu Deutschland. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "place-frankfurt",
@@ -513,7 +603,10 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/laender/de/"
+    "url": "https://europa.interaktivierung.net/laender/de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://europa.interaktivierung.net/laender/de/",
+    "source_review_scope": "Geprüft: Länderprofil und Zuordnung im Europa-Verzeichnis; Kennzahlen nicht separat geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "country-frankreich",
@@ -523,7 +616,10 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/laender/fr/"
+    "url": "https://europa.interaktivierung.net/laender/fr/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://europa.interaktivierung.net/laender/fr/",
+    "source_review_scope": "Geprüft: Länderprofil und Zuordnung im Europa-Verzeichnis; Kennzahlen nicht separat geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "country-italien",
@@ -533,7 +629,10 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/laender/it/"
+    "url": "https://europa.interaktivierung.net/laender/it/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://europa.interaktivierung.net/laender/it/",
+    "source_review_scope": "Geprüft: Länderprofil und Zuordnung im Europa-Verzeichnis; Kennzahlen nicht separat geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "country-spanien",
@@ -543,7 +642,10 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/laender/es/"
+    "url": "https://europa.interaktivierung.net/laender/es/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://europa.interaktivierung.net/laender/es/",
+    "source_review_scope": "Geprüft: Länderprofil und Zuordnung im Europa-Verzeichnis; Kennzahlen nicht separat geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "country-polen",
@@ -553,7 +655,10 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/laender/pl/"
+    "url": "https://europa.interaktivierung.net/laender/pl/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://europa.interaktivierung.net/laender/pl/",
+    "source_review_scope": "Geprüft: Länderprofil und Zuordnung im Europa-Verzeichnis; Kennzahlen nicht separat geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "country-niederlande",
@@ -563,7 +668,10 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/laender/nl/"
+    "url": "https://europa.interaktivierung.net/laender/nl/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://europa.interaktivierung.net/laender/nl/",
+    "source_review_scope": "Geprüft: Länderprofil und Zuordnung im Europa-Verzeichnis; Kennzahlen nicht separat geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "country-schweden",
@@ -573,7 +681,10 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/laender/se/"
+    "url": "https://europa.interaktivierung.net/laender/se/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://europa.interaktivierung.net/laender/se/",
+    "source_review_scope": "Geprüft: Länderprofil und Zuordnung im Europa-Verzeichnis; Kennzahlen nicht separat geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "country-finnland",
@@ -583,7 +694,10 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/laender/fi/"
+    "url": "https://europa.interaktivierung.net/laender/fi/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://europa.interaktivierung.net/laender/fi/",
+    "source_review_scope": "Geprüft: Länderprofil und Zuordnung im Europa-Verzeichnis; Kennzahlen nicht separat geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "country-portugal",
@@ -593,7 +707,10 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/laender/pt/"
+    "url": "https://europa.interaktivierung.net/laender/pt/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://europa.interaktivierung.net/laender/pt/",
+    "source_review_scope": "Geprüft: Länderprofil und Zuordnung im Europa-Verzeichnis; Kennzahlen nicht separat geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "country-griechenland",
@@ -603,7 +720,10 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/laender/gr/"
+    "url": "https://europa.interaktivierung.net/laender/gr/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://europa.interaktivierung.net/laender/gr/",
+    "source_review_scope": "Geprüft: Länderprofil und Zuordnung im Europa-Verzeichnis; Kennzahlen nicht separat geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "country-tschechien",
@@ -613,7 +733,10 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/laender/cz/"
+    "url": "https://europa.interaktivierung.net/laender/cz/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://europa.interaktivierung.net/laender/cz/",
+    "source_review_scope": "Geprüft: Länderprofil und Zuordnung im Europa-Verzeichnis; Kennzahlen nicht separat geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "country-oesterreich",
@@ -623,7 +746,10 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/laender/at/"
+    "url": "https://europa.interaktivierung.net/laender/at/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://europa.interaktivierung.net/laender/at/",
+    "source_review_scope": "Geprüft: Länderprofil und Zuordnung im Europa-Verzeichnis; Kennzahlen nicht separat geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "country-schweiz",
@@ -633,7 +759,10 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/laender/ch/"
+    "url": "https://europa.interaktivierung.net/laender/ch/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://europa.interaktivierung.net/laender/ch/",
+    "source_review_scope": "Geprüft: Länderprofil und Zuordnung im Europa-Verzeichnis; Kennzahlen nicht separat geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "country-belgien",
@@ -643,7 +772,10 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/laender/be/"
+    "url": "https://europa.interaktivierung.net/laender/be/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://europa.interaktivierung.net/laender/be/",
+    "source_review_scope": "Geprüft: Länderprofil und Zuordnung im Europa-Verzeichnis; Kennzahlen nicht separat geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "country-daenemark",
@@ -653,7 +785,10 @@
       "Europa"
     ],
     "desc": "Land im Proxenos Europa Verzeichnis.",
-    "url": "https://europa.interaktivierung.net/laender/dk/"
+    "url": "https://europa.interaktivierung.net/laender/dk/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://europa.interaktivierung.net/laender/dk/",
+    "source_review_scope": "Geprüft: Länderprofil und Zuordnung im Europa-Verzeichnis; Kennzahlen nicht separat geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "x-euaigf",
@@ -1147,7 +1282,10 @@
       "Meta"
     ],
     "desc": "Kurze Beschreibung des Stacks und der redaktionellen Arbeitsweise von Proxenos X.",
-    "url": "https://x.interaktivierung.net/stack.html"
+    "url": "https://x.interaktivierung.net/stack.html",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://x.interaktivierung.net/stack.html",
+    "source_review_scope": "Geprüft: Vorhandensein und Thema der Stack-Seite; nicht alle technischen Angaben unabhängig auditiert. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "oracle-skydance",
@@ -1523,7 +1661,10 @@
       "KI",
       "Wissen",
       "Interaktivierung"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://atlas.b2badgen.com/interaktivierung/2026/06/die-interaktivierung-der-welt.html",
+    "source_review_scope": "Geprüft: Essay über menschliche Handlungsfähigkeit und KI. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "b2b-adgen-framework",
@@ -1535,7 +1676,10 @@
       "B2B",
       "Marketing",
       "Wissen"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://atlas.b2badgen.com/interaktivierung/2026/02/b2b-ad-gen.html",
+    "source_review_scope": "Geprüft: Beschreibung des B2B-AdGen-Konzepts; Wirksamkeit nicht unabhängig belegt. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "smarttech-katalog",
@@ -1613,7 +1757,10 @@
       "Medien",
       "Wissen",
       "Marketing"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://atlas.b2badgen.com/interaktivierung/2026/02/zukunft-der-medien-zukunft-der-werbung.html",
+    "source_review_scope": "Geprüft: Artikel und Bezug zum MVFP-Verlagssystem. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "interaktivierungs-atlas",
@@ -1664,7 +1811,10 @@
       "Thema",
       "KI",
       "Wissen"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://atlas.b2badgen.com/interaktivierung/p/tech-stack-fur-ki-projekte-stand.html",
+    "source_review_scope": "Geprüft: Artikel zu Fragen vor der Entwicklung eines KI-Projekts. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "ki-maenner-frauen",
