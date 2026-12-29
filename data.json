@@ -2135,7 +2135,10 @@
       "DACH",
       "Business",
       "Premium-Medien"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.lae.de/ergebnisse/beteiligte-verlage/digitale-angebote/",
+    "source_review_scope": "Geprüft: Aufnahme des jeweiligen Digitalangebots in die LAE; keine Prüfung unbelegter Reichweitenvergleiche. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "wirtschaftswoche",
@@ -2148,7 +2151,10 @@
       "DACH",
       "Business",
       "Premium-Medien"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.lae.de/ergebnisse/beteiligte-verlage/digitale-angebote/",
+    "source_review_scope": "Geprüft: Aufnahme des jeweiligen Digitalangebots in die LAE; keine Prüfung unbelegter Reichweitenvergleiche. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "manager-magazin",
@@ -2161,7 +2167,10 @@
       "DACH",
       "Business",
       "Premium-Medien"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.lae.de/ergebnisse/beteiligte-verlage/monatliche-zeitschriften/",
+    "source_review_scope": "Geprüft: Aufnahme des Monatsmagazins in die LAE. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "boersen-zeitung",
@@ -2213,7 +2222,10 @@
       "Medien",
       "DACH",
       "Business"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.lae.de/ergebnisse/beteiligte-verlage/digitale-angebote/",
+    "source_review_scope": "Geprüft: Aufnahme des jeweiligen Digitalangebots in die LAE; keine Prüfung unbelegter Reichweitenvergleiche. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "andrea-wasmuth",
@@ -2269,7 +2281,10 @@
       "Business",
       "LAE",
       "Premium-Medien"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.lae.de/ergebnisse/beteiligte-verlage/digitale-angebote/",
+    "source_review_scope": "Geprüft: Aufnahme des jeweiligen Digitalangebots in die LAE; keine Prüfung unbelegter Reichweitenvergleiche. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "zeit",
@@ -2295,7 +2310,10 @@
       "DACH",
       "Business",
       "LAE"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.lae.de/ergebnisse/beteiligte-verlage/digitale-angebote/",
+    "source_review_scope": "Geprüft: Aufnahme des jeweiligen Digitalangebots in die LAE; keine Prüfung unbelegter Reichweitenvergleiche. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "welt",
@@ -2308,7 +2326,10 @@
       "DACH",
       "Business",
       "LAE"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.lae.de/ergebnisse/beteiligte-verlage/digitale-angebote/",
+    "source_review_scope": "Geprüft: Aufnahme des jeweiligen Digitalangebots in die LAE; keine Prüfung unbelegter Reichweitenvergleiche. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "focus",
@@ -2322,7 +2343,10 @@
       "Business",
       "LAE",
       "Premium-Medien"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.lae.de/ergebnisse/beteiligte-verlage/digitale-angebote/",
+    "source_review_scope": "Geprüft: Aufnahme des jeweiligen Digitalangebots in die LAE; keine Prüfung unbelegter Reichweitenvergleiche. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "vdi-nachrichten",
@@ -2350,7 +2374,10 @@
       "Technologie",
       "LAE",
       "Daten"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.lae.de/ergebnisse/beteiligte-verlage/digitale-angebote/",
+    "source_review_scope": "Geprüft: Aufnahme des jeweiligen Digitalangebots in die LAE; keine Prüfung unbelegter Reichweitenvergleiche. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "handwerk-magazin",
@@ -2364,7 +2391,10 @@
       "Business",
       "LAE",
       "Mittelstand"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.lae.de/ergebnisse/beteiligte-verlage/digitale-angebote/",
+    "source_review_scope": "Geprüft: Aufnahme des jeweiligen Digitalangebots in die LAE; keine Prüfung unbelegter Reichweitenvergleiche. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "markt-und-mittelstand",
@@ -2378,7 +2408,10 @@
       "Business",
       "LAE",
       "Mittelstand"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.lae.de/ergebnisse/beteiligte-verlage/digitale-angebote/",
+    "source_review_scope": "Geprüft: Aufnahme des jeweiligen Digitalangebots in die LAE; keine Prüfung unbelegter Reichweitenvergleiche. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "tagesspiegel",
@@ -2391,7 +2424,10 @@
       "DACH",
       "Business",
       "LAE"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.lae.de/ergebnisse/beteiligte-verlage/digitale-angebote/",
+    "source_review_scope": "Geprüft: Aufnahme des jeweiligen Digitalangebots in die LAE; keine Prüfung unbelegter Reichweitenvergleiche. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "business-insider-de",
@@ -2405,7 +2441,10 @@
       "Business",
       "LAE",
       "Digital"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.lae.de/ergebnisse/beteiligte-verlage/digitale-angebote/",
+    "source_review_scope": "Geprüft: Aufnahme des jeweiligen Digitalangebots in die LAE; keine Prüfung unbelegter Reichweitenvergleiche. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "zdnet",
@@ -2495,7 +2534,10 @@
       "Management",
       "Lean",
       "Entscheider"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://global.toyota/en/company/vision-and-philosophy/production-system/",
+    "source_review_scope": "Geprüft: Grundprinzipien des Toyota-Produktionssystems. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "wittgenstein",
@@ -2508,7 +2550,10 @@
       "Denken",
       "Logik",
       "Entscheider"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://plato.stanford.edu/entries/wittgenstein/",
+    "source_review_scope": "Geprüft: Sprachphilosophie und Hauptwerke. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "goedel-escher-bach",
@@ -2550,7 +2595,10 @@
       "Entscheider"
     ],
     "desc": "Daniel Kahneman (1934–2024) war ein israelisch-amerikanischer Psychologe und erhielt 2002 den Wirtschaftsnobelpreis für die mit Amos Tversky entwickelte Prospect Theory. Sein Buch „Schnelles Denken, langsames Denken“ (2011) unterscheidet das schnelle, intuitive System 1 vom langsamen, prüfenden System 2 und ist grundlegend für Behavioral Finance, verwandt mit dem Knoten zu Mandelbrots fraktaler Sicht auf Finanzmärkte.",
-    "url": "https://de.wikipedia.org/wiki/Daniel_Kahneman"
+    "url": "https://de.wikipedia.org/wiki/Daniel_Kahneman",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.princeton.edu/news/2002/12/10/kahneman-receives-nobel-prize-ceremony",
+    "source_review_scope": "Geprüft: Wirtschaftsnobelpreis 2002 und Tätigkeit als Psychologe. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "nassim-nicholas-taleb",
@@ -2643,7 +2691,10 @@
       "Business"
     ],
     "desc": "Mitgründer von Bending Spoons und Mitglied des Verwaltungsrats, seit der Gründung 2013 im Produktbereich tätig. Er war Chief Product Officer und ist heute VP of Product.",
-    "url": "https://www.bendingspoons.com/"
+    "url": "https://www.bendingspoons.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sec.gov/Archives/edgar/data/2004711/000110465926079884/tm2613674-14_424b4.htm",
+    "source_review_scope": "Geprüft: Funktion und Unternehmenszugehörigkeit laut Börsenprospekt vom Juni 2026. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "francesco-mancone",
@@ -2654,7 +2705,10 @@
       "Business"
     ],
     "desc": "Chief Technology Officer (CTO) von Bending Spoons seit November 2023. Er kam 2019 zum Unternehmen und arbeitete dort zuvor in Data Science, Marketing und Softwareentwicklung.",
-    "url": "https://www.bendingspoons.com/"
+    "url": "https://www.bendingspoons.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sec.gov/Archives/edgar/data/2004711/000110465926079884/tm2613674-14_424b4.htm",
+    "source_review_scope": "Geprüft: Funktion und Unternehmenszugehörigkeit laut Börsenprospekt vom Juni 2026. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "davide-scarpazza",
@@ -2665,7 +2719,10 @@
       "Business"
     ],
     "desc": "Co-Chief Financial Officer (Co-CFO) von Bending Spoons, im Unternehmen seit 2016 und zuständig für Finanzierung und Steuern. Er bildet die Finanzführung gemeinsam mit Enrico Martinelli.",
-    "url": "https://www.bendingspoons.com/"
+    "url": "https://www.bendingspoons.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sec.gov/Archives/edgar/data/2004711/000110465926079884/tm2613674-14_424b4.htm",
+    "source_review_scope": "Geprüft: Funktion und Unternehmenszugehörigkeit laut Börsenprospekt vom Juni 2026. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "enrico-martinelli",
@@ -2676,7 +2733,10 @@
       "Business"
     ],
     "desc": "Co-Chief Financial Officer (Co-CFO) von Bending Spoons seit September 2025, zuständig für Rechnungswesen und Finanzberichterstattung. Er ist seit 2015 im Unternehmen und arbeitete zuvor in den Bereichen KI, Data Science und Softwareentwicklung.",
-    "url": "https://www.bendingspoons.com/"
+    "url": "https://www.bendingspoons.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sec.gov/Archives/edgar/data/2004711/000110465926079884/tm2613674-14_424b4.htm",
+    "source_review_scope": "Geprüft: Funktion und Unternehmenszugehörigkeit laut Börsenprospekt vom Juni 2026. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "ignacio-jose-pereira",
@@ -2687,7 +2747,10 @@
       "Business"
     ],
     "desc": "General Counsel von Bending Spoons seit Dezember 2022. Er kam 2019 als Legal Counsel zum Unternehmen und gehört zu dessen Executive Officers.",
-    "url": "https://www.bendingspoons.com/"
+    "url": "https://www.bendingspoons.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sec.gov/Archives/edgar/data/2004711/000110465926079884/tm2613674-14_424b4.htm",
+    "source_review_scope": "Geprüft: Funktion und Unternehmenszugehörigkeit laut Börsenprospekt vom Juni 2026. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "evernote",
@@ -4213,7 +4276,10 @@
       "Business"
     ],
     "desc": "Mitgründer und CEO von OpenAI. Er war zuvor Präsident des Start-up-Förderers Y Combinator.",
-    "url": "https://en.wikipedia.org/wiki/Sam_Altman"
+    "url": "https://en.wikipedia.org/wiki/Sam_Altman",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://forum.openai.com/public/videos/event-replay-sam-altman-on-building-the-future-of-ai-2026-04-06",
+    "source_review_scope": "Geprüft: Mitgründer- und CEO-Funktion laut OpenAI im April 2026. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "greg-brockman",
@@ -4224,7 +4290,10 @@
       "Business"
     ],
     "desc": "Mitgründer und President von OpenAI sowie CEO of Applications. Er war früher Chief Technology Officer von OpenAI und zuvor Technikchef bei Stripe.",
-    "url": "https://en.wikipedia.org/wiki/Greg_Brockman"
+    "url": "https://en.wikipedia.org/wiki/Greg_Brockman",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://openai.com/index/dali-rajic-chief-revenue-officer/",
+    "source_review_scope": "Geprüft: Mitgründer- und President-Funktion laut OpenAI 2026. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "sarah-friar",
@@ -4235,7 +4304,10 @@
       "Business"
     ],
     "desc": "Chief Financial Officer (CFO) von OpenAI. Zuvor war sie CEO von Nextdoor und CFO von Square (Block).",
-    "url": "https://en.wikipedia.org/wiki/Sarah_Friar"
+    "url": "https://en.wikipedia.org/wiki/Sarah_Friar",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://forum.openai.com/public/events/openais-cfo-presents-the-future-of-finance-with-university-of-californias-chief-investment-officer-c9x9nn0lx0",
+    "source_review_scope": "Geprüft: CFO-Funktion und frühere Tätigkeit bei Nextdoor laut OpenAI 2026. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "dario-amodei",
@@ -4342,7 +4414,10 @@
       "Business"
     ],
     "desc": "Senior Vice President und Chief Financial Officer (CFO) von Alphabet und Google seit Juli 2024. Zuvor war sie CFO des Pharmakonzerns Eli Lilly.",
-    "url": "https://en.wikipedia.org/wiki/Alphabet_Inc."
+    "url": "https://en.wikipedia.org/wiki/Alphabet_Inc.",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://abc.xyz/investor/news/news-details/2024/Anat-Ashkenazi-to-Join-Google-and-Alphabet-as-Chief-Financial-Officer-06-05-2024/default.aspx",
+    "source_review_scope": "Geprüft: angekündigte Funktion laut Alphabet-Mitteilung von 2024. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "ruth-porat",
@@ -4353,7 +4428,10 @@
       "Business"
     ],
     "desc": "President und Chief Investment Officer von Alphabet und Google. Von 2015 bis Juli 2024 war sie Chief Financial Officer von Alphabet und Google.",
-    "url": "https://en.wikipedia.org/wiki/Alphabet_Inc."
+    "url": "https://en.wikipedia.org/wiki/Alphabet_Inc.",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://abc.xyz/investor/news/news-details/2024/Anat-Ashkenazi-to-Join-Google-and-Alphabet-as-Chief-Financial-Officer-06-05-2024/default.aspx",
+    "source_review_scope": "Geprüft: angekündigte Funktion laut Alphabet-Mitteilung von 2024. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "mark-zuckerberg",
@@ -4364,7 +4442,10 @@
       "Business"
     ],
     "desc": "Gründer, Verwaltungsratsvorsitzender und CEO von Meta Platforms, das er 2004 als Facebook mitgründete.",
-    "url": "https://www.meta.com/about/leadership/"
+    "url": "https://www.meta.com/about/leadership/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026068935/meta-20261102.htm",
+    "source_review_scope": "Geprüft: Gründer-, CEO- und Board-Chair-Funktion laut SEC-Meldung von November 2026. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "susan-li",
@@ -4375,7 +4456,10 @@
       "Business"
     ],
     "desc": "Chief Financial Officer (CFO) von Meta Platforms.",
-    "url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+    "url": "https://en.wikipedia.org/wiki/Meta_Platforms",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066710/meta-20261021.htm",
+    "source_review_scope": "Geprüft: CFO-Funktion laut SEC-Meldung von Oktober 2026. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "javier-olivan",
@@ -4386,7 +4470,10 @@
       "Business"
     ],
     "desc": "Chief Operating Officer (COO) von Meta Platforms.",
-    "url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+    "url": "https://en.wikipedia.org/wiki/Meta_Platforms",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm",
+    "source_review_scope": "Geprüft: COO-Funktion laut SEC-Proxy von April 2026. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "andrew-bosworth",
@@ -4397,7 +4484,10 @@
       "Business"
     ],
     "desc": "Chief Technology Officer (CTO) von Meta Platforms.",
-    "url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+    "url": "https://en.wikipedia.org/wiki/Meta_Platforms",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
+    "source_review_scope": "Geprüft: CTO-Funktion laut SEC-Meldung vom 3. Dezember 2026. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "dina-powell-mccormick",
@@ -4419,7 +4509,10 @@
       "Business"
     ],
     "desc": "Mitgründer und CEO von Zapier, das er 2011 gemeinsam mit Bryan Helmig und Mike Knoop gründete.",
-    "url": "https://zapier.com/about"
+    "url": "https://zapier.com/about",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://zapier.com/about",
+    "source_review_scope": "Geprüft: Gründer- und Führungsfunktion laut Unternehmensdarstellung. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "bryan-helmig",
@@ -4430,7 +4523,10 @@
       "Business"
     ],
     "desc": "Mitgründer und Chief Technology Officer (CTO) von Zapier.",
-    "url": "https://zapier.com/about"
+    "url": "https://zapier.com/about",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://zapier.com/about",
+    "source_review_scope": "Geprüft: Gründer- und Führungsfunktion laut Unternehmensdarstellung. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "tobias-lutke",
@@ -4440,8 +4536,11 @@
       "Entscheider",
       "Business"
     ],
-    "desc": "Mitgründer und CEO von Shopify sowie Vorsitzender des Verwaltungsrats. Er gründete das Unternehmen 2006 gemeinsam mit Daniel Weinand und Scott Lake.",
-    "url": "https://en.wikipedia.org/wiki/Shopify"
+    "desc": "Mitgründer und CEO von Shopify sowie Vorsitzender des Verwaltungsrats. Laut Shopify gründete er das Unternehmen 2004 mit; der Dienst wurde 2006 öffentlich gestartet.",
+    "url": "https://en.wikipedia.org/wiki/Shopify",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000011/shop-20251231.htm",
+    "source_review_scope": "Geprüft: Funktion laut Shopify-Geschäftsbericht 2025. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "harley-finkelstein",
@@ -4452,7 +4551,10 @@
       "Business"
     ],
     "desc": "President von Shopify.",
-    "url": "https://en.wikipedia.org/wiki/Shopify"
+    "url": "https://en.wikipedia.org/wiki/Shopify",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000011/shop-20251231.htm",
+    "source_review_scope": "Geprüft: Funktion laut Shopify-Geschäftsbericht 2025. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "jeff-hoffmeister",
@@ -4463,7 +4565,10 @@
       "Business"
     ],
     "desc": "Chief Financial Officer (CFO) von Shopify.",
-    "url": "https://en.wikipedia.org/wiki/Shopify"
+    "url": "https://en.wikipedia.org/wiki/Shopify",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000047/shop-20260630.htm",
+    "source_review_scope": "Geprüft: CFO-Funktion laut Shopify-Bericht zum zweiten Quartal 2026. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "jessica-hertz",
@@ -4474,7 +4579,10 @@
       "Business"
     ],
     "desc": "Chief Operating Officer (COO) von Shopify seit Oktober 2025. Zuvor war sie seit 2021 General Counsel des Unternehmens.",
-    "url": "https://en.wikipedia.org/wiki/Shopify"
+    "url": "https://en.wikipedia.org/wiki/Shopify",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000011/shop-20251231.htm",
+    "source_review_scope": "Geprüft: Funktion laut Shopify-Geschäftsbericht 2025. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "mike-cannon-brookes",
@@ -4485,7 +4593,10 @@
       "Business"
     ],
     "desc": "Mitgründer und CEO von Atlassian, das er 2002 gemeinsam mit Scott Farquhar in Sydney gründete.",
-    "url": "https://www.atlassian.com/company/people"
+    "url": "https://www.atlassian.com/company/people",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://investors.atlassian.com/governance/management-team/",
+    "source_review_scope": "Geprüft: Funktion laut Atlassian-Führungsübersicht. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "james-chuong",
@@ -4496,7 +4607,10 @@
       "Business"
     ],
     "desc": "Chief Financial Officer (CFO) von Atlassian seit März 2026. Zuvor war er CFO von LinkedIn.",
-    "url": "https://www.atlassian.com/company/people"
+    "url": "https://www.atlassian.com/company/people",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://investors.atlassian.com/governance/management-team/",
+    "source_review_scope": "Geprüft: Funktion laut Atlassian-Führungsübersicht. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "dylan-field",
@@ -4507,7 +4621,10 @@
       "Business"
     ],
     "desc": "Mitgründer, CEO und President von Figma sowie Vorsitzender des Verwaltungsrats. Er gründete das Unternehmen 2012 gemeinsam mit Evan Wallace.",
-    "url": "https://www.figma.com/"
+    "url": "https://www.figma.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026070133/q326pressrelease.htm",
+    "source_review_scope": "Geprüft: CEO- beziehungsweise CFO-Funktion laut Ergebnisbericht für das dritte Quartal 2026. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "praveer-melwani",
@@ -4518,7 +4635,10 @@
       "Business"
     ],
     "desc": "Chief Financial Officer (CFO) von Figma seit März 2022 und Treasurer.",
-    "url": "https://www.figma.com/"
+    "url": "https://www.figma.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026070133/q326pressrelease.htm",
+    "source_review_scope": "Geprüft: CEO- beziehungsweise CFO-Funktion laut Ergebnisbericht für das dritte Quartal 2026. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "kris-rasmussen",
@@ -4528,8 +4648,11 @@
       "Entscheider",
       "Business"
     ],
-    "desc": "Chief Technology Officer (CTO) von Figma seit März 2022.",
-    "url": "https://www.figma.com/"
+    "desc": "Kris Rasmussen wechselte nach Angaben von Figma am 5. August 2026 vom Chief Technology Officer zum Chief Architect. Er war seit März 2022 CTO gewesen.",
+    "url": "https://www.figma.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026053348/fig-20260630.htm",
+    "source_review_scope": "Geprüft: angekündigter Funktionswechsel zum 5. August 2026. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "mati-staniszewski",
@@ -4540,7 +4663,10 @@
       "Business"
     ],
     "desc": "Mitgründer und CEO von ElevenLabs, das er 2022 gemeinsam mit Piotr Dąbkowski in London gründete. Zuvor war er Deployment Strategist bei Palantir.",
-    "url": "https://elevenlabs.io/about"
+    "url": "https://elevenlabs.io/about",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://elevenlabs.io/press",
+    "source_review_scope": "Geprüft: Gründer- und Führungsfunktion laut Unternehmensdarstellung. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "piotr-dabkowski",
@@ -4551,7 +4677,10 @@
       "Business"
     ],
     "desc": "Mitgründer und Chief Technology Officer (CTO) von ElevenLabs. Zuvor war er Machine-Learning-Ingenieur bei Google.",
-    "url": "https://en.wikipedia.org/wiki/ElevenLabs"
+    "url": "https://en.wikipedia.org/wiki/ElevenLabs",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://elevenlabs.io/press",
+    "source_review_scope": "Geprüft: Gründer- und Führungsfunktion laut Unternehmensdarstellung. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "ethan-tandowsky",
@@ -4562,7 +4691,10 @@
       "Business"
     ],
     "desc": "Chief Financial Officer (CFO) von ElevenLabs seit September 2026. Zuvor war er CFO des Zahlungsdienstleisters Adyen.",
-    "url": "https://elevenlabs.io/blog/cfo"
+    "url": "https://elevenlabs.io/blog/cfo",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://elevenlabs.io/blog/cfo",
+    "source_review_scope": "Geprüft: CFO-Ernennung und vorherige Funktion bei Adyen laut Unternehmensmitteilung 2026. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "jan-oberhauser",
@@ -4939,7 +5071,10 @@
       "USA"
     ],
     "desc": "Fachmagazin für Unternehmensführung, Strategie und Organisationsentwicklung, herausgegeben von Harvard Business Publishing (seit 1922). Verbindet akademische Managementforschung mit Praxis für Führungskräfte.",
-    "url": "https://hbr.org/"
+    "url": "https://hbr.org/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.hbs.edu/news/releases/hbr-100-anniversary",
+    "source_review_scope": "Geprüft: Gründungszeitraum und Managementthemen des Magazins. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "donella-meadows",
@@ -4952,7 +5087,10 @@
       "Entscheider"
     ],
     "desc": "Donella H. Meadows (1941–2001) war Umweltwissenschaftlerin und Systemanalytikerin am MIT, Hauptautorin von „Die Grenzen des Wachstums“ (1972) und Autorin von „Thinking in Systems“. Ihre zwölf Hebelpunkte (Leverage Points) beschreiben, wo Eingriffe in komplexe Systeme die größte Wirkung entfalten.",
-    "url": "https://de.wikipedia.org/wiki/Donella_Meadows"
+    "url": "https://de.wikipedia.org/wiki/Donella_Meadows",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://donellameadows.org/about-donella-meadows/",
+    "source_review_scope": "Geprüft: Hauptautorschaft von The Limits to Growth 1972. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "lean-kaizen-ohno",
@@ -4966,7 +5104,10 @@
       "Entscheider"
     ],
     "desc": "Taiichi Ohno (1912–1990) entwickelte bei Toyota das Toyota-Produktionssystem (TPS), aus dem Lean Management, Just-in-Time, Kanban und kontinuierliche Verbesserung (Kaizen) hervorgingen. Leitprinzip ist die systematische Vermeidung von Verschwendung (Muda) zugunsten von Fluss und Kundennutzen.",
-    "url": "https://de.wikipedia.org/wiki/Taiichi_%C5%8Chno"
+    "url": "https://de.wikipedia.org/wiki/Taiichi_%C5%8Chno",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://global.toyota/en/company/vision-and-philosophy/production-system/",
+    "source_review_scope": "Geprüft: Grundprinzipien des Toyota-Produktionssystems. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "w-edwards-deming",
@@ -5912,7 +6053,10 @@
       "Entscheider"
     ],
     "desc": "Österreichisch-britischer Philosoph des Kritischen Rationalismus. Bekannt für das Falsifikationsprinzip als Abgrenzungskriterium der Wissenschaft und für seine Verteidigung der offenen Gesellschaft gegen geschlossene Ideologien.",
-    "url": "https://de.wikipedia.org/wiki/Karl_Popper"
+    "url": "https://de.wikipedia.org/wiki/Karl_Popper",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://plato.stanford.edu/entries/popper/",
+    "source_review_scope": "Geprüft: kritischer Rationalismus und offene Gesellschaft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "stoizismus-marc-aurel",
@@ -5924,7 +6068,10 @@
       "Entscheider"
     ],
     "desc": "Antike philosophische Schule, prominent vertreten durch Marc Aurel, Seneca und Epiktet. Fokussiert auf klare Urteilskraft, Pflichtbewusstsein, innere Gelassenheit und die Unterscheidung zwischen Kontrollierbarem und Unkontrollierbarem.",
-    "url": "https://de.wikipedia.org/wiki/Stoa"
+    "url": "https://de.wikipedia.org/wiki/Stoa",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://plato.stanford.edu/entries/stoicism/",
+    "source_review_scope": "Geprüft: Stoizismus als antike philosophische Schule. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "immanuel-kant",
@@ -5937,7 +6084,10 @@
       "Entscheider"
     ],
     "desc": "Zentraler Philosoph der europäischen Aufklärung. Seine Erkenntnistheorie, der kategorische Imperativ und das Ideal selbstständigen Vernunftgebrauchs prägen Ethik, Rechtsverständnis und moderne Urteilskraft.",
-    "url": "https://de.wikipedia.org/wiki/Immanuel_Kant"
+    "url": "https://de.wikipedia.org/wiki/Immanuel_Kant",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://plato.stanford.edu/entries/kant/",
+    "source_review_scope": "Geprüft: Erkenntnistheorie und Ethik. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "sebastian-matthes",
