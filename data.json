@@ -3997,7 +3997,8 @@
     "title": "Tobias Lütke",
     "tags": [
       "Person",
-      "Entscheider",      "Business"
+      "Entscheider",
+      "Business"
     ],
     "desc": "Mitgründer und CEO von Shopify sowie Vorsitzender des Verwaltungsrats. Er gründete das Unternehmen 2006 gemeinsam mit Daniel Weinand und Scott Lake.",
     "url": "https://en.wikipedia.org/wiki/Shopify"
@@ -5333,5 +5334,165 @@
     ],
     "desc": "Langjähriger Chefredakteur der Wochenzeitung Die Zeit und Herausgeber im deutschen Qualitätsjournalismus. Steht für gesellschaftliche, politische und wirtschaftliche Einordnung mit hoher Reichweite bei Entscheidern im DACH-Raum.",
     "url": "https://www.zeit.de/"
+  },
+  {
+    "id": "salesforce",
+    "title": "Salesforce",
+    "tags": [
+      "Thema",
+      "Unternehmen",
+      "Technologie",
+      "Business",
+      "Cloud",
+      "KI",
+      "B2B",
+      "Salesforce"
+    ],
+    "desc": "Salesforce ist ein US-amerikanisches Softwareunternehmen mit Sitz in San Francisco. Es bietet cloudbasierte Anwendungen für Kundenbeziehungsmanagement (CRM), Vertrieb, Service und Marketing sowie Daten- und KI-Plattformen. Zum Portfolio gehören unter anderem Slack, Tableau und MuleSoft.",
+    "url": "https://www.salesforce.com/company/"
+  },
+  {
+    "id": "marc-benioff",
+    "title": "Marc Benioff",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Salesforce"
+    ],
+    "desc": "Chair, Chief Executive Officer (CEO) und Mitgründer von Salesforce.",
+    "url": "https://www.salesforce.com/company/leadership/"
+  },
+  {
+    "id": "parker-harris",
+    "title": "Parker Harris",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Salesforce"
+    ],
+    "desc": "Mitgründer von Salesforce und Berater des CEO.",
+    "url": "https://www.salesforce.com/company/leadership/"
+  },
+  {
+    "id": "miguel-milano",
+    "title": "Miguel Milano",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Salesforce"
+    ],
+    "desc": "President und Chief Operating Officer (COO) von Salesforce; verantwortet die kundenorientierten Wachstumsbereiche.",
+    "url": "https://www.salesforce.com/company/leadership/"
+  },
+  {
+    "id": "robin-washington",
+    "title": "Robin Washington",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Salesforce"
+    ],
+    "desc": "President und Chief Operating and Financial Officer von Salesforce sowie Mitglied des Board of Directors.",
+    "url": "https://www.salesforce.com/company/leadership/"
+  },
+  {
+    "id": "alexa-vignone",
+    "title": "Alexa Vignone",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Salesforce"
+    ],
+    "desc": "President und Chief Revenue Officer (CRO) von Salesforce; verantwortet den weltweiten Vertrieb und das Partnerökosystem.",
+    "url": "https://www.salesforce.com/company/leadership/"
+  },
+  {
+    "id": "erin-oles",
+    "title": "Erin Oles",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Salesforce"
+    ],
+    "desc": "President und Chief Marketing Officer (CMO) von Salesforce.",
+    "url": "https://www.salesforce.com/company/leadership/"
+  },
+  {
+    "id": "joe-inzerillo",
+    "title": "Joe Inzerillo",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Salesforce"
+    ],
+    "desc": "President für Enterprise and AI Technology bei Salesforce; verantwortet unter anderem Slack und die Digital-Enterprise-Technologie.",
+    "url": "https://www.salesforce.com/company/leadership/"
+  },
+  {
+    "id": "kendall-collins",
+    "title": "Kendall Collins",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Salesforce"
+    ],
+    "desc": "CEO von Salesforce Government Cloud; verantwortet das Geschäft und Produktportfolio für öffentliche Verwaltungen.",
+    "url": "https://www.salesforce.com/company/leadership/"
+  },
+  {
+    "id": "nathalie-scardino",
+    "title": "Nathalie Scardino",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Salesforce"
+    ],
+    "desc": "Chief People Officer von Salesforce; leitet den Bereich Global Employee Success.",
+    "url": "https://www.salesforce.com/company/leadership/"
+  },
+  {
+    "id": "patrick-stokes",
+    "title": "Patrick Stokes",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Salesforce"
+    ],
+    "desc": "President für Applications and Marketing bei Salesforce.",
+    "url": "https://www.salesforce.com/company/leadership/"
+  },
+  {
+    "id": "rohan-kumar",
+    "title": "Rohan Kumar",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Salesforce"
+    ],
+    "desc": "President und Chief Platform and Engineering Officer von Salesforce; leitet Engineering und Salesforce Platform.",
+    "url": "https://www.salesforce.com/company/leadership/"
+  },
+  {
+    "id": "sabastian-niles",
+    "title": "Sabastian Niles",
+    "tags": [
+      "Person",
+      "Entscheider",
+      "Business",
+      "Salesforce"
+    ],
+    "desc": "President und Chief Legal Officer von Salesforce; verantwortet Recht und Corporate Affairs.",
+    "url": "https://www.salesforce.com/company/leadership/"
   }
 ]
