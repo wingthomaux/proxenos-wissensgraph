@@ -420,8 +420,11 @@
     "tags": [
       "Topic"
     ],
-    "desc": "Topic from Proxenos context.",
-    "url": "https://euaigf.b2badgen.com/"
+    "desc": "Technological sovereignty includes the ability to develop and use key digital technologies and infrastructure. The European Commission published a package of measures in 2026.",
+    "url": "https://euaigf.b2badgen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://commission.europa.eu/news-and-media/news/strengthening-europes-tech-sovereignty-2026-06-03_en",
+    "source_review_scope": "European Commission package on technological sovereignty and infrastructure; additional details have not been fully verified."
   },
   {
     "id": "topic-lead-gen",
@@ -429,8 +432,11 @@
     "tags": [
       "Topic"
     ],
-    "desc": "Topic from Proxenos context.",
-    "url": "https://www.b2badgen.com/"
+    "desc": "B2B lead generation concerns attracting and qualifying business contacts. The Academy draft distinguishes an inquiry, handover and completed sale.",
+    "url": "https://www.b2badgen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://academy.interaktivierung.net/#entscheider",
+    "source_review_scope": "Qualified inquiries in the Academy draft; additional details have not been fully verified."
   },
   {
     "id": "topic-knowledge-graph",
@@ -438,8 +444,11 @@
     "tags": [
       "Topic"
     ],
-    "desc": "Topic from Proxenos context.",
-    "url": "https://wissen.b2badgen.com/"
+    "desc": "A knowledge graph represents entities, their properties and relationships in a connected data structure.",
+    "url": "https://wissen.b2badgen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://lists.w3.org/Archives/Public/semantic-web/2019Jan/0039.html",
+    "source_review_scope": "Description of entities and relationships in knowledge graphs; additional details have not been fully verified."
   },
   {
     "id": "topic-eurohpc",
@@ -460,8 +469,11 @@
       "Topic",
       "Energy"
     ],
-    "desc": "Topic from Proxenos context.",
-    "url": "https://euaigf.b2badgen.com/"
+    "desc": "Data centers provide infrastructure for digital services and AI. Their expansion is part of European digital and infrastructure policy.",
+    "url": "https://euaigf.b2badgen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://commission.europa.eu/news-and-media/news/strengthening-europes-tech-sovereignty-2026-06-03_en",
+    "source_review_scope": "European Commission package on technological sovereignty and infrastructure; additional details have not been fully verified."
   },
   {
     "id": "topic-gender-roles",
@@ -556,8 +568,11 @@
     "tags": [
       "Place"
     ],
-    "desc": "Location or reference site.",
-    "url": "https://europa.interaktivierung.net/"
+    "desc": "Augsburg is a city in the Bavarian administrative region of Swabia.",
+    "url": "https://europa.interaktivierung.net/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.augsburg.de/buergerservice-rathaus/rathaus/statistik-stadtforschung/augsburg-in-kuerze",
+    "source_review_scope": "City and location in Bavaria and Swabia; additional details have not been fully verified."
   },
   {
     "id": "place-luxembourg",
@@ -589,8 +604,11 @@
     "tags": [
       "Place"
     ],
-    "desc": "Location or reference site.",
-    "url": "https://euaigf.b2badgen.com/"
+    "desc": "Frankfurt am Main is a German financial center and a location referenced in the knowledge graph.",
+    "url": "https://euaigf.b2badgen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bundesbank.de/de/presse/reden/china-und-deutschland-neue-impulse-fuer-finanzen-und-wirtschaft-in-einem-veraenderten-globalen-umfeld-710992",
+    "source_review_scope": "Frankfurt am Main as a financial center according to the Bundesbank in 2017; additional details have not been fully verified."
   },
   {
     "id": "place-maritsa",
@@ -1042,8 +1060,11 @@
     "tags": [
       "Context"
     ],
-    "desc": "Supplementary node from project and world knowledge.",
-    "url": "https://grokipedia.com/"
+    "desc": "Grokipedia is an AI-generated online encyclopedia by xAI. Individual claims require verification against independent sources.",
+    "url": "https://grokipedia.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.tagesschau.de/rabbithole-quellen-folge09-100.html",
+    "source_review_scope": "Grokipedia as an AI-generated online encyclopedia; no general reliability endorsement; additional details have not been fully verified."
   },
   {
     "id": "extra-22",
@@ -1051,8 +1072,11 @@
     "tags": [
       "Context"
     ],
-    "desc": "Supplementary node from project and world knowledge.",
-    "url": "https://smarttech.b2badgen.com/"
+    "desc": "SmartTech is an open technology catalog with topics, providers and knowledge objects. The site distinguishes reviewed from automatically classified content.",
+    "url": "https://smarttech.b2badgen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://smarttech.b2badgen.com/",
+    "source_review_scope": "Existence and topics of the technology catalog; additional details have not been fully verified."
   },
   {
     "id": "extra-23",
@@ -1069,8 +1093,11 @@
     "tags": [
       "Context"
     ],
-    "desc": "Supplementary node from project and world knowledge.",
-    "url": "https://www.interaktivierung.net/"
+    "desc": "Thomas Wingenfeld is listed in his professional profile as the author of the publication interaktivierung.NET.",
+    "url": "https://www.interaktivierung.net/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://lu.linkedin.com/in/wingthom",
+    "source_review_scope": "Name and connection to the interaktivierung.NET publication according to the profile; additional details have not been fully verified."
   },
   {
     "id": "extra-25",
@@ -1114,8 +1141,11 @@
     "tags": [
       "Context"
     ],
-    "desc": "Supplementary node from project and world knowledge.",
-    "url": "https://proxenos.com/"
+    "desc": "Proxenos describes itself as a platform for brands and personal sales advice.",
+    "url": "https://proxenos.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://proxenos.com/",
+    "source_review_scope": "Positioning as a platform for brands and advisors according to the provider; additional details have not been fully verified."
   },
   {
     "id": "extra-32",
@@ -2096,13 +2126,16 @@
   {
     "id": "academy-kompetenz",
     "title": "Academy as competence layer",
-    "desc": "Role-specific learning and workshops complement the platform. Teams and agents develop the ability to translate intent signals and structured content into concrete advice.",
+    "desc": "Proxenos Academy describes learning paths and workshop concepts for marketing and media. The website labels the offering a draft; effectiveness has not thereby been established.",
     "url": "https://academy.interaktivierung.net/",
     "tags": [
       "Topic",
       "Knowledge",
       "Academy"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://academy.interaktivierung.net/#konzept",
+    "source_review_scope": "Learning paths and workshops as a concept; no proof of outcomes; additional details have not been fully verified."
   },
   {
     "id": "messen-vs-interpretieren",
@@ -2182,26 +2215,32 @@
   {
     "id": "premium-business-medien",
     "title": "Premium business media and decision-makers",
-    "desc": "Broadcasters with strong reach among C-level, institutional investors and advisors provide context and visibility. Premium subscriptions with data tools and exclusive content complement classic reporting.",
+    "desc": "Business media offer news and analysis to different audiences. In 2026 CNBC announced additional subscriptions with market information and tools for individual investors.",
     "url": "https://www.cnbc.com/",
     "tags": [
       "Topic",
       "Media",
       "B2B",
       "Knowledge"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-launch-new-digital-subscription-products-including-cnbc-alpha-retail",
+    "source_review_scope": "CNBC offering according to its December 9, 2026 announcement; launch planned for January 11, 2027; additional details have not been fully verified."
   },
   {
     "id": "daten-tools-entscheider",
     "title": "Data tools and research for investors and decision-makers",
-    "desc": "Stock screeners, portfolio tracking and AI-supported research functions help interpret market and company information. They deliver signals that go beyond pure news.",
+    "desc": "CNBC announced a portfolio dashboard and AI-powered research tools for its planned Alpha subscription. These details describe the announced offering.",
     "url": "https://www.cnbc.com/",
     "tags": [
       "Topic",
       "Data",
       "B2B",
       "KI"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-launch-new-digital-subscription-products-including-cnbc-alpha-retail",
+    "source_review_scope": "CNBC offering according to its December 9, 2026 announcement; launch planned for January 11, 2027; additional details have not been fully verified."
   },
   {
     "id": "events-executive-netzwerke",
@@ -2221,26 +2260,32 @@
   {
     "id": "branded-content-b2b",
     "title": "Branded content and agency services at business media",
-    "desc": "In-house agencies develop content series, sponsored stories and advisory offers for brands that want to reach decision-makers. The focus is on credible embedding in editorial environments.",
+    "desc": "Business media offer paid brand formats. Börsen-Zeitung, for example, lists partner advertorials; their labeling and effects require case-by-case review.",
     "url": "https://www.cnbc.com/",
     "tags": [
       "Topic",
       "Content",
       "B2B",
       "Media"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://anzeigen.boersen-zeitung.de/digital",
+    "source_review_scope": "Example of partner advertorials according to the publisher; no proof of general impact; additional details have not been fully verified."
   },
   {
     "id": "cnbc-alpha-tools",
     "title": "AI-supported research tools in premium subscriptions",
-    "desc": "From 2027 new subscriptions will replace previous premium offerings. AI functions are intended to bundle research, screening and portfolio analysis and make them usable for decision-makers.",
+    "desc": "CNBC announced two new subscriptions for January 11, 2027. CNBC Alpha is intended to replace CNBC Pro and include AI research and portfolio tools.",
     "url": "https://www.cnbc.com/",
     "tags": [
       "Topic",
       "KI",
       "Data",
       "Media"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-launch-new-digital-subscription-products-including-cnbc-alpha-retail",
+    "source_review_scope": "CNBC offering according to its December 9, 2026 announcement; launch planned for January 11, 2027; additional details have not been fully verified."
   },
   {
     "id": "rusmir-nefic",
@@ -2466,7 +2511,7 @@
   {
     "id": "boersen-zeitung",
     "title": "Börsen-Zeitung",
-    "desc": "Specialized daily newspaper for capital markets and the financial industry. Frequently an original source for market reports in the German-speaking world.",
+    "desc": "Börsen-Zeitung covers finance and capital markets and, according to its publisher, also appears as a daily print edition.",
     "url": "https://www.boersen-zeitung.de/",
     "tags": [
       "Topic",
@@ -2474,7 +2519,10 @@
       "DACH",
       "Business",
       "Capital Markets"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://anzeigen.boersen-zeitung.de/print",
+    "source_review_scope": "Focus and daily print edition according to the publisher; additional details have not been fully verified."
   },
   {
     "id": "bloomberg-business",
@@ -3171,8 +3219,11 @@
       "Topic",
       "Business"
     ],
-    "desc": "Italian delivery service for vegetarian ready meals. Bending Spoons acquired Humamy S.r.l. in May 2023; its registered office is at the Milan address of Bending Spoons.",
-    "url": "https://www.humamy.com/"
+    "desc": "Humamy is an Italian plant-based prepared-meal business. A Bending Spoons stake has been reported; sources give different transaction dates.",
+    "url": "https://www.humamy.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://startupitalia.eu/startup/maxi-round-da-100-milioni-di-euro-per-bending-spoons/",
+    "source_review_scope": "Reporting on Humamy and Bending Spoons stake; sources differ on timing; additional details have not been fully verified."
   },
   {
     "id": "meetup",
@@ -3612,7 +3663,10 @@
       "Deutschland"
     ],
     "desc": "Systematic recording and control of energy generation and consumption in buildings, businesses and neighborhoods. The aim is to coordinate consumption, self-consumption from photovoltaics, storage and peak loads, for example by shifting charging times or heat pump operation. Energy management uses data from intelligent metering systems; in the SmartTech catalog, energy data and energy forecasting are among the functions of the energy sector.",
-    "url": "https://www.b2badgen.com/smarttech/en/functions/energiewirtschaftliche-it"
+    "url": "https://www.b2badgen.com/smarttech/en/functions/energiewirtschaftliche-it",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.energy.gov/cmei/femp/federal-demand-flexibility",
+    "source_review_scope": "Load shifting and reduction as options; no savings guarantee; additional details have not been fully verified."
   },
   {
     "id": "stadtwerke",
@@ -3775,7 +3829,10 @@
       "Knowledge"
     ],
     "desc": "Software systems that let people interact with computers through spoken language. They recognise speech input, process it and reply with synthetic speech. Voice interfaces are found in smartphones, cars, homes and customer service; with large language models, conversational voice agents have emerged that are also used on the phone.",
-    "url": "https://en.wikipedia.org/wiki/Voice_user_interface"
+    "url": "https://en.wikipedia.org/wiki/Voice_user_interface",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://docs.cloud.google.com/gemini-enterprise-cx/cx-agent-studio/voice?hl=en",
+    "source_review_scope": "Example of speech processing and output according to technical documentation; additional details have not been fully verified."
   },
   {
     "id": "direktvertrieb",
@@ -4121,7 +4178,10 @@
       "Marketing"
     ],
     "desc": "German business author, business speaker and management consultant (1954–2025). Geffroy coined the term \"Clienting\" for a customer-oriented attitude in sales and published numerous books on sales and customer relationships.",
-    "url": "https://de.wikipedia.org/wiki/Edgar_K._Geffroy"
+    "url": "https://de.wikipedia.org/wiki/Edgar_K._Geffroy",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.m-vg.de/autor/edgar-k-geffroy/",
+    "source_review_scope": "Author and Clienting according to publisher; year of death separately supported by an obituary; additional details have not been fully verified."
   },
   {
     "id": "reinhard-k-sprenger",
@@ -4132,8 +4192,11 @@
       "Business",
       "Management"
     ],
-    "desc": "German consultant, speaker and author of management literature on leadership and motivation. His books, including \"Mythos Motivation\", have sold more than two million copies.",
-    "url": "https://de.wikipedia.org/wiki/Reinhard_K._Sprenger"
+    "desc": "Reinhard K. Sprenger is an author and management consultant. His books on leadership and motivation include “Mythos Motivation”.",
+    "url": "https://de.wikipedia.org/wiki/Reinhard_K._Sprenger",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://campus.de/business-management/fuehrung-management/mythos-motivation/CAM44898",
+    "source_review_scope": "Author and book according to publisher; additional details have not been fully verified."
   },
   {
     "id": "vercel",
