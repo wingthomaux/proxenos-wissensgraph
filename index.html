@@ -143,6 +143,8 @@ async function load(){
 function render(){
   const q = document.getElementById('search').value.toLowerCase().trim();
   const root = document.getElementById('results');
+  // Keep the search results beside the search field while preserving input focus.
+  document.querySelector('.news-day').hidden = Boolean(q);
   if(q){
     const filtered = nodes.filter(n => (n.title + n.desc + (n.tags||[]).join(' ')).toLowerCase().includes(q))
       .sort((a,b)=>a.title.localeCompare(b.title,'de'));
