@@ -66,7 +66,10 @@
       "Portal"
     ],
     "desc": "Editorial technology knowledge catalog offering structured analyses of AI infrastructure, cloud, energy, media transformation, and industrial use cases.",
-    "url": "https://smarttech.b2badgen.com/"
+    "url": "https://smarttech.b2badgen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.b2badgen.com/smarttech/",
+    "source_review_scope": "Checked: existence and subject matter of the SmartTech portal. Additional details have not been fully verified."
   },
   {
     "id": "portal-atlas",
@@ -1515,7 +1518,10 @@
       "Energy"
     ],
     "desc": "Open technology knowledge catalog with taxonomy and scoring. Observed publications and normalized providers for investment decisions.",
-    "url": "https://smarttech.b2badgen.com/"
+    "url": "https://smarttech.b2badgen.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.b2badgen.com/smarttech/",
+    "source_review_scope": "Checked: existence and subject matter of the SmartTech portal. Additional details have not been fully verified."
   },
   {
     "id": "soofi",
@@ -1588,7 +1594,10 @@
       "Portal",
       "Knowledge",
       "Interaktivierung"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://atlas.b2badgen.com/",
+    "source_review_scope": "Checked: atlas and published content counts at the review date. Additional details have not been fully verified."
   },
   {
     "id": "gta-vi-fahndung",
@@ -1691,7 +1700,10 @@
       "Person",
       "Media",
       "B2B"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.ziffdavis.com/about/leadership/",
+    "source_review_scope": "Checked: CEO role at Ziff Davis. Additional details have not been fully verified."
   },
   {
     "id": "steve-horowitz",
@@ -1702,7 +1714,10 @@
       "Person",
       "Media",
       "Technology"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.ziffdavis.com/about/leadership/steve-horowitz",
+    "source_review_scope": "Checked: Technology & Shopping leadership at Ziff Davis. Additional details have not been fully verified."
   },
   {
     "id": "joey-fortuna",
@@ -1713,7 +1728,10 @@
       "Person",
       "Technology",
       "Media"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.ziffdavis.com/about/leadership/joey-fortuna",
+    "source_review_scope": "Checked: CTO role at Ziff Davis. Additional details have not been fully verified."
   },
   {
     "id": "john-ingram",
@@ -1724,7 +1742,10 @@
       "Person",
       "Media",
       "B2B"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.ziffdavis.com/about/leadership/john-ingram",
+    "source_review_scope": "Checked: corporate finance and development role at Ziff Davis. Additional details have not been fully verified."
   },
   {
     "id": "karen-oh",
@@ -1735,7 +1756,10 @@
       "Person",
       "Media",
       "KI"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.ziffdavis.com/about/leadership/karen-oh",
+    "source_review_scope": "Checked: strategic partnerships and initiatives at Ziff Davis. Additional details have not been fully verified."
   },
   {
     "id": "traditionelle-akquise",
@@ -2577,7 +2601,10 @@
       "Europe"
     ],
     "desc": "Bending Spoons S.p.A. is an Italian technology company headquartered in Milan, founded in Copenhagen in 2013. It acquires established digital products and brands such as Evernote, Vimeo, AOL, WeTransfer and Eventbrite, rebuilds them and keeps them for the long term; it has been listed on Nasdaq (BSP) since July 1, 2026. The acquisition of Mailchimp agreed in November 2026 is expected to close in early 2027.",
-    "url": "https://www.bendingspoons.com/"
+    "url": "https://www.bendingspoons.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://investors.bendingspoons.com/newsroom/berkshire-hathaway-invests-further-in-bending-spoons",
+    "source_review_scope": "Checked: business model and headquarters. Additional details have not been fully verified."
   },
   {
     "id": "luca-ferrari",
@@ -2588,7 +2615,10 @@
       "Business"
     ],
     "desc": "Co-founder, CEO and chair of the board of Bending Spoons. He founded the company in 2013 together with Francesco Patarnello, Matteo Danieli and other co-founders and has led it ever since.",
-    "url": "https://www.bendingspoons.com/"
+    "url": "https://www.bendingspoons.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://investors.bendingspoons.com/newsroom/berkshire-hathaway-invests-further-in-bending-spoons",
+    "source_review_scope": "Checked: listing as CEO and co-founder. Additional details have not been fully verified."
   },
   {
     "id": "francesco-patarnello",
@@ -2599,7 +2629,10 @@
       "Business"
     ],
     "desc": "Co-founder of Bending Spoons, vice chair of the board and head of business acquisitions. He is responsible for the acquisitions through which the company expands its portfolio of digital products.",
-    "url": "https://www.bendingspoons.com/"
+    "url": "https://www.bendingspoons.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://investors.bendingspoons.com/newsroom/berkshire-hathaway-invests-further-in-bending-spoons",
+    "source_review_scope": "Checked: co-founder and acquisitions role. Additional details have not been fully verified."
   },
   {
     "id": "matteo-danieli",
@@ -2693,7 +2726,10 @@
       "Business"
     ],
     "desc": "Mobile video editing app, not to be confused with the music platform Splice. Bending Spoons acquired the app from GoPro in 2018.",
-    "url": "https://spliceapp.com/"
+    "url": "https://spliceapp.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/sourceId/101618245",
+    "source_review_scope": "Checked: video editor and 2018 acquisition. Additional details have not been fully verified."
   },
   {
     "id": "filmic-pro",
@@ -2704,7 +2740,10 @@
       "Business"
     ],
     "desc": "Professional smartphone camera app by FiLMiC, which also makes DoubleTake and Firstlight. Bending Spoons acquired FiLMiC in September 2022.",
-    "url": "https://www.filmicpro.com/"
+    "url": "https://www.filmicpro.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://support.bendingspoons.com/privacy?app=6443816015",
+    "source_review_scope": "Checked: FiLMiC apps and Bending Spoons affiliation. Additional details have not been fully verified."
   },
   {
     "id": "alight-motion",
@@ -2715,7 +2754,10 @@
       "Business"
     ],
     "desc": "Mobile app for motion design, animation and video editing by Alight Creative. Bending Spoons acquired it in 2023.",
-    "url": "https://alightmotion.com/"
+    "url": "https://alightmotion.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://support.bendingspoons.com/",
+    "source_review_scope": "Checked: product on Bending Spoons support; acquisition date not verified. Additional details have not been fully verified."
   },
   {
     "id": "humamy",
@@ -2750,7 +2792,10 @@
       "Business"
     ],
     "desc": "Weather app with rain radar, originating from Mosaic Group. Bending Spoons acquired the Mosaic apps in January 2024; Clime Weather Service, LLC is part of Bending Spoons.",
-    "url": "https://climeradar.com/"
+    "url": "https://climeradar.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://support.bendingspoons.com/",
+    "source_review_scope": "Checked: product listed in Bending Spoons support. Additional details have not been fully verified."
   },
   {
     "id": "itranslate",
@@ -2761,7 +2806,10 @@
       "Business"
     ],
     "desc": "Translation app from the Mosaic Group portfolio. Bending Spoons acquired the Mosaic apps in January 2024; on the App Store it is offered by Mosaic S.r.l.",
-    "url": "https://itranslate.com/"
+    "url": "https://itranslate.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://support.bendingspoons.com/",
+    "source_review_scope": "Checked: product listed in Bending Spoons support. Additional details have not been fully verified."
   },
   {
     "id": "robokiller",
@@ -2772,7 +2820,10 @@
       "Business"
     ],
     "desc": "App for blocking spam calls from the Mosaic Group portfolio. Bending Spoons acquired the Mosaic apps in January 2024.",
-    "url": "https://www.robokiller.com/"
+    "url": "https://www.robokiller.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://support.bendingspoons.com/",
+    "source_review_scope": "Checked: product listed in Bending Spoons support. Additional details have not been fully verified."
   },
   {
     "id": "streamyard",
@@ -2798,7 +2849,10 @@
       "Business"
     ],
     "desc": "Platform for digitally publishing magazines, catalogs and brochures. Bending Spoons announced the acquisition in July 2024.",
-    "url": "https://issuu.com/"
+    "url": "https://issuu.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sec.gov/Archives/edgar/data/2004711/000110465926027746/filename1.htm",
+    "source_review_scope": "Checked: Bending Spoons acquisition in 2024. Additional details have not been fully verified."
   },
   {
     "id": "wetransfer",
@@ -2824,7 +2878,10 @@
       "B2B"
     ],
     "desc": "Software for planning and managing social media content. Bending Spoons acquired Loomly in 2025.",
-    "url": "https://www.loomly.com/"
+    "url": "https://www.loomly.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sec.gov/Archives/edgar/data/2004711/000110465926066373/filename1.htm",
+    "source_review_scope": "Checked: Bending Spoons acquisition in 2025. Additional details have not been fully verified."
   },
   {
     "id": "brightcove",
@@ -2866,7 +2923,10 @@
       "B2B"
     ],
     "desc": "Time tracking and invoicing software by Iridesco. Bending Spoons acquired Harvest in June 2025.",
-    "url": "https://www.getharvest.com/"
+    "url": "https://www.getharvest.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sec.gov/Archives/edgar/data/2004711/000110465926066373/filename1.htm",
+    "source_review_scope": "Checked: Bending Spoons acquisition in 2025. Additional details have not been fully verified."
   },
   {
     "id": "mileiq",
@@ -2877,7 +2937,10 @@
       "Business"
     ],
     "desc": "App that automatically logs miles driven, for example for tax purposes. Bending Spoons acquired MileIQ in July 2025.",
-    "url": "https://www.mileiq.com/"
+    "url": "https://www.mileiq.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sec.gov/Archives/edgar/data/2004711/000110465926066373/filename1.htm",
+    "source_review_scope": "Checked: Bending Spoons acquisition in 2025. Additional details have not been fully verified."
   },
   {
     "id": "vimeo",
@@ -2932,7 +2995,10 @@
       "Business"
     ],
     "desc": "Austrian provider of GPS trackers and health monitoring for dogs and cats. Bending Spoons announced the acquisition in April 2026 and closed it on May 18, 2026.",
-    "url": "https://tractive.com/"
+    "url": "https://tractive.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sec.gov/Archives/edgar/data/2004711/000110465926066373/filename1.htm",
+    "source_review_scope": "Checked: May 2026 acquisition and pet monitoring activity. Additional details have not been fully verified."
   },
   {
     "id": "airtable",
@@ -2944,7 +3010,10 @@
       "B2B"
     ],
     "desc": "Cloud platform combining spreadsheets and databases for teams and businesses. Bending Spoons acquired Airtable in 2026 for about $1.285 billion; it was the first purchase after the IPO.",
-    "url": "https://www.airtable.com/"
+    "url": "https://www.airtable.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://investors.bendingspoons.com/newsroom/bending-spoons-completes-acquisition-of-airtable",
+    "source_review_scope": "Checked: completed acquisition in September 2026. Additional details have not been fully verified."
   },
   {
     "id": "miro",
@@ -2956,7 +3025,10 @@
       "B2B"
     ],
     "desc": "Online whiteboard for visual team collaboration. Bending Spoons agreed to acquire it in September 2026 and closed the deal on October 26, 2026.",
-    "url": "https://miro.com/"
+    "url": "https://miro.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://investors.bendingspoons.com/newsroom/bending-spoons-completes-the-acquisition-of-miro",
+    "source_review_scope": "Checked: completed acquisition in October 2026. Additional details have not been fully verified."
   },
   {
     "id": "energie-smarttech",
@@ -3248,7 +3320,10 @@
       "Deutschland"
     ],
     "desc": "Advertising marketer headquartered in Cologne, listed in the MDAX of the German stock exchange. Ströer is mainly active in outdoor advertising, including digital out of home (DOOH), as well as online advertising and dialogue marketing, and also operates the high-reach online portal t-online.de.",
-    "url": "https://www.stroeer.de/"
+    "url": "https://www.stroeer.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.stroeer.de/ueber-uns/",
+    "source_review_scope": "Checked: out-of-home advertising and digital media businesses. Additional details have not been fully verified."
   },
   {
     "id": "sales-engineering",
@@ -3274,7 +3349,10 @@
       "Knowledge"
     ],
     "desc": "Open standard introduced by Anthropic in November 2024 to unify how AI systems such as large language models connect to external tools, data sources and systems. MCP defines a common interface through which AI applications can read files, execute functions and retrieve context. The standard has been adopted by other major AI providers.",
-    "url": "https://modelcontextprotocol.io/"
+    "url": "https://modelcontextprotocol.io/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro",
+    "source_review_scope": "Checked: open standard for connecting AI applications to external systems. Additional details have not been fully verified."
   },
   {
     "id": "ki-sprachagenten",
@@ -4528,7 +4606,10 @@
       "Business"
     ],
     "desc": "Managing shareholder of the Munich B2B agency Althaller Communication – Gesellschaft für Marktkommunikation mbH.",
-    "url": "https://althallercommunication.de/impressum/"
+    "url": "https://althallercommunication.de/impressum/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://althallercommunication.de/impressum/",
+    "source_review_scope": "Checked: listing as managing partner. Additional details have not been fully verified."
   },
   {
     "id": "techdogs",
@@ -4541,7 +4622,10 @@
       "Marketing"
     ],
     "desc": "TechDogs is an online platform for content, reviews and insights on B2B technology, offering articles, reports, white papers, videos, events and webinars. For technology vendors it provides content syndication, custom content, display advertising as well as lead and demand generation.",
-    "url": "https://www.techdogs.com/"
+    "url": "https://www.techdogs.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.techdogs.com/",
+    "source_review_scope": "Checked: technology content offering. Additional details have not been fully verified."
   },
   {
     "id": "databyte",
@@ -4554,7 +4638,10 @@
       "Deutschland"
     ],
     "desc": "databyte GmbH is a B2B sales intelligence provider based in Lübeck, Germany. Founded in 1998 with the digital preparation of commercial register data, the company operates a business database for marketing and sales in the German-speaking market.",
-    "url": "https://www.databyte.de/"
+    "url": "https://www.databyte.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.databyte.de/",
+    "source_review_scope": "Checked: business data and B2B lead offerings. Additional details have not been fully verified."
   },
   {
     "id": "data-unplugged",
@@ -4567,7 +4654,10 @@
       "Deutschland"
     ],
     "desc": "data:unplugged is a data and AI festival in Münster, Germany, organized by Datenbusiness GmbH. Datenbusiness GmbH combines online and offline offerings around data and AI and produces the Datenbusiness Podcast, one of the larger data and AI podcasts in the German-speaking world.",
-    "url": "https://www.data-unplugged.de/"
+    "url": "https://www.data-unplugged.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.data-unplugged.de/",
+    "source_review_scope": "Checked: AI festival and stated organizer in Münster. Additional details have not been fully verified."
   },
   {
     "id": "capaneo",
@@ -4581,7 +4671,10 @@
       "Deutschland"
     ],
     "desc": "Capaneo GmbH is a data company for marketing and sales based in Leinfelden-Echterdingen near Stuttgart, Germany. The company traces back to the Schober group founded in 1947 and operated as Schober Information Group Deutschland GmbH until 30 November 2025. It combines data from various sources, cleanses and enriches it, and offers udo, a data platform with AI agents.",
-    "url": "https://capaneo.de/"
+    "url": "https://capaneo.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://capaneo.de/",
+    "source_review_scope": "Checked: data intelligence for marketing and sales and location. Additional details have not been fully verified."
   },
   {
     "id": "leads-lab",
@@ -4593,7 +4686,10 @@
       "B2B"
     ],
     "desc": "Leads Lab is a French agency specializing in qualified lead generation for B2C and B2B markets. It designs and runs digital acquisition campaigns, drawing among other things on its own media brands and first-party data.",
-    "url": "https://leadslab.fr/"
+    "url": "https://leadslab.fr/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://leadslab.fr/",
+    "source_review_scope": "Checked: lead generation offering. Additional details have not been fully verified."
   },
   {
     "id": "scalantec",
@@ -4606,7 +4702,10 @@
       "Events"
     ],
     "desc": "Scalantec is a provider of automated B2B lead generation and go-to-market systems built on clients' CRM platforms. The company organizes the GTM World Tour, an event series for GTM professionals held in 2026 with stops in Europe and the United States and additional dates in Tokyo and Bangkok.",
-    "url": "https://www.scalantec.com/"
+    "url": "https://www.scalantec.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.scalantec.com/",
+    "source_review_scope": "Checked: B2B acquisition, CRM and sales automation. Additional details have not been fully verified."
   },
   {
     "id": "project-networks",
@@ -4619,7 +4718,10 @@
       "Deutschland"
     ],
     "desc": "project networks GmbH is an organizer of specialist congresses and strategy summits based in Berlin. Its events bring together decision-makers from companies and combine talks and workshops with time-boxed one-on-one meetings between participants and providers.",
-    "url": "https://www.project-networks.com/"
+    "url": "https://www.project-networks.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.project-networks.com/",
+    "source_review_scope": "Checked: events and networking for decision-makers. Additional details have not been fully verified."
   },
   {
     "id": "b2b-marketing-exchange",
@@ -4631,8 +4733,11 @@
       "Marketing",
       "Media"
     ],
-    "desc": "B2B Marketing Exchange (B2BMX) is a conference for B2B marketing organized by Advertising Week and held in Carlsbad, California. It combines talks, hands-on workshops and networking for marketing leaders; the next edition is scheduled for February 2027. Advertising Week has been part of the events company Emerald (EmeraldX) since 2022.",
-    "url": "https://b2bmarketing.exchange/"
+    "desc": "B2B Marketing Exchange (B2BMX) is a B2B marketing event. Its website describes the event as powered by Advertising Week and lists Carlsbad, California for 2027.",
+    "url": "https://b2bmarketing.exchange/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://b2bmarketing.exchange/",
+    "source_review_scope": "Checked: B2B marketing event and partnership with Advertising Week. Additional details have not been fully verified."
   },
   {
     "id": "possible-europe",
@@ -4645,7 +4750,10 @@
       "Europe"
     ],
     "desc": "POSSIBLE is a conference for marketing leaders whose main edition takes place in Miami and which belongs to Hyve Group. A European edition, POSSIBLE Europe, has been announced for Lisbon in October 2027.",
-    "url": "https://possibleevent.com/"
+    "url": "https://possibleevent.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://possibleevent.com/",
+    "source_review_scope": "Checked: marketing conference in Miami and link to European edition. Additional details have not been fully verified."
   },
   {
     "id": "pavilion",
@@ -4671,7 +4779,10 @@
       "Technology"
     ],
     "desc": "Curated.Media is a self-service platform for programmatic media curation. It allows users to assemble curated programmatic deals for display and native advertising and to bundle publisher inventory in a targeted way.",
-    "url": "https://www.curated.media/"
+    "url": "https://www.curated.media/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://curated.media/",
+    "source_review_scope": "Checked: self-service programmatic media curation. Additional details have not been fully verified."
   },
   {
     "id": "idr",
@@ -4684,7 +4795,10 @@
       "Business"
     ],
     "desc": "IDR (Insights Driven Research) is an international expert network that connects executives and research teams with industry experts. Its services include expert interviews, surveys, advisory boards and custom reports.",
-    "url": "https://idr.co/"
+    "url": "https://idr.co/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://idr.co/",
+    "source_review_scope": "Checked: expert network offering. Additional details have not been fully verified."
   },
   {
     "id": "omnicom-media-germany",
@@ -4697,7 +4811,10 @@
       "Deutschland"
     ],
     "desc": "Omnicom Media Group Germany is the German media agency group of Omnicom, with offices in Düsseldorf and Hamburg. It includes the media agencies OMD Germany, PHD Germany and Hearts & Science Germany, which handle media planning and buying for advertisers.",
-    "url": "https://omnicommedia.com/germany/"
+    "url": "https://omnicommedia.com/germany/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://omnicommedia.com/germany/",
+    "source_review_scope": "Checked: Omnicom Media Germany and Düsseldorf and Hamburg locations. Additional details have not been fully verified."
   },
   {
     "id": "vogel-communications-group",
@@ -4711,7 +4828,10 @@
       "DACH"
     ],
     "desc": "Vogel Communications Group is a B2B media and communications company based in Würzburg, Germany. The group comprises trade media, agency and marketing services as well as events, and employs more than 920 people worldwide.",
-    "url": "https://www.vogel.de/"
+    "url": "https://www.vogel.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.vogel.de/",
+    "source_review_scope": "Checked: B2B communications offering. Additional details have not been fully verified."
   },
   {
     "id": "data-demand",
@@ -4724,7 +4844,10 @@
       "Media"
     ],
     "desc": "Data Demand is an international provider of B2B lead generation and content syndication. The company operates editorial media properties covering technology, AI and marketing as well as research and advisory platforms, reaching decision-makers in various markets.",
-    "url": "https://www.datademand.com/"
+    "url": "https://www.datademand.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.datademand.com/",
+    "source_review_scope": "Checked: B2B lead generation and content syndication. Additional details have not been fully verified."
   },
   {
     "id": "nlighten",
@@ -4735,7 +4858,10 @@
       "Energy"
     ],
     "desc": "nLighten is an operator of edge data centers in Europe. Its platform comprises more than 30 edge data centers in seven European countries and provides colocation, connectivity and infrastructure for businesses, cloud providers and AI applications close to users and data sources.",
-    "url": "https://www.nlighten.com/"
+    "url": "https://www.nlighten.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.nlighten.com/en/",
+    "source_review_scope": "Checked: European edge data-center locations; exact site and country counts not verified. Additional details have not been fully verified."
   },
   {
     "id": "the-economist",
@@ -4866,7 +4992,10 @@
       "Politics"
     ],
     "desc": "Charges levied by network operators for transporting electricity and gas through their grids, which form part of the energy price paid by end customers. The Bundesnetzagentur regulates grid fees for electricity and gas networks; their level depends, among other things, on grid expansion, renewable feed-in and how network costs are allocated.",
-    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Netzentgelte/start.html"
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Netzentgelte/start.html",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Netzentgelte/artikel.html",
+    "source_review_scope": "Checked: network charges as part of electricity and gas prices. Additional details have not been fully verified."
   },
   {
     "id": "strompreis",
@@ -4877,7 +5006,10 @@
       "Deutschland"
     ],
     "desc": "Price that households and businesses pay for electrical energy. The retail electricity price consists of procurement and sales costs, grid fees, taxes, levies and surcharges. It depends on wholesale power prices, generation, network costs and political decisions, and is a central topic for consumers, utilities and sales partners.",
-    "url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/start.html"
+    "url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/start.html",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html",
+    "source_review_scope": "Checked: basic components of electricity and gas prices. Additional details have not been fully verified."
   },
   {
     "id": "gaspreis",
@@ -4888,7 +5020,10 @@
       "Deutschland"
     ],
     "desc": "Price that households and businesses pay for natural gas, for example for heating or industrial processes. The retail gas price includes procurement, grid fees, taxes and levies as well as CO2 pricing. It is influenced by wholesale prices, imports, storage levels and demand, and matters equally to utilities, Stadtwerke and consumers.",
-    "url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/start.html"
+    "url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/start.html",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/start.html",
+    "source_review_scope": "Checked: basic components of electricity and gas prices. Additional details have not been fully verified."
   },
   {
     "id": "eeg-erneuerbare-energien-gesetz",
@@ -4900,7 +5035,10 @@
       "Politics"
     ],
     "desc": "German law that steers the expansion of electricity from renewable sources such as wind, solar, biomass and hydropower. It regulates, among other things, feed-in tariffs, auctions and grid connection rules for installations, shaping business models of generators, utilities and project developers as well as the costs of the energy transition.",
-    "url": "https://www.gesetze-im-internet.de/eeg_2014/"
+    "url": "https://www.gesetze-im-internet.de/eeg_2014/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.gesetze-im-internet.de/eeg_2014/__1.html",
+    "source_review_scope": "Checked: statutory goal of renewable electricity supply. Additional details have not been fully verified."
   },
   {
     "id": "ppa-stromliefervertrag",
@@ -4911,8 +5049,11 @@
       "Deutschland",
       "Company"
     ],
-    "desc": "Long-term electricity supply contract between a power generator and a buyer, often for electricity from wind or solar plants. PPAs define volume, price and duration and allow companies to secure renewable electricity over the long term and to finance plants without state support.",
-    "url": "https://de.wikipedia.org/wiki/Power_Purchase_Agreement"
+    "desc": "A power purchase agreement (PPA) is an electricity supply contract between a producer and an offtaker. Duration, price, delivery profile and allocation of risk are agreed contractually; terms can be short or long depending on the project.",
+    "url": "https://de.wikipedia.org/wiki/Power_Purchase_Agreement",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/E/endbericht-teilvorhaben-besar-ev-ppa.pdf",
+    "source_review_scope": "Checked: basic PPA concept and variable contract terms. Additional details have not been fully verified."
   },
   {
     "id": "deutsche-telekom",
@@ -5168,7 +5309,10 @@
       "Company"
     ],
     "desc": "Professional association of self-employed insurance intermediaries in Germany, based in Bonn. The BVK represents insurance agents and brokers, advocates for their professional conditions and comments on regulation, remuneration and digitalisation in insurance distribution.",
-    "url": "https://www.bvk.de/"
+    "url": "https://www.bvk.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://frankfurt-main.bvk.de/ueber-den-bvk/",
+    "source_review_scope": "Checked: representation of independent insurance intermediaries. Additional details have not been fully verified."
   },
   {
     "id": "afw-bundesverband",
@@ -5181,7 +5325,10 @@
       "Company"
     ],
     "desc": "Professional association of independent financial and insurance intermediaries in Germany, based in Berlin. The AfW mainly represents insurance brokers and financial investment intermediaries and comments on regulation, intermediary law, commissions and professional training.",
-    "url": "https://afw-verband.de/"
+    "url": "https://afw-verband.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://afw-verband.de/ueber-uns/",
+    "source_review_scope": "Checked: representation of independent insurance and financial intermediaries. Additional details have not been fully verified."
   },
   {
     "id": "idd-versicherungsvertrieb",
@@ -5254,7 +5401,10 @@
       "Mobility"
     ],
     "desc": "Insurance for motor vehicles, consisting of compulsory motor third-party liability insurance and optional partial or fully comprehensive cover. In Germany many vehicle owners switch tariffs at the turn of the year; premiums depend, among other things, on claims history, vehicle type class, regional class and no-claims discount. Motor insurance is a highly competitive market for insurers, comparison portals and intermediaries.",
-    "url": "https://www.gdv.de/gdv"
+    "url": "https://www.gdv.de/gdv",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.gdv.de/gdv/themen/mobilitaet/so-setzt-sich-der-versicherungsbeitrag-fuer-einen-pkw-zusammen-11804",
+    "source_review_scope": "Checked: distinction between motor liability and comprehensive coverage. Additional details have not been fully verified."
   },
   {
     "id": "comcast",
