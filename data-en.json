@@ -5379,7 +5379,8 @@
       "marc-benioff": "Co-founder and CEO",
       "salesforce-ventures": "Company's venture arm",
       "you-com": "You.com named Salesforce Ventures as an investor in 2024"
-    }
+    },
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "marc-benioff",
@@ -5419,7 +5420,8 @@
       "terraformation": "Earlier climate investment reported by Salesforce in 2021",
       "benioff-spacex": "Reported SpaceX investment in 2021",
       "salesforce-ventures": "Salesforce's venture arm"
-    }
+    },
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "parker-harris",
@@ -5431,7 +5433,8 @@
       "Salesforce"
     ],
     "desc": "Salesforce co-founder and advisor to the CEO.",
-    "url": "https://www.salesforce.com/company/leadership/"
+    "url": "https://www.salesforce.com/company/leadership/",
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "miguel-milano",
@@ -5443,7 +5446,8 @@
       "Salesforce"
     ],
     "desc": "President and Chief Operating Officer (COO) of Salesforce, responsible for its customer-facing growth functions.",
-    "url": "https://www.salesforce.com/company/leadership/"
+    "url": "https://www.salesforce.com/company/leadership/",
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "robin-washington",
@@ -5455,7 +5459,8 @@
       "Salesforce"
     ],
     "desc": "President and Chief Operating and Financial Officer of Salesforce and a member of its board of directors.",
-    "url": "https://www.salesforce.com/company/leadership/"
+    "url": "https://www.salesforce.com/company/leadership/",
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "alexa-vignone",
@@ -5467,7 +5472,8 @@
       "Salesforce"
     ],
     "desc": "President and Chief Revenue Officer (CRO) of Salesforce, responsible for global sales and the partner ecosystem.",
-    "url": "https://www.salesforce.com/company/leadership/"
+    "url": "https://www.salesforce.com/company/leadership/",
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "erin-oles",
@@ -5479,7 +5485,8 @@
       "Salesforce"
     ],
     "desc": "President and Chief Marketing Officer (CMO) of Salesforce.",
-    "url": "https://www.salesforce.com/company/leadership/"
+    "url": "https://www.salesforce.com/company/leadership/",
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "joe-inzerillo",
@@ -5491,7 +5498,8 @@
       "Salesforce"
     ],
     "desc": "President, Enterprise and AI Technology at Salesforce, overseeing a portfolio that includes Slack and digital enterprise technology.",
-    "url": "https://www.salesforce.com/company/leadership/"
+    "url": "https://www.salesforce.com/company/leadership/",
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "kendall-collins",
@@ -5503,7 +5511,8 @@
       "Salesforce"
     ],
     "desc": "CEO of Salesforce Government Cloud, overseeing its business and product portfolio for governments.",
-    "url": "https://www.salesforce.com/company/leadership/"
+    "url": "https://www.salesforce.com/company/leadership/",
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "nathalie-scardino",
@@ -5515,7 +5524,8 @@
       "Salesforce"
     ],
     "desc": "Chief People Officer of Salesforce, leading its Global Employee Success organization.",
-    "url": "https://www.salesforce.com/company/leadership/"
+    "url": "https://www.salesforce.com/company/leadership/",
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "patrick-stokes",
@@ -5527,7 +5537,8 @@
       "Salesforce"
     ],
     "desc": "President, Applications and Marketing at Salesforce.",
-    "url": "https://www.salesforce.com/company/leadership/"
+    "url": "https://www.salesforce.com/company/leadership/",
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "rohan-kumar",
@@ -5539,7 +5550,8 @@
       "Salesforce"
     ],
     "desc": "President and Chief Platform and Engineering Officer at Salesforce, leading engineering and the Salesforce Platform.",
-    "url": "https://www.salesforce.com/company/leadership/"
+    "url": "https://www.salesforce.com/company/leadership/",
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "sabastian-niles",
@@ -5551,7 +5563,8 @@
       "Salesforce"
     ],
     "desc": "President and Chief Legal Officer of Salesforce, overseeing legal and corporate affairs.",
-    "url": "https://www.salesforce.com/company/leadership/"
+    "url": "https://www.salesforce.com/company/leadership/",
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "time-magazine",
@@ -5568,7 +5581,8 @@
     "related": [
       "marc-benioff",
       "time-ventures"
-    ]
+    ],
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "time-ventures",
@@ -5591,7 +5605,8 @@
       "ncx",
       "terraformation",
       "benioff-spacex"
-    ]
+    ],
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "planet-labs",
@@ -5609,7 +5624,8 @@
       "time-ventures",
       "marc-benioff",
       "spacex"
-    ]
+    ],
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "you-com",
@@ -5628,7 +5644,8 @@
       "salesforce-ventures",
       "marc-benioff",
       "salesforce"
-    ]
+    ],
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "loam-bio",
@@ -5646,7 +5663,8 @@
       "time-ventures",
       "marc-benioff",
       "ncx"
-    ]
+    ],
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "ncx",
@@ -5665,7 +5683,8 @@
       "marc-benioff",
       "terraformation",
       "loam-bio"
-    ]
+    ],
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "terraformation",
@@ -5683,7 +5702,8 @@
       "time-ventures",
       "marc-benioff",
       "ncx"
-    ]
+    ],
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "benioff-spacex",
@@ -5702,7 +5722,8 @@
       "elon-musk",
       "time-ventures",
       "spacex"
-    ]
+    ],
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "salesforce-ventures",
@@ -5723,7 +5744,8 @@
       "you-com",
       "marc-benioff",
       "time-ventures"
-    ]
+    ],
+    "source_checked_at": "2026-12-29"
   },
   {
     "id": "benioff-musk-x",
@@ -5744,6 +5766,7 @@
       "elon-musk": "Account named in the statement",
       "benioff-spacex": "Another documented connection",
       "spacex": "Spaceflight company founded by Elon Musk"
-    }
+    },
+    "source_checked_at": "2026-12-29"
   }
 ]

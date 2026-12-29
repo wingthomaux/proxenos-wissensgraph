@@ -1,0 +1,16 @@
+name: Proxenos X quality
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate data, generated pages, sitemap and campaign links
+        run: python3 scripts/check_quality.py
+      - name: Test browser search behavior
+        run: node scripts/test_search.cjs

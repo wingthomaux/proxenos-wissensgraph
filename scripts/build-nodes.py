@@ -231,7 +231,7 @@ def page_shell(lang, cfg, title, description, canonical, alt_de, alt_en, body, j
   <p>{cfg['footer']} · <a href="{cfg['prefix']}">{e(cfg['all_nodes'])}</a> · <a href="{cfg['stack']}">{cfg['stack_label']}</a></p>
   <nav class="legal-links">{legal}
   </nav>
-  {advisor_registration(lang, 'knotenverzeichnis' if canonical.rstrip('/').endswith('/k') else 'knoten')}
+  {advisor_registration(lang, 'archiv' if canonical.rstrip('/').endswith('/archiv') else ('knotenverzeichnis' if canonical.rstrip('/').endswith('/k') else 'knoten'))}
 </footer>
 </body>
 </html>
@@ -272,6 +272,15 @@ def node_page(lang, cfg, node, nodes, freq, has_other):
         src_links.append(f'<a href="{e(node["url"])}" target="_blank" rel="noopener">{cfg["source"]}</a>')
     if node.get("x"):
         src_links.append(f'<a href="{e(node["x"])}" target="_blank" rel="noopener">{cfg["xpost"]}</a>')
+    checked = node.get("source_checked_at")
+    if checked:
+        checked_date = datetime.date.fromisoformat(checked)
+        stamp = checked_date.strftime("%d.%m.%Y") if lang == "de" else checked_date.strftime("%b %d, %Y")
+        status_text = ("Quelle geprüft am " if lang == "de" else "Source checked on ") + stamp
+    elif src:
+        status_text = "Prüfdatum der Quelle nicht dokumentiert" if lang == "de" else "Source review date not recorded"
+    else:
+        status_text = "Keine Quelle hinterlegt" if lang == "de" else "No source recorded"
 
     rel = related(node, nodes, freq)
     if rel:
@@ -291,6 +300,7 @@ def node_page(lang, cfg, node, nodes, freq, has_other):
 <div>{chips(node, cfg)}</div>
 <p class="lead">{e(desc)}</p>
 <p class="links">{' '.join(src_links)}</p>
+<p class="source-status">{e(status_text)}</p>
 </article>
 <section>
 <h2>{e(cfg['connections'])}</h2>
@@ -300,8 +310,10 @@ def node_page(lang, cfg, node, nodes, freq, has_other):
 
     etype = entity_type(node, cfg)
     entity = {"@type": etype, "@id": url + "#entity", "name": title, "description": desc, "url": url}
-    if src:
-        entity["sameAs"] = src
+    # A citation can be an article about the entity; it is not automatically
+    # an equivalent identity URL. Add sameAs only when explicitly verified.
+    if node.get("same_as"):
+        entity["sameAs"] = node["same_as"]
     if etype == "DefinedTerm":
         entity["inDefinedTermSet"] = BASE + cfg["prefix"]
     webpage = {
@@ -421,6 +433,8 @@ def sitemap(de, en, lastmod):
     out.append(entry(BASE + "/en/stack", BASE + "/stack", BASE + "/en/stack", "monthly", "0.6"))
     out.append(entry(BASE + "/k", BASE + "/k", BASE + "/en/k", "daily", "0.9"))
     out.append(entry(BASE + "/en/k", BASE + "/k", BASE + "/en/k", "daily", "0.9"))
+    out.append(entry(BASE + "/archiv", BASE + "/archiv", BASE + "/en/archiv", "weekly", "0.6"))
+    out.append(entry(BASE + "/en/archiv", BASE + "/archiv", BASE + "/en/archiv", "weekly", "0.6"))
     for n in de:
         d = f"{BASE}/k/{n['id']}"
         o = f"{BASE}/en/k/{n['id']}" if n["id"] in en_ids else BASE + "/en/k"
@@ -593,12 +607,16 @@ def main():
         print(f"{lang}: {len(nodes)} node pages + overview in {cfg['dir']}/")
     changed += write("sitemap.xml", sitemap(data["de"], data["en"], args.lastmod))
     changed += update_news_boxes(data)
+    archive = os.path.join(ROOT, "scripts", "build_archive.py")
+    if os.path.exists(archive):
+        import subprocess
+        subprocess.run([sys.executable, archive], check=True)
     # Branchenzeitungen: Einträge vorhandener Zeitungsseiten wieder anhängen (ab Start 1.1.2027)
     zr = os.path.join(ROOT, "scripts", "zeitung", "render.py")
     if os.path.exists(zr):
         import subprocess
         subprocess.run([sys.executable, zr, "--sitemap-only"], check=False)
-    print(f"sitemap.xml: {6 + len(data['de']) + len(data['en'])} URLs, lastmod {args.lastmod}")
+    print(f"sitemap.xml: {8 + len(data['de']) + len(data['en'])} URLs, lastmod {args.lastmod}")
     print(f"{changed} files written")
 
 
