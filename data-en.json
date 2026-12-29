@@ -1364,7 +1364,10 @@
       "YearSelection",
       "Science",
       "KI"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.nature.com/articles/d41586-026-03978-0.pdf",
+    "source_review_scope": "Checked: role and Nature’s 10 2026 selection; text obtained from search index. Additional details have not been fully verified."
   },
   {
     "id": "samantha-burgess",
@@ -1377,7 +1380,10 @@
       "YearSelection",
       "Climate",
       "Science"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.nature.com/articles/d41586-026-03978-0.pdf",
+    "source_review_scope": "Checked: role and Nature’s 10 2026 selection; text obtained from search index. Additional details have not been fully verified."
   },
   {
     "id": "antonio-guterres",
@@ -1390,7 +1396,10 @@
       "YearSelection",
       "Politics",
       "Climate"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.un.org/sg/en",
+    "source_review_scope": "Checked: UN secretary-general role in December 2026. Additional details have not been fully verified."
   },
   {
     "id": "laurence-tubiana",
@@ -1403,7 +1412,10 @@
       "YearSelection",
       "Climate",
       "Politics"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://europeanclimate.org/news/jochen-flasbarth-appointed-as-next-ceo-of-the-european-climate-foundation/",
+    "source_review_scope": "Checked: ECF leadership and announced transition in 2027. Additional details have not been fully verified."
   },
   {
     "id": "tim-latimer",
@@ -1416,12 +1428,15 @@
       "YearSelection",
       "Energy",
       "Innovation"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://ir.fervoenergy.com/corporate-governance/management-team",
+    "source_review_scope": "Checked: CEO role at Fervo Energy. Additional details have not been fully verified."
   },
   {
     "id": "juliet-rothenberg",
     "title": "Juliet Rothenberg",
-    "desc": "Entrepreneur in renewable energy and innovation. Part of the 2026 Year Selection.",
+    "desc": "According to her ITU profile, Juliet Rothenberg leads product management for Google’s climate, Earth and crisis resilience AI initiatives. She previously worked at DeepMind on applications including renewable energy.",
     "url": "https://frauen.interaktivierung.net/jahresauswahl-2026/2026-12-26/",
     "tags": [
       "Person",
@@ -1429,7 +1444,10 @@
       "YearSelection",
       "Energy",
       "Innovation"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://aiforgood.itu.int/speaker/juliet-rothenberg/",
+    "source_review_scope": "Checked: Google role and earlier work on energy applications according to ITU profile. Additional details have not been fully verified."
   },
   {
     "id": "michael-osterholm",
@@ -1442,7 +1460,10 @@
       "YearSelection",
       "Health",
       "Science"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.nature.com/articles/d41586-026-03978-0.pdf",
+    "source_review_scope": "Checked: role and Nature’s 10 2026 selection; text obtained from search index. Additional details have not been fully verified."
   },
   {
     "id": "marie-roseline-belizaire",
@@ -1455,12 +1476,15 @@
       "YearSelection",
       "Health",
       "Science"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.who.int/news-room/events/detail/2026/06/09/default-calendar/who-health-emergencies-epi-win-webinar-ebola-bundibugyo-virus-disease-what-we-know",
+    "source_review_scope": "Checked: WHO role in a 2026 Ebola briefing. Additional details have not been fully verified."
   },
   {
     "id": "santiago-gowland",
     "title": "Santiago Gowland",
-    "desc": "CEO of The Nature Conservancy. Focus on biodiversity and nature-based solutions. 2026 Year Selection.",
+    "desc": "Santiago Gowland has been CEO of the Rainforest Alliance since 2021. Previously, he held a leadership role at The Nature Conservancy. Part of the 2026 Year Selection.",
     "url": "https://maenner.interaktivierung.net/jahresauswahl-2026/2026-12-28/",
     "tags": [
       "Person",
@@ -1468,7 +1492,10 @@
       "YearSelection",
       "Nature",
       "Biodiversity"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.rainforest-alliance.org/press-releases/ceo-santiago-gowland-among-time-worlds-100-most-influential-climate-leaders/",
+    "source_review_scope": "Checked: CEO role at Rainforest Alliance in November 2026. Additional details have not been fully verified."
   },
   {
     "id": "kirsten-schuijt",
@@ -1481,7 +1508,10 @@
       "YearSelection",
       "Nature",
       "Biodiversity"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.worldwildlife.org/news/stories/new-project-protects-fijis-great-sea-reef/",
+    "source_review_scope": "Checked: WWF International director general according to WWF in 2026. Additional details have not been fully verified."
   },
   {
     "id": "interaktivierung-welt",
@@ -2197,7 +2227,10 @@
       "Data",
       "Tools",
       "Premium Media"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://professional.bloomberg.com/products/bloomberg-terminal/news/",
+    "source_review_scope": "Checked: Bloomberg Terminal news and data capabilities. Additional details have not been fully verified."
   },
   {
     "id": "capital-magazin",
@@ -2239,7 +2272,10 @@
       "DACH",
       "B2B",
       "Premium Media"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://handelsblattgroup.com/unternehmen/",
+    "source_review_scope": "Checked: role according to Handelsblatt Media Group. Additional details have not been fully verified."
   },
   {
     "id": "horst-von-buttlar",
@@ -2253,7 +2289,10 @@
       "DACH",
       "B2B",
       "Premium Media"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://handelsblattgroup.com/unternehmen/",
+    "source_review_scope": "Checked: role according to Handelsblatt Media Group. Additional details have not been fully verified."
   },
   {
     "id": "lae-medien",
@@ -2267,7 +2306,10 @@
       "Business",
       "LAE",
       "Premium Media"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.lae.de/gehen-sie-in-fuehrung/",
+    "source_review_scope": "Checked: subject of LAE 2026; no blanket above-average performance of every title verified. Additional details have not been fully verified."
   },
   {
     "id": "spiegel",
@@ -2297,7 +2339,10 @@
       "DACH",
       "Business",
       "LAE"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.lae.de/ueber-die-lae/mitglieder/",
+    "source_review_scope": "Checked: title listed by LAE; no broad reach comparisons verified. Additional details have not been fully verified."
   },
   {
     "id": "sueddeutsche-zeitung",
@@ -2360,7 +2405,10 @@
       "Business",
       "LAE",
       "Technology"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.lae.de/ueber-die-lae/mitglieder/",
+    "source_review_scope": "Checked: title listed by LAE; no broad reach comparisons verified. Additional details have not been fully verified."
   },
   {
     "id": "ct-heise",
@@ -2459,7 +2507,10 @@
       "Technology",
       "Decision-Makers",
       "Premium Media"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.ziffdavis.com/brands/technology/zdnet",
+    "source_review_scope": "Checked: technology publication in Ziff Davis portfolio. Additional details have not been fully verified."
   },
   {
     "id": "bloomberg",
@@ -2475,7 +2526,10 @@
       "Decision-Makers",
       "Premium Media",
       "Global"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://professional.bloomberg.com/products/bloomberg-terminal/news/",
+    "source_review_scope": "Checked: Bloomberg Terminal news and data capabilities. Additional details have not been fully verified."
   },
   {
     "id": "fox-business",
@@ -2491,7 +2545,10 @@
       "Premium Media",
       "Global",
       "USA"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.foxcorporation.com/businesses/fox-news/",
+    "source_review_scope": "Checked: FOX Business Network affiliation with FOX News Media. Additional details have not been fully verified."
   },
   {
     "id": "impulse-magazin",
@@ -2506,7 +2563,10 @@
       "SMEs",
       "Decision-Makers",
       "Premium Media"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://shop.impulse.de/ueber-uns",
+    "source_review_scope": "Checked: entrepreneurial magazine and digital offerings. Additional details have not been fully verified."
   },
   {
     "id": "mandelbrot-fraktale-finanzen",
@@ -2583,7 +2643,10 @@
       "USA"
     ],
     "desc": "American business news channel and financial news website (CNBC.com), now part of Versant Media Group. It broadcasts live coverage of companies and financial markets; several topic nodes on premium business media link to CNBC, and the planned German-language platform is covered as CNBC DACH.",
-    "url": "https://www.cnbc.com/"
+    "url": "https://www.cnbc.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.versantmedia.com/about",
+    "source_review_scope": "Checked: CNBC as a Versant Media Group brand. Additional details have not been fully verified."
   },
   {
     "id": "daniel-kahneman",
@@ -2623,7 +2686,10 @@
       "Decision-Makers"
     ],
     "desc": "Peter F. Drucker (1909–2005) was an Austrian-American management thinker regarded as a pioneer of modern management theory. He helped popularize management by objectives and the idea of management as a serious discipline, and stands alongside practice-oriented leadership approaches such as the Toyota Principle.",
-    "url": "https://en.wikipedia.org/wiki/Peter_Drucker"
+    "url": "https://en.wikipedia.org/wiki/Peter_Drucker",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://drucker.institute/about-peter-drucker/",
+    "source_review_scope": "Checked: management thought and biographical dates. Additional details have not been fully verified."
   },
   {
     "id": "systemdenken-peter-senge",
@@ -2636,7 +2702,10 @@
       "Decision-Makers"
     ],
     "desc": "Peter M. Senge, a systems scientist at the MIT Sloan School of Management, describes the learning organization in “The Fifth Discipline” (1990). Systems thinking is the discipline that looks at feedback loops and interconnections rather than single events, and connects to nodes on complex systems such as “Gödel, Escher, Bach”.",
-    "url": "https://en.wikipedia.org/wiki/Peter_Senge"
+    "url": "https://en.wikipedia.org/wiki/Peter_Senge",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://mitsloan.mit.edu/faculty/directory/peter-m-senge",
+    "source_review_scope": "Checked: MIT role and The Fifth Discipline. Additional details have not been fully verified."
   },
   {
     "id": "bending-spoons",
@@ -3561,7 +3630,10 @@
       "Business"
     ],
     "desc": "International media and technology company headquartered in Berlin, founded in 1946 by Axel Springer in Hamburg. Its portfolio includes BILD and WELT as well as digital offerings; the majority stake in idealo has belonged to Axel Springer since 2006. Die Welt is one of the national newspapers with reach among decision-makers.",
-    "url": "https://www.axelspringer.com/de/"
+    "url": "https://www.axelspringer.com/de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.axelspringer.com/de/unternehmen",
+    "source_review_scope": "Checked: media business and Berlin headquarters according to company. Additional details have not been fully verified."
   },
   {
     "id": "statista",
@@ -3573,7 +3645,10 @@
       "B2B"
     ],
     "desc": "German online statistics platform headquartered in Hamburg. Statista provides access to data from market and opinion research institutes as well as from business and official statistics, and additionally offers data it collects itself. With Statista+, the company offers market research, data science services and consulting.",
-    "url": "https://de.statista.com/"
+    "url": "https://de.statista.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://de.statista.com/business/about-us-de/",
+    "source_review_scope": "Checked: data and statistics platform according to company. Additional details have not been fully verified."
   },
   {
     "id": "ranger",
@@ -3892,7 +3967,10 @@
       "benioff-spacex",
       "marc-benioff",
       "planet-labs"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026040610/spacexfwp.htm",
+    "source_review_scope": "Checked: company and executive roles according to 2026 SEC filing. Additional details have not been fully verified."
   },
   {
     "id": "google",
@@ -4201,7 +4279,10 @@
       "Business"
     ],
     "desc": "Chief Operating Officer (COO) and Chief Marketing Officer (CMO) of GitHub. Since CEO Thomas Dohmke left at the end of 2025, GitHub's leadership page lists no CEO.",
-    "url": "https://github.com/about/leadership"
+    "url": "https://github.com/about/leadership",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://github.com/about/leadership",
+    "source_review_scope": "Checked: role according to GitHub leadership page. Additional details have not been fully verified."
   },
   {
     "id": "vladimir-fedorov",
@@ -4212,7 +4293,10 @@
       "Business"
     ],
     "desc": "Chief Technology Officer (CTO) of GitHub.",
-    "url": "https://github.com/about/leadership"
+    "url": "https://github.com/about/leadership",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://github.com/about/leadership",
+    "source_review_scope": "Checked: role according to GitHub leadership page. Additional details have not been fully verified."
   },
   {
     "id": "richard-paik",
@@ -4223,7 +4307,10 @@
       "Business"
     ],
     "desc": "Chief Financial Officer (CFO) of GitHub.",
-    "url": "https://github.com/about/leadership"
+    "url": "https://github.com/about/leadership",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://github.com/about/leadership",
+    "source_review_scope": "Checked: role according to GitHub leadership page. Additional details have not been fully verified."
   },
   {
     "id": "satya-nadella",
@@ -4370,7 +4457,10 @@
       "marc-benioff": "X connection per Benioff's statement",
       "benioff-musk-x": "Public statement on the X connection",
       "spacex": "Founder and CEO"
-    }
+    },
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026040610/spacexfwp.htm",
+    "source_review_scope": "Checked: company and executive roles according to 2026 SEC filing. Additional details have not been fully verified."
   },
   {
     "id": "gwynne-shotwell",
@@ -4381,7 +4471,10 @@
       "Business"
     ],
     "desc": "President and Chief Operating Officer (COO) of SpaceX since 2008 and a member of its board of directors.",
-    "url": "https://www.spacex.com/"
+    "url": "https://www.spacex.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026040610/spacexfwp.htm",
+    "source_review_scope": "Checked: company and executive roles according to 2026 SEC filing. Additional details have not been fully verified."
   },
   {
     "id": "bret-johnsen",
@@ -4392,7 +4485,10 @@
       "Business"
     ],
     "desc": "Chief Financial Officer (CFO) of SpaceX since 2011.",
-    "url": "https://www.spacex.com/"
+    "url": "https://www.spacex.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026040610/spacexfwp.htm",
+    "source_review_scope": "Checked: company and executive roles according to 2026 SEC filing. Additional details have not been fully verified."
   },
   {
     "id": "sundar-pichai",
@@ -4403,7 +4499,10 @@
       "Business"
     ],
     "desc": "CEO of Google and of its parent company Alphabet.",
-    "url": "https://about.google/"
+    "url": "https://about.google/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://blog.google/authors/sundar-pichai/",
+    "source_review_scope": "Checked: CEO role at Google and Alphabet. Additional details have not been fully verified."
   },
   {
     "id": "anat-ashkenazi",
@@ -4498,7 +4597,10 @@
       "Business"
     ],
     "desc": "President and Vice Chairman of Meta Platforms since January 2026. Previously she worked at Goldman Sachs and BDT & MSD Partners, among others.",
-    "url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+    "url": "https://en.wikipedia.org/wiki/Meta_Platforms",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026002429/meta-20260112.htm",
+    "source_review_scope": "Checked: appointment and earlier roles according to January 2026 SEC filing. Additional details have not been fully verified."
   },
   {
     "id": "wade-foster",
@@ -4705,7 +4807,10 @@
       "Business"
     ],
     "desc": "Founder and CEO of n8n, the workflow automation platform of n8n GmbH in Berlin, where he is managing director.",
-    "url": "https://n8n.io/impressum/"
+    "url": "https://n8n.io/impressum/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://n8n.io/press/",
+    "source_review_scope": "Checked: founder of n8n and company headquarters. Additional details have not been fully verified."
   },
   {
     "id": "george-deglin",
@@ -4716,7 +4821,10 @@
       "Business"
     ],
     "desc": "Founder and CEO of OneSignal.",
-    "url": "https://onesignal.com/about"
+    "url": "https://onesignal.com/about",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://onesignal.com/about",
+    "source_review_scope": "Checked: role according to OneSignal leadership page. Additional details have not been fully verified."
   },
   {
     "id": "jonathan-tillotson",
@@ -4727,7 +4835,10 @@
       "Business"
     ],
     "desc": "Chief Financial Officer (CFO) of OneSignal.",
-    "url": "https://onesignal.com/about"
+    "url": "https://onesignal.com/about",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://onesignal.com/about",
+    "source_review_scope": "Checked: role according to OneSignal leadership page. Additional details have not been fully verified."
   },
   {
     "id": "jacqueline-althaller",
@@ -5008,7 +5119,10 @@
       "Global"
     ],
     "desc": "British weekly publication covering global economics, international politics, finance and technology (founded in London in 1843). A worldwide reference publication for executives, investors and policy decision-makers.",
-    "url": "https://www.economist.com/"
+    "url": "https://www.economist.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.economistgroup.com/about-us",
+    "source_review_scope": "Checked: 1843 founding and fields of activity. Additional details have not been fully verified."
   },
   {
     "id": "financial-times",
@@ -5023,7 +5137,10 @@
       "Global"
     ],
     "desc": "International business and financial newspaper headquartered in London (founded 1888, part of Nikkei). A leading global source for capital markets, corporate strategy, geopolitics and B2B decision-makers.",
-    "url": "https://www.ft.com/"
+    "url": "https://www.ft.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://indexes.nikkei.co.jp/nkave/archives/news/20171030E_1.pdf",
+    "source_review_scope": "Checked: membership in Nikkei group since 2015. Additional details have not been fully verified."
   },
   {
     "id": "wall-street-journal",
@@ -5039,7 +5156,10 @@
       "USA"
     ],
     "desc": "US business and financial daily newspaper based in New York (Dow Jones & Company / News Corp, founded 1889). Core reference medium for Wall Street, corporate leadership, technology and global markets.",
-    "url": "https://www.wsj.com/"
+    "url": "https://www.wsj.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://newscorp.com/2020/05/04/news-corp-appoints-almar-latour-as-ceo-of-dow-jones-publisher-of-the-wall-street-journal/",
+    "source_review_scope": "Checked: publication by Dow Jones within News Corp. Additional details have not been fully verified."
   },
   {
     "id": "forbes",
@@ -5055,7 +5175,10 @@
       "USA"
     ],
     "desc": "US business magazine and digital media brand (founded 1917), known for coverage of entrepreneurship, finance, technology, leadership and international business rankings.",
-    "url": "https://www.forbes.com/"
+    "url": "https://www.forbes.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://tollbit.forbes.com/sites/forbesstaff/article/forbes-editorial-values-and-standards/",
+    "source_review_scope": "Checked: magazine founding in 1917 and topics. Additional details have not been fully verified."
   },
   {
     "id": "harvard-business-review",
@@ -5120,8 +5243,11 @@
       "Science",
       "Decision-Makers"
     ],
-    "desc": "William Edwards Deming (1900–1993) was an American statistician and pioneer of modern quality management. His PDCA cycle (Plan-Do-Check-Act) and System of Profound Knowledge shaped post-war industrial quality in Japan and data-driven process management worldwide.",
-    "url": "https://en.wikipedia.org/wiki/W._Edwards_Deming"
+    "desc": "William Edwards Deming (1900–1993) was an American statistician and quality management pioneer. The Deming Institute describes the PDSA cycle (Plan–Do–Study–Act) as a learning and improvement model originating with Walter Shewhart and distinguishes it from PDCA.",
+    "url": "https://en.wikipedia.org/wiki/W._Edwards_Deming",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://deming.org/explore/pdsa/",
+    "source_review_scope": "Checked: distinction between PDSA and PDCA according to Deming Institute. Additional details have not been fully verified."
   },
   {
     "id": "netzentgelte",
@@ -5222,7 +5348,10 @@
       "Deutschland"
     ],
     "desc": "German telecommunications provider headquartered in Düsseldorf and part of the British Vodafone Group. Vodafone Germany operates mobile and cable networks and offers mobile, internet, fixed-line and TV tariffs for private and business customers; its cable business includes the former Unitymedia network.",
-    "url": "https://www.vodafone.de/"
+    "url": "https://www.vodafone.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://unternehmen.vodafone.de/",
+    "source_review_scope": "Checked: business and headquarters in Düsseldorf. Additional details have not been fully verified."
   },
   {
     "id": "telefonica-deutschland",
@@ -5387,7 +5516,10 @@
       "Global"
     ],
     "desc": "International insurance and financial services group headquartered in Munich, founded in 1890. Allianz offers property, casualty, life and health insurance as well as asset management and operates in many countries. In Germany it is one of the largest insurers and distributes through agents, brokers and other partners.",
-    "url": "https://www.allianz.com/"
+    "url": "https://www.allianz.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.allianz.com/en/investor_relations/shareholders/faq.html",
+    "source_review_scope": "Checked: founding in 1890 and Munich headquarters. Additional details have not been fully verified."
   },
   {
     "id": "munich-re",
@@ -5401,7 +5533,10 @@
       "Global"
     ],
     "desc": "Reinsurance company headquartered in Munich, founded in 1880 and one of the largest in the world. Munich Re insures primary insurers against major losses and risks and, through its primary insurance subsidiary ERGO, also serves private and corporate customers. The company publishes analyses of natural disasters and climate risks.",
-    "url": "https://www.munichre.com/de.html"
+    "url": "https://www.munichre.com/de.html",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.munichre.com/en/company/about-munich-re/group-history/the-early-years-on-the-way-to-the-top-of-the-world-1880-1914.en.html",
+    "source_review_scope": "Checked: founding as a reinsurer in Munich in 1880. Additional details have not been fully verified."
   },
   {
     "id": "axa-deutschland",
@@ -5413,7 +5548,10 @@
       "Deutschland"
     ],
     "desc": "German insurer headquartered in Cologne and part of the French AXA group. AXA Germany offers property, casualty, life and health insurance as well as retirement provision for private and corporate customers, distributed through tied agents, brokers and other channels.",
-    "url": "https://www.axa.de/"
+    "url": "https://www.axa.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.axa.de/wir-ueber-uns",
+    "source_review_scope": "Checked: AXA Group affiliation and business lines according to company. Additional details have not been fully verified."
   },
   {
     "id": "huk-coburg",
@@ -5425,7 +5563,10 @@
       "Deutschland"
     ],
     "desc": "Insurance group headquartered in Coburg, which grew out of a mutual aid organisation for civil servants. HUK-Coburg is known above all as a motor insurer and also offers property, liability, legal expenses, life and health insurance; it distributes mainly directly and through its own offices.",
-    "url": "https://www.huk.de/"
+    "url": "https://www.huk.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.huk.de/ueber-uns/unternehmen/historie-fakten.html",
+    "source_review_scope": "Checked: origins and motor insurance business. Additional details have not been fully verified."
   },
   {
     "id": "debeka",
@@ -5438,7 +5579,10 @@
       "Health"
     ],
     "desc": "Mutual insurance group headquartered in Koblenz, originally founded as a mutual aid organisation for civil servants. Debeka is one of the largest private health insurers in Germany and also offers life, property and accident insurance as well as building savings; distribution is mainly through its own field staff.",
-    "url": "https://www.debeka.de/"
+    "url": "https://www.debeka.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.debeka.de/",
+    "source_review_scope": "Checked: origin as a health benefit fund and Koblenz headquarters. Additional details have not been fully verified."
   },
   {
     "id": "bvk-vermittlerverband",
@@ -6101,7 +6245,10 @@
       "Premium Media"
     ],
     "desc": "Editor-in-chief of Handelsblatt and a leading voice in German-language business journalism. Shapes the digital transformation of economic reporting on companies, technology, capital markets, and industrial policy.",
-    "url": "https://www.handelsblatt.com/"
+    "url": "https://www.handelsblatt.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://handelsblattgroup.com/unternehmen/",
+    "source_review_scope": "Checked: role according to Handelsblatt Media Group. Additional details have not been fully verified."
   },
   {
     "id": "giovanni-di-lorenzo",
@@ -6115,7 +6262,10 @@
       "Decision-Makers"
     ],
     "desc": "Long-standing editor-in-chief of the weekly newspaper Die Zeit and prominent figure in German quality journalism. Known for societal, political, and economic analysis with strong reach among DACH decision-makers.",
-    "url": "https://www.zeit.de/"
+    "url": "https://www.zeit.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.zeit-verlagsgruppe.de/impressum/",
+    "source_review_scope": "Checked: editor-in-chief role jointly with Jochen Wegner. Additional details have not been fully verified."
   },
   {
     "id": "salesforce",
