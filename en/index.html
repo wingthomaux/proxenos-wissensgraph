@@ -212,10 +212,10 @@ function render(){
       });
       const order = ["Men","Women","Other"];
       return `<details class="group"><summary>${escape(g.title)} · ${list.length}</summary>${order.filter(k=>buckets[k]).map(k=>`
-        <div class="subgroup"><h3>${k}</h3><div class="group-grid">${buckets[k].map(card).join('')}</div></div>
+        <div class="subgroup"><h3>${k}</h3><div class="group-grid">${buckets[k].map(n => card(n)).join('')}</div></div>
       `).join('')}</details>`;
     }
-    return `<details class="group"><summary>${escape(g.title)} · ${list.length}</summary><div class="group-grid">${list.map(card).join('')}</div></details>`;
+    return `<details class="group"><summary>${escape(g.title)} · ${list.length}</summary><div class="group-grid">${list.map(n => card(n)).join('')}</div></details>`;
   }).join('');
 }
 function card(n, query = ''){
