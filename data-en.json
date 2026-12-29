@@ -3868,7 +3868,12 @@
       "Business"
     ],
     "desc": "Founder, CEO, Chief Technical Officer and chairman of the board of SpaceX. In 2023 he also founded the AI company xAI, which has belonged to SpaceX since February 2026 and develops the Grok models.",
-    "url": "https://www.spacex.com/"
+    "url": "https://www.spacex.com/",
+    "related": [
+      "marc-benioff",
+      "benioff-musk-x",
+      "spacex"
+    ]
   },
   {
     "id": "gwynne-shotwell",
@@ -5378,6 +5383,8 @@
     "desc": "Chair, CEO and co-founder of Salesforce; owner and co-chair of TIME and founder of TIME Ventures. Linked nodes distinguish personal investments from Salesforce Ventures.",
     "url": "https://www.salesforce.com/company/marc-benioff-bio/",
     "related": [
+      "elon-musk",
+      "benioff-musk-x",
       "salesforce",
       "time-magazine",
       "time-ventures",
@@ -5668,6 +5675,7 @@
     "url": "https://observer.com/2021/06/salesforce-ceo-marc-benioff-reveal-investment-spacex-startups/",
     "related": [
       "marc-benioff",
+      "elon-musk",
       "time-ventures",
       "spacex"
     ]
@@ -5691,6 +5699,21 @@
       "you-com",
       "marc-benioff",
       "time-ventures"
+    ]
+  },
+  {
+    "id": "benioff-musk-x",
+    "title": "Marc Benioff and Elon Musk on X",
+    "tags": [
+      "X relationship"
+    ],
+    "desc": "In late December 2026, Benioff publicly stated that he had instructed an agent to unfollow all X accounts except Elon Musk. This is based on his published statement; the current status may change.",
+    "url": "https://digg.com/tech/3poijbs4",
+    "related": [
+      "marc-benioff",
+      "elon-musk",
+      "benioff-spacex",
+      "spacex"
     ]
   }
 ]
