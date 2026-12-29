@@ -1940,7 +1940,10 @@
       "B2B",
       "Events",
       "Premium-Medien"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.cnbcdach.com/",
+    "source_review_scope": "Geprüft: Gründer- und CEO-Funktion bei CNBC DACH. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "alexander-schuetz",
@@ -1954,7 +1957,10 @@
       "DACH",
       "B2B",
       "Premium-Medien"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.cnbcdach.com/",
+    "source_review_scope": "Geprüft: Nennung als Gründer und Investor bei CNBC DACH. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "benjamin-lakatos",
@@ -1968,7 +1974,10 @@
       "DACH",
       "Energie",
       "Events"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.cnbcdach.com/",
+    "source_review_scope": "Geprüft: Nennung als Gründer und Investor bei CNBC DACH. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "martin-fleischhacker",
@@ -1982,7 +1991,10 @@
       "DACH",
       "B2B",
       "Premium-Medien"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.cnbcdach.com/",
+    "source_review_scope": "Geprüft: Nennung im CNBC-DACH-Team; konkrete Funktion nicht anhand der öffentlich lesbaren Teamübersicht geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "michael-radner",
@@ -1996,7 +2008,10 @@
       "DACH",
       "B2B",
       "Events"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.cnbcdach.com/",
+    "source_review_scope": "Geprüft: Nennung im CNBC-DACH-Team; konkrete Funktion nicht anhand der öffentlich lesbaren Teamübersicht geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "jelisaveta-lazarevic",
@@ -2011,7 +2026,10 @@
       "B2B",
       "Daten",
       "Tools"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.cnbcdach.com/",
+    "source_review_scope": "Geprüft: Nennung im CNBC-DACH-Team; konkrete Funktion nicht anhand der öffentlich lesbaren Teamübersicht geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "selma-stern",
@@ -2025,7 +2043,10 @@
       "DACH",
       "B2B",
       "Events"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.cnbcdach.com/",
+    "source_review_scope": "Geprüft: Nennung im CNBC-DACH-Team; konkrete Funktion nicht anhand der öffentlich lesbaren Teamübersicht geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "tim-hoefinghoff",
@@ -2039,7 +2060,10 @@
       "DACH",
       "B2B",
       "Redaktion"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.cnbcdach.com/",
+    "source_review_scope": "Geprüft: Nennung im CNBC-DACH-Team; konkrete Funktion nicht anhand der öffentlich lesbaren Teamübersicht geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "filip-komnenovic",
@@ -2054,7 +2078,10 @@
       "Technologie",
       "Daten",
       "Tools"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.cnbcdach.com/",
+    "source_review_scope": "Geprüft: Nennung im CNBC-DACH-Team; konkrete Funktion nicht anhand der öffentlich lesbaren Teamübersicht geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "marie-hoffmann",
@@ -2068,7 +2095,10 @@
       "DACH",
       "B2B",
       "Team"
-    ]
+    ],
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.cnbcdach.com/",
+    "source_review_scope": "Geprüft: Nennung im CNBC-DACH-Team; konkrete Funktion nicht anhand der öffentlich lesbaren Teamübersicht geprüft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "handelsblatt",
@@ -4895,7 +4925,10 @@
       "DACH"
     ],
     "desc": "Telekommunikationskonzern mit Sitz in Bonn, hervorgegangen aus der Deutschen Bundespost. Die Deutsche Telekom betreibt Mobilfunk- und Festnetze, baut Glasfaser aus und bietet unter der Marke Telekom Anschlüsse und Tarife für Privat- und Geschäftskunden an; international ist sie unter anderem mit T-Mobile US tätig.",
-    "url": "https://www.telekom.com/de"
+    "url": "https://www.telekom.com/de",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.telekom.com/de/ueber-uns/konzernprofil",
+    "source_review_scope": "Geprüft: Konzernsitz und Telekommunikationsgeschäft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "vodafone-deutschland",
@@ -4919,7 +4952,10 @@
       "Deutschland"
     ],
     "desc": "Deutscher Telekommunikationsanbieter mit Sitz in München und Teil der spanischen Telefónica-Gruppe. Das Unternehmen betreibt ein eigenes Mobilfunknetz und vermarktet Mobilfunk- und Festnetztarife vor allem unter der Marke O2 sowie über weitere Marken und Partner.",
-    "url": "https://www.telefonica.de/"
+    "url": "https://www.telefonica.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.telefonica.de/unternehmen",
+    "source_review_scope": "Geprüft: Sitz, Zugehörigkeit und O2-Angebot. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "1und1",
@@ -4931,7 +4967,10 @@
       "Deutschland"
     ],
     "desc": "Telekommunikationsanbieter mit Sitz in Montabaur und Teil der United Internet AG. 1&1 bietet DSL-, Glasfaser- und Mobilfunktarife für Privat- und Geschäftskunden an und baut ein eigenes Mobilfunknetz auf; zuvor nutzte das Unternehmen als Dienstleister Netze anderer Betreiber.",
-    "url": "https://www.1und1.ag/"
+    "url": "https://www.1und1.ag/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.1und1.ag/",
+    "source_review_scope": "Geprüft: Mobilfunk- und Breitbandgeschäft. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "glasfaser-ftth",
@@ -4943,7 +4982,10 @@
       "Deutschland"
     ],
     "desc": "Breitbandanschluss über Lichtwellenleiter, der hohe Datenraten ermöglicht. FTTH (Fibre to the Home) bezeichnet Glasfaser bis in die Wohnung, FTTB bis ins Gebäude. Der Glasfaserausbau wird von Telekommunikationsunternehmen, Stadtwerken und Investoren vorangetrieben und ist ein zentrales Thema für Kunden, Netzbetreiber und Regulierung.",
-    "url": "https://de.wikipedia.org/wiki/Glasfasernetz"
+    "url": "https://de.wikipedia.org/wiki/Glasfasernetz",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/GlasfaserStattKupfer/artikel.html",
+    "source_review_scope": "Geprüft: Definition von FTTH. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "5g-mobilfunk",
@@ -4955,7 +4997,10 @@
       "Deutschland"
     ],
     "desc": "Fünfte Generation des Mobilfunks, die höhere Datenraten, geringere Latenz und mehr gleichzeitige Verbindungen als frühere Standards ermöglicht. In Deutschland bauen die Netzbetreiber 5G seit 2019 aus; Frequenzen werden von der Bundesnetzagentur vergeben. 5G ist Grundlage für mobile Datennutzung, Industrieanwendungen und neue Tarifangebote.",
-    "url": "https://de.wikipedia.org/wiki/5G"
+    "url": "https://de.wikipedia.org/wiki/5G",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bundesnetzagentur.de/SharedDocs/A_Z_Glossar/G/5G.html",
+    "source_review_scope": "Geprüft: Einordnung als fünfte Mobilfunkgeneration. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "breitbandausbau",
@@ -4967,7 +5012,10 @@
       "Politik"
     ],
     "desc": "Ausbau leistungsfähiger Internetanschlüsse über Glasfaser, Kabel, DSL oder Mobilfunk. In Deutschland wird der Breitbandausbau durch eigenwirtschaftlichen Ausbau der Anbieter, Förderprogramme von Bund und Ländern und Regulierung vorangetrieben. Er betrifft Versorgung im ländlichen Raum, Wettbewerb zwischen Netzbetreibern und die Verfügbarkeit schneller Anschlüsse für Haushalte und Unternehmen.",
-    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/start.html"
+    "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/start.html",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.berec.europa.eu/en/all-topics/what-are-very-high-capacity-networks",
+    "source_review_scope": "Geprüft: Glasfaser als Technologie leistungsfähiger Zugangsnetze. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "telekommunikationsgesetz",
@@ -4979,7 +5027,10 @@
       "Politik"
     ],
     "desc": "Zentrales Gesetz für den Telekommunikationsmarkt in Deutschland, 2021 neu gefasst. Es regelt unter anderem Wettbewerb und Netzzugang, Frequenzen, Kundenschutz, Vertragslaufzeiten und Anbieterwechsel sowie öffentliche Sicherheit. Das TKG ist Grundlage vieler Entscheidungen der Bundesnetzagentur und betrifft Anbieter, Vermittler und Kunden.",
-    "url": "https://www.gesetze-im-internet.de/tkg_2021/"
+    "url": "https://www.gesetze-im-internet.de/tkg_2021/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Unternehmenspflichten/Transparenzmassnahmen/start.html",
+    "source_review_scope": "Geprüft: Inkrafttreten des neuen TKG 2021 und Kundenschutz. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "breko",
@@ -4991,7 +5042,10 @@
       "Unternehmen"
     ],
     "desc": "Branchenverband mit Sitz in Bonn, der überwiegend wettbewerbsorientierte Telekommunikationsunternehmen im deutschen Breitband- und Glasfasermarkt vertritt, darunter viele regionale Netzbetreiber und Stadtwerke-Töchter. Der BREKO veröffentlicht Marktdaten zum Glasfaserausbau und nimmt zu Regulierung und Förderung Stellung.",
-    "url": "https://www.brekoverband.de/"
+    "url": "https://www.brekoverband.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://brekoverband.de/",
+    "source_review_scope": "Geprüft: Interessenvertretung von Festnetzwettbewerbern. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "vatm",
@@ -5003,7 +5057,10 @@
       "Unternehmen"
     ],
     "desc": "Branchenverband mit Sitz in Köln, der Telekommunikations- und Mehrwertdiensteanbieter im Wettbewerb zur Deutschen Telekom vertritt, darunter Netzbetreiber, Serviceprovider und Wiederverkäufer. Der VATM veröffentlicht Marktstudien und äußert sich zu Regulierung, Wettbewerb und Verbraucherfragen im Telekommunikationsmarkt.",
-    "url": "https://www.vatm.de/"
+    "url": "https://www.vatm.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.vatm.de/der-verband/",
+    "source_review_scope": "Geprüft: Interessenvertretung im Telekommunikationsmarkt. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "bafin",
@@ -5016,7 +5073,10 @@
       "Politik"
     ],
     "desc": "Deutsche Allfinanzaufsicht mit Sitz in Bonn und Frankfurt am Main. Die BaFin beaufsichtigt Banken, Versicherer, Pensionsfonds und den Wertpapierhandel und achtet auf die Stabilität des Finanzsystems sowie den Schutz von Kundinnen und Kunden. Für Versicherer und Vermittler sind ihre Vorgaben zu Solvenz, Vertrieb und Beschwerden maßgeblich.",
-    "url": "https://www.bafin.de/"
+    "url": "https://www.bafin.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bafin.de/SharedDocs/Downloads/DE/Broschuere/dl_b_bachelorstudium.pdf",
+    "source_review_scope": "Geprüft: Aufsicht über Banken, Versicherungen und Wertpapierhandel. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "gdv",
@@ -5028,7 +5088,10 @@
       "Unternehmen"
     ],
     "desc": "Spitzenverband der privaten Versicherer in Deutschland mit Sitz in Berlin. Der GDV vertritt die Interessen seiner Mitgliedsunternehmen, veröffentlicht Statistiken und Positionen zu Schaden-, Unfall-, Lebens-, Kranken- und Rückversicherung und äußert sich zu Regulierung, Naturgefahren und Altersvorsorge.",
-    "url": "https://www.gdv.de/"
+    "url": "https://www.gdv.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.gdv.de/gdv",
+    "source_review_scope": "Geprüft: Identität und Themenfeld des Versicherungsverbands. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "allianz",
@@ -5131,7 +5194,10 @@
       "Politik"
     ],
     "desc": "EU-Richtlinie über den Versicherungsvertrieb (Insurance Distribution Directive), die seit 2018 gilt. Sie regelt Anforderungen an Vermittler und Versicherer, etwa Registrierung, Weiterbildung, Beratung, Informationspflichten und den Umgang mit Interessenkonflikten und Vergütung. In Deutschland ist sie unter anderem in der Gewerbeordnung umgesetzt und prägt die Arbeit von Maklern und Vertretern.",
-    "url": "https://www.eiopa.europa.eu/browse/regulation-and-policy/insurance-distribution-directive-idd_en"
+    "url": "https://www.eiopa.europa.eu/browse/regulation-and-policy/insurance-distribution-directive-idd_en",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.eiopa.europa.eu/browse/regulation-and-policy/insurance-distribution-directive-idd_en",
+    "source_review_scope": "Geprüft: EU-Richtlinie zum Versicherungsvertrieb und Verbraucherschutz. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "versicherungsvermittler",
@@ -5143,7 +5209,10 @@
       "Marketing"
     ],
     "desc": "Personen und Unternehmen, die Versicherungen vermitteln oder Kunden beim Abschluss beraten. Versicherungsvertreter arbeiten im Auftrag eines oder mehrerer Versicherer, Versicherungsmakler stehen im Lager des Kunden. In Deutschland benötigen gewerbsmäßige Vermittler in der Regel eine Erlaubnis nach § 34d Gewerbeordnung und eine Registrierung im Vermittlerregister.",
-    "url": "https://www.gesetze-im-internet.de/gewo/__34d.html"
+    "url": "https://www.gesetze-im-internet.de/gewo/__34d.html",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.gesetze-im-internet.de/gewo/__34d.html",
+    "source_review_scope": "Geprüft: gesetzliche Regelung der Vermittlung nach § 34d GewO. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "private-krankenversicherung",
@@ -5155,7 +5224,10 @@
       "Deutschland"
     ],
     "desc": "Krankenversicherung, die von privaten Versicherungsunternehmen angeboten wird und Leistungen nach Vertragstarif erstattet. In Deutschland können sich vor allem Beamte, Selbständige und Angestellte oberhalb der Versicherungspflichtgrenze privat versichern. Beiträge richten sich nach Eintrittsalter, Gesundheitszustand und Tarif; der Verband der Privaten Krankenversicherung vertritt die Branche.",
-    "url": "https://www.pkv.de/"
+    "url": "https://www.pkv.de/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.pkv.de/wissen/private-krankenversicherung",
+    "source_review_scope": "Geprüft: private Organisation und Tarifgrundlagen der PKV. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "betriebliche-altersversorgung",
@@ -5167,7 +5239,10 @@
       "Deutschland"
     ],
     "desc": "Altersvorsorge, die Arbeitgeber ihren Beschäftigten zusagen, etwa über Direktversicherung, Pensionskasse, Pensionsfonds, Unterstützungskasse oder Direktzusage. Beschäftigte haben in Deutschland einen Anspruch auf Entgeltumwandlung. Die bAV ist ein wichtiges Geschäftsfeld für Lebensversicherer und ein Beratungsthema für Vermittler und Unternehmen.",
-    "url": "https://www.bmas.de/DE/Soziales/Rente-und-Altersvorsorge/Betriebliche-Altersversorgung/betriebliche-altersversorgung.html"
+    "url": "https://www.bmas.de/DE/Soziales/Rente-und-Altersvorsorge/Betriebliche-Altersversorgung/betriebliche-altersversorgung.html",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.bmas.de/DE/Soziales/Rente-und-Altersvorsorge/Betriebliche-Altersversorgung/betriebliche-altersvorsorge.html",
+    "source_review_scope": "Geprüft: Einordnung als betriebliche Altersvorsorge; Detailregeln gesondert prüfen. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "kfz-versicherung",
@@ -5194,7 +5269,10 @@
       "US-Medienkonzerne"
     ],
     "desc": "US-amerikanischer Medien- und Telekommunikationskonzern mit Sitz in Philadelphia, geführt von Chairman und Co-CEO Brian L. Roberts und Co-CEO Michael J. Cavanagh. Zu Comcast gehören das Breitband- und Konnektivitätsgeschäft sowie NBCUniversal und Sky. Im Januar 2026 gliederte Comcast die Kabelsender um CNBC als Versant Media Group aus; die Abspaltung von NBCUniversal samt Sky als eigenständiges Unternehmen ist für Mitte 2027 geplant.",
-    "url": "https://corporate.comcast.com/"
+    "url": "https://corporate.comcast.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://corporate.comcast.com/company/people/leadership",
+    "source_review_scope": "Geprüft: Unternehmensidentität und Führungsteam. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "nbcuniversal",
@@ -5209,7 +5287,10 @@
       "US-Medienkonzerne"
     ],
     "desc": "Medien- und Entertainmentunternehmen von Comcast mit den NBC- und Telemundo-Sendern, den Universal-Film- und Fernsehstudios, dem Streamingdienst Peacock und den Universal-Themenparks; auch das europäische Mediengeschäft Sky gehört dazu. Die Abspaltung von Comcast als eigenständiges börsennotiertes Unternehmen ist für Mitte 2027 geplant, danach soll Michael J. Cavanagh NBCUniversal als CEO führen.",
-    "url": "https://www.nbcuniversal.com/"
+    "url": "https://www.nbcuniversal.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.nbcuniversal.com/",
+    "source_review_scope": "Geprüft: Unternehmensidentität und aufgeführte Medienmarken. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "versant-media-group",
@@ -5224,7 +5305,10 @@
       "US-Medienkonzerne"
     ],
     "desc": "US-amerikanisches Medienunternehmen (Nasdaq: VSNT), das im Januar 2026 von Comcast abgespalten wurde und seitdem eigenständig an der Börse notiert ist. Zum Portfolio gehören CNBC, MS NOW, USA Network, Golf Channel, E!, Oxygen, SYFY sowie Fandango und Rotten Tomatoes. CEO ist Mark Lazarus, CFO und COO ist Anand M. Kini. Im Dezember 2026 vereinbarte Brian Roberts den Verkauf seines Versant-Stimmrechtsanteils an AI Media Investments von Len Blavatnik.",
-    "url": "https://www.versantmedia.com/"
+    "url": "https://www.versantmedia.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://investors.versantmedia.com/news-releases/news-release-details/versant-begins-trading-nasdaq-today-independent-company",
+    "source_review_scope": "Geprüft: Abspaltung und Börsenaufnahme im Januar 2026. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "access-industries",
@@ -5241,7 +5325,10 @@
       "Access-Beteiligungen"
     ],
     "desc": "Internationale Industrie- und Investmentholding, 1986 von Len Blavatnik gegründet, mit Schwerpunkten in Industrie, Medien, Technologie und Immobilien. Zu den Beteiligungen zählen Warner Music Group, der Sport-Streamingdienst DAZN und das Filmstudio A24. CEO ist Lincoln Benet. Über die Tochter AI Media Investments übernimmt Access einen Anteil von 33,3 Prozent der Stimmrechte an der Versant Media Group, ohne operative Rolle. Weitere wesentliche Beteiligungen sind LyondellBasell, bei der Access größter Aktionär ist, und DigitalOcean.",
-    "url": "https://www.accessindustries.com/"
+    "url": "https://www.accessindustries.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.accessindustries.com/",
+    "source_review_scope": "Geprüft: Identität als Investmentholding und aufgeführte Beteiligungen. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "brian-roberts",
@@ -5255,7 +5342,10 @@
       "US-Medienkonzerne"
     ],
     "desc": "Chairman und Co-CEO der Comcast Corporation. Im Dezember 2026 vereinbarte er den Verkauf seines Anteils an stimmberechtigten Class-B-Aktien der Versant Media Group an AI Media Investments von Len Blavatnik, um sich auf Comcast und die für Mitte 2027 geplante Abspaltung von NBCUniversal zu konzentrieren; in beiden Unternehmen will er danach aktiv beteiligt bleiben.",
-    "url": "https://corporate.comcast.com/company/leadership"
+    "url": "https://corporate.comcast.com/company/leadership",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://corporate.comcast.com/company/people/leadership",
+    "source_review_scope": "Geprüft: Funktion als Chairman und Co-CEO. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "michael-cavanagh",
@@ -5269,7 +5359,10 @@
       "US-Medienkonzerne"
     ],
     "desc": "Co-CEO der Comcast Corporation an der Seite von Brian L. Roberts. Nach der für Mitte 2027 geplanten Abspaltung von NBCUniversal samt Sky soll er NBCUniversal als CEO führen.",
-    "url": "https://corporate.comcast.com/company/leadership"
+    "url": "https://corporate.comcast.com/company/leadership",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://corporate.comcast.com/company/people/leadership",
+    "source_review_scope": "Geprüft: Funktion als Co-CEO. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "mark-lazarus",
@@ -5283,7 +5376,10 @@
       "US-Medienkonzerne"
     ],
     "desc": "Chief Executive Officer der Versant Media Group und Mitglied ihres Board of Directors. Zuvor war er Chairman der NBCUniversal Media Group. Zum Verkauf des Versant-Anteils von Brian Roberts an Access Industries erklärte er, es handle sich um einen Wechsel bei einem Aktionär, nicht um eine Änderung der Ausrichtung.",
-    "url": "https://investors.versantmedia.com/board-member/mark-lazarus"
+    "url": "https://investors.versantmedia.com/board-member/mark-lazarus",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.versantmedia.com/leadership",
+    "source_review_scope": "Geprüft: Funktion als CEO von Versant. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "anand-kini",
@@ -5298,7 +5394,10 @@
       "US-Medienkonzerne"
     ],
     "desc": "Chief Financial Officer und Chief Operating Officer der Versant Media Group, zuständig für Finanzen, Strategie und operative Abläufe. Zuvor war er Executive Vice President Corporate Strategy bei Comcast und von 2015 bis 2025 Chief Financial Officer von NBCUniversal.",
-    "url": "https://investors.versantmedia.com/"
+    "url": "https://investors.versantmedia.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.versantmedia.com/leadership",
+    "source_review_scope": "Geprüft: Funktionen als CFO und COO von Versant. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "len-blavatnik",
@@ -5316,7 +5415,10 @@
       "Blavatnik Family Foundation"
     ],
     "desc": "Gründer von Access Industries, einer internationalen Industrie- und Investmentholding mit Beteiligungen unter anderem an Warner Music Group, DAZN und A24. Im Dezember 2026 vereinbarte seine Gesellschaft AI Media Investments den Kauf des Versant-Anteils von Brian Roberts; nach Abschluss soll sie 33,3 Prozent der Stimmrechte an der Versant Media Group halten. Er ist außerdem Gründer der Blavatnik Family Foundation.",
-    "url": "https://www.accessindustries.com/leadership/"
+    "url": "https://www.accessindustries.com/leadership/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.accessindustries.com/leadership/",
+    "source_review_scope": "Geprüft: Gründerfunktion bei Access Industries. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "lincoln-benet",
@@ -5329,7 +5431,10 @@
       "USA"
     ],
     "desc": "Chief Executive Officer von Access Industries, der von Len Blavatnik gegründeten Industrie- und Investmentholding.",
-    "url": "https://www.accessindustries.com/leadership/"
+    "url": "https://www.accessindustries.com/leadership/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.accessindustries.com/leadership/",
+    "source_review_scope": "Geprüft: CEO-Funktion bei Access Industries. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "warner-music-group",
@@ -5345,7 +5450,10 @@
       "Warner Music"
     ],
     "desc": "Warner Music Group Corp. (Nasdaq: WMG) ist eines der drei großen Musikunternehmen weltweit, mit Tonträgerlabels wie Atlantic, Warner Records und Warner Music und dem Musikverlag Warner Chappell Music. Access Industries übernahm das Unternehmen 2011 und hält laut Geschäftsbericht 2026 sämtliche Class-B-Aktien, was rund 98 Prozent der Stimmrechte und etwa 71 Prozent des wirtschaftlichen Anteils entspricht. CEO ist Robert Kyncl, amtierender CFO ist Lou Dickler; Chairman des Board of Directors ist Michael Lynton, Vice Chairman ist Len Blavatnik.",
-    "url": "https://www.wmg.com/"
+    "url": "https://www.wmg.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.accessindustries.com/",
+    "source_review_scope": "Geprüft: Warner Music Group als aufgeführte Beteiligung. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "robert-kyncl",
@@ -5359,7 +5467,10 @@
       "Warner Music"
     ],
     "desc": "Chief Executive Officer der Warner Music Group, die mehrheitlich von Access Industries kontrolliert wird. Er gehört außerdem dem Board of Directors des Unternehmens an.",
-    "url": "https://www.wmg.com/leadership"
+    "url": "https://www.wmg.com/leadership",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.wmg.com/leadership",
+    "source_review_scope": "Geprüft: CEO-Funktion bei Warner Music Group. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "lou-dickler",
@@ -5373,7 +5484,10 @@
       "Warner Music"
     ],
     "desc": "Amtierender Chief Financial Officer (Acting CFO) der Warner Music Group, einer Mehrheitsbeteiligung von Access Industries.",
-    "url": "https://www.wmg.com/leadership"
+    "url": "https://www.wmg.com/leadership",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.wmg.com/leadership",
+    "source_review_scope": "Geprüft: amtierende CFO-Funktion bei Warner Music Group. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "michael-lynton",
@@ -5401,7 +5515,10 @@
       "LyondellBasell"
     ],
     "desc": "LyondellBasell Industries N.V. (NYSE: LYB) ist ein internationaler Chemiekonzern und einer der weltweit größten Hersteller von Kunststoffen wie Polyethylen und Polypropylen. Das Unternehmen entstand 2007 aus der Übernahme von Lyondell durch Basell, das Access Industries 2005 erworben hatte. Access Industries ist mit rund 19,6 Prozent der Aktien (Stand November 2026) größter Aktionär. CEO ist Peter Vanacker, CFO ist Agustin Izquierdo, Vorsitzender des Verwaltungsrats ist Jacques Aigrain.",
-    "url": "https://www.lyondellbasell.com/"
+    "url": "https://www.lyondellbasell.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.accessindustries.com/",
+    "source_review_scope": "Geprüft: Tätigkeit als Chemieunternehmen und Access-Beteiligung. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "peter-vanacker",
@@ -5414,7 +5531,10 @@
       "LyondellBasell"
     ],
     "desc": "Chief Executive Officer von LyondellBasell und Mitglied des Verwaltungsrats. Größter Aktionär des Chemiekonzerns ist Access Industries.",
-    "url": "https://www.lyondellbasell.com/en/who-we-are/leadership/executive-committee-and-board/"
+    "url": "https://www.lyondellbasell.com/en/who-we-are/leadership/executive-committee-and-board/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.lyondellbasell.com/en/who-we-are/leadership/executive-committee-and-board/",
+    "source_review_scope": "Geprüft: CEO-Funktion bei LyondellBasell. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "agustin-izquierdo",
@@ -5428,7 +5548,10 @@
       "LyondellBasell"
     ],
     "desc": "Executive Vice President und Chief Financial Officer von LyondellBasell. Er verantwortet unter anderem Steuern, Investor Relations, Rechnungswesen, Treasury, Corporate Development und Risikomanagement.",
-    "url": "https://www.lyondellbasell.com/en/who-we-are/leadership/executive-committee-and-board/agustin-izquierdo/"
+    "url": "https://www.lyondellbasell.com/en/who-we-are/leadership/executive-committee-and-board/agustin-izquierdo/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.lyondellbasell.com/en/who-we-are/leadership/executive-committee-and-board/",
+    "source_review_scope": "Geprüft: CFO-Funktion bei LyondellBasell. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "jacques-aigrain",
@@ -5441,7 +5564,10 @@
       "LyondellBasell"
     ],
     "desc": "Unabhängiger Vorsitzender des Verwaltungsrats (Chair of the Board) von LyondellBasell, dessen größter Aktionär Access Industries ist.",
-    "url": "https://www.lyondellbasell.com/en/who-we-are/leadership/executive-committee-and-board/"
+    "url": "https://www.lyondellbasell.com/en/who-we-are/leadership/executive-committee-and-board/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.lyondellbasell.com/en/who-we-are/leadership/executive-committee-and-board/",
+    "source_review_scope": "Geprüft: Vorsitz des LyondellBasell-Verwaltungsrats. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "dazn",
@@ -5456,7 +5582,10 @@
       "DAZN"
     ],
     "desc": "DAZN ist ein globaler Sport-Streamingdienst der DAZN Group mit Sitz in London, der Live-Sport und Sportinhalte in mehr als 200 Märkten anbietet. Die Gruppe ging aus der Perform Group hervor und gehört mehrheitlich Access Industries. CEO ist Shay Segev, CFO ist seit September 2026 Alex Gersh.",
-    "url": "https://dazngroup.com/"
+    "url": "https://dazngroup.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.accessindustries.com/",
+    "source_review_scope": "Geprüft: Sportstreaming-Angebot und Access-Beteiligung. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "shay-segev",
@@ -5470,7 +5599,10 @@
       "DAZN"
     ],
     "desc": "Chief Executive Officer der DAZN Group, des Sport-Streamingunternehmens, das mehrheitlich zu Access Industries gehört.",
-    "url": "https://dazngroup.com/press-room/dazn-strengthens-leadership-team-to-accelerate-profitable-growth/"
+    "url": "https://dazngroup.com/press-room/dazn-strengthens-leadership-team-to-accelerate-profitable-growth/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://dazngroup.com/press-room/dazn-strengthens-leadership-team-to-accelerate-profitable-growth/",
+    "source_review_scope": "Geprüft: CEO-Funktion bei DAZN laut Mitteilung vom September 2026. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "alex-gersh",
@@ -5484,7 +5616,10 @@
       "DAZN"
     ],
     "desc": "Chief Financial Officer von DAZN seit September 2026, zuständig für Finanzstrategie, Kapitalallokation und Konzernsteuerung. Zuvor war er CFO von Sportradar sowie von Betfair und Paddy Power Betfair.",
-    "url": "https://dazngroup.com/press-room/dazn-strengthens-leadership-team-to-accelerate-profitable-growth/"
+    "url": "https://dazngroup.com/press-room/dazn-strengthens-leadership-team-to-accelerate-profitable-growth/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://dazngroup.com/press-room/dazn-strengthens-leadership-team-to-accelerate-profitable-growth/",
+    "source_review_scope": "Geprüft: CFO-Ernennung laut DAZN-Mitteilung vom September 2026. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "digitalocean",
@@ -5500,7 +5635,10 @@
       "DigitalOcean"
     ],
     "desc": "DigitalOcean Holdings, Inc. (NYSE: DOCN) ist ein US-amerikanischer Cloud-Anbieter, der sich als KI-native Cloud für Inferenz- und Agenten-Workloads positioniert und sich vor allem an Entwickler, Start-ups und kleinere Unternehmen richtet. Access Industries ist größter Aktionär mit rund 15,9 Prozent der Aktien (Stand August 2026). CEO ist Paddy Srinivasan, CFO ist Matt Steinfort.",
-    "url": "https://www.digitalocean.com/"
+    "url": "https://www.digitalocean.com/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.digitalocean.com/",
+    "source_review_scope": "Geprüft: Cloud-Angebot. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "paddy-srinivasan",
@@ -5515,7 +5653,10 @@
       "DigitalOcean"
     ],
     "desc": "Chief Executive Officer von DigitalOcean. Vor seinem Wechsel zu DigitalOcean war er CEO des Softwareunternehmens GoTo und hatte Führungspositionen bei Microsoft, Amazon und Oracle inne.",
-    "url": "https://www.digitalocean.com/about/leadership"
+    "url": "https://www.digitalocean.com/about/leadership",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.digitalocean.com/leadership/executive-management",
+    "source_review_scope": "Geprüft: CEO-Funktion bei DigitalOcean. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "matt-steinfort",
@@ -5530,7 +5671,10 @@
       "DigitalOcean"
     ],
     "desc": "Chief Financial Officer von DigitalOcean, verantwortlich für die weltweite Finanzorganisation des Cloud-Anbieters. Zuvor war er CFO von Zayo Group.",
-    "url": "https://www.digitalocean.com/about/leadership"
+    "url": "https://www.digitalocean.com/about/leadership",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://www.digitalocean.com/leadership/executive-management",
+    "source_review_scope": "Geprüft: CFO-Funktion bei DigitalOcean. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "blavatnik-family-foundation",
@@ -5545,7 +5689,10 @@
       "Blavatnik Family Foundation"
     ],
     "desc": "Private gemeinnützige Stiftung (501(c)(3)) der Familie Blavatnik, die Wissenschaft, Bildung, Kunst und Kultur sowie jüdische Geschichte fördert. Nach eigenen Angaben hat sie im vergangenen Jahrzehnt mehr als 1,5 Milliarden US-Dollar an über 300 Institutionen und Organisationen gegeben; zu ihren Programmen gehören die Blavatnik Awards for Young Scientists. Gründer ist Sir Leonard Blavatnik, Co-Chair ist Lady Emily Blavatnik.",
-    "url": "https://blavatnikfoundation.org/"
+    "url": "https://blavatnikfoundation.org/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://blavatnikfoundation.org/about-us/",
+    "source_review_scope": "Geprüft: Stiftung und genannte Förderfelder. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "emily-blavatnik",
@@ -5556,7 +5703,10 @@
       "Blavatnik Family Foundation"
     ],
     "desc": "Co-Chair der Blavatnik Family Foundation. Sie engagiert sich als Mäzenin für Kulturinstitutionen wie das New York City Ballet, Alvin Ailey, American Ballet Theatre und Carnegie Hall sowie für soziale Projekte.",
-    "url": "https://blavatnikfoundation.org/about-us/"
+    "url": "https://blavatnikfoundation.org/about-us/",
+    "source_checked_at": "2026-12-29",
+    "source_review_url": "https://blavatnikfoundation.org/about-us/",
+    "source_review_scope": "Geprüft: Co-Chair-Funktion bei der Stiftung. Weitere Einzelangaben nicht vollständig geprüft."
   },
   {
     "id": "behavioral-finance",
