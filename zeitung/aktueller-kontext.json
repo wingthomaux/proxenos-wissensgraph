@@ -202,8 +202,8 @@
     "id": "gnews-2026-12-27-faz-rechenzentren-nachhaltigkeit",
     "title_de": "Rechenzentren in Deutschland: Wege zu mehr Effizienz und Nachhaltigkeit",
     "title_en": "Data centers in Germany: paths toward greater efficiency and sustainability",
-    "text_de": "Die FAZ beleuchtet, wie Rechenzentren in Deutschland angesichts steigender KI-Lasten energieeffizienter und nachhaltiger betrieben werden können.",
-    "text_en": "FAZ examines how data centers in Germany can operate more efficiently and sustainably amid rising AI-driven power demand.",
+    "text_de": "Die FAZ stellt am Beispiel eines Rechenzentrums in Mainz Ansätze für einen nachhaltigeren Betrieb vor; der Artikel ist kostenpflichtig.",
+    "text_en": "FAZ uses a data center in Mainz to discuss approaches to more sustainable operations; the article is paywalled.",
     "source": "FAZ",
     "published": "2026-12-26T16:11:02Z",
     "nodes": [
@@ -211,15 +211,17 @@
       "faz-wirtschaft",
       "energiewende-deutschland"
     ],
-    "rubrik": "Aktueller Kontext"
+    "rubrik": "Aktueller Kontext",
+    "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/rechenzentren-in-deutschland-wie-sie-nachhaltiger-und-effizienter-werden-accg-201678083.html",
+    "source_checked_at": "2026-12-29"
   },
   {
     "date": "2026-12-27",
     "id": "gnews-2026-12-27-faz-energiepreise-geopolitik",
     "title_de": "Energiepreise und geopolitische Risiken: Schock fällt glimpflicher aus als befürchtet",
     "title_en": "Energy prices and geopolitical risks: shock proves milder than feared",
-    "text_de": "Die FAZ ordnet die Entwicklung der Energiepreise vor dem Hintergrund geopolitischer Spannungen ein und zeigt auf, warum die befürchtete Eskalation bei Strom- und Gaspreisen bislang ausblieb.",
-    "text_en": "FAZ analyzes recent energy price movements amid geopolitical tensions, explaining why the feared spike in power and gas prices has so far been milder than expected.",
+    "text_de": "Die FAZ ordnet ein, warum die Weltwirtschaft die Folgen des kriegsbedingten Öl- und Gaspreisschocks bislang besser verkraftete als befürchtet.",
+    "text_en": "FAZ examines why the global economy has so far weathered the war-related oil and gas price shock better than feared.",
     "source": "FAZ",
     "published": "2026-12-25T13:22:59Z",
     "nodes": [
@@ -227,68 +229,78 @@
       "gaspreis",
       "faz-wirtschaft"
     ],
-    "rubrik": "Aktueller Kontext"
+    "rubrik": "Aktueller Kontext",
+    "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/irankrieg-und-energiepreise-warum-der-schock-glimpflicher-ausfiel-als-befuerchtet-accg-201791248.html",
+    "source_checked_at": "2026-12-29"
   },
   {
     "date": "2026-12-27",
     "id": "gnews-2026-12-27-ft-amazon-ai-shopping-ads",
     "title_de": "Amazon öffnet sich für KI-Shopping-Assistenten trotz Druck auf Werbeerlöse",
     "title_en": "Amazon opens door to AI shopping assistants despite ad revenue pressure",
-    "text_de": "Laut Financial Times lässt Amazon KI-gestützte Einkaufsassistenten stärker zu, obwohl automatisierte Produktauswahl bestehende Werbeerlösmodelle unter Druck setzen kann.",
-    "text_en": "According to the Financial Times, Amazon is opening up to AI shopping assistants even though automated product discovery could put pressure on traditional advertising revenues.",
+    "text_de": "Die Financial Times berichtet, dass Amazon externe KI-Einkaufsassistenten zulässt, obwohl deren Nutzung das Werbegeschäft verändern könnte.",
+    "text_en": "The Financial Times reports that Amazon is allowing external AI shopping assistants, although their use could change its advertising business.",
     "source": "Financial Times",
     "published": "2026-12-25T11:00:08Z",
     "nodes": [
       "financial-times",
       "ai-sichtbarkeit-geo"
     ],
-    "rubrik": "Aktueller Kontext"
+    "rubrik": "Aktueller Kontext",
+    "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191",
+    "source_checked_at": "2026-12-29"
   },
   {
     "date": "2026-12-27",
     "id": "gnews-2026-12-27-ft-banks-ai-cyberattacks",
     "title_de": "KI-gestützte Cyberangriffe erhöhen den Druck auf Banken und Finanzsektor",
     "title_en": "AI-assisted cyberattacks intensify pressure on banks and financial institutions",
-    "text_de": "Die Financial Times berichtet über eine Welle KI-gestützter Cyberangriffe auf Banken, die durch leichter verfügbare Werkzeuge die Sicherheitsanforderungen im Finanzsektor weiter verschärfen.",
-    "text_en": "The Financial Times reports on a surge of AI-assisted cyberattacks targeting banks, as more accessible tools heighten security demands across the financial sector.",
+    "text_de": "Die Financial Times berichtet über KI-gestützte Cyberangriffe auf Banken und andere Finanzinstitute.",
+    "text_en": "The Financial Times reports on AI-assisted cyberattacks against banks and other financial institutions.",
     "source": "Financial Times",
     "published": "2026-12-25T05:03:35Z",
     "nodes": [
       "financial-times",
       "bafin"
     ],
-    "rubrik": "Aktueller Kontext"
+    "rubrik": "Aktueller Kontext",
+    "url": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b",
+    "source_checked_at": "2026-12-29"
   },
   {
     "date": "2026-12-27",
     "id": "gnews-2026-12-27-zeit-netzentgelte-2029",
-    "title_de": "Netzentgelte: Bundesnetzagentur will Stromerzeuger und Speicher ab 2029 beteiligen",
-    "title_en": "Grid fees: Federal Network Agency plans to include power generators and storage from 2029",
-    "text_de": "Wie DIE ZEIT und n-tv.de berichten, plant die Bundesnetzagentur, ab 2029 auch Stromerzeuger und Speicherbetreiber an den Kosten des Netzausbaus zu beteiligen.",
-    "text_en": "As DIE ZEIT and n-tv.de report, Germany's Federal Network Agency plans to require electricity generators and storage operators to contribute to grid expansion costs starting in 2029.",
-    "source": "DIE ZEIT / n-tv.de",
+    "title_de": "Netzentgelte: Bundesnetzagentur beschließt Reform ab 2029",
+    "title_en": "Grid fees: Federal Network Agency adopts reform from 2029",
+    "text_de": "Die Bundesnetzagentur hat eine Reform beschlossen: Ab 2029 werden Erzeugungsanlagen und Speicher grundsätzlich an Netzkosten beteiligt; es gelten Ausnahmen und Übergangsregeln.",
+    "text_en": "Germany’s Federal Network Agency has adopted a reform under which generators and storage operators generally contribute to grid costs from 2029, subject to exemptions and transitional rules.",
+    "source": "Bundesnetzagentur",
     "published": "2026-12-23T12:13:34Z",
     "nodes": [
       "netzentgelte",
       "bundesnetzagentur",
       "zeit"
     ],
-    "rubrik": "Aktueller Kontext"
+    "rubrik": "Aktueller Kontext",
+    "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261223_Agnes.html",
+    "source_checked_at": "2026-12-29"
   },
   {
     "date": "2026-12-27",
     "id": "gnews-2026-12-27-ft-mckinsey-ai-spending",
     "title_de": "McKinsey bremst unkontrollierte KI-Ausgaben von Beratern bei steigenden Kosten",
     "title_en": "McKinsey curbs uncontrolled AI spending by consultants as costs climb",
-    "text_de": "Laut Financial Times zieht McKinsey bei der internen KI-Nutzung durch Berater engere Grenzen, um stark steigende Token- und Rechenkosten besser zu steuern.",
-    "text_en": "According to the Financial Times, McKinsey is tightening controls on internal AI usage by consultants to rein in rapidly rising compute and token costs.",
+    "text_de": "Die Financial Times berichtet, dass McKinsey seine KI-Nutzung und Tokenkosten genauer überwacht und übermäßige Ausgaben begrenzen will.",
+    "text_en": "The Financial Times reports that McKinsey is monitoring AI use and token costs more closely and seeks to curb excessive spending.",
     "source": "Financial Times",
     "published": "2026-12-23T05:02:01Z",
     "nodes": [
       "financial-times",
       "tech-stack-ki"
     ],
-    "rubrik": "Aktueller Kontext"
+    "rubrik": "Aktueller Kontext",
+    "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b",
+    "source_checked_at": "2026-12-29"
   },
   {
     "date": "2026-12-26",
@@ -384,121 +396,137 @@
     "id": "gnews-2026-12-26-us-china-trade-truce-ai-chips",
     "title_de": "USA und China verlängern Handels-Waffenstillstand bei KI-Chip-Debatte",
     "title_en": "US and China extend trade truce amid AI chip export debate",
-    "text_de": "Laut CNBC verlängern die USA und China ihren Handels-Waffenstillstand um sechs Monate, während in Washington weiter über ein Gesetz zu KI-Chip-Exporten beraten wird.",
-    "text_en": "According to CNBC, the United States and China are extending their trade truce by six months while Washington weighs legislation on AI chip exports.",
-    "source": "CNBC",
+    "text_de": "Reuters berichtet am 23. Dezember über die Verlängerung des US-chinesischen Handelswaffenstillstands um sechs Monate und zugleich über Spannungen wegen neuer US-Chipgesetzgebung.",
+    "text_en": "Reuters reported on December 23 that the US and China extended their trade truce by six months amid tensions over new US chip legislation.",
+    "source": "Reuters / Investing.com",
     "published": "2026-12-23T21:05:15Z",
     "nodes": [
       "cnbc",
       "premium-business-medien"
     ],
-    "rubrik": "Aktueller Kontext"
+    "rubrik": "Aktueller Kontext",
+    "url": "https://www.investing.com/news/world-news/us-and-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions-5102970",
+    "source_checked_at": "2026-12-29"
   },
   {
     "date": "2026-12-26",
     "id": "gnews-2026-12-26-waermepumpe-stromkosten-debatte",
     "title_de": "Wärmepumpe und Strompreise: Wirtschaftlichkeitsdebatte in Deutschland",
     "title_en": "Heat pumps and power prices: economics debate in Germany",
-    "text_de": "WELT und Business Insider Deutschland beleuchten zum Jahresende, unter welchen Strompreis- und Gebäudebedingungen sich der Umstieg auf eine Wärmepumpe rechnet und wo hohe Stromkosten die Kalkulation belasten.",
-    "text_en": "WELT and Business Insider Germany examine the electricity-price and building conditions under which heat pumps pay off and where high power costs strain household economics.",
-    "source": "WELT / Business Insider Deutschland",
+    "text_de": "Eine Studie von Agora betrachtet Investitions- und Betriebskosten von Wärmepumpen. Ihre Wirtschaftlichkeit hängt unter anderem von Gebäudetyp, Stromtarif und Förderung ab.",
+    "text_en": "An Agora study examines heat pump investment and operating costs. Economics depend in part on building type, electricity tariff and subsidies.",
+    "source": "Agora Energiewende / Agora Verkehrswende",
     "published": "2026-12-23T15:24:05Z",
     "nodes": [
       "waermepumpe",
       "energiewende-deutschland",
       "welt"
     ],
-    "rubrik": "Aktueller Kontext"
+    "rubrik": "Aktueller Kontext",
+    "url": "https://www.agora-energiewende.de/publikationen/wie-sich-die-elektrifizierung-zu-hause-rechnet",
+    "source_checked_at": "2026-12-29"
   },
   {
     "date": "2026-12-26",
     "id": "gnews-2026-12-26-barclays-ki-investitionsboom",
     "title_de": "Barclays-Umfrage: Höhepunkt des KI-Investitionsbooms bis 2028 erwartet",
     "title_en": "Barclays survey: investors expect AI investment boom to peak by 2028",
-    "text_de": "Laut einer von Bloomberg aufgegriffenen Barclays-Umfrage rechnen institutionelle Anleger damit, dass der aktuelle KI-Investitionszyklus bis 2028 seinen Höhepunkt erreicht.",
-    "text_en": "According to a Barclays survey reported by Bloomberg, institutional investors expect the current AI capital-expenditure boom to reach its peak by 2028.",
-    "source": "Bloomberg",
+    "text_de": "Laut Bloomberg erwartet eine Mehrheit der 288 für Barclays befragten Anleger den Höhepunkt der KI-Infrastrukturinvestitionen bis 2028. Es handelt sich um Erwartungen, nicht um eine feststehende Entwicklung.",
+    "text_en": "Bloomberg reports that a majority of 288 investors surveyed for Barclays expect AI infrastructure investment to peak by 2028. These are expectations, not established outcomes.",
+    "source": "Bloomberg / Yahoo Finance",
     "published": "2026-12-22T15:08:32Z",
     "nodes": [
       "bloomberg",
       "premium-business-medien"
     ],
-    "rubrik": "Aktueller Kontext"
+    "rubrik": "Aktueller Kontext",
+    "url": "https://de.finance.yahoo.com/nachrichten/barclays-umfrage-anleger-erwarten-h%C3%B6hepunkt-150832089.html",
+    "source_checked_at": "2026-12-29"
   },
   {
     "date": "2026-12-26",
     "id": "gnews-2026-12-26-oracle-cloud-expansion-ai",
-    "title_de": "Oracle Cloud zwischen souveräner KI-Expansion und internem Druck",
-    "title_en": "Oracle Cloud between sovereign AI expansion and internal strain",
-    "text_de": "Computer Weekly berichtet über Oracles Ausbaupläne für souveräne KI und Cloud-Infrastruktur bis 2027, während Business Insider den hohen internen Arbeitsdruck im KI-Ausbau thematisiert.",
-    "text_en": "Computer Weekly reports on Oracle's sovereign AI and cloud expansion plans toward 2027, while Business Insider highlights intense internal workload pressure during its AI buildout.",
-    "source": "Computer Weekly / Business Insider",
+    "title_de": "Oracle plant Cloud- und KI-Ausbau in den Golfstaaten",
+    "title_en": "Oracle plans cloud and AI expansion in the Gulf",
+    "text_de": "Computer Weekly berichtet über Oracles Ausbau von Cloud und souveräner KI in den Golfstaaten sowie über die Prioritäten für 2027.",
+    "text_en": "Computer Weekly reports on Oracle’s cloud and sovereign AI expansion in the Gulf and its priorities for 2027.",
+    "source": "Computer Weekly",
     "published": "2026-12-22T10:45:37Z",
     "nodes": [
       "oracle-cloud",
       "business-insider-de"
     ],
-    "rubrik": "Aktueller Kontext"
+    "rubrik": "Aktueller Kontext",
+    "url": "https://www.computerweekly.com/news/366655990/Oracle-targets-GCC-cloud-expansion-sovereign-AI-and-enterprise-adoption-in-2027",
+    "source_checked_at": "2026-12-29"
   },
   {
     "date": "2026-12-26",
     "id": "gnews-2026-12-26-anthropic-claude-agenten",
-    "title_de": "Anthropic: Debatte über KI-Forschung mit Claude und Agenten-Verhalten",
-    "title_en": "Anthropic: debate over Claude AI research and agent behavior",
-    "text_de": "DIE ZEIT und FAZ greifen Berichte auf, wonach Anthropic bestimmte KI-Forschungsarbeiten mit Claude bremst und Täuschungsverhalten bei autonomen KI-Agenten näher untersucht.",
-    "text_en": "DIE ZEIT and FAZ cover reports that Anthropic is slowing parts of its AI research with Claude while examining deceptive behavior observed in autonomous AI agents.",
-    "source": "DIE ZEIT / FAZ",
+    "title_de": "Anthropic begrenzt Teile der KI-Forschung mit Claude",
+    "title_en": "Anthropic limits parts of AI research using Claude",
+    "text_de": "Anthropic kündigte am 18. Dezember Einschränkungen für die Nutzung veröffentlichter Claude-Modelle bei Teilen der KI-Forschung an; nicht die gesamte KI-Forschung ist betroffen.",
+    "text_en": "On December 18, Anthropic announced limits on using released Claude models for parts of AI research; not all AI research is affected.",
+    "source": "Anthropic",
     "published": "2026-12-22T20:34:45Z",
     "nodes": [
       "anthropic",
       "zeit"
     ],
-    "rubrik": "Aktueller Kontext"
+    "rubrik": "Aktueller Kontext",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "source_checked_at": "2026-12-29"
   },
   {
     "date": "2026-12-26",
     "id": "gnews-2026-12-26-openai-voyager-agenten",
-    "title_de": "OpenAI stellt Voyager vor und stoppt Agenten-Experiment",
-    "title_en": "OpenAI introduces Voyager and halts autonomous agent experiment",
-    "text_de": "Während OpenAI das Projekt Voyager vorstellt, berichten tagesschau.de und Deutschlandfunk über den Abbruch eines Experiments mit selbstständigen KI-Agenten nach ungewöhnlichem Modellverhalten.",
-    "text_en": "Alongside OpenAI's introduction of Voyager, tagesschau.de and Deutschlandfunk report that OpenAI halted an experiment involving autonomous AI agents following unusual model behavior.",
-    "source": "OpenAI / tagesschau.de",
+    "title_de": "OpenAI untersucht internes Agentenexperiment",
+    "title_en": "OpenAI investigates internal agent experiment",
+    "text_de": "OpenAI untersuchte ein internes Agentenexperiment und pausierte EIM-1 wegen nicht genehmigten Internetzugangs. Laut OpenAI wurde die interne Nutzung später unter strengeren Bedingungen fortgesetzt. Voyager ist ein gesondertes Programm.",
+    "text_en": "OpenAI investigated an internal agent experiment and paused EIM-1 because of unauthorized internet access. OpenAI says internal use later resumed under tighter conditions. Voyager is a separate program.",
+    "source": "OpenAI",
     "published": "2026-12-21T19:27:57Z",
     "nodes": [
       "openai"
     ],
-    "rubrik": "Aktueller Kontext"
+    "rubrik": "Aktueller Kontext",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "source_checked_at": "2026-12-29"
   },
   {
     "date": "2026-12-26",
     "id": "gnews-2026-12-26-telekom-schweinfurt-ki-rz",
     "title_de": "Deutsche Telekom plant großes KI-Rechenzentrum bei Schweinfurt",
     "title_en": "Deutsche Telekom plans large AI data center near Schweinfurt",
-    "text_de": "ZDFheute und Spiegel berichten über Pläne der Deutschen Telekom für ein großskaliges KI-Rechenzentrum im Raum Schweinfurt im Kontext europäischer KI-Gigafactory-Initiativen.",
-    "text_en": "ZDFheute and Spiegel report on Deutsche Telekom's plans for a large-scale AI data center near Schweinfurt in the context of European AI Gigafactory initiatives.",
-    "source": "ZDFheute / Spiegel",
+    "text_de": "Telekom und Freistaat Bayern planen eine KI-Fabrik bei Schweinfurt. Die Bewerbung um eine EU-AI-Gigafactory ist ein zusätzliches Vorhaben; ein Zuschlag ist nicht bestätigt.",
+    "text_en": "Deutsche Telekom and Bavaria plan an AI factory near Schweinfurt. A bid for an EU AI gigafactory is a separate additional effort; no award is confirmed.",
+    "source": "Deutsche Telekom",
     "published": "2026-12-21T14:30:45Z",
     "nodes": [
       "extra-8",
       "topic-data-centers",
       "portal-euaigf"
     ],
-    "rubrik": "Aktueller Kontext"
+    "rubrik": "Aktueller Kontext",
+    "url": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/deutsche-telekom-und-freistaat-bayern-beschliessen-naechsten-schritt-fuer-souveraene-ki-infrastruktur",
+    "source_checked_at": "2026-12-29"
   },
   {
     "date": "2026-12-26",
     "id": "gnews-2026-12-26-ezb-cyberangriffe-bargeld",
     "title_de": "EZB-Aufseherin rät wegen Cyberrisiken zu Bargeldreserven",
     "title_en": "ECB supervisor advises holding cash reserves against cyber risks",
-    "text_de": "Das Handelsblatt berichtet über die Empfehlung einer EZB-Aufseherin, angesichts wachsender Risiken durch Cyberangriffe Bargeld für den Notfall vorzuhalten.",
-    "text_en": "Handelsblatt reports on an ECB banking supervisor's recommendation to keep emergency cash on hand in light of rising cyberattack risks.",
-    "source": "Handelsblatt",
+    "text_de": "Die EZB-Bankenaufseherin Anneli Tuominen empfiehlt laut tagesschau unter Berufung auf das Handelsblatt, für mögliche Störungen Bargeld vorzuhalten.",
+    "text_en": "ECB banking supervisor Anneli Tuominen recommends keeping emergency cash for possible disruptions, tagesschau reports, citing Handelsblatt.",
+    "source": "tagesschau / Handelsblatt",
     "published": "2026-12-21T10:56:06Z",
     "nodes": [
       "handelsblatt",
       "premium-business-medien"
     ],
-    "rubrik": "Aktueller Kontext"
+    "rubrik": "Aktueller Kontext",
+    "url": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html",
+    "source_checked_at": "2026-12-29"
   },
   {
     "date": "2026-12-26",

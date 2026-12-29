@@ -272,6 +272,10 @@ def node_page(lang, cfg, node, nodes, freq, has_other):
         src_links.append(f'<a href="{e(node["url"])}" target="_blank" rel="noopener">{cfg["source"]}</a>')
     if node.get("x"):
         src_links.append(f'<a href="{e(node["x"])}" target="_blank" rel="noopener">{cfg["xpost"]}</a>')
+    review_url = clean_link(node.get("source_review_url"))
+    if review_url and review_url != node.get("url"):
+        review_label = "Prüfquelle" if lang == "de" else "Review source"
+        src_links.append(f'<a href="{e(review_url)}" target="_blank" rel="noopener">{review_label}</a>')
     checked = node.get("source_checked_at")
     if checked:
         checked_date = datetime.date.fromisoformat(checked)
@@ -281,6 +285,9 @@ def node_page(lang, cfg, node, nodes, freq, has_other):
         status_text = "Prüfdatum der Quelle nicht dokumentiert" if lang == "de" else "Source review date not recorded"
     else:
         status_text = "Keine Quelle hinterlegt" if lang == "de" else "No source recorded"
+
+    if checked and node.get("source_review_scope"):
+        status_text += " · " + node["source_review_scope"]
 
     rel = related(node, nodes, freq)
     if rel:
