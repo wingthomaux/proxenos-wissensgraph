@@ -98,10 +98,42 @@ for path in ["/archiv","/en/archiv"] + [f"/{prefix}/{nid}" for prefix in ("k","e
         fail(f"sitemap missing {path}")
 for lang, path in (("de",ROOT/"archiv/index.html"),("en",ROOT/"en/archiv/index.html")):
     p = Head()
-    p.feed(path.read_text(encoding="utf-8"))
+    html_text = path.read_text(encoding="utf-8")
+    p.feed(html_text)
     expected = BASE + ("/archiv" if lang == "de" else "/en/archiv")
     if p.canonical != [expected] or p.alternates.get("de") != BASE+"/archiv" or p.alternates.get("en") != BASE+"/en/archiv":
         fail(f"{lang} archive: canonical/hreflang mismatch")
+    if 'class="archive-day"' not in html_text:
+        fail(f"{lang} archive: entries are not grouped by date")
+
+archive_path = ROOT/"zeitung/archiv.json"
+if not archive_path.exists():
+    fail("zeitung/archiv.json: missing")
+else:
+    archive = json.loads(archive_path.read_text(encoding="utf-8"))
+    if not isinstance(archive, list) or not archive:
+        fail("zeitung/archiv.json: expected a non-empty list")
+    else:
+        seen = set()
+        for item in archive:
+            key = ((item.get("title_de") or "").strip(), (item.get("source") or "").strip(), (item.get("date") or "")[:10])
+            if key in seen:
+                fail(f"zeitung/archiv.json: duplicate {key[0]}")
+            seen.add(key)
+            for field in ("url", "post_url"):
+                url = item.get(field) or ""
+                if url and any(key.lower().startswith("utm_") for key in parse_qs(urlparse(url).query)):
+                    fail(f"zeitung/archiv.json: tracking parameter in {item.get('id')}")
+
+for lang, path, href, label in (
+    ("de", "index.html", "/archiv", "Ältere Nachrichten / Archiv"),
+    ("en", "en.html", "/en/archiv", "Older news / Archive"),
+    ("en", "en/index.html", "/en/archiv", "Older news / Archive"),
+):
+    content = (ROOT/path).read_text(encoding="utf-8")
+    box = content.split("<!-- news-des-tages:start -->", 1)[-1].split("<!-- news-des-tages:end -->", 1)[0]
+    if f'href="{href}"' not in box or label not in box:
+        fail(f"{path}: news box missing archive link")
 
 for path in ("index.html","en.html","en/index.html","k/marc-benioff.html","en/k/marc-benioff.html","archiv/index.html","en/archiv/index.html"):
     content = (ROOT/path).read_text(encoding="utf-8")

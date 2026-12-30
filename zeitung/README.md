@@ -26,6 +26,7 @@ Python erledigt Sammeln, Filtern, Deduplizieren, Zuordnung und Rendern ohne Mode
 - `zeitung/state/seen.json` – Hashes bereits verwendeter Schlagzeilen (Bereinigung nach 30 Tagen).
 - `zeitung/branchen/<branche>/<datum>.json` – Tagesinhalt je Branche (Quelle für Rendering und Archiv).
 - `zeitung/aktueller-kontext.json` – bestehender Kontext (Google News, X-Kontext); passende Einträge erscheinen in der Seitenleiste.
+- `zeitung/archiv.json` – dauerhaftes Archiv aller veröffentlichten Kontext-Einträge. Die Seiten `/archiv` und `/en/archiv` werden daraus erzeugt.
 
 `zeitung/inbox/` und `zeitung/_preview/` sind per `.gitignore` ausgeschlossen.
 
@@ -51,3 +52,18 @@ Python erledigt Sammeln, Filtern, Deduplizieren, Zuordnung und Rendern ohne Mode
 - Zielgruppenseiten sortieren nach Zielgruppen-Zuordnung und Zielgruppen-Score, zeigen den passenden Kasten („Was heißt das für Sie“, „Für Berater“, „Für Marken“) und einen festen Einordnungskasten mit Graph-Knoten.
 - Hat eine Kombination aus Branche und Zielgruppe in den letzten 7 Tagen weniger als 2 passende Meldungen, zeigt die Seite den Wochenüberblick der Branche.
 - `scripts/build-nodes.py` erzeugt die Sitemap neu; danach `python3 scripts/zeitung/render.py --sitemap-only` ausführen, damit die Zeitungs-URLs erhalten bleiben.
+
+## Nachrichtenarchiv der Startseite
+
+Die Nachrichtenbox zeigt nur die neuesten Einträge. Ältere Einträge bleiben unter `/archiv` und `/en/archiv` erreichbar, gruppiert nach Datum.
+
+Nach jeder Aktualisierung von `zeitung/aktueller-kontext.json`:
+
+1. `python3 scripts/build_archive.py`
+   Übernimmt neue und korrigierte Einträge nach `zeitung/archiv.json` und schreibt die Archivseiten neu. Einträge, die nicht mehr in der Kontext-Datei stehen, bleiben im Archiv.
+2. `python3 scripts/build-nodes.py --lastmod JJJJ-MM-TT`
+   Aktualisiert die Nachrichtenboxen, ruft das Archivskript erneut auf und schreibt die Sitemap.
+
+Einträge nicht aus `zeitung/archiv.json` löschen, nur weil sie aus der Startseiten-Box oder aus `aktueller-kontext.json` fallen. `python3 scripts/build_archive.py --from-history` ergänzt Fassungen aus der Git-Historie, falls eine ältere Meldung fehlt.
+
+Gespeichert werden Titel, eigene Kurzfassung, kurzer Quellenname, Zeit, veröffentlichter Link ohne Tracking-Parameter und die zugehörigen Knoten. `zeitung/state/seen.json` und `zeitung/branchen/` gehören nicht zu diesem Archiv.

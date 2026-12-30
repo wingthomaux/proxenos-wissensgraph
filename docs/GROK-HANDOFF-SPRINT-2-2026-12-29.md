@@ -14,7 +14,7 @@ Sprint 2 baut auf `docs/GROK-HANDOFF-2026-12-29.md` auf. Produktion ist https://
 ## Startseite und Archiv
 
 - Startseitengruppen sind aufklappbar, Suche und Filter bleiben in DE und EN verfügbar. Die Karten werden weiterhin im Browser anhand der JSON-Daten erzeugt; das Ein- und Ausklappen verbraucht keine Modell-Token.
-- Das statische Nachrichtenarchiv liegt unter `/archiv` und `/en/archiv`. `scripts/build_archive.py` erzeugt beide Seiten aus `zeitung/aktueller-kontext.json` und wird beim vollständigen Lauf von `scripts/build-nodes.py` aufgerufen. Die sieben neuesten Einträge stehen weiterhin in der Nachrichtenbox der Startseite.
+- Das statische Nachrichtenarchiv liegt unter `/archiv` und `/en/archiv`. Die Datenquelle ist `zeitung/archiv.json`. `scripts/build_archive.py` übernimmt neue Einträge aus `zeitung/aktueller-kontext.json`, behält ältere Einträge und erzeugt beide Seiten, gruppiert nach Datum. Das Skript wird beim vollständigen Lauf von `scripts/build-nodes.py` aufgerufen. Die sieben neuesten Einträge stehen weiterhin in der Nachrichtenbox der Startseite; darunter verweist „Ältere Nachrichten / Archiv“ auf das Archiv. Einträge, die aus der Kontext-Datei fallen, dürfen nicht aus `zeitung/archiv.json` entfernt werden.
 - Historische Einträge ohne direkten Quellenlink werden im Archiv sichtbar als ungeprüft gekennzeichnet; ihre Inhaltszusammenfassung wird dort nicht als belegter Text ausgegeben. Quelle und Text erst nach tatsächlicher Prüfung ergänzen. X-Beiträge bleiben in einem eigenen Abschnitt.
 - Der Beraterlink im Archiv verwendet `utm_content=archiv`; Startseiten und Knotenseiten behalten ihre eigenen Werte. UTM-Parameter erfassen eine Herkunft, sie belegen keinen Vertragsabschluss.
 
