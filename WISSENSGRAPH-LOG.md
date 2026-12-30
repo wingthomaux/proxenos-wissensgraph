@@ -2,6 +2,31 @@
 
 Fortschrittslog der täglichen Erweiterung des öffentlichen Wissensgraphs x.interaktivierung.net und der verknüpften Portale. Neueste Einträge oben.
 
+## 2026-12-30 – Wirtschaftsmedien, Redaktionen, Systeme & konkretere Portalziele
+
+### Hinzugefügt (DE und EN, gleiche IDs)
+- 8 neue Knoten: `fortune`, `associated-press`, `john-micklethwait`, `amy-bernstein`, `jidoka`, `hebelpunkte-meadows`, `prospect-theory`, `platon`. Fortune und Associated Press ergänzen die internationalen Medien; John Micklethwait (Bloomberg News) und Amy Bernstein (Harvard Business Review) wurden per Websuche auf ihre aktuellen Funktionen geprüft.
+- Thematische Vertiefung: Jidoka, Hebelpunkte nach Donella Meadows, Prospect Theory und Platon.
+
+### Qualitätsverbesserungen
+- Dünne Beschreibungen konkretisiert: `person-luis-von-ahn`, `person-greg-jackson`, `person-chris-lintott`, `harley-finkelstein`, `topic-gender-roles`, `topic-postmoderne`.
+- Auf konkrete Ziele im Männer-Portal umgestellt: `harley-finkelstein`, `topic-gender-roles`, `topic-postmoderne`, `denny-vrandecic`.
+- Rückverweise von bestehenden Knoten zu den neuen Knoten ergänzt. Keine Knoten gelöscht und keine Dubletten zusammengeführt; die Dublettenkandidaten benötigen vor einer Zusammenführung Weiterleitungen.
+- Männer-Portal unverändert, da bestehende Profile und Kapitel ausreichen; Harley Finkelsteins dortiges Profil verweist bereits auf den Graph zurück. Frauen-Portal und wissen-b2badgen-archiv unverändert.
+- Knotenseiten, Übersichten, Nachrichtenboxen, Archiv und Sitemap mit `python3 scripts/build-nodes.py --lastmod 2026-12-30` neu erzeugt.
+- Bestand vorher: 496 Knoten. Bestand nachher: 504 Knoten (DE und EN). Sitemap: 1.016 URLs.
+
+### Aktueller Kontext (`zeitung/aktueller-kontext.json`, getrennt vom Graph)
+- **Google News („Aktueller Kontext“):** 8 neue Einträge, davon 7 mit direktem Verlagslink; der Bloomberg-Eintrag ohne Link, da keine direkte Verlags-URL aufgelöst wurde.
+- **X-Kontext (`@erloesung`):** 2 neue Einträge vom 29.12.2026 (Sales Engineering und Coaching; Marc Benioffs vereinfachter X-Feed). Seit dem letzten Lauf gab es nur drei Posts, davon ein nicht übernommener Repost.
+- Gesamtbestand Kontext-Datei: 42 Einträge.
+
+### Plan für morgen (31.12.2026, letzter Routinentag) & verbleibende Lücken
+- Letzte gezielte Ergänzungen, z. B. weitere aktuelle Chefredaktionen (WELT, FOCUS, WSJ) nach erneuter Verifikation, sowie Themen wie Bestände und Flüsse in der Systemdynamik oder weitere Philosophen.
+- Dubletten aus `docs/DUBLETTEN-PRUEFBERICHT.md` prüfen und nur mit dauerhaften Weiterleitungen für DE und EN zusammenführen; weitere dünne Personen- und Ortsknoten sowie generische Portal-Links verbessern.
+- Vor dem Zeitungsstart am 1.1.2027 Abschlusskontrolle: DE/EN-Synchronität, Sitemap, Live-Seiten und Kontextarchiv.
+- Frauen-Portal weiterhin nachrangig behandeln und im Zweifel nicht ändern.
+
 ## 2026-12-29 – Nachgeholte Erweiterung für 28. und 29. Dezember
 
 ### Hinzugefügt (DE und EN, gleiche IDs)

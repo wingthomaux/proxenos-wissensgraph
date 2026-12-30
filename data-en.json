@@ -150,13 +150,15 @@
     "tags": [
       "Person",
       "Men",
-      "YearSelection"
+      "YearSelection",
+      "Technology",
+      "Knowledge"
     ],
-    "desc": "Year selection 2026 profile.",
+    "desc": "Luis von Ahn is a co-founder of Duolingo and is known for his work on CAPTCHA and reCAPTCHA. Part of the 2026 annual selection.",
     "url": "https://maenner.interaktivierung.net/profile/luis-von-ahn/",
-    "source_checked_at": "2026-12-29",
+    "source_checked_at": "2026-12-30",
     "source_review_url": "https://maenner.interaktivierung.net/profile/luis-von-ahn/",
-    "source_review_scope": "Checked: German-language profile and link from the December 21, 2026 daily selection; biographical details not fully verified. Additional details have not been fully verified."
+    "source_review_scope": "Checked: basic description based on the public German-language profile on the men’s portal."
   },
   {
     "id": "person-greg-jackson",
@@ -164,13 +166,15 @@
     "tags": [
       "Person",
       "Men",
-      "YearSelection"
+      "YearSelection",
+      "Energy",
+      "Decision-Makers"
     ],
-    "desc": "Year selection 2026 profile.",
+    "desc": "Greg Jackson is the founder and CEO of the British energy supplier Octopus Energy. He publicly advocates cheaper electricity and better use of renewable energy in the power grid; part of the 2026 annual selection.",
     "url": "https://maenner.interaktivierung.net/profile/greg-jackson/",
-    "source_checked_at": "2026-12-29",
+    "source_checked_at": "2026-12-30",
     "source_review_url": "https://maenner.interaktivierung.net/profile/greg-jackson/",
-    "source_review_scope": "Checked: German-language profile and link from the December 23, 2026 daily selection; biographical details not fully verified. Additional details have not been fully verified."
+    "source_review_scope": "Checked: basic description based on the public German-language profile on the men’s portal."
   },
   {
     "id": "person-chris-lintott",
@@ -178,13 +182,15 @@
     "tags": [
       "Person",
       "Men",
-      "YearSelection"
+      "YearSelection",
+      "Science",
+      "Knowledge"
     ],
-    "desc": "Year selection 2026 profile.",
+    "desc": "Chris Lintott is an astronomer, science communicator, and co-founder of the Zooniverse citizen science project. Through projects such as Galaxy Zoo, he involves the public in astronomical research; part of the 2026 annual selection.",
     "url": "https://maenner.interaktivierung.net/profile/chris-lintott/",
-    "source_checked_at": "2026-12-29",
+    "source_checked_at": "2026-12-30",
     "source_review_url": "https://maenner.interaktivierung.net/profile/chris-lintott/",
-    "source_review_scope": "Checked: German-language profile and link from the December 22, 2026 daily selection; biographical details not fully verified. Additional details have not been fully verified."
+    "source_review_scope": "Checked: basic description based on the public German-language profile on the men’s portal."
   },
   {
     "id": "person-benedict-cumberbatch",
@@ -498,19 +504,29 @@
     "id": "topic-gender-roles",
     "title": "Role Models",
     "tags": [
-      "Topic"
+      "Topic",
+      "Men",
+      "Thinking"
     ],
-    "desc": "Topic from Proxenos context.",
-    "url": "https://maenner.interaktivierung.net/"
+    "desc": "Role models involve the expectations people have of themselves and others. In the chapter “Roles you bring with you,” the men’s reading portal examines the self-images that arise when people are addressed as men.",
+    "url": "https://maenner.interaktivierung.net/en/#rollen-die-man-mitbringt",
+    "source_checked_at": "2026-12-30",
+    "source_review_scope": "Checked: linked chapter on the men’s portal, German and English.",
+    "source_review_url": "https://maenner.interaktivierung.net/en/#rollen-die-man-mitbringt"
   },
   {
     "id": "topic-postmoderne",
     "title": "Postmodern Society",
     "tags": [
-      "Topic"
+      "Topic",
+      "Men",
+      "Thinking"
     ],
-    "desc": "Topic from Proxenos context.",
-    "url": "https://maenner.interaktivierung.net/"
+    "desc": "Postmodern society is characterized by different ways of thinking and living that coexist and intertwine. The men’s reading portal illustrates this through changing everyday roles and their significance for marketing.",
+    "url": "https://maenner.interaktivierung.net/en/#die-alltagliche-postmoderne",
+    "source_checked_at": "2026-12-30",
+    "source_review_scope": "Checked: linked chapter on the men’s portal, German and English.",
+    "source_review_url": "https://maenner.interaktivierung.net/en/#die-alltagliche-postmoderne"
   },
   {
     "id": "topic-truth-seeking",
@@ -1901,7 +1917,7 @@
       "Technology"
     ],
     "desc": "Computer scientist, co-founder of Wikidata and Semantic MediaWiki. Relevant to structured knowledge and verifiable statements.",
-    "url": "https://maenner.interaktivierung.net/",
+    "url": "https://maenner.interaktivierung.net/en/#denny-vrandecic-wie-eine-angabe-uberprufbar-bleibt",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://wikimediafoundation.org/es/profile/denny-vrandecic/",
     "source_review_scope": "Role in creating Wikidata and Semantic MediaWiki; additional details have not been fully verified."
@@ -2304,7 +2320,8 @@
     "source_review_url": "https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-launch-new-digital-subscription-products-including-cnbc-alpha-retail",
     "source_review_scope": "CNBC offering according to its December 9, 2026 announcement; launch planned for January 11, 2027; additional details have not been fully verified.",
     "related": [
-      "reuters"
+      "reuters",
+      "fortune"
     ]
   },
   {
@@ -2956,7 +2973,8 @@
       "wall-street-journal",
       "reuters",
       "daten-tools-entscheider",
-      "michael-bloomberg"
+      "michael-bloomberg",
+      "john-micklethwait"
     ]
   },
   {
@@ -3030,7 +3048,8 @@
     "source_review_url": "https://global.toyota/en/company/vision-and-philosophy/production-system/",
     "source_review_scope": "Checked: basic principles of the Toyota Production System. Additional details have not been fully verified.",
     "related": [
-      "poka-yoke"
+      "poka-yoke",
+      "jidoka"
     ]
   },
   {
@@ -3098,7 +3117,10 @@
     "url": "https://en.wikipedia.org/wiki/Daniel_Kahneman",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://www.princeton.edu/news/2002/12/10/kahneman-receives-nobel-prize-ceremony",
-    "source_review_scope": "Checked: 2002 economics prize and work as a psychologist. Additional details have not been fully verified."
+    "source_review_scope": "Checked: 2002 economics prize and work as a psychologist. Additional details have not been fully verified.",
+    "related": [
+      "prospect-theory"
+    ]
   },
   {
     "id": "nassim-nicholas-taleb",
@@ -5139,13 +5161,15 @@
     "tags": [
       "Person",
       "Decision-Makers",
-      "Business"
+      "Business",
+      "Men",
+      "Technology"
     ],
-    "desc": "President of Shopify.",
-    "url": "https://en.wikipedia.org/wiki/Shopify",
-    "source_checked_at": "2026-12-29",
-    "source_review_url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000011/shop-20251231.htm",
-    "source_review_scope": "Checked: role according to Shopify 2025 annual report. Additional details have not been fully verified."
+    "desc": "Harley Finkelstein is a Canadian entrepreneur and president of Shopify. The Canadian company offers merchants a cloud-based platform for e-commerce and point-of-sale systems.",
+    "url": "https://maenner.interaktivierung.net/profile/harley-finkelstein/",
+    "source_checked_at": "2026-12-30",
+    "source_review_url": "https://en.wikipedia.org/wiki/Harley_Finkelstein",
+    "source_review_scope": "Checked: role as Shopify president and Shopify business using English-language Wikipedia articles."
   },
   {
     "id": "jeff-hoffmeister",
@@ -5691,7 +5715,10 @@
     "url": "https://www.forbes.com/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://tollbit.forbes.com/sites/forbesstaff/article/forbes-editorial-values-and-standards/",
-    "source_review_scope": "Checked: magazine founding in 1917 and topics. Additional details have not been fully verified."
+    "source_review_scope": "Checked: magazine founding in 1917 and topics. Additional details have not been fully verified.",
+    "related": [
+      "fortune"
+    ]
   },
   {
     "id": "harvard-business-review",
@@ -5710,7 +5737,10 @@
     "url": "https://hbr.org/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://www.hbs.edu/news/releases/hbr-100-anniversary",
-    "source_review_scope": "Checked: magazine founding period and management topics. Additional details have not been fully verified."
+    "source_review_scope": "Checked: magazine founding period and management topics. Additional details have not been fully verified.",
+    "related": [
+      "amy-bernstein"
+    ]
   },
   {
     "id": "donella-meadows",
@@ -5728,7 +5758,8 @@
     "source_review_url": "https://donellameadows.org/about-donella-meadows/",
     "source_review_scope": "Checked: principal authorship of The Limits to Growth in 1972. Additional details have not been fully verified.",
     "related": [
-      "rueckkopplung"
+      "rueckkopplung",
+      "hebelpunkte-meadows"
     ]
   },
   {
@@ -7369,7 +7400,8 @@
       "bloomberg",
       "financial-times",
       "premium-business-medien",
-      "daten-tools-entscheider"
+      "daten-tools-entscheider",
+      "associated-press"
     ]
   },
   {
@@ -7450,7 +7482,8 @@
     "related": [
       "stoizismus-marc-aurel",
       "immanuel-kant",
-      "country-griechenland"
+      "country-griechenland",
+      "platon"
     ]
   },
   {
@@ -7621,6 +7654,177 @@
       "nassim-nicholas-taleb",
       "mandelbrot-fraktale-finanzen",
       "betriebliche-altersversorgung"
+    ]
+  },
+  {
+    "id": "fortune",
+    "title": "Fortune",
+    "tags": [
+      "Topic",
+      "Media",
+      "Business",
+      "Premium Media",
+      "Global",
+      "USA"
+    ],
+    "desc": "American business magazine headquartered in New York, founded by Henry Luce in 1929. Fortune is known for in-depth articles on business and companies and for rankings such as the Fortune 500 and Fortune Global 500.",
+    "url": "https://en.wikipedia.org/wiki/Fortune_(magazine)",
+    "source_checked_at": "2026-12-30",
+    "source_review_scope": "Checked: basic public information on identity and subject.",
+    "related": [
+      "forbes",
+      "bloomberg",
+      "the-economist",
+      "premium-business-medien"
+    ]
+  },
+  {
+    "id": "associated-press",
+    "title": "Associated Press",
+    "tags": [
+      "Topic",
+      "Media",
+      "Business",
+      "Global",
+      "USA"
+    ],
+    "desc": "American not-for-profit news agency founded in 1846 and headquartered in New York City. Organized as a cooperative, the agency supplies news to its member organizations and to other newspapers and radio and television broadcasters.",
+    "url": "https://en.wikipedia.org/wiki/Associated_Press",
+    "source_checked_at": "2026-12-30",
+    "source_review_scope": "Checked: basic public information on identity and subject.",
+    "related": [
+      "reuters",
+      "premium-business-medien"
+    ]
+  },
+  {
+    "id": "john-micklethwait",
+    "title": "John Micklethwait (Bloomberg News)",
+    "tags": [
+      "Person",
+      "Men",
+      "Media",
+      "Business",
+      "Decision-Makers",
+      "Premium Media",
+      "Global",
+      "Finance"
+    ],
+    "desc": "British journalist and editor-in-chief of Bloomberg News since February 2015. He previously served as editor-in-chief of The Economist from 2006 to 2015.",
+    "url": "https://en.wikipedia.org/wiki/John_Micklethwait",
+    "source_checked_at": "2026-12-30",
+    "source_review_scope": "Checked: basic public information on identity and subject. Role checked through web research in December 2026.",
+    "source_review_url": "https://bloomberg.com/authors/ADRTG8N-e94/john-micklethwait",
+    "related": [
+      "bloomberg",
+      "bloomberg-business",
+      "the-economist",
+      "zanny-minton-beddoes",
+      "michael-bloomberg"
+    ]
+  },
+  {
+    "id": "amy-bernstein",
+    "title": "Amy Bernstein (Harvard Business Review)",
+    "tags": [
+      "Person",
+      "Women",
+      "Media",
+      "Business",
+      "Decision-Makers",
+      "Premium Media",
+      "Global",
+      "Management"
+    ],
+    "desc": "Business journalist and editor in chief of Harvard Business Review, which announced her appointment in February 2025. She was previously a longtime editor of the magazine and succeeded Adi Ignatius.",
+    "url": "https://www.hbs.edu/news/releases/new-hbr-editor-in-chief",
+    "source_checked_at": "2026-12-30",
+    "source_review_scope": "Checked: basic public information on identity and subject. Role checked through web research in December 2026.",
+    "related": [
+      "harvard-business-review",
+      "peter-drucker",
+      "systemdenken-peter-senge"
+    ]
+  },
+  {
+    "id": "jidoka",
+    "title": "Jidoka (Autonomation)",
+    "tags": [
+      "Knowledge",
+      "Lean",
+      "Management",
+      "Operations"
+    ],
+    "desc": "In the Toyota Production System, jidoka refers to automation with a human touch. When an abnormality is detected, the process stops to prevent defective items from passing on; together with just-in-time, jidoka is one of the two pillars of the Toyota Production System.",
+    "url": "https://en.wikipedia.org/wiki/Autonomation",
+    "source_checked_at": "2026-12-30",
+    "source_review_scope": "Checked: basic public information on identity and subject.",
+    "source_review_url": "https://global.toyota/en/company/vision-and-philosophy/production-system/",
+    "related": [
+      "toyota-prinzip",
+      "lean-kaizen-ohno",
+      "poka-yoke",
+      "w-edwards-deming"
+    ]
+  },
+  {
+    "id": "hebelpunkte-meadows",
+    "title": "Leverage Points in Systems (Donella Meadows)",
+    "tags": [
+      "Knowledge",
+      "Systems",
+      "Thinking",
+      "Science"
+    ],
+    "desc": "Donella Meadows described twelve places where an intervention can change a system and ranked them by effectiveness. In her framework, changing individual parameters has less profound effects than changing rules, goals, or underlying paradigms.",
+    "url": "https://en.wikipedia.org/wiki/Twelve_leverage_points",
+    "source_checked_at": "2026-12-30",
+    "source_review_scope": "Checked: basic public information on identity and subject.",
+    "related": [
+      "donella-meadows",
+      "rueckkopplung",
+      "systemdenken-peter-senge",
+      "kybernetik-wiener-beer"
+    ]
+  },
+  {
+    "id": "prospect-theory",
+    "title": "Prospect Theory (Kahneman & Tversky)",
+    "tags": [
+      "Knowledge",
+      "Finance",
+      "Risk",
+      "Thinking",
+      "Science"
+    ],
+    "desc": "Theory of decision-making under uncertainty, introduced by Daniel Kahneman and Amos Tversky in 1979. It describes how people evaluate gains and losses relative to a reference point, with losses generally weighing more heavily than gains of the same size.",
+    "url": "https://en.wikipedia.org/wiki/Prospect_theory",
+    "source_checked_at": "2026-12-30",
+    "source_review_scope": "Checked: basic public information on identity and subject.",
+    "related": [
+      "daniel-kahneman",
+      "behavioral-finance",
+      "diversifikation",
+      "nassim-nicholas-taleb"
+    ]
+  },
+  {
+    "id": "platon",
+    "title": "Plato",
+    "tags": [
+      "Knowledge",
+      "Philosophy",
+      "Thinking"
+    ],
+    "desc": "Ancient Greek philosopher from Athens, a student of Socrates and teacher of Aristotle. He founded the Academy in Athens and, writing in the form of philosophical dialogues, developed ideas including the theory of Forms.",
+    "url": "https://en.wikipedia.org/wiki/Plato",
+    "source_checked_at": "2026-12-30",
+    "source_review_scope": "Checked: basic public information on identity and subject.",
+    "related": [
+      "aristoteles",
+      "immanuel-kant",
+      "stoizismus-marc-aurel",
+      "karl-popper"
     ]
   }
 ]

@@ -1,5 +1,173 @@
 [
   {
+    "date": "2026-12-30",
+    "id": "gnews-2026-12-30-aktien-konjunktur",
+    "title_de": "Handelsblatt erklärt abweichende Entwicklung von Börse und Konjunktur",
+    "title_en": "Handelsblatt explains diverging stock markets and economic cycles",
+    "text_de": "Eine Kolumne im Handelsblatt geht der Frage nach, warum Aktienkurse in Rezessionen steigen und in Aufschwungphasen fallen können.",
+    "text_en": "A Handelsblatt column explores why share prices can rise during recessions and fall during economic booms.",
+    "source": "Handelsblatt",
+    "published": "2026-12-30T03:00:00Z",
+    "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldanlage-warum-steigen-aktienkurse-in-der-rezession-und-fallen-im-boom/100256215.html",
+    "nodes": [
+      "handelsblatt",
+      "behavioral-finance",
+      "diversifikation"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "gnews-2026-12-30-oracle-openai-chips",
+    "title_de": "Oracle finanziert Kauf von OpenAI-Chips über Kredit",
+    "title_en": "Oracle uses borrowing to purchase OpenAI chips",
+    "text_de": "The Information berichtet, dass Oracle sich bis zu rund 16 Milliarden US-Dollar leiht, um Jalapeño-Chips von OpenAI zu kaufen.",
+    "text_en": "The Information reports that Oracle is borrowing up to around $16 billion to purchase OpenAI’s Jalapeño chips.",
+    "source": "The Information",
+    "published": "2026-12-30T02:39:00Z",
+    "url": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips",
+    "nodes": [
+      "oracle-cloud",
+      "openai",
+      "topic-data-centers"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "gnews-2026-12-30-us-aktien-renditen",
+    "title_de": "US-Aktien schließen wegen KI-Sorgen und höherer Renditen schwächer",
+    "title_en": "US stocks close lower on AI concerns and higher yields",
+    "text_de": "Reuters zufolge schlossen die US-Aktienmärkte am 29. Dezember im Minus. Sorgen um KI-Werte und steigende Renditen von US-Staatsanleihen belasteten die Stimmung.",
+    "text_en": "Reuters reports that US stock markets closed lower on December 29. Concerns about AI stocks and rising US Treasury yields weighed on sentiment.",
+    "source": "Reuters",
+    "published": "2026-12-30T00:36:15Z",
+    "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+    "nodes": [
+      "reuters",
+      "diversifikation",
+      "wall-street-journal"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "gnews-2026-12-30-dollar-jahresentwicklung",
+    "title_de": "Dollar steuert auf stärkstes Jahr seit 2024 zu",
+    "title_en": "Dollar heads for strongest year since 2024",
+    "text_de": "Bloomberg berichtet, dass der Dollar durch einen Anstieg im vierten Quartal auf sein stärkstes Jahr seit 2024 zusteuert.",
+    "text_en": "Bloomberg reports that, following a rise in the fourth quarter, the dollar is on track for its strongest year since 2024.",
+    "source": "Bloomberg",
+    "published": "2026-12-29T23:57:14Z",
+    "nodes": [
+      "bloomberg",
+      "europaeische-zentralbank"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "gnews-2026-12-30-forbes-podcasts-ki",
+    "title_de": "Harvard-Forschung untersucht große YouTube-Podcasts mit KI",
+    "title_en": "Harvard research uses AI to analyze major YouTube podcasts",
+    "text_de": "Forbes berichtet über eine Untersuchung des Shorenstein Center zu den Themen führender YouTube-Podcasts, für die Sprachmodelle eingesetzt wurden.",
+    "text_en": "Forbes reports on a Shorenstein Center study that used language models to examine the topics discussed on leading YouTube podcasts.",
+    "source": "Forbes",
+    "published": "2026-12-29T18:41:26Z",
+    "url": "https://www.forbes.com/sites/markjoyella/2026/12/29/what-are-youtubes-biggest-podcasts-talking-about-harvard-researchers-used-ai-to-find-out/",
+    "nodes": [
+      "forbes",
+      "zukunft-medien-werbung"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "gnews-2026-12-30-anthropic-ueberwachung",
+    "title_de": "Anthropic zieht umstrittene Claude-Funktion zurück",
+    "title_en": "Anthropic withdraws contested Claude feature",
+    "text_de": "Heise berichtet, dass Anthropic nach Spyware-Vorwürfen eine Funktion von Claude Desktop zurückzieht und die Vorwürfe teilweise einräumt.",
+    "text_en": "Heise reports that Anthropic is withdrawing a Claude Desktop feature following spyware allegations and partly acknowledges the criticism.",
+    "source": "heise",
+    "published": "2026-12-29T17:04:00Z",
+    "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html",
+    "nodes": [
+      "ct-heise",
+      "anthropic"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "gnews-2026-12-30-ezb-inflation-2027",
+    "title_de": "EZB erwartet 2027 wieder stärker steigende Preise",
+    "title_en": "ECB expects inflation to rise again in 2027",
+    "text_de": "Laut NDR Info rechnet die EZB für 2027 im Euroraum mit einer wieder anziehenden Inflation.",
+    "text_en": "NDR Info reports that the ECB expects inflation in the euro area to pick up again in 2027.",
+    "source": "NDR",
+    "published": "2026-12-29T13:40:00Z",
+    "url": "https://www.ndr.de/nachrichten/info/wirtschaft-preise-steigen-weiter,audio-3683394.html",
+    "nodes": [
+      "europaeische-zentralbank",
+      "inflation"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "gnews-2026-12-30-welt-familienunternehmen",
+    "title_de": "Nachfolge im Mittelstand: Verkauf von Familienunternehmen",
+    "title_en": "SME succession: sales of family-owned businesses",
+    "text_de": "Die WELT befasst sich damit, warum zunehmend Familienunternehmen verkauft werden, und ordnet dies als neue Verkaufswelle im deutschen Mittelstand ein.",
+    "text_en": "WELT examines why a growing number of family-owned businesses are being sold and describes this as a new wave of sales among German SMEs.",
+    "source": "WELT",
+    "published": "2026-12-29T07:18:51Z",
+    "url": "https://www.welt.de/wirtschaft/plus6aedf803320931eb80f5c96b/deutsche-unternehmen-warum-immer-mehr-familienunternehmen-verkauft-werden.html",
+    "nodes": [
+      "welt",
+      "markt-und-mittelstand",
+      "impulse-magazin"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "x-2137797266630918622",
+    "title_de": "Sales Engineering und Coaching in einer von KI geprägten Zukunft",
+    "title_en": "Sales engineering and coaching in an AI-driven future",
+    "text_de": "In einer Antwort zu wichtigen Fähigkeiten in einer Zukunft mit weit verbreiteter KI nennt @erloesung unter anderem Sales Engineering und Coaching. Die übrigen Aufgaben sieht der Account überwiegend bei KI und Robotik.",
+    "text_en": "Replying to a question about important skills in a future with abundant AI, @erloesung names sales engineering and coaching, among other things. The account expects most other tasks to be handled by AI and robotics.",
+    "source": "X @erloesung",
+    "published": "2026-12-29T06:26:01Z",
+    "post_url": "https://x.com/erloesung/status/2137797266630918622",
+    "nodes": [
+      "sales-engineering",
+      "x-sales",
+      "portal-academy"
+    ],
+    "rubrik": "Aktueller Kontext",
+    "unterrubrik": "X-Kontext"
+  },
+  {
+    "date": "2026-12-30",
+    "id": "x-2137795971073331549",
+    "title_de": "Vereinfachter X-Feed und KI-gestützter Neuaufbau",
+    "title_en": "Simplified X feed and AI-assisted rebuild",
+    "text_de": "@erloesung reagiert zustimmend auf Marc Benioffs Beitrag über das Bereinigen seines X-Feeds mithilfe eines KI-Agenten. Dabei verknüpft der Account dessen Profil im Wissensgraph und spricht einen KI-gestützten Neuaufbau im Zusammenspiel mit Grok und Grokipedia an.",
+    "text_en": "@erloesung responds positively to Marc Benioff’s post about using an AI agent to clean up his X feed. The account links to Benioff’s knowledge graph profile and mentions an AI-assisted rebuild in conjunction with Grok and Grokipedia.",
+    "source": "X @erloesung",
+    "published": "2026-12-29T06:20:52Z",
+    "url": "https://x.interaktivierung.net/en/k/marc-benioff",
+    "post_url": "https://x.com/erloesung/status/2137795971073331549",
+    "nodes": [
+      "marc-benioff",
+      "extra-21",
+      "benioff-musk-x"
+    ],
+    "rubrik": "Aktueller Kontext",
+    "unterrubrik": "X-Kontext"
+  },
+  {
     "id": "news-2026-12-28-tim-gigafactory",
     "published": "2026-12-28T17:13:25Z",
     "title_de": "Italienische KI-Gigafactory: TIM sagt Beratungen laut Reuters ab",
