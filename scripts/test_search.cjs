@@ -4,7 +4,10 @@ const assert = require('assert');
 
 (async () => {
   for (const file of ['index.html', 'en.html', 'en/index.html']) {
-    const code = fs.readFileSync(file, 'utf8').match(/<script>([\s\S]*?)<\/script>/)[1];
+    const html = fs.readFileSync(file, 'utf8');
+    const scripts = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m => m[1]);
+    const code = scripts.find(s => s.includes("getElementById('search')"));
+    assert.ok(code, file + ': search script missing');
     const objects = {
       search: { value: '', focus() { this.focused = true; } },
       'search-type': { value: 'all' },

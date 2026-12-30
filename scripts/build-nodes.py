@@ -211,6 +211,10 @@ def page_shell(lang, cfg, title, description, canonical, alt_de, alt_en, body, j
 <script type="application/ld+json">
 {ld}
 </script>
+<script>
+window.va = window.va || function () {{ (window.vaq = window.vaq || []).push(arguments); }};
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 <div class="banner"></div>
