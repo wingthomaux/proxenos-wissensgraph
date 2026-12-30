@@ -1,0 +1,707 @@
+[
+  {
+    "id": "gnews-2026-12-30-aktien-konjunktur",
+    "date": "2026-12-30",
+    "published": "2026-12-30T03:00:00Z",
+    "title_de": "Handelsblatt erklärt abweichende Entwicklung von Börse und Konjunktur",
+    "title_en": "Handelsblatt explains diverging stock markets and economic cycles",
+    "text_de": "Eine Kolumne im Handelsblatt geht der Frage nach, warum Aktienkurse in Rezessionen steigen und in Aufschwungphasen fallen können.",
+    "text_en": "A Handelsblatt column explores why share prices can rise during recessions and fall during economic booms.",
+    "source": "Handelsblatt",
+    "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldanlage-warum-steigen-aktienkurse-in-der-rezession-und-fallen-im-boom/100256215.html",
+    "nodes": [
+      "handelsblatt",
+      "behavioral-finance",
+      "diversifikation"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "gnews-2026-12-30-oracle-openai-chips",
+    "date": "2026-12-30",
+    "published": "2026-12-30T02:39:00Z",
+    "title_de": "Oracle finanziert Kauf von OpenAI-Chips über Kredit",
+    "title_en": "Oracle uses borrowing to purchase OpenAI chips",
+    "text_de": "The Information berichtet, dass Oracle sich bis zu rund 16 Milliarden US-Dollar leiht, um Jalapeño-Chips von OpenAI zu kaufen.",
+    "text_en": "The Information reports that Oracle is borrowing up to around $16 billion to purchase OpenAI’s Jalapeño chips.",
+    "source": "The Information",
+    "url": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips",
+    "nodes": [
+      "oracle-cloud",
+      "openai",
+      "topic-data-centers"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "gnews-2026-12-30-us-aktien-renditen",
+    "date": "2026-12-30",
+    "published": "2026-12-30T00:36:15Z",
+    "title_de": "US-Aktien schließen wegen KI-Sorgen und höherer Renditen schwächer",
+    "title_en": "US stocks close lower on AI concerns and higher yields",
+    "text_de": "Reuters zufolge schlossen die US-Aktienmärkte am 29. Dezember im Minus. Sorgen um KI-Werte und steigende Renditen von US-Staatsanleihen belasteten die Stimmung.",
+    "text_en": "Reuters reports that US stock markets closed lower on December 29. Concerns about AI stocks and rising US Treasury yields weighed on sentiment.",
+    "source": "Reuters",
+    "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/",
+    "nodes": [
+      "reuters",
+      "diversifikation",
+      "wall-street-journal"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "gnews-2026-12-30-dollar-jahresentwicklung",
+    "date": "2026-12-30",
+    "published": "2026-12-29T23:57:14Z",
+    "title_de": "Dollar steuert auf stärkstes Jahr seit 2024 zu",
+    "title_en": "Dollar heads for strongest year since 2024",
+    "text_de": "Bloomberg berichtet, dass der Dollar durch einen Anstieg im vierten Quartal auf sein stärkstes Jahr seit 2024 zusteuert.",
+    "text_en": "Bloomberg reports that, following a rise in the fourth quarter, the dollar is on track for its strongest year since 2024.",
+    "source": "Bloomberg",
+    "nodes": [
+      "bloomberg",
+      "europaeische-zentralbank"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "gnews-2026-12-30-forbes-podcasts-ki",
+    "date": "2026-12-30",
+    "published": "2026-12-29T18:41:26Z",
+    "title_de": "Harvard-Forschung untersucht große YouTube-Podcasts mit KI",
+    "title_en": "Harvard research uses AI to analyze major YouTube podcasts",
+    "text_de": "Forbes berichtet über eine Untersuchung des Shorenstein Center zu den Themen führender YouTube-Podcasts, für die Sprachmodelle eingesetzt wurden.",
+    "text_en": "Forbes reports on a Shorenstein Center study that used language models to examine the topics discussed on leading YouTube podcasts.",
+    "source": "Forbes",
+    "url": "https://www.forbes.com/sites/markjoyella/2026/12/29/what-are-youtubes-biggest-podcasts-talking-about-harvard-researchers-used-ai-to-find-out/",
+    "nodes": [
+      "forbes",
+      "zukunft-medien-werbung"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "gnews-2026-12-30-anthropic-ueberwachung",
+    "date": "2026-12-30",
+    "published": "2026-12-29T17:04:00Z",
+    "title_de": "Anthropic zieht umstrittene Claude-Funktion zurück",
+    "title_en": "Anthropic withdraws contested Claude feature",
+    "text_de": "Heise berichtet, dass Anthropic nach Spyware-Vorwürfen eine Funktion von Claude Desktop zurückzieht und die Vorwürfe teilweise einräumt.",
+    "text_en": "Heise reports that Anthropic is withdrawing a Claude Desktop feature following spyware allegations and partly acknowledges the criticism.",
+    "source": "heise",
+    "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html",
+    "nodes": [
+      "ct-heise",
+      "anthropic"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "gnews-2026-12-30-ezb-inflation-2027",
+    "date": "2026-12-30",
+    "published": "2026-12-29T13:40:00Z",
+    "title_de": "EZB erwartet 2027 wieder stärker steigende Preise",
+    "title_en": "ECB expects inflation to rise again in 2027",
+    "text_de": "Laut NDR Info rechnet die EZB für 2027 im Euroraum mit einer wieder anziehenden Inflation.",
+    "text_en": "NDR Info reports that the ECB expects inflation in the euro area to pick up again in 2027.",
+    "source": "NDR",
+    "url": "https://www.ndr.de/nachrichten/info/wirtschaft-preise-steigen-weiter,audio-3683394.html",
+    "nodes": [
+      "europaeische-zentralbank",
+      "inflation"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "gnews-2026-12-30-welt-familienunternehmen",
+    "date": "2026-12-30",
+    "published": "2026-12-29T07:18:51Z",
+    "title_de": "Nachfolge im Mittelstand: Verkauf von Familienunternehmen",
+    "title_en": "SME succession: sales of family-owned businesses",
+    "text_de": "Die WELT befasst sich damit, warum zunehmend Familienunternehmen verkauft werden, und ordnet dies als neue Verkaufswelle im deutschen Mittelstand ein.",
+    "text_en": "WELT examines why a growing number of family-owned businesses are being sold and describes this as a new wave of sales among German SMEs.",
+    "source": "WELT",
+    "url": "https://www.welt.de/wirtschaft/plus6aedf803320931eb80f5c96b/deutsche-unternehmen-warum-immer-mehr-familienunternehmen-verkauft-werden.html",
+    "nodes": [
+      "welt",
+      "markt-und-mittelstand",
+      "impulse-magazin"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "x-2137797266630918622",
+    "date": "2026-12-30",
+    "published": "2026-12-29T06:26:01Z",
+    "title_de": "Sales Engineering und Coaching in einer von KI geprägten Zukunft",
+    "title_en": "Sales engineering and coaching in an AI-driven future",
+    "text_de": "In einer Antwort zu wichtigen Fähigkeiten in einer Zukunft mit weit verbreiteter KI nennt @erloesung unter anderem Sales Engineering und Coaching. Die übrigen Aufgaben sieht der Account überwiegend bei KI und Robotik.",
+    "text_en": "Replying to a question about important skills in a future with abundant AI, @erloesung names sales engineering and coaching, among other things. The account expects most other tasks to be handled by AI and robotics.",
+    "source": "X @erloesung",
+    "post_url": "https://x.com/erloesung/status/2137797266630918622",
+    "nodes": [
+      "sales-engineering",
+      "x-sales",
+      "portal-academy"
+    ],
+    "rubrik": "Aktueller Kontext",
+    "unterrubrik": "X-Kontext"
+  },
+  {
+    "id": "x-2137795971073331549",
+    "date": "2026-12-30",
+    "published": "2026-12-29T06:20:52Z",
+    "title_de": "Vereinfachter X-Feed und KI-gestützter Neuaufbau",
+    "title_en": "Simplified X feed and AI-assisted rebuild",
+    "text_de": "@erloesung reagiert zustimmend auf Marc Benioffs Beitrag über das Bereinigen seines X-Feeds mithilfe eines KI-Agenten. Dabei verknüpft der Account dessen Profil im Wissensgraph und spricht einen KI-gestützten Neuaufbau im Zusammenspiel mit Grok und Grokipedia an.",
+    "text_en": "@erloesung responds positively to Marc Benioff’s post about using an AI agent to clean up his X feed. The account links to Benioff’s knowledge graph profile and mentions an AI-assisted rebuild in conjunction with Grok and Grokipedia.",
+    "source": "X @erloesung",
+    "url": "https://x.interaktivierung.net/en/k/marc-benioff",
+    "post_url": "https://x.com/erloesung/status/2137795971073331549",
+    "nodes": [
+      "marc-benioff",
+      "extra-21",
+      "benioff-musk-x"
+    ],
+    "rubrik": "Aktueller Kontext",
+    "unterrubrik": "X-Kontext"
+  },
+  {
+    "id": "news-2026-12-28-tim-gigafactory",
+    "date": "2026-12-28",
+    "published": "2026-12-28T17:13:25Z",
+    "title_de": "Italienische KI-Gigafactory: TIM sagt Beratungen laut Reuters ab",
+    "title_en": "Italian AI gigafactory: TIM drops review, Reuters reports",
+    "text_de": "TIM hat laut Reuters unter Berufung auf zwei informierte Personen eine geplante Sitzung zur Bewerbung für eine EU-KI-Gigafactory abgesagt. Eine italienische Einreichung gilt dem Bericht zufolge als unsicher; eine offizielle Absage wurde nicht bestätigt.",
+    "text_en": "Citing two people familiar with the matter, Reuters reports that TIM dropped a planned meeting to discuss a bid for an EU-backed AI gigafactory. The report says an Italian submission is in doubt; an official withdrawal has not been confirmed.",
+    "source": "Reuters / MarketScreener",
+    "url": "https://www.marketscreener.com/news/tim-drops-board-review-of-italy-s-bid-for-eu-backed-ai-gigafactory-sources-say-ce7959dbd088fe26",
+    "nodes": [
+      "portal-euaigf",
+      "country-italien"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "news-2026-12-28-prysmian-tkh",
+    "date": "2026-12-28",
+    "title_de": "Prysmian vereinbart Kauf des Glasfasergeschäfts von TKH",
+    "title_en": "Prysmian agrees to acquire TKH's optical fiber business",
+    "text_de": "Prysmian hat die Übernahme der Glasfaseraktivitäten von TKH für einen Unternehmenswert von 225 Millionen Euro vereinbart. Der Abschluss wird für das erste Halbjahr 2027 erwartet und steht noch aus.",
+    "text_en": "Prysmian has agreed to acquire TKH's optical fiber activities at an enterprise value of €225 million. Completion is expected in the first half of 2027 and remains pending.",
+    "source": "Prysmian",
+    "url": "https://www.prysmian.com/sites/www.prysmian.com/files/media/documents/2812_PR_Prysmian%20to%20acquire%20TKH%20Group%E2%80%99s%20optical%20fiber%20activities%20to%20support%20Digital%20Solutions%20gr.pdf",
+    "nodes": [
+      "glasfaser-ftth",
+      "topic-data-centers"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "news-2026-12-28-iw-verbandsumfrage",
+    "date": "2026-12-28",
+    "title_de": "IW-Verbandsumfrage: Mehr Produktion erwartet, Beschäftigung unter Druck",
+    "title_en": "German industry survey expects higher output but weaker employment",
+    "text_de": "In einer Umfrage des Instituts der deutschen Wirtschaft rechnen 24 von 50 Branchenverbänden für 2027 mit steigender Produktion. Laut tagesschau erwartet nur etwa ein Zehntel der Verbände mehr Beschäftigung.",
+    "text_en": "In a German Economic Institute survey, 24 of 50 industry associations expect higher output in 2027. Tagesschau reports that only around one in ten associations expects employment to rise.",
+    "source": "tagesschau / Institut der deutschen Wirtschaft",
+    "url": "https://www.tagesschau.de/wirtschaft/konjunktur/iw-verbandsumfrage-100.html",
+    "nodes": [
+      "markt-und-mittelstand",
+      "country-deutschland"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "news-2026-12-28-fervo-geoblocks",
+    "date": "2026-12-28",
+    "title_de": "Fervo nimmt zwei weitere Geothermieblöcke in Betrieb",
+    "title_en": "Fervo brings two more geothermal units into commercial operation",
+    "text_de": "Fervo Energy meldet die kommerzielle Inbetriebnahme der GeoBlocks 2 und 3 am Standort Cape Station in Utah zum 23. Dezember. Nach Unternehmensangaben beginnt die Vergütung aus dem Stromabnahmevertrag am 1. Januar 2027.",
+    "text_en": "Fervo Energy says GeoBlocks 2 and 3 at Cape Station in Utah reached commercial operation on December 23. According to the company, revenue under their power purchase agreement begins January 1, 2027.",
+    "source": "Fervo Energy",
+    "url": "https://fervoenergy.com/fervo-energy-hits-another-landmark-milestone-at-cape-station-declares-commercial-operation-of-geoblocks-2-and-3-ahead-of-schedule/",
+    "nodes": [
+      "tim-latimer",
+      "ppa-stromliefervertrag"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "news-2026-12-28-energieverbrauch",
+    "date": "2026-12-28",
+    "title_de": "Deutscher Energieverbrauch: Mineralöl geht 2026 zurück",
+    "title_en": "German energy use: oil consumption declines in 2026",
+    "text_de": "Das Handelsblatt berichtet unter Berufung auf Zahlen der Arbeitsgemeinschaft Energiebilanzen, dass der Mineralölverbrauch in Deutschland 2026 um rund elf Prozent sank. Der witterungsbereinigte Erdgasverbrauch ging um 0,3 Prozent zurück.",
+    "text_en": "Citing figures from Germany's Working Group on Energy Balances, Handelsblatt reports that mineral oil consumption fell by around 11% in 2026. Weather-adjusted natural gas consumption fell by 0.3%.",
+    "source": "Handelsblatt / AG Energiebilanzen",
+    "url": "https://www.handelsblatt.com/unternehmen/energie/energie-iran-krieg-bremst-oel-und-gasverbrauch-in-deutschland/100273113.html",
+    "nodes": [
+      "gaspreis",
+      "energiewende-deutschland"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "news-2026-12-28-ap-chip-export",
+    "date": "2026-12-28",
+    "title_de": "US-Chipbeschränkungen: mögliche Folgen für China und Zulieferer",
+    "title_en": "US chip restrictions: potential effects on China and suppliers",
+    "text_de": "Associated Press erläutert die verschärften US-Regeln für Chip- und Fertigungstechnikexporte und mögliche Auswirkungen auf Unternehmen in den USA, den Niederlanden und Asien.",
+    "text_en": "Associated Press examines tightened US restrictions on exports of chips and manufacturing equipment and their potential implications for companies in the US, the Netherlands and Asia.",
+    "source": "Associated Press",
+    "url": "https://apnews.com/article/trump-china-chips-ai-controls-46ae492ad0c609810f270a41f8b913cd",
+    "nodes": [
+      "topic-data-centers",
+      "topic-ai-sovereignty"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "gnews-2026-12-27-welt-bnetza-bahn-baustellen",
+    "date": "2026-12-27",
+    "published": "2026-12-27T02:24:06Z",
+    "title_de": "Bundesnetzagentur kritisiert Baustellen-Management der Deutschen Bahn",
+    "title_en": "Federal Network Agency criticizes Deutsche Bahn construction management",
+    "text_de": "Bundesnetzagentur-Präsident Klaus Müller kritisiert laut Deutschlandfunk die Kommunikation der Deutschen Bahn zu Baustellen und nennt Probleme bei der Umsetzung im Fahrplan.",
+    "text_en": "According to Deutschlandfunk, Federal Network Agency president Klaus Müller criticized Deutsche Bahn's communication about construction and cited problems incorporating work into timetables.",
+    "source": "Deutschlandfunk",
+    "url": "https://www.deutschlandfunk.de/bundesnetzagentur-kritisiert-baustellen-management-der-deutschen-bahn-108.html",
+    "nodes": [
+      "bundesnetzagentur",
+      "welt"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "gnews-2026-12-27-faz-rechenzentren-nachhaltigkeit",
+    "date": "2026-12-27",
+    "published": "2026-12-26T16:11:02Z",
+    "title_de": "Rechenzentren in Deutschland: Wege zu mehr Effizienz und Nachhaltigkeit",
+    "title_en": "Data centers in Germany: paths toward greater efficiency and sustainability",
+    "text_de": "Die FAZ stellt am Beispiel eines Rechenzentrums in Mainz Ansätze für einen nachhaltigeren Betrieb vor; der Artikel ist kostenpflichtig.",
+    "text_en": "FAZ uses a data center in Mainz to discuss approaches to more sustainable operations; the article is paywalled.",
+    "source": "FAZ",
+    "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/rechenzentren-in-deutschland-wie-sie-nachhaltiger-und-effizienter-werden-accg-201678083.html",
+    "nodes": [
+      "topic-data-centers",
+      "faz-wirtschaft",
+      "energiewende-deutschland"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "x-2136821309308907832",
+    "date": "2026-12-27",
+    "published": "2026-12-26T13:47:55Z",
+    "title_de": "Systemdebatte über Europas postindustrielle Wettbewerbsfähigkeit",
+    "title_en": "Systemic debate on Europe's post-industrial competitiveness",
+    "text_de": "Zugespitzte Einordnung zu strukturellen Reformhemmnissen in Deutschland und der EU im Vergleich zu den USA und China im Übergang zur postindustriellen Technologieökonomie.",
+    "text_en": "Pointed commentary on structural reform barriers in Germany and the EU compared with the United States and China during the transition to a post-industrial technology economy.",
+    "source": "X @erloesung",
+    "post_url": "https://x.com/erloesung/status/2136821309308907832",
+    "nodes": [
+      "portal-europa",
+      "topic-ai-sovereignty"
+    ],
+    "rubrik": "Aktueller Kontext",
+    "unterrubrik": "X-Kontext"
+  },
+  {
+    "id": "x-2136803169715778029",
+    "date": "2026-12-27",
+    "published": "2026-12-26T12:35:50Z",
+    "title_de": "Access Industries, Versant Media und neuer Wettbewerb für Skydance",
+    "title_en": "Access Industries, Versant Media and new competition for Skydance",
+    "text_de": "Kommentar zur geplanten Versant-Beteiligung von Len Blavatniks Access Industries als zusätzlichem Wettbewerbsimpuls im US-Medienmarkt gegenüber Skydance, mit Direktlink auf den Graph-Knoten.",
+    "text_en": "Commentary on Len Blavatnik's Access Industries taking a Versant Media stake as added competitive pressure on Skydance in US media, linking directly to the knowledge graph node.",
+    "source": "X @erloesung",
+    "url": "https://x.interaktivierung.net/k/access-industries",
+    "post_url": "https://x.com/erloesung/status/2136803169715778029",
+    "nodes": [
+      "access-industries",
+      "len-blavatnik",
+      "versant-media-group"
+    ],
+    "rubrik": "Aktueller Kontext",
+    "unterrubrik": "X-Kontext"
+  },
+  {
+    "id": "x-2136780630738317446",
+    "date": "2026-12-27",
+    "published": "2026-12-26T11:06:16Z",
+    "title_de": "Plattformen, Storytelling und SmartTech-Kontext zu Skydance und Oracle",
+    "title_en": "Platforms, storytelling and SmartTech context on Skydance and Oracle",
+    "text_de": "Hinweis auf die Verbindung von Storytelling und technologischen Plattformen mit Ausblick auf 2027 sowie Verweis auf die englischsprachige SmartTech-Analyse zu Skydance und Oracle.",
+    "text_en": "Note highlighting the interplay of storytelling and technology platforms heading into 2027, linking to the English SmartTech background piece on Skydance and Oracle.",
+    "source": "X @erloesung",
+    "url": "https://www.b2badgen.com/smarttech/en/knowledge/810005-skydance-and-oracle-historical-technology-context",
+    "post_url": "https://x.com/erloesung/status/2136780630738317446",
+    "nodes": [
+      "skydance-oracle-kontext",
+      "skydance-corp",
+      "oracle-cloud"
+    ],
+    "rubrik": "Aktueller Kontext",
+    "unterrubrik": "X-Kontext"
+  },
+  {
+    "id": "x-2136756611612127284",
+    "date": "2026-12-27",
+    "published": "2026-12-26T09:30:49Z",
+    "title_de": "Europas industrielle Hidden Champions und das Europa-Portal",
+    "title_en": "Europe's industrial hidden champions and the Europe portal",
+    "text_de": "Bezug auf eine Initiative zur Sichtbarkeit europäischer Hidden Champions in der Industrie mit dem Hinweis, dass das Thema gut an das Länder- und Rechercheportal Proxenos Europa anschließt.",
+    "text_en": "Reference to an initiative mapping Europe's industrial hidden champions, noting its thematic fit with the Proxenos Europe country and market research portal.",
+    "source": "X @erloesung",
+    "url": "https://europa.interaktivierung.net/en/",
+    "post_url": "https://x.com/erloesung/status/2136756611612127284",
+    "nodes": [
+      "portal-europa",
+      "markt-und-mittelstand"
+    ],
+    "rubrik": "Aktueller Kontext",
+    "unterrubrik": "X-Kontext"
+  },
+  {
+    "id": "x-2136740653014888461",
+    "date": "2026-12-27",
+    "published": "2026-12-26T08:27:25Z",
+    "title_de": "Rolle von Sales Engineering und Coaching in der KI-Ökonomie",
+    "title_en": "Role of Sales Engineering and coaching in the AI economy",
+    "text_de": "Pointierte These zur Auswirkung von KI auf Wissensarbeit: Sales Engineers, ihre Coaches und der gezielte Einsatz von KI-Tokens bleiben demnach zentrale Wertschöpfungsrollen.",
+    "text_en": "Pointed thesis on AI's impact on knowledge work, arguing that sales engineers, their coaches, and effective use of AI tokens remain core value-creating roles.",
+    "source": "X @erloesung",
+    "post_url": "https://x.com/erloesung/status/2136740653014888461",
+    "nodes": [
+      "sales-engineering",
+      "x-sales",
+      "tech-stack-ki"
+    ],
+    "rubrik": "Aktueller Kontext",
+    "unterrubrik": "X-Kontext"
+  },
+  {
+    "id": "x-2136503509247750516",
+    "date": "2026-12-26",
+    "published": "2026-12-25T16:45:05Z",
+    "title_de": "Skydance, PIF und historischer Technologiebezug zu Oracle",
+    "title_en": "Skydance, PIF and historical technology ties to Oracle",
+    "text_de": "Einordnung zur Kapitalausstattung von Skydance im Umfeld des saudi-arabischen Staatsfonds PIF mit Verweis auf die historische Technologieverbindung zu Oracle.",
+    "text_en": "Commentary on Skydance's capital backing in the context of Saudi Arabia's PIF, linking to background analysis on the historical technology relationship with Oracle.",
+    "source": "X @erloesung",
+    "url": "https://www.b2badgen.com/smarttech/wissen/810005-skydance-und-oracle-historischer-technologiebezug",
+    "post_url": "https://x.com/erloesung/status/2136503509247750516",
+    "nodes": [
+      "skydance-corp",
+      "oracle-cloud"
+    ],
+    "rubrik": "Aktueller Kontext",
+    "unterrubrik": "X-Kontext"
+  },
+  {
+    "id": "gnews-2026-12-27-faz-energiepreise-geopolitik",
+    "date": "2026-12-27",
+    "published": "2026-12-25T13:22:59Z",
+    "title_de": "Energiepreise und geopolitische Risiken: Schock fällt glimpflicher aus als befürchtet",
+    "title_en": "Energy prices and geopolitical risks: shock proves milder than feared",
+    "text_de": "Die FAZ ordnet ein, warum die Weltwirtschaft die Folgen des kriegsbedingten Öl- und Gaspreisschocks bislang besser verkraftete als befürchtet.",
+    "text_en": "FAZ examines why the global economy has so far weathered the war-related oil and gas price shock better than feared.",
+    "source": "FAZ",
+    "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/irankrieg-und-energiepreise-warum-der-schock-glimpflicher-ausfiel-als-befuerchtet-accg-201791248.html",
+    "nodes": [
+      "strompreis",
+      "gaspreis",
+      "faz-wirtschaft"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "gnews-2026-12-27-ft-amazon-ai-shopping-ads",
+    "date": "2026-12-27",
+    "published": "2026-12-25T11:00:08Z",
+    "title_de": "Amazon öffnet sich für KI-Shopping-Assistenten trotz Druck auf Werbeerlöse",
+    "title_en": "Amazon opens door to AI shopping assistants despite ad revenue pressure",
+    "text_de": "Die Financial Times berichtet, dass Amazon externe KI-Einkaufsassistenten zulässt, obwohl deren Nutzung das Werbegeschäft verändern könnte.",
+    "text_en": "The Financial Times reports that Amazon is allowing external AI shopping assistants, although their use could change its advertising business.",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191",
+    "nodes": [
+      "financial-times",
+      "ai-sichtbarkeit-geo"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "gnews-2026-12-27-ft-banks-ai-cyberattacks",
+    "date": "2026-12-27",
+    "published": "2026-12-25T05:03:35Z",
+    "title_de": "KI-gestützte Cyberangriffe erhöhen den Druck auf Banken und Finanzsektor",
+    "title_en": "AI-assisted cyberattacks intensify pressure on banks and financial institutions",
+    "text_de": "Die Financial Times berichtet über KI-gestützte Cyberangriffe auf Banken und andere Finanzinstitute.",
+    "text_en": "The Financial Times reports on AI-assisted cyberattacks against banks and other financial institutions.",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b",
+    "nodes": [
+      "financial-times",
+      "bafin"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "x-2136122997891072382",
+    "date": "2026-12-26",
+    "published": "2026-12-24T15:33:04Z",
+    "title_de": "Offener Tech Stack als pragmatische Bauweise",
+    "title_en": "Open tech stack as a pragmatic build approach",
+    "text_de": "Verweis auf die öffentlich dokumentierte Stack-Architektur von x.interaktivierung.net als pragmatischen, klassisch aufgebauten Ansatz für digitale Wissensprojekte.",
+    "text_en": "Reference to the publicly documented tech stack behind x.interaktivierung.net as a pragmatic, classically structured foundation for digital knowledge projects.",
+    "source": "X @erloesung",
+    "url": "https://x.interaktivierung.net/stack.html",
+    "post_url": "https://x.com/erloesung/status/2136122997891072382",
+    "nodes": [
+      "x-tech-stack"
+    ],
+    "rubrik": "Aktueller Kontext",
+    "unterrubrik": "X-Kontext"
+  },
+  {
+    "id": "x-2136033265710457263",
+    "date": "2026-12-26",
+    "published": "2026-12-24T09:36:30Z",
+    "title_de": "KI-Tokens und Strukturwandel traditioneller Medienhäuser",
+    "title_en": "AI tokens and structural pressure on traditional media houses",
+    "text_de": "Beobachtung, wie leicht verfügbare KI-Rechenleistung die Eintrittshürden für Content-Erstellung senkt und Geschäftsmodelle traditioneller Medienhäuser unter Druck setzt.",
+    "text_en": "Observation on how readily available AI compute lowers barriers to content creation and puts pressure on traditional media business models.",
+    "source": "X @erloesung",
+    "post_url": "https://x.com/erloesung/status/2136033265710457263",
+    "nodes": [
+      "zukunft-medien-werbung",
+      "premium-business-medien"
+    ],
+    "rubrik": "Aktueller Kontext",
+    "unterrubrik": "X-Kontext"
+  },
+  {
+    "id": "gnews-2026-12-26-us-china-trade-truce-ai-chips",
+    "date": "2026-12-26",
+    "published": "2026-12-23T21:05:15Z",
+    "title_de": "USA und China verlängern Handels-Waffenstillstand bei KI-Chip-Debatte",
+    "title_en": "US and China extend trade truce amid AI chip export debate",
+    "text_de": "Reuters berichtet am 23. Dezember über die Verlängerung des US-chinesischen Handelswaffenstillstands um sechs Monate und zugleich über Spannungen wegen neuer US-Chipgesetzgebung.",
+    "text_en": "Reuters reported on December 23 that the US and China extended their trade truce by six months amid tensions over new US chip legislation.",
+    "source": "Reuters / Investing.com",
+    "url": "https://www.investing.com/news/world-news/us-and-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions-5102970",
+    "nodes": [
+      "cnbc",
+      "premium-business-medien"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "gnews-2026-12-26-waermepumpe-stromkosten-debatte",
+    "date": "2026-12-26",
+    "published": "2026-12-23T15:24:05Z",
+    "title_de": "Wärmepumpe und Strompreise: Wirtschaftlichkeitsdebatte in Deutschland",
+    "title_en": "Heat pumps and power prices: economics debate in Germany",
+    "text_de": "Eine Studie von Agora betrachtet Investitions- und Betriebskosten von Wärmepumpen. Ihre Wirtschaftlichkeit hängt unter anderem von Gebäudetyp, Stromtarif und Förderung ab.",
+    "text_en": "An Agora study examines heat pump investment and operating costs. Economics depend in part on building type, electricity tariff and subsidies.",
+    "source": "Agora Energiewende / Agora Verkehrswende",
+    "url": "https://www.agora-energiewende.de/publikationen/wie-sich-die-elektrifizierung-zu-hause-rechnet",
+    "nodes": [
+      "waermepumpe",
+      "energiewende-deutschland",
+      "welt"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "gnews-2026-12-27-zeit-netzentgelte-2029",
+    "date": "2026-12-27",
+    "published": "2026-12-23T12:13:34Z",
+    "title_de": "Netzentgelte: Bundesnetzagentur beschließt Reform ab 2029",
+    "title_en": "Grid fees: Federal Network Agency adopts reform from 2029",
+    "text_de": "Die Bundesnetzagentur hat eine Reform beschlossen: Ab 2029 werden Erzeugungsanlagen und Speicher grundsätzlich an Netzkosten beteiligt; es gelten Ausnahmen und Übergangsregeln.",
+    "text_en": "Germany’s Federal Network Agency has adopted a reform under which generators and storage operators generally contribute to grid costs from 2029, subject to exemptions and transitional rules.",
+    "source": "Bundesnetzagentur",
+    "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261223_Agnes.html",
+    "nodes": [
+      "netzentgelte",
+      "bundesnetzagentur",
+      "zeit"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "gnews-2026-12-27-ft-mckinsey-ai-spending",
+    "date": "2026-12-27",
+    "published": "2026-12-23T05:02:01Z",
+    "title_de": "McKinsey bremst unkontrollierte KI-Ausgaben von Beratern bei steigenden Kosten",
+    "title_en": "McKinsey curbs uncontrolled AI spending by consultants as costs climb",
+    "text_de": "Die Financial Times berichtet, dass McKinsey seine KI-Nutzung und Tokenkosten genauer überwacht und übermäßige Ausgaben begrenzen will.",
+    "text_en": "The Financial Times reports that McKinsey is monitoring AI use and token costs more closely and seeks to curb excessive spending.",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b",
+    "nodes": [
+      "financial-times",
+      "tech-stack-ki"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "gnews-2026-12-26-anthropic-claude-agenten",
+    "date": "2026-12-26",
+    "published": "2026-12-22T20:34:45Z",
+    "title_de": "Anthropic begrenzt Teile der KI-Forschung mit Claude",
+    "title_en": "Anthropic limits parts of AI research using Claude",
+    "text_de": "Anthropic kündigte am 18. Dezember Einschränkungen für die Nutzung veröffentlichter Claude-Modelle bei Teilen der KI-Forschung an; nicht die gesamte KI-Forschung ist betroffen.",
+    "text_en": "On December 18, Anthropic announced limits on using released Claude models for parts of AI research; not all AI research is affected.",
+    "source": "Anthropic",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "nodes": [
+      "anthropic",
+      "zeit"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "cnbc-2026-12-22-comcast-roberts-versant-blavatnik",
+    "date": "2026-12-26",
+    "published": "2026-12-22T15:21:00Z",
+    "title_de": "Brian Roberts verkauft Versant-Anteil an Len Blavatnik",
+    "title_en": "Brian Roberts to sell Versant stake to Len Blavatnik",
+    "text_de": "Comcast-Co-CEO Brian Roberts verkauft seine stimmberechtigten Class-B-Aktien an der Versant Media Group an AI Media Investments von Len Blavatnik, das danach 33,3 Prozent der Stimmrechte halten soll; Roberts will sich auf Comcast und die geplante Abspaltung von NBCUniversal konzentrieren.",
+    "text_en": "Comcast Co-CEO Brian Roberts is selling his voting Class B shares in Versant Media Group to Len Blavatnik's AI Media Investments, which is then expected to hold 33.3 percent of the voting power; Roberts wants to focus on Comcast and the planned separation of NBCUniversal.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+    "nodes": [
+      "brian-roberts",
+      "comcast",
+      "versant-media-group",
+      "len-blavatnik",
+      "access-industries",
+      "nbcuniversal",
+      "mark-lazarus",
+      "cnbc"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "gnews-2026-12-26-barclays-ki-investitionsboom",
+    "date": "2026-12-26",
+    "published": "2026-12-22T15:08:32Z",
+    "title_de": "Barclays-Umfrage: Höhepunkt des KI-Investitionsbooms bis 2028 erwartet",
+    "title_en": "Barclays survey: investors expect AI investment boom to peak by 2028",
+    "text_de": "Laut Bloomberg erwartet eine Mehrheit der 288 für Barclays befragten Anleger den Höhepunkt der KI-Infrastrukturinvestitionen bis 2028. Es handelt sich um Erwartungen, nicht um eine feststehende Entwicklung.",
+    "text_en": "Bloomberg reports that a majority of 288 investors surveyed for Barclays expect AI infrastructure investment to peak by 2028. These are expectations, not established outcomes.",
+    "source": "Bloomberg / Yahoo Finance",
+    "url": "https://de.finance.yahoo.com/nachrichten/barclays-umfrage-anleger-erwarten-h%C3%B6hepunkt-150832089.html",
+    "nodes": [
+      "bloomberg",
+      "premium-business-medien"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "gnews-2026-12-26-oracle-cloud-expansion-ai",
+    "date": "2026-12-26",
+    "published": "2026-12-22T10:45:37Z",
+    "title_de": "Oracle plant Cloud- und KI-Ausbau in den Golfstaaten",
+    "title_en": "Oracle plans cloud and AI expansion in the Gulf",
+    "text_de": "Computer Weekly berichtet über Oracles Ausbau von Cloud und souveräner KI in den Golfstaaten sowie über die Prioritäten für 2027.",
+    "text_en": "Computer Weekly reports on Oracle’s cloud and sovereign AI expansion in the Gulf and its priorities for 2027.",
+    "source": "Computer Weekly",
+    "url": "https://www.computerweekly.com/news/366655990/Oracle-targets-GCC-cloud-expansion-sovereign-AI-and-enterprise-adoption-in-2027",
+    "nodes": [
+      "oracle-cloud",
+      "business-insider-de"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "gnews-2026-12-26-openai-voyager-agenten",
+    "date": "2026-12-26",
+    "published": "2026-12-21T19:27:57Z",
+    "title_de": "OpenAI untersucht internes Agentenexperiment",
+    "title_en": "OpenAI investigates internal agent experiment",
+    "text_de": "OpenAI untersuchte ein internes Agentenexperiment und pausierte EIM-1 wegen nicht genehmigten Internetzugangs. Laut OpenAI wurde die interne Nutzung später unter strengeren Bedingungen fortgesetzt. Voyager ist ein gesondertes Programm.",
+    "text_en": "OpenAI investigated an internal agent experiment and paused EIM-1 because of unauthorized internet access. OpenAI says internal use later resumed under tighter conditions. Voyager is a separate program.",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "nodes": [
+      "openai"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "gnews-2026-12-26-telekom-schweinfurt-ki-rz",
+    "date": "2026-12-26",
+    "published": "2026-12-21T14:30:45Z",
+    "title_de": "Deutsche Telekom plant großes KI-Rechenzentrum bei Schweinfurt",
+    "title_en": "Deutsche Telekom plans large AI data center near Schweinfurt",
+    "text_de": "Telekom und Freistaat Bayern planen eine KI-Fabrik bei Schweinfurt. Die Bewerbung um eine EU-AI-Gigafactory ist ein zusätzliches Vorhaben; ein Zuschlag ist nicht bestätigt.",
+    "text_en": "Deutsche Telekom and Bavaria plan an AI factory near Schweinfurt. A bid for an EU AI gigafactory is a separate additional effort; no award is confirmed.",
+    "source": "Deutsche Telekom",
+    "url": "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/12/deutsche-telekom-und-freistaat-bayern-beschliessen-naechsten-schritt-fuer-souveraene-ki-infrastruktur",
+    "nodes": [
+      "extra-8",
+      "topic-data-centers",
+      "portal-euaigf"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "x-2134975279739371751",
+    "date": "2026-12-26",
+    "published": "2026-12-21T11:32:27Z",
+    "title_de": "EU AI Gigafactories: Vorschläge aus 12 von 27 EU-Staaten",
+    "title_en": "EU AI Gigafactories: proposals from 12 of 27 EU states",
+    "text_de": "Hinweis auf die laufend gepflegte Übersicht zu europäischen High-Performance-Computing- und AI-Gigafactory-Initiativen, bei der 12 von 27 EU-Mitgliedstaaten Vorschläge eingereicht haben.",
+    "text_en": "Pointer to the continuously maintained overview of European HPC and AI Gigafactory initiatives, tracking proposals submitted by 12 of the 27 EU member states.",
+    "source": "X @erloesung",
+    "url": "https://euaigf.b2badgen.com/",
+    "post_url": "https://x.com/erloesung/status/2134975279739371751",
+    "nodes": [
+      "portal-euaigf",
+      "x-euaigf",
+      "wissen-euaigf"
+    ],
+    "rubrik": "Aktueller Kontext",
+    "unterrubrik": "X-Kontext"
+  },
+  {
+    "id": "gnews-2026-12-26-ezb-cyberangriffe-bargeld",
+    "date": "2026-12-26",
+    "published": "2026-12-21T10:56:06Z",
+    "title_de": "EZB-Aufseherin rät wegen Cyberrisiken zu Bargeldreserven",
+    "title_en": "ECB supervisor advises holding cash reserves against cyber risks",
+    "text_de": "Die EZB-Bankenaufseherin Anneli Tuominen empfiehlt laut tagesschau unter Berufung auf das Handelsblatt, für mögliche Störungen Bargeld vorzuhalten.",
+    "text_en": "ECB banking supervisor Anneli Tuominen recommends keeping emergency cash for possible disruptions, tagesschau reports, citing Handelsblatt.",
+    "source": "tagesschau / Handelsblatt",
+    "url": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html",
+    "nodes": [
+      "handelsblatt",
+      "premium-business-medien"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "id": "x-2134957073771249722",
+    "date": "2026-12-26",
+    "published": "2026-12-21T10:20:06Z",
+    "title_de": "Go-To-Market Academy auf Cloudflare-Infrastruktur",
+    "title_en": "Go-To-Market Academy running on Cloudflare infrastructure",
+    "text_de": "Einordnung der kostenfreien Go-To-Market Academy im Kontext europäischer KI- und Markteinführungsdebatten, technisch orchestriert auf Cloudflare mit KI-gestützten Workflows.",
+    "text_en": "Context on the free Go-To-Market Academy in European AI and go-to-market discussions, orchestrated on Cloudflare with AI-assisted workflows.",
+    "source": "X @erloesung",
+    "url": "https://academy.interaktivierung.net/",
+    "post_url": "https://x.com/erloesung/status/2134957073771249722",
+    "nodes": [
+      "portal-academy",
+      "cloudflare"
+    ],
+    "rubrik": "Aktueller Kontext",
+    "unterrubrik": "X-Kontext"
+  }
+]

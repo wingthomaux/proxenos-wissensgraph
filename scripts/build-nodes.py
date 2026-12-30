@@ -462,8 +462,10 @@ NEWS_LIMIT = 7
 # /en wird von Vercel aus der Datei en.html im Wurzelverzeichnis ausgeliefert; en/index.html wird mitgepflegt.
 NEWS_HOME = {"de": ["index.html"], "en": ["en.html", os.path.join("en", "index.html")]}
 NEWS_TEXT = {
-    "de": {"title": "News des Tages", "x": "X-Kontext", "source": "Quelle", "post": "X-Post", "nodes": "Themen"},
-    "en": {"title": "News of the Day", "x": "X context", "source": "Source", "post": "X post", "nodes": "Topics"},
+    "de": {"title": "News des Tages", "x": "X-Kontext", "source": "Quelle", "post": "X-Post", "nodes": "Themen",
+           "archive": "Ältere Nachrichten / Archiv", "archive_href": "/archiv"},
+    "en": {"title": "News of the Day", "x": "X context", "source": "Source", "post": "X post", "nodes": "Topics",
+           "archive": "Older news / Archive", "archive_href": "/en/archiv"},
 }
 NEWS_CSS = (
     "<style>"
@@ -482,6 +484,8 @@ NEWS_CSS = (
     ".news-chips{display:flex;flex-wrap:wrap;gap:.25rem;margin-top:.3rem}"
     ".news-chips a{display:inline-block;background:#eef4f6;color:#254a5d;padding:.02rem .45rem;border-radius:4px;font-size:.72rem;text-decoration:none}"
     ".news-chips a:hover{text-decoration:underline}"
+    ".news-day-more{margin:.35rem 0 .55rem;font-size:.9rem}"
+    ".news-day-more a{color:#254a5d;font-weight:600}"
     "@media(max-width:600px){.news-day{margin-top:.9rem}.news-day-box{padding:.65rem .75rem .3rem}.news-day h2{font-size:1.05rem}}"
     "</style>"
 )
@@ -556,7 +560,9 @@ def news_box(lang, entries, titles):
     return (
         f"{NEWS_START}\n{NEWS_CSS}\n"
         f'<section class="news-day" aria-labelledby="news-day-title">\n<div class="news-day-box">\n'
-        f'<h2 id="news-day-title">{e(t["title"])}</h2>\n<ol>\n' + "\n".join(items) + "\n</ol>\n</div>\n</section>\n"
+        f'<h2 id="news-day-title">{e(t["title"])}</h2>\n<ol>\n' + "\n".join(items) + "\n</ol>\n"
+        f'<p class="news-day-more"><a href="{e(t["archive_href"])}">{e(t["archive"])}</a></p>\n'
+        f"</div>\n</section>\n"
         f"{NEWS_END}"
     )
 
