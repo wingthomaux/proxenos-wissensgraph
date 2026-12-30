@@ -11,8 +11,10 @@ Reads data.json (DE) and data-en.json (EN) and writes:
 Usage (from the repository root):
   python3 scripts/build-nodes.py
   python3 scripts/build-nodes.py --lastmod 2026-12-25
+  python3 scripts/build-nodes.py --news-only
 
 Python standard library only. Pages of ids that no longer exist are removed.
+--news-only aktualisiert nur die Nachrichtenboxen der Startseiten.
 """
 import argparse
 import datetime
@@ -463,10 +465,26 @@ NEWS_LIMIT = 7
 NEWS_HOME = {"de": ["index.html"], "en": ["en.html", os.path.join("en", "index.html")]}
 NEWS_TEXT = {
     "de": {"title": "News des Tages", "x": "X-Kontext", "source": "Quelle", "post": "X-Post", "nodes": "Themen",
-           "archive": "Ältere Nachrichten / Archiv", "archive_href": "/archiv"},
+           "archive": "Ältere Nachrichten / Archiv", "archive_href": "/archiv",
+           "papers": "Branchenzeitungen",
+           "paper_links": [("/zeitung/energie", "Energie"), ("/zeitung/telko", "Telekommunikation"),
+                           ("/zeitung/versicherung", "Versicherungen")]},
     "en": {"title": "News of the Day", "x": "X context", "source": "Source", "post": "X post", "nodes": "Topics",
-           "archive": "Older news / Archive", "archive_href": "/en/archiv"},
+           "archive": "Older news / Archive", "archive_href": "/en/archiv",
+           "papers": "Industry newspapers",
+           "paper_links": [("/en/zeitung/energy", "Energy"), ("/en/zeitung/telecom", "Telecommunications"),
+                           ("/en/zeitung/insurance", "Insurance")]},
 }
+# Übersichtsseiten der drei Branchenzeitungen (DE/EN). Der Startseiten-Block erscheint erst, wenn sie da sind.
+PAPER_INDEX = [
+    os.path.join("zeitung", "energie", "index.html"),
+    os.path.join("zeitung", "telko", "index.html"),
+    os.path.join("zeitung", "versicherung", "index.html"),
+    os.path.join("en", "zeitung", "energy", "index.html"),
+    os.path.join("en", "zeitung", "telecom", "index.html"),
+    os.path.join("en", "zeitung", "insurance", "index.html"),
+]
+PAPER_START = "2027-01-01"
 NEWS_CSS = (
     "<style>"
     ".news-day{max-width:1040px;margin:1.25rem auto 0;padding:0 5%}"
@@ -486,6 +504,12 @@ NEWS_CSS = (
     ".news-chips a:hover{text-decoration:underline}"
     ".news-day-more{margin:.35rem 0 .55rem;font-size:.9rem}"
     ".news-day-more a{color:#254a5d;font-weight:600}"
+    ".news-papers{margin:.15rem 0 .55rem;padding-top:.45rem;border-top:1px solid #eceff0}"
+    ".news-day .news-papers h3{font-size:.82rem;margin:0 0 .35rem;color:#163243;font-weight:700;letter-spacing:.02em;line-height:1.35}"
+    ".news-papers ul{display:flex;flex-wrap:wrap;gap:.35rem;list-style:none;margin:0;padding:0}"
+    ".news-papers li,.news-papers li:first-child{padding:0;border-top:0}"
+    ".news-day .news-papers a{display:inline-block;background:#eef4f6;color:#254a5d;padding:.12rem .55rem;border-radius:4px;font-size:.78rem;text-decoration:none;font-weight:600}"
+    ".news-day .news-papers a:hover{text-decoration:underline}"
     "@media(max-width:600px){.news-day{margin-top:.9rem}.news-day-box{padding:.65rem .75rem .3rem}.news-day h2{font-size:1.05rem}}"
     "</style>"
 )
@@ -529,6 +553,58 @@ def news_sort_key(entry):
     return (entry.get("date") or "", entry.get("published") or "")
 
 
+def berlin_today():
+    try:
+        from zoneinfo import ZoneInfo
+        return datetime.datetime.now(ZoneInfo("Europe/Berlin")).date()
+    except Exception:
+        return datetime.date.today()
+
+
+def newspaper_start():
+    path = os.path.join(ROOT, "zeitung", "config", "branchen.json")
+    try:
+        with open(path, encoding="utf-8") as f:
+            start = json.load(f).get("start") or PAPER_START
+        datetime.date.fromisoformat(start)
+        return start
+    except (OSError, ValueError, TypeError, json.JSONDecodeError):
+        return PAPER_START
+
+
+def newspaper_pages_exist():
+    return all(os.path.exists(os.path.join(ROOT, rel)) for rel in PAPER_INDEX)
+
+
+def newspapers_live():
+    """Startseiten-Block nur, wenn die Zeitungsübersichten existieren und der Start erreicht ist.
+
+    Vorschau: ZEITUNG_HOME_LINKS=1 oder VERCEL_ENV=preview, nachdem Beispielseiten erzeugt wurden.
+    """
+    flag = (os.environ.get("ZEITUNG_HOME_LINKS") or "").strip().lower()
+    if flag in ("0", "false", "no"):
+        return False
+    if not newspaper_pages_exist():
+        return False
+    if flag in ("1", "true", "yes"):
+        return True
+    if os.environ.get("VERCEL_ENV") == "preview":
+        return True
+    return berlin_today().isoformat() >= newspaper_start()
+
+
+def papers_block(lang):
+    if not newspapers_live():
+        return ""
+    t = NEWS_TEXT[lang]
+    items = "".join(f'<li><a href="{e(href)}">{e(label)}</a></li>' for href, label in t["paper_links"])
+    return (
+        f'<nav class="news-papers" aria-labelledby="news-papers-title">\n'
+        f'<h3 id="news-papers-title">{e(t["papers"])}</h3>\n'
+        f"<ul>{items}</ul>\n</nav>\n"
+    )
+
+
 def news_box(lang, entries, titles):
     t = NEWS_TEXT[lang]
     prefix = "/k" if lang == "de" else "/en/k"
@@ -562,6 +638,7 @@ def news_box(lang, entries, titles):
         f'<section class="news-day" aria-labelledby="news-day-title">\n<div class="news-day-box">\n'
         f'<h2 id="news-day-title">{e(t["title"])}</h2>\n<ol>\n' + "\n".join(items) + "\n</ol>\n"
         f'<p class="news-day-more"><a href="{e(t["archive_href"])}">{e(t["archive"])}</a></p>\n'
+        + papers_block(lang) +
         f"</div>\n</section>\n"
         f"{NEWS_END}"
     )
@@ -594,17 +671,23 @@ def update_news_boxes(data):
                     continue
                 new = page.replace(anchor, box + "\n" + anchor, 1)
             changed += write(home, new)
-    print(f"News des Tages: {len(entries)} Einträge auf den Startseiten")
+    live = newspapers_live()
+    print(f"News des Tages: {len(entries)} Einträge auf den Startseiten"
+          + ("; Branchenzeitungen verlinkt" if live else "; Branchenzeitungen noch nicht live"))
     return changed
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--lastmod", default=datetime.date.today().isoformat(), help="lastmod date for sitemap.xml (YYYY-MM-DD)")
+    ap.add_argument("--news-only", action="store_true", help="nur die Nachrichtenboxen der Startseiten aktualisieren")
     args = ap.parse_args()
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", args.lastmod):
         sys.exit("--lastmod must be YYYY-MM-DD")
 
     data = {lang: load(cfg["data"]) for lang, cfg in LANGS.items()}
+    if args.news_only:
+        update_news_boxes(data)
+        return
     ids = {lang: {n["id"] for n in data[lang]} for lang in LANGS}
     changed = 0
     for lang, cfg in LANGS.items():

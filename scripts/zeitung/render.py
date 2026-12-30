@@ -17,8 +17,11 @@ zeitung/_preview/ (mit noindex, ohne Sitemap). Ab dem Startdatum schreibt er in 
 und trägt die Seiten in sitemap.xml ein.
 
 Aufruf (Repo-Wurzel):
-  python3 scripts/zeitung/render.py --date JJJJ-MM-TT [--preview] [--publish] [--out ORDNER]
+  python3 scripts/zeitung/render.py --date JJJJ-MM-TT [--preview] [--publish] [--preview-publish] [--out ORDNER]
   python3 scripts/zeitung/render.py --sitemap-only [--lastmod JJJJ-MM-TT]
+
+--preview-publish schreibt vor dem Start in den Seitenbaum (noindex, keine Sitemap).
+Nur für Vercel-Preview-Deployments; die erzeugten HTML-Dateien nicht committen.
 """
 import argparse
 import datetime as dt
@@ -552,6 +555,8 @@ def main():
     ap.add_argument("--date", default=dt.date.today().isoformat())
     ap.add_argument("--preview", action="store_true", help="nach zeitung/_preview schreiben (noindex, keine Sitemap)")
     ap.add_argument("--publish", action="store_true", help="auch vor dem Startdatum in den Seitenbaum schreiben")
+    ap.add_argument("--preview-publish", action="store_true",
+                    help="vor dem Start in den Seitenbaum schreiben (noindex, keine Sitemap, nicht committen)")
     ap.add_argument("--out", help="Ausgabewurzel (Standard: Repo bzw. zeitung/_preview)")
     ap.add_argument("--sitemap-only", action="store_true")
     ap.add_argument("--lastmod")
@@ -562,9 +567,14 @@ def main():
         return
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", args.date):
         sys.exit("--date muss JJJJ-MM-TT sein")
-    preview = args.preview or (args.date < start and not args.publish)
-    out_root = args.out or (os.path.join(ROOT, "zeitung", "_preview") if preview else ROOT)
-    noindex = preview or os.path.abspath(out_root) != os.path.abspath(ROOT)
+    preview_publish = args.preview_publish and not args.publish
+    preview = args.preview or (args.date < start and not args.publish and not preview_publish)
+    if preview_publish:
+        out_root = args.out or ROOT
+        noindex = True
+    else:
+        out_root = args.out or (os.path.join(ROOT, "zeitung", "_preview") if preview else ROOT)
+        noindex = preview or os.path.abspath(out_root) != os.path.abspath(ROOT)
     nodes = {lang: load("data.json" if lang == "de" else "data-en.json", []) for lang in ("de", "en")}
     inbox = load(f"zeitung/inbox/{args.date}.json", {}) or {}
     count = 0
@@ -582,7 +592,7 @@ def main():
                 count += 1
                 aud_count += 1
             for d in sorted(days):
-                if d <= args.date and (preview or d >= start):
+                if d <= args.date and (preview or preview_publish or d >= start):
                     write(out_file(out_root, path_archive(b, lang, d)), page_archive(b, lang, d, days, nb, noindex))
                     count += 1
     rel = os.path.relpath(out_root, ROOT)

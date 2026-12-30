@@ -1,4 +1,8 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "framework": null,
+  "installCommand": "echo 'no install needed'",
+  "buildCommand": "python3 scripts/zeitung/vercel-build.py",
+  "outputDirectory": "."
 }
