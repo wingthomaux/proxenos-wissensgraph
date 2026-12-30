@@ -38,7 +38,7 @@ Python erledigt Sammeln, Filtern, Deduplizieren, Zuordnung und Rendern ohne Mode
    Danach für jede Branche **einen** Modellaufruf mit dem Inhalt von `zeitung/inbox/prompt-<branche>-<datum>.md`. Die JSON-Antwort unverändert speichern als `zeitung/branchen/<branche>/<datum>.json`. Ist eine Kandidatenliste leer, `{"date":"<datum>","branche":"<branche>","eintraege":[]}` speichern.
 3. `bash scripts/zeitung/run-daily.sh build <datum>`
    Validiert die drei Dateien, rendert alle Seiten und aktualisiert die Sitemap. Bei Validierungsfehlern die genannte Datei korrigieren und Schritt 3 wiederholen.
-4. Committen und pushen: `zeitung/branchen/`, `zeitung/state/seen.json`, `zeitung/`, `en/zeitung/`, `sitemap.xml`. Vor dem 1.1.2027 entstehen nur Vorschauseiten in `zeitung/_preview/` (noindex, nicht in der Sitemap, nicht committen).
+4. Committen und pushen: `zeitung/branchen/`, `zeitung/state/seen.json`, `zeitung/`, `en/zeitung/`, `sitemap.xml` sowie die Startseiten `index.html`, `en.html` und `en/index.html`. Der Push auf `main` löst das Vercel-Deployment aus. Vor dem 1.1.2027 entstehen nur Vorschauseiten in `zeitung/_preview/` (noindex, nicht in der Sitemap, nicht committen).
 
 ## Regeln
 
@@ -46,6 +46,36 @@ Python erledigt Sammeln, Filtern, Deduplizieren, Zuordnung und Rendern ohne Mode
 - Eigene kurze Sätze, keine kopierten Artikeltexte.
 - Keine Werbung, kein Sponsored Content, keine Tracking-Links.
 - Nur öffentliche thematische Inhalte.
+
+## Startseiten-Block „Branchenzeitungen“
+
+Die Startseiten DE (`/`) und EN (`/en`) zeigen im Nachrichtenbereich einen kompakten Block mit Links auf die drei Übersichten:
+
+| Block | DE | EN |
+|---|---|---|
+| Titel | Branchenzeitungen | Industry newspapers |
+| Energie / Energy | `/zeitung/energie` | `/en/zeitung/energy` |
+| Telekommunikation / Telecommunications | `/zeitung/telko` | `/en/zeitung/telecom` |
+| Versicherungen / Insurance | `/zeitung/versicherung` | `/en/zeitung/insurance` |
+
+Der Block wird zur Build-Zeit gesetzt (`scripts/build-nodes.py`, Ausgabe in den Nachrichtenboxen). Er erscheint nur, wenn alle sechs Übersichtsseiten vorhanden sind **und** das Datum in Europe/Berlin mindestens dem Starttag `2027-01-01` entspricht. Fehlt eine Seite oder liegt das Datum davor, bleiben die Startseiten ohne diese Links. So kann der Stand vor dem 1.1.2027 veröffentlicht werden, ohne tote Links zu erzeugen.
+
+`scripts/zeitung/run-daily.sh build` schreibt ab dem Starttag die Zeitungsseiten und aktualisiert danach die Startseiten mit `python3 scripts/build-nodes.py --news-only`. Der erste Lauf am 1.1.2027 (Routine gegen 06:30) muss die genannten Dateien committen und pushen. Vercel baut die Site neu; der Build ruft `scripts/zeitung/vercel-build.py` auf und setzt den Block erneut anhand der vorhandenen Übersichtsseiten. Ohne diesen Push bleiben die Startseiten unverändert, weil die Zeitungs-HTML-Dateien sonst nicht im Deployment liegen.
+
+Manuell nur die Boxen aktualisieren: `python3 scripts/build-nodes.py --news-only`. `ZEITUNG_HOME_LINKS=0` blendet den Block aus, `ZEITUNG_HOME_LINKS=1` blendet ihn ein, sofern die Übersichtsseiten existieren.
+
+## Vorschau vor dem Start
+
+Vercel-Preview-Deployments (`VERCEL_ENV=preview`) führen `scripts/zeitung/vercel-build.py` aus. Das Skript erzeugt mit `python3 scripts/zeitung/render.py --date 2027-01-01 --preview-publish` Beispielseiten unter den späteren URLs (noindex, ohne Sitemap, ohne Einträge in `zeitung/branchen/`) und setzt `ZEITUNG_HOME_LINKS=1`, damit der Block auf den Preview-Startseiten sichtbar ist. Diese HTML-Dateien entstehen nur im Preview-Build und werden nicht committed. Produktion und `main` bleiben davon unberührt.
+
+Lokal denselben Stand erzeugen, ohne zu committen:
+
+```
+python3 scripts/zeitung/render.py --date 2027-01-01 --preview-publish
+ZEITUNG_HOME_LINKS=1 python3 scripts/build-nodes.py --news-only
+```
+
+Die erzeugten Ordner `zeitung/energie/`, `zeitung/telko/`, `zeitung/versicherung/` und `en/zeitung/` danach wieder entfernen, solange der Starttag nicht erreicht ist. `zeitung/branchen/` und `zeitung/state/seen.json` dabei nicht anfassen.
 
 ## Darstellung
 

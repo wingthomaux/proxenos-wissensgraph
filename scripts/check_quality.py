@@ -135,6 +135,41 @@ for lang, path, href, label in (
     if f'href="{href}"' not in box or label not in box:
         fail(f"{path}: news box missing archive link")
 
+paper_indexes = [
+    ROOT/"zeitung/energie/index.html",
+    ROOT/"zeitung/telko/index.html",
+    ROOT/"zeitung/versicherung/index.html",
+    ROOT/"en/zeitung/energy/index.html",
+    ROOT/"en/zeitung/telecom/index.html",
+    ROOT/"en/zeitung/insurance/index.html",
+]
+papers_present = all(p.exists() for p in paper_indexes)
+start = "2027-01-01"
+try:
+    start = json.loads((ROOT/"zeitung/config/branchen.json").read_text(encoding="utf-8")).get("start") or start
+except (OSError, ValueError):
+    pass
+today = datetime.date.today().isoformat()
+try:
+    from zoneinfo import ZoneInfo
+    today = datetime.datetime.now(ZoneInfo("Europe/Berlin")).date().isoformat()
+except Exception:
+    pass
+papers_live = papers_present and today >= start
+paper_links = {
+    "de": [("Branchenzeitungen", "/zeitung/energie", "/zeitung/telko", "/zeitung/versicherung")],
+    "en": [("Industry newspapers", "/en/zeitung/energy", "/en/zeitung/telecom", "/en/zeitung/insurance")],
+}
+for lang, path in (("de", "index.html"), ("en", "en.html"), ("en", "en/index.html")):
+    content = (ROOT/path).read_text(encoding="utf-8")
+    box = content.split("<!-- news-des-tages:start -->", 1)[-1].split("<!-- news-des-tages:end -->", 1)[0]
+    title, *hrefs = paper_links[lang][0]
+    has_block = title in box and all(f'href="{h}"' in box for h in hrefs)
+    if papers_live and not has_block:
+        fail(f"{path}: news box missing industry newspaper links")
+    if not papers_live and (title in box or any(f'href="{h}"' in box for h in hrefs)):
+        fail(f"{path}: industry newspaper links must stay hidden until the newspapers are live")
+
 for path in ("index.html","en.html","en/index.html","k/marc-benioff.html","en/k/marc-benioff.html","archiv/index.html","en/archiv/index.html"):
     content = (ROOT/path).read_text(encoding="utf-8")
     links = re.findall(r'href="(https://www\.proxenos\.com/berater\?[^"]+)"', content)

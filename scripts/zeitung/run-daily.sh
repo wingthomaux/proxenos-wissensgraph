@@ -4,7 +4,7 @@
 #
 #   bash scripts/zeitung/run-daily.sh collect [JJJJ-MM-TT]
 #   bash scripts/zeitung/run-daily.sh prompt  [JJJJ-MM-TT]   # gibt die drei fertigen Prompts aus
-#   bash scripts/zeitung/run-daily.sh build   [JJJJ-MM-TT]   # validate, render, sitemap
+#   bash scripts/zeitung/run-daily.sh build   [JJJJ-MM-TT]   # validate, render, sitemap, Startseiten
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 STEP="${1:-}"
@@ -26,6 +26,7 @@ case "$STEP" in
     else
       python3 scripts/zeitung/render.py --date "$DATE"
       python3 scripts/zeitung/render.py --sitemap-only
+      python3 scripts/build-nodes.py --news-only --lastmod "$DATE"
     fi
     ;;
   *)
