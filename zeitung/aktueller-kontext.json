@@ -1,5 +1,163 @@
 [
   {
+    "date": "2026-12-31",
+    "id": "gnews-2026-12-31-dow-unter-50000",
+    "title_de": "Dow Jones fällt unter 50.000 Punkte",
+    "title_en": "Dow Jones falls below 50,000 points",
+    "text_de": "n-tv berichtet, dass der Dow Jones unter die Marke von 50.000 Punkten gefallen ist; als Belastung werden düstere Zinsaussichten genannt.",
+    "text_en": "n-tv reports that the Dow Jones has fallen below the 50,000-point mark, citing gloomy interest-rate prospects as a burden.",
+    "source": "n-tv",
+    "published": "2026-12-30T22:49:40Z",
+    "nodes": [
+      "wall-street-journal",
+      "diversifikation"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2026-12-31",
+    "id": "gnews-2026-12-31-energiepreise-2027",
+    "title_de": "Strom und Gas sollen 2027 wieder teurer werden",
+    "title_en": "Electricity and gas expected to become more expensive again in 2027",
+    "text_de": "Der NDR berichtet, dass Strom und Gas im Jahr 2027 wieder teurer werden dürften.",
+    "text_en": "NDR reports that electricity and gas are likely to become more expensive again in 2027.",
+    "source": "NDR",
+    "published": "2026-12-30T21:08:41Z",
+    "nodes": [
+      "strompreis",
+      "gaspreis",
+      "energiewende-deutschland"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2026-12-31",
+    "id": "gnews-2026-12-31-energie-aenderungen-2027",
+    "title_de": "Was sich 2027 bei Energie ändert",
+    "title_en": "What changes for energy in 2027",
+    "text_de": "Die Süddeutsche Zeitung fasst zusammen, welche Änderungen 2027 bei Energie anstehen, darunter Spritpreisdeckel, Stromsteuer und Solarförderung.",
+    "text_en": "The Süddeutsche Zeitung summarizes which energy changes are due in 2027, including a fuel price cap, the electricity tax and solar subsidies.",
+    "source": "Süddeutsche Zeitung",
+    "published": "2026-12-30T12:38:10Z",
+    "nodes": [
+      "sueddeutsche-zeitung",
+      "strompreis",
+      "eeg-erneuerbare-energien-gesetz"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2026-12-31",
+    "id": "gnews-2026-12-31-euro-schwaeche-inflation",
+    "title_de": "Euro-Schwäche könnte Inflation anheizen",
+    "title_en": "Weak euro could fuel inflation",
+    "text_de": "Die WirtschaftsWoche berichtet, dass die Wirtschaft vor Folgen einer Euro-Schwäche für die Inflation warnt.",
+    "text_en": "WirtschaftsWoche reports that business is warning about the consequences of a weak euro for inflation.",
+    "source": "WirtschaftsWoche",
+    "published": "2026-12-30T12:03:25Z",
+    "nodes": [
+      "wirtschaftswoche",
+      "inflation",
+      "europaeische-zentralbank"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2026-12-31",
+    "id": "gnews-2026-12-31-firmenpleiten-ausblick",
+    "title_de": "Insolvenzverwalter erwartet weitere Firmenpleiten",
+    "title_en": "Insolvency administrator expects more corporate insolvencies",
+    "text_de": "Laut stern rechnet der Insolvenzverwalter Flöther weiterhin mit Firmenpleiten; die Süddeutsche Zeitung zitiert ihn mit der Einschätzung, die Talsohle sei noch nicht erreicht.",
+    "text_en": "According to stern, insolvency administrator Flöther continues to expect corporate insolvencies; the Süddeutsche Zeitung quotes him as saying the bottom has not yet been reached.",
+    "source": "stern / Süddeutsche Zeitung",
+    "published": "2026-12-31T02:55:04Z",
+    "nodes": [
+      "markt-und-mittelstand",
+      "country-deutschland"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2026-12-31",
+    "id": "gnews-2026-12-31-elektroautos-neuwagen-2026",
+    "title_de": "Jeder vierte Neuwagen 2026 war ein Elektroauto",
+    "title_en": "One in four new cars in 2026 was electric",
+    "text_de": "Die Süddeutsche Zeitung berichtet, dass 2026 jeder vierte neu zugelassene Pkw ein Elektroauto war.",
+    "text_en": "The Süddeutsche Zeitung reports that one in four newly registered cars in 2026 was electric.",
+    "source": "Süddeutsche Zeitung",
+    "published": "2026-12-31T04:24:24Z",
+    "nodes": [
+      "ladeinfrastruktur",
+      "sueddeutsche-zeitung"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2026-12-31",
+    "id": "gnews-2026-12-31-fed-protokoll-zinserhoehungen",
+    "title_de": "Fed-Protokoll deutet auf weitere Zinserhöhungen hin",
+    "title_en": "Fed minutes point to further rate hikes",
+    "text_de": "The Hill berichtet, dass das Protokoll der jüngsten Sitzung der US-Notenbank Federal Reserve auf weitere Zinserhöhungen hindeutet.",
+    "text_en": "The Hill reports that the minutes of the latest meeting of the US Federal Reserve point to further interest-rate hikes.",
+    "source": "The Hill",
+    "published": "2026-12-30T22:53:00Z",
+    "nodes": [
+      "diversifikation",
+      "bloomberg"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2026-12-31",
+    "id": "gnews-2026-12-31-china-industrie-drei-monate",
+    "title_de": "Chinas Industrie schrumpft den dritten Monat in Folge",
+    "title_en": "China’s factory activity contracts for a third straight month",
+    "text_de": "CNBC berichtet, dass die Industrieaktivität in China den dritten Monat in Folge geschrumpft ist.",
+    "text_en": "CNBC reports that factory activity in China has contracted for the third month in a row.",
+    "source": "CNBC",
+    "published": "2026-12-31T01:38:00Z",
+    "nodes": [
+      "cnbc",
+      "nikkei"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2026-12-31",
+    "id": "x-2138180831759798618",
+    "title_de": "Unabhängigkeit von Medien und der Kampf um Anzeigenkunden",
+    "title_en": "Media independence and the fight for advertising clients",
+    "text_de": "In einer Antwort ordnet @erloesung die taz als Medium ein, das Lesern und Stiftern gehört, und sieht die übrigen Medien wegen des verlorenen Kampfs um Anzeigenkunden gegen Google und andere Plattformen nicht mehr als unabhängig.",
+    "text_en": "In a reply, @erloesung describes taz as a medium owned by its readers and donors, and argues that other media are no longer independent because they lost the fight for advertising clients to Google and other platforms.",
+    "source": "X @erloesung",
+    "published": "2026-12-30T07:50:10Z",
+    "post_url": "https://x.com/erloesung/status/2138180831759798618",
+    "nodes": [
+      "zukunft-medien-werbung",
+      "regionalverlage-lokalmedien",
+      "google"
+    ],
+    "unterrubrik": "X-Kontext",
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2026-12-31",
+    "id": "x-2138178087020101838",
+    "title_de": "EU-Haushalt und das Ende des Budgetzeitraums 2027",
+    "title_en": "The EU budget and the end of the 2027 budget period",
+    "text_de": "In einer Antwort weist @erloesung darauf hin, dass der EU-Haushalt am 31.12.2027 endet, und beschreibt die Folgen, wenn kein neuer Haushalt verabschiedet wird.",
+    "text_en": "In a reply, @erloesung points out that the EU budget ends on December 31, 2027, and describes the consequences if no new budget is adopted.",
+    "source": "X @erloesung",
+    "published": "2026-12-30T07:39:16Z",
+    "post_url": "https://x.com/erloesung/status/2138178087020101838",
+    "nodes": [
+      "portal-europa",
+      "country-deutschland"
+    ],
+    "unterrubrik": "X-Kontext",
+    "rubrik": "Aktueller Kontext"
+  },
+  {
     "date": "2026-12-30",
     "id": "gnews-2026-12-30-aktien-konjunktur",
     "title_de": "Handelsblatt erklärt abweichende Entwicklung von Börse und Konjunktur",
