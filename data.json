@@ -200,7 +200,7 @@
       "Männer",
       "Jahresauswahl"
     ],
-    "desc": "Jahresauswahl 2026 Profil.",
+    "desc": "Benedict Cumberbatch ist Schauspieler und setzt sich für Klimakommunikation ein. 2026 präsentierte er die Dokumentation „How to Live On Earth“ und engagiert sich für nachhaltigere Filmproduktionen; er wurde in der TIME100 Climate 2026 genannt. Profil im Männer-Portal, Jahresauswahl 2026.",
     "url": "https://maenner.interaktivierung.net/profile/benedict-cumberbatch/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://maenner.interaktivierung.net/profile/benedict-cumberbatch/",
@@ -214,11 +214,14 @@
       "Männer",
       "Jahresauswahl"
     ],
-    "desc": "Jahresauswahl 2026 Profil.",
+    "desc": "António Guterres ist Generalsekretär der Vereinten Nationen. 2026 forderte er die Abschaffung fossiler Subventionen und startete die Global Grids Accelerator-Initiative. Profil im Männer-Portal, Jahresauswahl 2026.",
     "url": "https://maenner.interaktivierung.net/profile/antonio-guterres/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://maenner.interaktivierung.net/profile/antonio-guterres/",
-    "source_review_scope": "Geprüft: deutsches Profil und Verlinkung aus der Tagesauswahl vom 25.12.2026; biografische Angaben nicht vollständig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
+    "source_review_scope": "Geprüft: deutsches Profil und Verlinkung aus der Tagesauswahl vom 25.12.2026; biografische Angaben nicht vollständig geprüft. Weitere Einzelangaben nicht vollständig geprüft.",
+    "related": [
+      "antonio-guterres"
+    ]
   },
   {
     "id": "person-tim-latimer",
@@ -228,11 +231,14 @@
       "Männer",
       "Jahresauswahl"
     ],
-    "desc": "Jahresauswahl 2026 Profil.",
+    "desc": "Tim Latimer ist CEO von Fervo Energy und entwickelt Geothermie als skalierbare erneuerbare Energiequelle. 2026 wurde er in der TIME100 Climate als Innovator genannt. Profil im Männer-Portal, Jahresauswahl 2026.",
     "url": "https://maenner.interaktivierung.net/profile/tim-latimer/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://maenner.interaktivierung.net/profile/tim-latimer/",
-    "source_review_scope": "Geprüft: deutsches Profil und Verlinkung aus der Tagesauswahl vom 26.12.2026; biografische Angaben nicht vollständig geprüft. Weitere Einzelangaben nicht vollständig geprüft."
+    "source_review_scope": "Geprüft: deutsches Profil und Verlinkung aus der Tagesauswahl vom 26.12.2026; biografische Angaben nicht vollständig geprüft. Weitere Einzelangaben nicht vollständig geprüft.",
+    "related": [
+      "tim-latimer"
+    ]
   },
   {
     "id": "person-tristan-buckmaster",
@@ -270,7 +276,7 @@
       "Männer",
       "Jahresauswahl"
     ],
-    "desc": "Jahresauswahl 2026 Profil.",
+    "desc": "Lucas Chancel ist Ökonom an der Sciences Po Paris. Er entwickelt Modelle, die Ungleichheit, Energie und Klima verbinden, und unterstützt UN-Initiativen zur Messung von Ungleichheit; Nature führte ihn 2026 unter „Ones to watch 2027“. Profil im Männer-Portal, Jahresauswahl 2026.",
     "url": "https://maenner.interaktivierung.net/profile/lucas-chancel/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://maenner.interaktivierung.net/profile/lucas-chancel/",
@@ -284,7 +290,7 @@
       "Männer",
       "Jahresauswahl"
     ],
-    "desc": "Jahresauswahl 2026 Profil.",
+    "desc": "Michael Osterholm ist Epidemiologe und Wissenschaftskommunikator, 2026 eine relevante Stimme zu öffentlicher Gesundheit und evidenzbasierter Kommunikation. Profil im Männer-Portal, Jahresauswahl 2026.",
     "url": "https://maenner.interaktivierung.net/profile/michael-osterholm/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://maenner.interaktivierung.net/profile/michael-osterholm/",
@@ -481,11 +487,16 @@
     "tags": [
       "Thema"
     ],
-    "desc": "Thema aus Proxenos-Kontext.",
+    "desc": "Das EuroHPC Joint Undertaking ist eine gemeinsame Initiative der EU, europäischer Staaten und privater Partner zum Ausbau des Hochleistungsrechnens. Es beschafft und betreibt Supercomputer und fördert KI-Fabriken (AI Factories); 2026 schrieb es zudem die europäischen KI-Gigafabriken aus.",
     "url": "https://euaigf.b2badgen.com/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://euaigf.b2badgen.com/",
-    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft.",
+    "related": [
+      "portal-euaigf",
+      "extra-18",
+      "extra-19"
+    ]
   },
   {
     "id": "topic-data-centers",
@@ -567,13 +578,15 @@
     "tags": [
       "Ort"
     ],
-    "desc": "Standort oder Bezugsort.",
+    "desc": "Kreisfreie Stadt in Unterfranken (Bayern) am Main. Im Wissensgraph ist der Ort Bezugspunkt für die geplante KI-Infrastruktur: Die Deutsche Telekom und der Freistaat Bayern vereinbarten im Dezember 2026 Eckpunkte für eine KI-Gigafabrik bei Schweinfurt.",
     "url": "https://euaigf.b2badgen.com/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://euaigf.b2badgen.com/",
     "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft.",
     "related": [
-      "place-augsburg"
+      "place-augsburg",
+      "extra-8",
+      "portal-euaigf"
     ]
   },
   {
@@ -582,11 +595,15 @@
     "tags": [
       "Ort"
     ],
-    "desc": "Standort oder Bezugsort.",
+    "desc": "Hafenstadt an der Atlantikküste im Süden Portugals (Region Alentejo, Distrikt Setúbal). Im Wissensgraph steht Sines für den Ausbau von KI-Rechenzentren: Für den Standort ist eine Erweiterung mit Start ab 2027 vorgesehen, an der unter anderem Nscale, Microsoft und Start Campus beteiligt sind.",
     "url": "https://euaigf.b2badgen.com/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://euaigf.b2badgen.com/",
-    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft.",
+    "related": [
+      "extra-15",
+      "portal-euaigf"
+    ]
   },
   {
     "id": "place-mora-la-nova",
@@ -594,11 +611,15 @@
     "tags": [
       "Ort"
     ],
-    "desc": "Standort oder Bezugsort.",
+    "desc": "Gemeinde am Ebro in der katalanischen Provinz Tarragona (Spanien). Im Wissensgraph ist Móra la Nova als geplanter Standort einer spanischen KI-Gigafactory bekannt, die das Konsortium Gigafactoría Española de Inteligencia Artificial dort vorsieht.",
     "url": "https://euaigf.b2badgen.com/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://euaigf.b2badgen.com/",
-    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft."
+    "source_review_scope": "Kernaussage zur Identität bzw. Tätigkeit geprüft; weitere Einzelangaben nicht vollständig geprüft.",
+    "related": [
+      "extra-13",
+      "portal-euaigf"
+    ]
   },
   {
     "id": "place-augsburg",
@@ -626,7 +647,7 @@
     "tags": [
       "Ort"
     ],
-    "desc": "Standort oder Bezugsort.",
+    "desc": "Luxemburg ist die Hauptstadt des Großherzogtums Luxemburg und Sitz europäischer Institutionen. Die Stadtseite im Portal Proxenos Europa bietet Karte und Einordnung.",
     "url": "https://europa.interaktivierung.net/hauptstaedte/lu/luxembourg-city/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://europa.interaktivierung.net/hauptstaedte/lu/luxembourg-city/",
@@ -638,7 +659,7 @@
     "tags": [
       "Ort"
     ],
-    "desc": "Standort oder Bezugsort.",
+    "desc": "Berlin ist die Hauptstadt Deutschlands und Sitz zahlreicher Unternehmen, Medienhäuser und Institutionen, darunter Axel Springer. Die Stadtseite im Portal Proxenos Europa bietet Karte und Einordnung.",
     "url": "https://europa.interaktivierung.net/hauptstaedte/de/berlin/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://europa.interaktivierung.net/hauptstaedte/de/berlin/",
@@ -665,11 +686,14 @@
     "tags": [
       "Ort"
     ],
-    "desc": "Standort oder Bezugsort.",
+    "desc": "Ort in Bulgarien, nach dem das geplante KI-Rechenzentrumsprojekt Titan benannt ist. Angaben zu Umsetzung und Leistung des Projekts sind projektbezogen und können sich ändern.",
     "url": "https://euaigf.b2badgen.com/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://www.datacenterdynamics.com/en/news/power-requirements-for-ai-data-center-in-maritsa-bulgaria-rise-to-105gw/",
-    "source_review_scope": "Berichtetes Rechenzentrumsprojekt und Standort Maritsa; weitere Einzelangaben nicht vollständig geprüft."
+    "source_review_scope": "Berichtetes Rechenzentrumsprojekt und Standort Maritsa; weitere Einzelangaben nicht vollständig geprüft.",
+    "related": [
+      "extra-17"
+    ]
   },
   {
     "id": "country-deutschland",
@@ -987,7 +1011,7 @@
     "tags": [
       "Kontext"
     ],
-    "desc": "Ergänzender Knoten aus Projekt- und Weltwissen.",
+    "desc": "Die Schwarz-Gruppe ist ein deutsches Handelsunternehmen (unter anderem Lidl und Kaufland) und wurde im Dezember 2026 als Interessent für eine KI-Gigafactory in Deutschland genannt.",
     "url": "https://euaigf.b2badgen.com/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://euaigf.b2badgen.com/",
@@ -999,7 +1023,7 @@
     "tags": [
       "Kontext"
     ],
-    "desc": "Ergänzender Knoten aus Projekt- und Weltwissen.",
+    "desc": "Ionos ist ein deutscher Anbieter von Hosting- und Cloud-Diensten. Ein Bündnis aus Ionos und Hochtief wurde im Dezember 2026 als Interessent für eine KI-Gigafactory in Deutschland genannt.",
     "url": "https://euaigf.b2badgen.com/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://euaigf.b2badgen.com/",
@@ -1011,7 +1035,7 @@
     "tags": [
       "Kontext"
     ],
-    "desc": "Ergänzender Knoten aus Projekt- und Weltwissen.",
+    "desc": "Hochtief ist ein international tätiger Baukonzern mit Sitz in Essen. Ein Bündnis aus Ionos und Hochtief wurde im Dezember 2026 als Interessent für eine KI-Gigafactory in Deutschland genannt.",
     "url": "https://euaigf.b2badgen.com/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://euaigf.b2badgen.com/",
@@ -1069,7 +1093,7 @@
     "tags": [
       "Kontext"
     ],
-    "desc": "Ergänzender Knoten aus Projekt- und Weltwissen.",
+    "desc": "Start Campus ist ein Rechenzentrumsbetreiber in Sines (Portugal). Am Standort ist eine Erweiterung für KI-Rechenkapazität mit Start ab 2027 vorgesehen, an der unter anderem Nscale und Microsoft beteiligt sind.",
     "url": "https://euaigf.b2badgen.com/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://euaigf.b2badgen.com/",
@@ -2811,7 +2835,10 @@
     ],
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://www.lae.de/ergebnisse/beteiligte-verlage/digitale-angebote/",
-    "source_review_scope": "Geprüft: Aufnahme des jeweiligen Digitalangebots in die LAE; keine Prüfung unbelegter Reichweitenvergleiche. Weitere Einzelangaben nicht vollständig geprüft."
+    "source_review_scope": "Geprüft: Aufnahme des jeweiligen Digitalangebots in die LAE; keine Prüfung unbelegter Reichweitenvergleiche. Weitere Einzelangaben nicht vollständig geprüft.",
+    "related": [
+      "helge-fuhst"
+    ]
   },
   {
     "id": "focus",
@@ -2828,7 +2855,11 @@
     ],
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://www.lae.de/ergebnisse/beteiligte-verlage/digitale-angebote/",
-    "source_review_scope": "Geprüft: Aufnahme des jeweiligen Digitalangebots in die LAE; keine Prüfung unbelegter Reichweitenvergleiche. Weitere Einzelangaben nicht vollständig geprüft."
+    "source_review_scope": "Geprüft: Aufnahme des jeweiligen Digitalangebots in die LAE; keine Prüfung unbelegter Reichweitenvergleiche. Weitere Einzelangaben nicht vollständig geprüft.",
+    "related": [
+      "georg-meck",
+      "franziska-reich"
+    ]
   },
   {
     "id": "vdi-nachrichten",
@@ -3049,7 +3080,8 @@
     "source_review_scope": "Geprüft: Grundprinzipien des Toyota-Produktionssystems. Weitere Einzelangaben nicht vollständig geprüft.",
     "related": [
       "poka-yoke",
-      "jidoka"
+      "jidoka",
+      "just-in-time"
     ]
   },
   {
@@ -4123,7 +4155,10 @@
     "url": "https://www.axelspringer.com/de/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://www.axelspringer.com/de/unternehmen",
-    "source_review_scope": "Geprüft: Mediensparte und Standort Berlin laut Unternehmensdarstellung. Weitere Einzelangaben nicht vollständig geprüft."
+    "source_review_scope": "Geprüft: Mediensparte und Standort Berlin laut Unternehmensdarstellung. Weitere Einzelangaben nicht vollständig geprüft.",
+    "related": [
+      "helge-fuhst"
+    ]
   },
   {
     "id": "statista",
@@ -5696,7 +5731,10 @@
     "url": "https://www.wsj.com/",
     "source_checked_at": "2026-12-29",
     "source_review_url": "https://newscorp.com/2020/05/04/news-corp-appoints-almar-latour-as-ceo-of-dow-jones-publisher-of-the-wall-street-journal/",
-    "source_review_scope": "Geprüft: Herausgabe durch Dow Jones innerhalb von News Corp. Weitere Einzelangaben nicht vollständig geprüft."
+    "source_review_scope": "Geprüft: Herausgabe durch Dow Jones innerhalb von News Corp. Weitere Einzelangaben nicht vollständig geprüft.",
+    "related": [
+      "emma-tucker"
+    ]
   },
   {
     "id": "forbes",
@@ -5759,7 +5797,8 @@
     "source_review_scope": "Geprüft: Hauptautorschaft von The Limits to Growth 1972. Weitere Einzelangaben nicht vollständig geprüft.",
     "related": [
       "rueckkopplung",
-      "hebelpunkte-meadows"
+      "hebelpunkte-meadows",
+      "bestaende-und-fluesse"
     ]
   },
   {
@@ -5779,7 +5818,8 @@
     "source_review_url": "https://global.toyota/en/company/vision-and-philosophy/production-system/",
     "source_review_scope": "Geprüft: Grundprinzipien des Toyota-Produktionssystems. Weitere Einzelangaben nicht vollständig geprüft.",
     "related": [
-      "wertstromanalyse"
+      "wertstromanalyse",
+      "just-in-time"
     ]
   },
   {
@@ -7483,7 +7523,8 @@
       "stoizismus-marc-aurel",
       "immanuel-kant",
       "country-griechenland",
-      "platon"
+      "platon",
+      "sokrates"
     ]
   },
   {
@@ -7764,7 +7805,8 @@
       "toyota-prinzip",
       "lean-kaizen-ohno",
       "poka-yoke",
-      "w-edwards-deming"
+      "w-edwards-deming",
+      "just-in-time"
     ]
   },
   {
@@ -7784,7 +7826,8 @@
       "donella-meadows",
       "rueckkopplung",
       "systemdenken-peter-senge",
-      "kybernetik-wiener-beer"
+      "kybernetik-wiener-beer",
+      "bestaende-und-fluesse"
     ]
   },
   {
@@ -7824,7 +7867,155 @@
       "aristoteles",
       "immanuel-kant",
       "stoizismus-marc-aurel",
-      "karl-popper"
+      "karl-popper",
+      "sokrates"
+    ]
+  },
+  {
+    "id": "helge-fuhst",
+    "title": "Helge Fuhst (WELT)",
+    "tags": [
+      "Person",
+      "Männer",
+      "Medien",
+      "Business",
+      "Entscheider",
+      "Premium-Medien",
+      "DACH"
+    ],
+    "desc": "Deutscher Journalist, Fernsehmoderator und Medienmanager, geboren 1984 in Hannover. Seit 2026 ist er Chefredakteur der WELT-Gruppe und Vorsitzender der Chefredaktionen der Premium-Gruppe von Axel Springer, zu der WELT, Politico Deutschland und Business Insider gehören. Zuvor war er von 2019 bis Januar 2026 Zweiter Chefredakteur von ARD-aktuell und verantwortete dort unter anderem die Tagesthemen.",
+    "url": "https://de.wikipedia.org/wiki/Helge_Fuhst",
+    "source_checked_at": "2026-12-31",
+    "source_review_scope": "Geprüft: Grundlegende öffentliche Angaben zu Identität und Thema; Funktionen Stand Dezember 2026.",
+    "related": [
+      "welt",
+      "axel-springer",
+      "business-insider-de"
+    ]
+  },
+  {
+    "id": "georg-meck",
+    "title": "Georg Meck (Focus)",
+    "tags": [
+      "Person",
+      "Männer",
+      "Medien",
+      "Business",
+      "Entscheider",
+      "Premium-Medien",
+      "DACH"
+    ],
+    "desc": "Deutscher Wirtschaftsjournalist und Buchautor, geboren 1967 in Giengen an der Brenz. Seit April 2023 bildet er gemeinsam mit Franziska Reich die Chefredaktion des Nachrichtenmagazins Focus; zuvor leitete er ab Oktober 2021 Focus Money und war lange Ressortleiter Wirtschaft der Frankfurter Allgemeinen Sonntagszeitung. Seit der Zusammenführung der Focus-Redaktionen im Projekt „Focus One“ im Herbst 2026 gehört er zur vierköpfigen redaktionellen Gesamtleitung.",
+    "url": "https://de.wikipedia.org/wiki/Georg_Meck",
+    "source_checked_at": "2026-12-31",
+    "source_review_scope": "Geprüft: Grundlegende öffentliche Angaben zu Identität und Thema; Funktionen Stand Dezember 2026.",
+    "related": [
+      "focus",
+      "franziska-reich",
+      "faz-wirtschaft"
+    ]
+  },
+  {
+    "id": "franziska-reich",
+    "title": "Franziska Reich (Focus)",
+    "tags": [
+      "Person",
+      "Frauen",
+      "Medien",
+      "Business",
+      "Entscheider",
+      "Premium-Medien",
+      "DACH"
+    ],
+    "desc": "Deutsche Journalistin. Seit 1. April 2023 leitet sie gemeinsam mit Georg Meck die Chefredaktion des Nachrichtenmagazins Focus; zuvor war sie fast 20 Jahre beim Stern tätig, zuletzt bis 2019 als Leiterin des Politik- und Wirtschaftsressorts, und übernahm im Januar 2022 das Politikressort bei Focus. Im Zuge der Bündelung der Focus-Redaktionen („Focus One“) gehört sie seit Herbst 2026 zur vierköpfigen redaktionellen Gesamtleitung.",
+    "url": "https://www.focus.de/intern/intern/franziska-reich-und-georg-meck-neues-fuehrungsteam-beim-nachrichtenmagazin-focus-startet_id_187702216.html",
+    "source_checked_at": "2026-12-31",
+    "source_review_scope": "Geprüft: Grundlegende öffentliche Angaben zu Identität und Thema; Funktionen Stand Dezember 2026.",
+    "related": [
+      "focus",
+      "georg-meck"
+    ]
+  },
+  {
+    "id": "emma-tucker",
+    "title": "Emma Tucker (Wall Street Journal)",
+    "tags": [
+      "Person",
+      "Frauen",
+      "Medien",
+      "Business",
+      "Entscheider",
+      "Premium-Medien",
+      "Global",
+      "USA",
+      "Finanz"
+    ],
+    "desc": "Britische Journalistin, geboren 1966 in London. Seit Februar 2023 ist sie Chefredakteurin des Wall Street Journal und die erste Frau an der Spitze der Redaktion. Zuvor leitete sie ab 2020 als erste Frau seit 1901 die Sunday Times und war stellvertretende Chefredakteurin der Times; ihre Laufbahn begann 1990 bei der Financial Times.",
+    "url": "https://en.wikipedia.org/wiki/Emma_Tucker",
+    "source_checked_at": "2026-12-31",
+    "source_review_scope": "Geprüft: Grundlegende öffentliche Angaben zu Identität und Thema; Funktionen Stand Dezember 2026.",
+    "related": [
+      "wall-street-journal",
+      "financial-times"
+    ]
+  },
+  {
+    "id": "sokrates",
+    "title": "Sokrates",
+    "tags": [
+      "Wissen",
+      "Philosophie",
+      "Denken"
+    ],
+    "desc": "Griechischer Philosoph aus Athen (469–399 v. Chr.), dessen Denken die abendländische Philosophie maßgeblich prägte; die Denker vor ihm werden als Vorsokratiker bezeichnet. Er hinterließ keine eigenen Schriften und ist vor allem durch die Dialoge seiner Schüler Platon und Xenophon überliefert. Seine dialogische Methode des fragenden Gesprächs wird als Maieutik („Hebammenkunst“) bezeichnet.",
+    "url": "https://de.wikipedia.org/wiki/Sokrates",
+    "source_checked_at": "2026-12-31",
+    "source_review_scope": "Geprüft: Grundlegende öffentliche Angaben zu Identität und Thema; Funktionen Stand Dezember 2026.",
+    "related": [
+      "platon",
+      "aristoteles",
+      "topic-truth-seeking"
+    ]
+  },
+  {
+    "id": "bestaende-und-fluesse",
+    "title": "Bestände und Flüsse (Systemdynamik)",
+    "tags": [
+      "Wissen",
+      "Systeme",
+      "Denken",
+      "Wissenschaft"
+    ],
+    "desc": "Grundbegriffe der Systemdynamik, die Jay Forrester am MIT begründete und die Donella Meadows in „Thinking in Systems“ anschaulich beschrieb. Ein Bestand ist eine Größe, die sich über die Zeit ansammelt, etwa ein Lagerbestand, ein Guthaben oder die Zahl der Kunden; Flüsse sind die Zu- und Abgänge, die ihn verändern. Weil Bestände nur verzögert auf Veränderungen der Flüsse reagieren, entstehen in Systemen Trägheit, Schwingungen und überraschendes Verhalten.",
+    "url": "https://en.wikipedia.org/wiki/Stock_and_flow",
+    "source_checked_at": "2026-12-31",
+    "source_review_scope": "Geprüft: Grundlegende öffentliche Angaben zu Identität und Thema; Funktionen Stand Dezember 2026.",
+    "related": [
+      "donella-meadows",
+      "hebelpunkte-meadows",
+      "rueckkopplung",
+      "systemdenken-peter-senge"
+    ]
+  },
+  {
+    "id": "just-in-time",
+    "title": "Just-in-time-Produktion",
+    "tags": [
+      "Wissen",
+      "Lean",
+      "Management",
+      "Operations"
+    ],
+    "desc": "Organisationsprinzip der Produktion, bei dem Material nur in der benötigten Menge und zum benötigten Zeitpunkt bereitgestellt wird. Zusammen mit Jidoka bildet Just-in-time eine der beiden Säulen des Toyota-Produktionssystems von Taiichi Ohno; Ziel sind geringe Bestände, kurze Durchlaufzeiten und wenig Verschwendung. Kanban dient dabei als Steuerungsinstrument des Materialflusses.",
+    "url": "https://de.wikipedia.org/wiki/Just-in-time-Produktion",
+    "source_checked_at": "2026-12-31",
+    "source_review_scope": "Geprüft: Grundlegende öffentliche Angaben zu Identität und Thema; Funktionen Stand Dezember 2026.",
+    "related": [
+      "jidoka",
+      "lean-kaizen-ohno",
+      "kanban-flow",
+      "toyota-prinzip",
+      "bestaende-und-fluesse"
     ]
   }
 ]
