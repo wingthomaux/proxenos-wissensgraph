@@ -2,6 +2,33 @@
 
 Fortschrittslog der täglichen Erweiterung des öffentlichen Wissensgraphs x.interaktivierung.net und der verknüpften Portale. Neueste Einträge oben.
 
+## 2026-12-31 – Letzter Routinentag: Chefredaktionen, Sokrates, Systemdynamik, Lean & konkretere Ortsknoten
+
+Nachgeholt am 31.12.2026, da der geplante Morgenlauf wegen fehlendem Kontingent ausgefallen war.
+
+### Hinzugefügt (DE und EN, gleiche IDs)
+- 7 neue Knoten: `helge-fuhst` (Chefredakteur der WELT-Gruppe seit 2026), `georg-meck` und `franziska-reich` (Chefredaktion Focus, seit Herbst 2026 Teil der vierköpfigen Gesamtleitung „Focus One“), `emma-tucker` (Chefredakteurin des Wall Street Journal seit Februar 2023), `sokrates`, `bestaende-und-fluesse` (Systemdynamik) und `just-in-time`. Funktionen der Redaktionsleitungen per Websuche (Wikipedia, Verlagsmitteilungen, Medienberichte) auf den Stand Dezember 2026 geprüft. Jan Philipp Burgard wurde bewusst nicht als WELT-Chefredakteur aufgenommen, da er die Funktion Anfang 2026 abgegeben hat.
+- Rückverweise (`related`) von `welt`, `axel-springer`, `focus`, `wall-street-journal`, `platon`, `aristoteles`, `donella-meadows`, `hebelpunkte-meadows`, `jidoka`, `lean-kaizen-ohno` und `toyota-prinzip` auf die neuen Knoten.
+
+### Qualitätsverbesserungen
+- Dünne Ortsknoten konkretisiert: `place-schweinfurt`, `place-sines`, `place-mora-la-nova`, `place-maritsa`, `place-berlin`, `place-luxembourg`.
+- `topic-eurohpc` konkretisiert.
+- Dünne Personenprofile des Männer-Portals konkretisiert (Angaben aus den öffentlichen Profilseiten): `person-tim-latimer`, `person-lucas-chancel`, `person-antonio-guterres`, `person-benedict-cumberbatch`, `person-michael-osterholm`.
+- Generische Beschreibungen ersetzt: `extra-9` (Schwarz-Gruppe), `extra-10` (Ionos), `extra-11` (Hochtief), `extra-15` (Start Campus).
+- Keine Knoten gelöscht. Dubletten aus `docs/DUBLETTEN-PRUEFBERICHT.md` nicht zusammengeführt, da dafür dauerhafte Weiterleitungen für DE und EN nötig wären.
+- Männer-Portal, Frauen-Portal und wissen-b2badgen-archiv unverändert.
+- Knotenseiten, Übersichten, Nachrichtenboxen, Archiv und Sitemap mit `python3 scripts/build-nodes.py --lastmod 2026-12-31` neu erzeugt.
+- Bestand vorher: 504 Knoten. Bestand nachher: 511 Knoten (DE und EN). Sitemap: 1.030 URLs.
+
+### Aktueller Kontext (`zeitung/aktueller-kontext.json`, getrennt vom Graph)
+- **Google News („Aktueller Kontext“):** 8 neue Einträge (n-tv, NDR, Süddeutsche Zeitung, WirtschaftsWoche, stern, The Hill, CNBC) zu Börse, Zinsen, Energiepreisen 2027, Inflation, Firmenpleiten, Elektroautos und Chinas Industrie. Ohne Direktlink, da die Google-News-Weiterleitungen nicht auf Verlags-URLs aufgelöst wurden.
+- **X-Kontext (`@erloesung`):** 2 neue Einträge vom 30.12.2026 (Medienunabhängigkeit und Anzeigenmarkt; EU-Haushalt bis Ende 2027). Seit dem letzten Lauf gab es 12 Posts, überwiegend Antworten und Reposts; politische Schlagabtäusche wurden nicht übernommen.
+- Gesamtbestand Kontext-Datei: 52 Einträge.
+
+### Abschlussstand & verbleibende Lücken
+- Offen bleiben die Dubletten-Zusammenführung mit Weiterleitungen, weitere generische Knoten („Ergänzender Knoten aus Projekt- und Weltwissen.“, `topic-truth-seeking`, `portal-apac`, `portal-americas`) sowie Direktlinks für Kontext-Einträge ohne Quelle.
+- Vor dem Zeitungsstart am 1.1.2027: DE/EN-Synchronität, Sitemap und Live-Seiten prüfen.
+
 ## 2026-12-30 – Wirtschaftsmedien, Redaktionen, Systeme & konkretere Portalziele
 
 ### Hinzugefügt (DE und EN, gleiche IDs)
