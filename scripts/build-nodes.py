@@ -18,6 +18,7 @@ Python standard library only. Pages of ids that no longer exist are removed.
 """
 import argparse
 import datetime
+import functools
 import html
 import json
 import os
@@ -302,6 +303,9 @@ def node_page(lang, cfg, node, nodes, freq, has_other):
     else:
         rel_html = f'<p>{e(cfg["no_connections"])}</p>'
 
+    node_papers = node_paper_box(lang, node)
+    if node_papers:
+        node_papers = "\n" + node_papers
     overview_label = "Übersicht" if lang == "de" else "Overview"
     body = f"""<p class="crumb"><a href="{cfg['home']}">{overview_label}</a> › <a href="{cfg['prefix']}">{e(cfg['all_nodes'])}</a> › {e(title)}</p>
 <article class="node-page">
@@ -310,7 +314,7 @@ def node_page(lang, cfg, node, nodes, freq, has_other):
 <p class="lead">{e(desc)}</p>
 <p class="links">{' '.join(src_links)}</p>
 <p class="source-status">{e(status_text)}</p>
-</article>
+</article>{node_papers}
 <section>
 <h2>{e(cfg['connections'])}</h2>
 {rel_html}
@@ -367,7 +371,7 @@ def overview_page(lang, cfg, nodes):
     overview_label = "Übersicht" if lang == "de" else "Overview"
     body = f"""<p class="crumb"><a href="{cfg['home']}">{overview_label}</a> › {e(cfg['overview_title'])}</p>
 <h1>{e(cfg['overview_title'])} <small style="font-size:1rem;color:#435b68">({count_label})</small></h1>
-<p>{e(cfg['overview_intro'])}</p>
+<p>{e(cfg['overview_intro'])}</p>{all_paper_box(lang)}
 <nav class="tag-nav" aria-label="Tags">{nav}</nav>
 """ + "\n".join(sections) + f"""
 <p style="margin-top:2rem"><a href="{cfg['home']}">{e(cfg['back'])}</a></p>"""
@@ -504,11 +508,11 @@ NEWS_CSS = (
     ".news-chips a:hover{text-decoration:underline}"
     ".news-day-more{margin:.35rem 0 .55rem;font-size:.9rem}"
     ".news-day-more a{color:#254a5d;font-weight:600}"
-    ".news-papers{margin:.15rem 0 .55rem;padding-top:.45rem;border-top:1px solid #eceff0}"
-    ".news-day .news-papers h3{font-size:.82rem;margin:0 0 .35rem;color:#163243;font-weight:700;letter-spacing:.02em;line-height:1.35}"
+    ".news-papers{margin:.35rem 0 .65rem;padding:.65rem .75rem;background:#f7f5ee;border:1px solid #e5dfcf;border-radius:.4rem}"
+    ".news-day .news-papers h3{font-size:.95rem;margin:0 0 .35rem;color:#163243;font-weight:700;letter-spacing:.02em;line-height:1.35}"
     ".news-papers ul{display:flex;flex-wrap:wrap;gap:.35rem;list-style:none;margin:0;padding:0}"
     ".news-papers li,.news-papers li:first-child{padding:0;border-top:0}"
-    ".news-day .news-papers a{display:inline-block;background:#eef4f6;color:#254a5d;padding:.12rem .55rem;border-radius:4px;font-size:.78rem;text-decoration:none;font-weight:600}"
+    ".news-day .news-papers a{display:inline-block;background:#eef4f6;color:#254a5d;padding:.2rem .7rem;border-radius:4px;font-size:.9rem;text-decoration:none;font-weight:600}"
     ".news-day .news-papers a:hover{text-decoration:underline}"
     "@media(max-width:600px){.news-day{margin-top:.9rem}.news-day-box{padding:.65rem .75rem .3rem}.news-day h2{font-size:1.05rem}}"
     "</style>"
@@ -636,12 +640,75 @@ def news_box(lang, entries, titles):
     return (
         f"{NEWS_START}\n{NEWS_CSS}\n"
         f'<section class="news-day" aria-labelledby="news-day-title">\n<div class="news-day-box">\n'
-        f'<h2 id="news-day-title">{e(t["title"])}</h2>\n<ol>\n' + "\n".join(items) + "\n</ol>\n"
-        f'<p class="news-day-more"><a href="{e(t["archive_href"])}">{e(t["archive"])}</a></p>\n'
+        f'<h2 id="news-day-title">{e(t["title"])}</h2>\n'
         + papers_block(lang) +
+        '<ol>\n' + "\n".join(items) + "\n</ol>\n"
+        f'<p class="news-day-more"><a href="{e(t["archive_href"])}">{e(t["archive"])}</a></p>\n'
         f"</div>\n</section>\n"
         f"{NEWS_END}"
     )
+
+
+# Branchenlinks auf thematisch passenden Knotenseiten. Nur öffentliche, eindeutige Zuordnungen.
+PAPER_TAGS = {
+    "energie": {"Energie", "Energy", "Versorger", "Utilities"},
+    "telko": {"Telekommunikation", "Telecommunications"},
+    "versicherung": {"Versicherung", "Insurance"},
+}
+PAPER_EXTRA = {
+    "energie": {"person-tim-latimer", "check24", "vergleichsportale"},
+    "telko": {"m-net", "comcast", "check24", "vergleichsportale"},
+    "versicherung": {"check24", "vergleichsportale"},
+}
+# Seitentags allein machen diese allgemeinen Profile und Kataloge nicht zu einem Branchenthema.
+PAPER_EXCLUDE = {
+    "stack", "stack-page", "tech-stack-ki", "x-tech-stack",
+    "topic-data-centers", "nlighten", "smarttech-katalog", "portal-smarttech",
+    "juliet-rothenberg", "benjamin-lakatos",
+}
+
+
+@functools.lru_cache(maxsize=1)
+def linked_papers_live():
+    return newspapers_live()
+
+
+def paper_links_for(lang, indices):
+    t = NEWS_TEXT[lang]
+    links = " · ".join(
+        f'<a href="{e(t["paper_links"][i][0])}">{e(t["paper_links"][i][1])}</a>' for i in indices
+    )
+    if lang == "de":
+        label = "Branchenzeitung" if len(indices) == 1 else "Branchenzeitungen"
+    else:
+        label = "Industry newspaper" if len(indices) == 1 else "Industry newspapers"
+    return (
+        f'<aside class="node-papers" aria-label="{e(label)}" '
+        'style="margin:1rem 0;padding:.65rem .9rem;background:#f7f5ee;border:1px solid #e5dfcf;border-radius:.4rem;font-size:.92rem">'
+        f'<strong>{e(label)}:</strong> {links}</aside>'
+    )
+
+
+def node_papers_indices(node):
+    nid = node["id"]
+    if nid in PAPER_EXCLUDE:
+        return []
+    tags = set(node.get("tags") or [])
+    return [
+        i for i, branch in enumerate(("energie", "telko", "versicherung"))
+        if tags & PAPER_TAGS[branch] or nid in PAPER_EXTRA[branch]
+    ]
+
+
+def node_paper_box(lang, node):
+    indices = node_papers_indices(node)
+    if not indices or not linked_papers_live():
+        return ""
+    return paper_links_for(lang, indices)
+
+
+def all_paper_box(lang):
+    return paper_links_for(lang, [0, 1, 2]) if linked_papers_live() else ""
 
 
 def update_news_boxes(data):

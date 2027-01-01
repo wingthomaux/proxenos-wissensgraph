@@ -58,11 +58,15 @@ Die Startseiten DE (`/`) und EN (`/en`) zeigen im Nachrichtenbereich einen kompa
 | Telekommunikation / Telecommunications | `/zeitung/telko` | `/en/zeitung/telecom` |
 | Versicherungen / Insurance | `/zeitung/versicherung` | `/en/zeitung/insurance` |
 
-Der Block wird zur Build-Zeit gesetzt (`scripts/build-nodes.py`, Ausgabe in den Nachrichtenboxen). Er erscheint nur, wenn alle sechs Übersichtsseiten vorhanden sind **und** das Datum in Europe/Berlin mindestens dem Starttag `2027-01-01` entspricht. Fehlt eine Seite oder liegt das Datum davor, bleiben die Startseiten ohne diese Links. So kann der Stand vor dem 1.1.2027 veröffentlicht werden, ohne tote Links zu erzeugen.
+Der Block wird zur Build-Zeit gesetzt (`scripts/build-nodes.py`, Ausgabe in den Nachrichtenboxen). Er steht direkt unter der Überschrift „News des Tages“ bzw. „News of the Day“, vor der ersten Meldung. Er erscheint nur, wenn alle sechs Übersichtsseiten vorhanden sind **und** das Datum in Europe/Berlin mindestens dem Starttag `2027-01-01` entspricht. Fehlt eine Seite oder liegt das Datum davor, bleiben die Startseiten ohne diese Links. So kann der Stand vor dem 1.1.2027 veröffentlicht werden, ohne tote Links zu erzeugen.
 
 `scripts/zeitung/run-daily.sh build` schreibt ab dem Starttag die Zeitungsseiten und aktualisiert danach die Startseiten mit `python3 scripts/build-nodes.py --news-only`. Der erste Lauf am 1.1.2027 (Routine gegen 06:30) muss die genannten Dateien committen und pushen. Vercel baut die Site neu; der Build ruft `scripts/zeitung/vercel-build.py` auf und setzt den Block erneut anhand der vorhandenen Übersichtsseiten. Ohne diesen Push bleiben die Startseiten unverändert, weil die Zeitungs-HTML-Dateien sonst nicht im Deployment liegen.
 
 Manuell nur die Boxen aktualisieren: `python3 scripts/build-nodes.py --news-only`. `ZEITUNG_HOME_LINKS=0` blendet den Block aus, `ZEITUNG_HOME_LINKS=1` blendet ihn ein, sofern die Übersichtsseiten existieren.
+
+## Branchenlinks auf Knoten-, Übersichts- und Archivseiten
+
+`scripts/build-nodes.py` setzt auf passenden Knotenseiten (DE/EN) einen kleinen Link zur jeweiligen Branchenzeitung. Grundlage sind die Tags `Energie`/`Energy`, `Versorger`/`Utilities`, `Telekommunikation`/`Telecommunications` und `Versicherung`/`Insurance` sowie die expliziten Ergänzungen und Ausnahmen in `PAPER_EXTRA` und `PAPER_EXCLUDE`. Die Stack-Seiten bleiben ohne Zeitungslinks. `/k`, `/en/k`, `/archiv` und `/en/archiv` verlinken alle drei Branchen. Es gilt dieselbe Freigabe wie für den Startseiten-Block; die Zeitungsseiten selbst verlinken sich bereits gegenseitig.
 
 ## Vorschau vor dem Start
 

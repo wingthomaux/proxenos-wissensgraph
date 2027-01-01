@@ -302,7 +302,7 @@ def render_pages(entries):
         body = (
             f'<p class="crumb"><a href="{home}">{e(home_label)}</a></p>'
             f"<style>{ARCHIVE_CSS}</style>"
-            f"<h1>{e(title)}</h1><p>{e(intro)}</p>"
+            f"<h1>{e(title)}</h1><p>{e(intro)}</p>{build.all_paper_box(lang)}"
             f'<div class="archive-filter" role="group" aria-label="{e("Bereich" if lang == "de" else "Section")}">'
             f'<button type="button" data-filter="all" aria-pressed="true">{e(all_label)} ({len(ordered)})</button>'
             f'<button type="button" data-filter="kontext" aria-pressed="false">{e(news_label)} ({news_n})</button>'
