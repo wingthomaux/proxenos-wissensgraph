@@ -1,0 +1,186 @@
+{
+ "date": "2027-01-01",
+ "branche": "versicherung",
+ "eintraege": [
+  {
+   "id": "versicherung-42673be709",
+   "title_de": "Totalschaden: Versicherung muss teureren Tesla nicht zahlen",
+   "title_en": "Total loss: insurer does not have to pay for a more expensive Tesla",
+   "text_de": "Bei einem Totalschaden muss die Versicherung laut einem Bericht keinen teureren Tesla als Ersatz bezahlen. Im Streit steht, was ein angemessener Ersatz kosten darf.",
+   "text_en": "In a total loss case, the insurer does not have to pay for a more expensive Tesla as a replacement, according to a report. The dispute concerns what a reasonable replacement may cost.",
+   "kunden_de": "Bei einem Totalschaden lohnt es sich, die Regelungen zum Wiederbeschaffungswert im Vertrag zu kennen.",
+   "kunden_en": "In a total loss, it is worth knowing the contract rules on replacement value.",
+   "mittler_de": "Fragen zum Ersatzwert sind ein häufiges Thema in der Beratung zur Kfz-Versicherung.",
+   "mittler_en": "Questions about replacement value are a common topic in motor insurance advice.",
+   "marken_de": "Klare Regelungen zum Ersatzwert stärken das Vertrauen in die Schadenregulierung.",
+   "marken_en": "Clear rules on replacement value strengthen trust in claims handling.",
+   "source": "Saarbrücker Zeitung",
+   "published": "2026-12-30T13:40:00Z",
+   "url": "https://www.saarbruecker-zeitung.de",
+   "nodes": [
+    "kfz-versicherung"
+   ],
+   "zielgruppen": [
+    "kunden"
+   ]
+  },
+  {
+   "id": "versicherung-93e4136fe5",
+   "title_de": "PKV-Beiträge steigen 2027 laut Verband um 13,4 Prozent",
+   "title_en": "Private health insurance premiums rise 13.4 percent in 2027, says association",
+   "text_de": "Die Beiträge in der privaten Krankenversicherung steigen 2027 laut Verband um 13,4 Prozent. Im Zusammenhang damit werden Tarifwechsel und die Rückkehr in die gesetzliche Krankenversicherung thematisiert.",
+   "text_en": "Private health insurance premiums rise by 13.4 percent in 2027, according to the association. In this context, tariff changes and returning to statutory health insurance are being discussed.",
+   "kunden_de": "Privat Versicherte sollten ihre Beitragsanpassung und mögliche Tarifwechsel prüfen.",
+   "kunden_en": "Privately insured people should review their premium adjustment and possible tariff changes.",
+   "mittler_de": "Beitragserhöhungen führen zu mehr Beratungsbedarf bei Tarifwechsel und Wechseloptionen.",
+   "mittler_en": "Premium increases lead to greater need for advice on tariff changes and switching options.",
+   "marken_de": "Deutliche Beitragsanstiege erhöhen den Druck auf private Krankenversicherer, Leistungen zu erklären.",
+   "marken_en": "Significant premium increases raise pressure on private health insurers to explain benefits.",
+   "source": "Pasquale Pillitteri",
+   "published": "2026-12-31T09:05:49Z",
+   "url": "https://pasqualepillitteri.it",
+   "nodes": [
+    "private-krankenversicherung"
+   ],
+   "zielgruppen": [
+    "kunden",
+    "mittler"
+   ]
+  },
+  {
+   "id": "versicherung-cf4df754aa",
+   "title_de": "Bima Sugam startet Verlängerung von Kfz-Versicherungen",
+   "title_en": "Bima Sugam launches motor insurance renewal facility",
+   "text_de": "Bima Sugam startet eine Möglichkeit zur Verlängerung von Kfz-Versicherungen für bestehende Besitzer von Autos und Zweirädern. Die Funktion richtet sich an Kunden, deren Vertrag verlängert werden soll.",
+   "text_en": "Bima Sugam is launching a facility for renewing motor insurance for existing car and two-wheeler owners. The feature is aimed at customers whose contract is due for renewal.",
+   "kunden_de": "Digitale Verlängerungswege können die Vertragsverwaltung vereinfachen.",
+   "kunden_en": "Digital renewal options can simplify contract management.",
+   "mittler_de": "Online-Verlängerungen verändern, wann Vermittler mit ihren Kunden in Kontakt treten.",
+   "mittler_en": "Online renewals change when intermediaries get in touch with their customers.",
+   "marken_de": "Digitale Plattformen für Verlängerungen erhöhen den Wettbewerb um Bestandskunden.",
+   "marken_en": "Digital renewal platforms increase competition for existing customers.",
+   "source": "The Hindu",
+   "published": "2026-12-31T17:23:31Z",
+   "url": "https://www.thehindu.com",
+   "nodes": [
+    "kfz-versicherung"
+   ],
+   "zielgruppen": [
+    "marken"
+   ]
+  },
+  {
+   "id": "versicherung-6b1151a254",
+   "title_de": "Admiral und Tesla starten Kfz-Versicherung in der App",
+   "title_en": "Admiral and Tesla launch in-app car insurance",
+   "text_de": "Admiral und Tesla starten im Vereinigten Königreich eine Kfz-Versicherung, die direkt in der App abgeschlossen wird. Das Angebot verbindet Fahrzeughersteller und Versicherer in einem digitalen Abschlussweg.",
+   "text_en": "Admiral and Tesla are launching car insurance in the United Kingdom that is taken out directly in the app. The offer connects a car manufacturer and an insurer in a digital purchase journey.",
+   "kunden_de": "Versicherungen lassen sich zunehmend direkt über Fahrzeug-Apps abschließen.",
+   "kunden_en": "Insurance can increasingly be taken out directly via vehicle apps.",
+   "mittler_de": "Neue digitale Abschlusswege verändern die Rolle klassischer Vermittler.",
+   "mittler_en": "New digital purchase journeys change the role of traditional intermediaries.",
+   "marken_de": "Kooperationen von Herstellern und Versicherern schaffen neue Vertriebswege.",
+   "marken_en": "Partnerships between manufacturers and insurers create new distribution channels.",
+   "source": "FinTech Global",
+   "published": "2026-12-31T09:49:55Z",
+   "url": "https://fintech.global",
+   "nodes": [
+    "kfz-versicherung"
+   ],
+   "zielgruppen": [
+    "marken"
+   ]
+  },
+  {
+   "id": "versicherung-2eef43d43d",
+   "title_de": "Versicherer kämpfen zum Jahresstart mit steigenden Schadenkosten",
+   "title_en": "Insurers struggle with rising claims costs at the start of the year",
+   "text_de": "Zum Jahresstart kämpfen Versicherer mit steigenden Schadenkosten. Die Entwicklung belastet die Kalkulation der Anbieter.",
+   "text_en": "At the start of the year, insurers are struggling with rising claims costs. The development puts pressure on providers' pricing.",
+   "kunden_de": "Steigende Schadenkosten können sich mittelfristig in Beiträgen niederschlagen.",
+   "kunden_en": "Rising claims costs can be reflected in premiums over the medium term.",
+   "mittler_de": "Veränderte Kalkulationen sind ein Thema für Gespräche über Beitragsanpassungen.",
+   "mittler_en": "Changing pricing is a topic for conversations about premium adjustments.",
+   "marken_de": "Höhere Schadenkosten erfordern Anpassungen bei Tarifen und Schadenmanagement.",
+   "marken_en": "Higher claims costs require adjustments to tariffs and claims management.",
+   "source": "wallstreetONLINE",
+   "published": "2026-12-31T06:45:27Z",
+   "url": "https://www.wallstreet-online.de",
+   "nodes": [
+    "gdv"
+   ],
+   "zielgruppen": [
+    "marken",
+    "mittler"
+   ]
+  },
+  {
+   "id": "versicherung-d5ed0d061a",
+   "title_de": "Indien erwägt bis zu 2 Prozent Rabatt auf Kfz-Versicherung für sicheres Fahren",
+   "title_en": "India considers up to 2 percent motor insurance discount for safe driving",
+   "text_de": "Die indische Regierung schlägt einen Rabatt von bis zu 2 Prozent auf die Kfz-Versicherung für sicheres Fahren vor. Damit soll vorsichtiges Fahrverhalten belohnt werden.",
+   "text_en": "The Indian government is proposing a discount of up to 2 percent on motor insurance for safe driving. The aim is to reward careful driving behaviour.",
+   "kunden_de": "Fahrverhalten kann bei manchen Tarifen den Beitrag beeinflussen.",
+   "kunden_en": "Driving behaviour can influence the premium in some tariffs.",
+   "mittler_de": "Verhaltensabhängige Tarife sind ein Beratungsthema bei der Kfz-Versicherung.",
+   "mittler_en": "Behaviour-based tariffs are an advice topic in motor insurance.",
+   "marken_de": "Rabatte für sicheres Fahren sind ein Ansatz zur Differenzierung von Kfz-Tarifen.",
+   "marken_en": "Discounts for safe driving are one way to differentiate motor tariffs.",
+   "source": "Business Standard",
+   "published": "2027-01-01T07:02:11Z",
+   "url": "https://www.business-standard.com",
+   "nodes": [
+    "kfz-versicherung"
+   ],
+   "zielgruppen": [
+    "kunden"
+   ]
+  },
+  {
+   "id": "versicherung-6a97bb8052",
+   "title_de": "Nach BGH-Urteil: Drei Versicherer geben nach, mehr Rente möglich",
+   "title_en": "After Federal Court ruling: three insurers give in, higher pension possible",
+   "text_de": "Nach einem Urteil des Bundesgerichtshofs haben drei Versicherer nachgegeben, sodass nun mehr Rente verlangt werden kann. Betroffene können ihre Ansprüche auf dieser Grundlage prüfen.",
+   "text_en": "Following a ruling by the Federal Court of Justice, three insurers have given in, so that a higher pension can now be claimed. Those affected can review their claims on this basis.",
+   "kunden_de": "Betroffene sollten prüfen, ob ihr Vertrag von der Entwicklung betroffen ist.",
+   "kunden_en": "Those affected should check whether their contract is affected by this development.",
+   "mittler_de": "Das Urteil ist ein Anlass, Kunden zu bestehenden Rentenverträgen zu beraten.",
+   "mittler_en": "The ruling is an occasion to advise customers on existing pension contracts.",
+   "marken_de": "Rechtsprechung zu Rentenverträgen beeinflusst die Kommunikation mit Bestandskunden.",
+   "marken_en": "Case law on pension contracts influences communication with existing customers.",
+   "source": "Gegen-Hartz",
+   "published": "2026-12-28T19:34:19Z",
+   "url": "https://www.gegen-hartz.de",
+   "nodes": [
+    "betriebliche-altersversorgung"
+   ],
+   "zielgruppen": [
+    "kunden",
+    "mittler"
+   ]
+  },
+  {
+   "id": "versicherung-c86e660a3d",
+   "title_de": "Kfz-Versicherung 2027: E-Autos mit höheren Schaden- und Reparaturkosten",
+   "title_en": "Motor insurance in 2027: EVs see higher claims and repair costs",
+   "text_de": "In der Kfz-Versicherung 2027 verzeichnen Elektroautos höhere Schaden- und Reparaturkosten. Die Kostenstruktur von E-Autos wirkt sich damit auf die Versicherung aus.",
+   "text_en": "In motor insurance in 2027, electric vehicles see higher claims and repair costs. The cost structure of EVs thus affects insurance.",
+   "kunden_de": "Bei E-Autos lohnt ein genauer Blick auf die Konditionen der Kfz-Versicherung.",
+   "kunden_en": "For EVs, it is worth taking a close look at motor insurance terms.",
+   "mittler_de": "Höhere Reparaturkosten bei E-Autos sind ein Thema in der Beratung zur Kfz-Versicherung.",
+   "mittler_en": "Higher repair costs for EVs are a topic in motor insurance advice.",
+   "marken_de": "Versicherer müssen die Kostenstruktur von Elektroautos in ihre Tarife einbeziehen.",
+   "marken_en": "Insurers need to factor the cost structure of electric vehicles into their tariffs.",
+   "source": "BW Auto World",
+   "published": "2026-12-31T10:16:57Z",
+   "url": "https://bwautoworld.com",
+   "nodes": [
+    "kfz-versicherung"
+   ],
+   "zielgruppen": [
+    "kunden",
+    "marken"
+   ]
+  }
+ ]
+}

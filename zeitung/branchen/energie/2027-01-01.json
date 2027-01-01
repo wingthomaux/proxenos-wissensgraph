@@ -1,0 +1,189 @@
+{
+ "date": "2027-01-01",
+ "branche": "energie",
+ "eintraege": [
+  {
+   "id": "energie-81f77a2198",
+   "title_de": "Versorger erhöhen zum Januar die Strompreise",
+   "title_en": "Suppliers raise electricity prices in January",
+   "text_de": "Zum Jahresbeginn steigen laut Bericht die Strompreise, weil Versorger ihre Preise für Verbraucher anheben. Für Haushalte bedeutet das höhere Kosten auf der Stromrechnung.",
+   "text_en": "At the start of the year, electricity prices are rising as suppliers increase their prices for consumers, according to a report. For households, this means higher costs on the electricity bill.",
+   "kunden_de": "Ein Blick auf die neue Preisankündigung zeigt, ob sich ein Tarifvergleich lohnt.",
+   "kunden_en": "Checking the new price notice shows whether comparing tariffs is worthwhile.",
+   "mittler_de": "Preiserhöhungen sind ein Anlass, Kunden sachlich über ihre Tarifoptionen zu informieren.",
+   "mittler_en": "Price increases are an occasion to inform customers factually about their tariff options.",
+   "marken_de": "Preisanpassungen beeinflussen, wie Kunden einen Versorger im Wettbewerb wahrnehmen.",
+   "marken_en": "Price adjustments influence how customers perceive a supplier in the market.",
+   "source": "T-Online",
+   "published": "2026-12-31T18:03:18Z",
+   "url": "https://www.t-online.de",
+   "nodes": [
+    "strompreis"
+   ],
+   "zielgruppen": [
+    "kunden"
+   ]
+  },
+  {
+   "id": "energie-63a166d161",
+   "title_de": "Singapur senkt den Haushaltsstromtarif um 10,4 Prozent",
+   "title_en": "Singapore cuts household electricity tariff by 10.4 percent",
+   "text_de": "In Singapur sinkt der Stromtarif für Haushalte im vierten Quartal um 10,4 Prozent. Die Meldung zeigt, dass sich regulierte Tarife je nach Markt auch nach unten bewegen können.",
+   "text_en": "In Singapore, the electricity tariff for households falls by 10.4 percent in the fourth quarter. The report shows that regulated tariffs can also move downward, depending on the market.",
+   "kunden_de": "Tarife können regional sehr unterschiedlich steigen oder sinken.",
+   "kunden_en": "Tariffs can rise or fall very differently from region to region.",
+   "mittler_de": "Internationale Tarifbewegungen helfen, Preisentwicklungen im Gespräch einzuordnen.",
+   "mittler_en": "International tariff moves help put price developments into context in conversations.",
+   "marken_de": "Unterschiedliche Tarifrichtungen zeigen, wie stark lokale Regulierung den Markt prägt.",
+   "marken_en": "Diverging tariff directions show how strongly local regulation shapes a market.",
+   "source": "energynews.pro",
+   "published": "2026-12-31T13:49:41Z",
+   "url": "https://energynews.pro",
+   "nodes": [
+    "strompreis"
+   ],
+   "zielgruppen": [
+    "kunden"
+   ]
+  },
+  {
+   "id": "energie-fc995d4566",
+   "title_de": "Zum Jahreswechsel: Gas teurer, Strom günstiger",
+   "title_en": "At the turn of the year: gas more expensive, electricity cheaper",
+   "text_de": "Zum Jahreswechsel entwickelt sich der Gaspreis nach oben, während Strom günstiger wird. Die beiden Energieträger bewegen sich damit in unterschiedliche Richtungen.",
+   "text_en": "At the turn of the year, the gas price is moving up while electricity becomes cheaper. The two energy sources are thus moving in different directions.",
+   "kunden_de": "Wer Gas und Strom bezieht, sollte beide Verträge getrennt auf Preisänderungen prüfen.",
+   "kunden_en": "Anyone buying gas and electricity should check both contracts separately for price changes.",
+   "mittler_de": "Gegenläufige Preise bei Gas und Strom erfordern eine getrennte Beratung je Energieträger.",
+   "mittler_en": "Opposing prices for gas and electricity call for separate advice for each energy source.",
+   "marken_de": "Unterschiedliche Preistrends bei Gas und Strom prägen die Ansprache von Bestandskunden.",
+   "marken_en": "Different price trends for gas and electricity shape how existing customers are addressed.",
+   "source": "Frankfurter Rundschau",
+   "published": "2026-12-28T10:29:20Z",
+   "url": "https://www.fr.de",
+   "nodes": [
+    "gaspreis",
+    "strompreis"
+   ],
+   "zielgruppen": [
+    "kunden"
+   ]
+  },
+  {
+   "id": "energie-305de9fc9e",
+   "title_de": "Dresden: Strompreis sinkt 2027 ohne Zutun der Kunden",
+   "title_en": "Dresden: electricity price falls in 2027 without customers doing anything",
+   "text_de": "In Dresden sinkt der Strompreis 2027 für Kunden automatisch, ohne dass sie selbst etwas tun müssen. Die Entlastung erfolgt damit ohne Tarifwechsel.",
+   "text_en": "In Dresden, the electricity price for customers falls automatically in 2027 without them having to do anything. The relief thus takes effect without switching tariffs.",
+   "kunden_de": "Automatische Senkungen gelten nur für den jeweiligen Vertrag und Versorger.",
+   "kunden_en": "Automatic reductions apply only to the respective contract and supplier.",
+   "mittler_de": "Auch bei automatischen Senkungen bleibt ein Vergleich mit anderen Angeboten sinnvoll.",
+   "mittler_en": "Even with automatic reductions, a comparison with other offers remains useful.",
+   "marken_de": "Automatisch weitergegebene Senkungen können die Kundenbindung stärken.",
+   "marken_en": "Reductions passed on automatically can strengthen customer loyalty.",
+   "source": "DNN - Dresdner Neueste Nachrichten",
+   "published": "2026-12-30T17:57:18Z",
+   "url": "https://www.dnn.de",
+   "nodes": [
+    "strompreis"
+   ],
+   "zielgruppen": [
+    "kunden"
+   ]
+  },
+  {
+   "id": "energie-4ad91ca2c0",
+   "title_de": "US-Energieversorger legen 2026 dank höherer Stromnachfrage zu",
+   "title_en": "US utilities gain in 2026, supported by higher electricity demand",
+   "text_de": "US-Energieversorger haben 2026 zugelegt, gestützt von einer höheren Stromnachfrage. Die Entwicklung verbindet den Börsenverlauf der Versorger mit dem steigenden Strombedarf.",
+   "text_en": "US utilities gained in 2026, supported by higher electricity demand. The development links the stock performance of utilities with rising power needs.",
+   "kunden_de": "Eine höhere Stromnachfrage kann langfristig auch Preise und Netzausbau beeinflussen.",
+   "kunden_en": "Higher electricity demand can, over time, also influence prices and grid expansion.",
+   "mittler_de": "Die Nachfrageentwicklung ist ein Hintergrundfaktor für Gespräche über die Energieversorgung.",
+   "mittler_en": "Demand trends are a background factor in conversations about energy supply.",
+   "marken_de": "Steigende Nachfrage verändert die Rahmenbedingungen für Versorger und Investoren.",
+   "marken_en": "Rising demand changes the conditions for utilities and investors.",
+   "source": "TradingView",
+   "published": "2026-12-31T14:12:22Z",
+   "url": "https://de.tradingview.com",
+   "nodes": [
+    "strompreis"
+   ],
+   "zielgruppen": [
+    "marken"
+   ]
+  },
+  {
+   "id": "energie-f1a80abb33",
+   "title_de": "Jahresrückblick: Bundesnetzagentur-Vize zu Netzkosten und Prosumern",
+   "title_en": "Year in review: Bundesnetzagentur vice-president on grid costs and prosumers",
+   "text_de": "Im Jahresrückblick 2026 äußert sich Bundesnetzagentur-Vize Barbie Haller zu steigenden Netzkosten und zu Beiträgen von Prosumern. Das Thema verbindet Netzentgelte mit der Rolle von Haushalten, die selbst Strom erzeugen.",
+   "text_en": "In the 2026 year in review, Bundesnetzagentur vice-president Barbie Haller comments on rising grid costs and on contributions from prosumers. The topic links grid fees with the role of households that generate their own electricity.",
+   "kunden_de": "Netzkosten sind ein Teil des Strompreises und betreffen auch Haushalte mit eigener Erzeugung.",
+   "kunden_en": "Grid costs are part of the electricity price and also affect households with their own generation.",
+   "mittler_de": "Aussagen der Regulierungsbehörde helfen, Fragen zu Netzentgelten einzuordnen.",
+   "mittler_en": "Statements by the regulator help put questions about grid fees into context.",
+   "marken_de": "Die Debatte über Netzkosten und Prosumer betrifft die Gestaltung künftiger Tarifmodelle.",
+   "marken_en": "The debate on grid costs and prosumers affects the design of future tariff models.",
+   "source": "pv magazine Deutschland",
+   "published": "2026-12-28T08:20:00Z",
+   "url": "https://www.pv-magazine.de",
+   "nodes": [
+    "bundesnetzagentur",
+    "netzentgelte",
+    "energiewende-deutschland"
+   ],
+   "zielgruppen": [
+    "kunden",
+    "mittler",
+    "marken"
+   ]
+  },
+  {
+   "id": "energie-62d2453185",
+   "title_de": "Deutschland will ab 2029 Netzentgelte von Erzeugern und Speichern erheben",
+   "title_en": "Germany to levy grid fees on power producers and storage from 2029",
+   "text_de": "Deutschland will ab 2029 Netzentgelte von Stromerzeugern und Speichern erheben. Damit würden auch Anlagen wie Großspeicher an den Netzkosten beteiligt.",
+   "text_en": "Germany plans to levy grid fees on power producers and storage facilities from 2029. This would also involve plants such as large-scale storage in grid costs.",
+   "kunden_de": "Änderungen bei Netzentgelten können sich langfristig auf Strompreise auswirken.",
+   "kunden_en": "Changes to grid fees can affect electricity prices over the longer term.",
+   "mittler_de": "Die geplante Regelung ist für die Beratung zu Speichern und Erzeugungsanlagen relevant.",
+   "mittler_en": "The planned rule is relevant for advice on storage and generation plants.",
+   "marken_de": "Betreiber von Erzeugung und Speichern müssen die Wirtschaftlichkeit ab 2029 neu bewerten.",
+   "marken_en": "Operators of generation and storage will need to reassess economics from 2029.",
+   "source": "energynews.pro",
+   "published": "2026-12-30T08:03:52Z",
+   "url": "https://energynews.pro",
+   "nodes": [
+    "batterie-grossspeicher",
+    "netzentgelte"
+   ],
+   "zielgruppen": [
+    "mittler",
+    "marken"
+   ]
+  },
+  {
+   "id": "energie-b3884dcbb6",
+   "title_de": "Solarpark auf 28 Acre in weniger als sechs Monaten gebaut",
+   "title_en": "28-acre solar farm built in under six months",
+   "text_de": "Ein Solarpark auf einer Fläche von 28 Acre wurde in weniger als sechs Monaten errichtet und soll einen Industriestandort mit Strom versorgen. Das Projekt zeigt, wie schnell Freiflächenanlagen für die Industrie entstehen können.",
+   "text_en": "A solar farm covering 28 acres was built in under six months and is intended to supply an industrial hub with electricity. The project shows how quickly ground-mounted plants for industry can be built.",
+   "kunden_de": "Neue Solaranlagen erweitern das Angebot an erneuerbarem Strom.",
+   "kunden_en": "New solar plants expand the supply of renewable electricity.",
+   "mittler_de": "Industrieprojekte mit eigener Solarversorgung sind ein Thema für die Energieberatung von Unternehmen.",
+   "mittler_en": "Industrial projects with their own solar supply are a topic for business energy advice.",
+   "marken_de": "Kurze Bauzeiten machen Solarstrom für Industriestandorte planbarer.",
+   "marken_en": "Short construction times make solar power more predictable for industrial sites.",
+   "source": "Interesting Engineering",
+   "published": "2026-12-28T14:32:00Z",
+   "url": "https://interestingengineering.com",
+   "nodes": [
+    "photovoltaik"
+   ],
+   "zielgruppen": [
+    "marken"
+   ]
+  }
+ ]
+}

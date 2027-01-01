@@ -1,0 +1,194 @@
+{
+ "date": "2027-01-01",
+ "branche": "telko",
+ "eintraege": [
+  {
+   "id": "telko-4e6690d6ab",
+   "title_de": "Telekom und Vodafone suchen in Bochum Dachflächen für Mobilfunk",
+   "title_en": "Telekom and Vodafone look for rooftop sites for mobile networks in Bochum",
+   "text_de": "Telekom und Vodafone suchen in Bochum Flächen, unter anderem auf Dächern, für den Mobilfunk und bieten dafür Miete an. Für den Netzausbau werden damit geeignete Standorte bei Eigentümern gesucht.",
+   "text_en": "Telekom and Vodafone are looking for sites in Bochum, including rooftops, for mobile networks and offer rent for them. Suitable locations are thus being sought from property owners for network expansion.",
+   "kunden_de": "Neue Standorte können die Mobilfunkversorgung vor Ort verbessern.",
+   "kunden_en": "New sites can improve local mobile coverage.",
+   "mittler_de": "Standortsuchen zeigen, wo Netzbetreiber ihre Versorgung ausbauen wollen.",
+   "mittler_en": "Site searches show where network operators want to expand coverage.",
+   "marken_de": "Der Zugang zu geeigneten Standorten ist ein Faktor im Wettbewerb der Netzbetreiber.",
+   "marken_en": "Access to suitable sites is a factor in competition between network operators.",
+   "source": "WAZ",
+   "published": "2026-12-30T13:38:24Z",
+   "url": "https://www.waz.de",
+   "nodes": [
+    "5g-mobilfunk",
+    "deutsche-telekom",
+    "vodafone-deutschland"
+   ],
+   "zielgruppen": [
+    "marken"
+   ]
+  },
+  {
+   "id": "telko-64ebb9f206",
+   "title_de": "Streit um Cookie-Banner der Telekom stärkt Verbraucherrechte",
+   "title_en": "Dispute over Telekom cookie banner strengthens consumer rights",
+   "text_de": "Ein Streit um die Cookie-Banner der Telekom hat die Rechte von Verbrauchern gestärkt. Im Mittelpunkt steht, wie Einwilligungen auf Websites eingeholt werden.",
+   "text_en": "A dispute over Telekom's cookie banners has strengthened consumer rights. At issue is how consent is obtained on websites.",
+   "kunden_de": "Verbraucher können genauer darauf achten, wie Websites ihre Einwilligung abfragen.",
+   "kunden_en": "Consumers can pay closer attention to how websites ask for their consent.",
+   "mittler_de": "Vorgaben zu Einwilligungen betreffen auch die Online-Ansprache von Kunden.",
+   "mittler_en": "Consent requirements also affect how customers are approached online.",
+   "marken_de": "Anbieter müssen ihre Cookie-Banner an die gestärkten Verbraucherrechte anpassen.",
+   "marken_en": "Providers need to align their cookie banners with the strengthened consumer rights.",
+   "source": "Telespiegel",
+   "published": "2026-12-31T10:24:37Z",
+   "url": "https://www.telespiegel.de",
+   "nodes": [
+    "deutsche-telekom"
+   ],
+   "zielgruppen": [
+    "kunden",
+    "marken"
+   ]
+  },
+  {
+   "id": "telko-5d9e4ce176",
+   "title_de": "Neuer 5G-Mast bei Schwandorf verbessert Mobilfunk im Zug",
+   "title_en": "New 5G mast near Schwandorf improves mobile coverage on trains",
+   "text_de": "Bei Schwandorf ist ein neuer 5G-Mast ans Netz gegangen, der den Mobilfunk im Zug verbessern soll. Damit wird die Versorgung entlang der Bahnstrecke ausgebaut.",
+   "text_en": "A new 5G mast has gone into operation near Schwandorf and is intended to improve mobile coverage on trains. Coverage along the railway line is thus being expanded.",
+   "kunden_de": "Reisende können auf dieser Strecke mit besserem Empfang rechnen.",
+   "kunden_en": "Travellers can expect better reception on this route.",
+   "mittler_de": "Bessere Netzabdeckung entlang von Bahnstrecken ist ein Argument bei Mobilfunktarifen.",
+   "mittler_en": "Better coverage along railway lines is an argument when discussing mobile tariffs.",
+   "marken_de": "Der Ausbau an Verkehrswegen zeigt, wo Netzbetreiber Versorgungslücken schließen.",
+   "marken_en": "Expansion along transport routes shows where operators are closing coverage gaps.",
+   "source": "Netz Trends",
+   "published": "2026-12-30T16:39:00Z",
+   "url": "https://www.netz-trends.de",
+   "nodes": [
+    "5g-mobilfunk"
+   ],
+   "zielgruppen": [
+    "kunden"
+   ]
+  },
+  {
+   "id": "telko-5f63fdcfa0",
+   "title_de": "Bundestag stimmt für schnellen Ausbau von Glasfaser und Mobilfunk",
+   "title_en": "Bundestag votes for rapid expansion of fibre and mobile networks",
+   "text_de": "Der Bundestag hat für einen schnellen Ausbau von Glasfaser- und Mobilfunknetzen gestimmt. Damit setzt das Parlament auf eine Beschleunigung des Netzausbaus.",
+   "text_en": "The Bundestag has voted in favour of a rapid expansion of fibre and mobile networks. Parliament is thus backing an acceleration of network rollout.",
+   "kunden_de": "Ein schnellerer Ausbau kann mehr Haushalten Zugang zu schnellen Anschlüssen bringen.",
+   "kunden_en": "Faster rollout can give more households access to high-speed connections.",
+   "mittler_de": "Neue Rahmenbedingungen für den Ausbau beeinflussen die Verfügbarkeit von Anschlüssen vor Ort.",
+   "mittler_en": "New conditions for rollout influence the local availability of connections.",
+   "marken_de": "Beschleunigte Verfahren verändern die Planung von Netzbetreibern und Ausbauunternehmen.",
+   "marken_en": "Accelerated procedures change planning for network operators and rollout companies.",
+   "source": "Deutscher Bundestag",
+   "published": "2026-12-30T13:15:32Z",
+   "url": "https://www.bundestag.de",
+   "nodes": [
+    "glasfaser-ftth",
+    "5g-mobilfunk",
+    "telekommunikationsgesetz"
+   ],
+   "zielgruppen": [
+    "kunden",
+    "mittler",
+    "marken"
+   ]
+  },
+  {
+   "id": "telko-b68266478b",
+   "title_de": "Telekom bringt 4G und 5G mit besserem Empfang aufs Land",
+   "title_en": "Telekom brings 4G and 5G to rural areas with better reception",
+   "text_de": "Die Telekom baut 4G und 5G auf dem Land aus und verbessert dort den Empfang. Der Ausbau richtet sich an bislang schwächer versorgte ländliche Gebiete.",
+   "text_en": "Telekom is expanding 4G and 5G in rural areas and improving reception there. The expansion targets rural regions that have so far had weaker coverage.",
+   "kunden_de": "Auf dem Land kann sich der mobile Empfang dadurch verbessern.",
+   "kunden_en": "Mobile reception in rural areas may improve as a result.",
+   "mittler_de": "Die Netzqualität vor Ort ist ein wichtiges Kriterium bei der Tarifberatung.",
+   "mittler_en": "Local network quality is an important criterion in tariff advice.",
+   "marken_de": "Ländlicher Netzausbau ist ein Wettbewerbsfeld zwischen den Mobilfunkanbietern.",
+   "marken_en": "Rural network expansion is a field of competition between mobile providers.",
+   "source": "Nordkurier",
+   "published": "2026-12-30T06:58:00Z",
+   "url": "https://www.nordkurier.de",
+   "nodes": [
+    "deutsche-telekom",
+    "5g-mobilfunk"
+   ],
+   "zielgruppen": [
+    "kunden",
+    "marken"
+   ]
+  },
+  {
+   "id": "telko-4656afe578",
+   "title_de": "Imgenbroich braucht einen neuen Mobilfunkmast",
+   "title_en": "Imgenbroich needs a new mobile phone mast",
+   "text_de": "In Imgenbroich wird diskutiert, warum der Ort einen neuen Mobilfunkmast braucht. Im Mittelpunkt steht die Verbesserung der örtlichen Mobilfunkversorgung.",
+   "text_en": "In Imgenbroich, there is discussion about why the town needs a new mobile phone mast. The focus is on improving local mobile coverage.",
+   "kunden_de": "Ein neuer Mast kann Empfangslücken im Ort schließen.",
+   "kunden_en": "A new mast can close coverage gaps in the town.",
+   "mittler_de": "Lokale Versorgungslücken sind ein Thema, das Kunden in Beratungsgesprächen ansprechen.",
+   "mittler_en": "Local coverage gaps are a topic customers raise in advice conversations.",
+   "marken_de": "Standortfragen vor Ort beeinflussen Tempo und Akzeptanz des Netzausbaus.",
+   "marken_en": "Local site issues influence the pace and acceptance of network expansion.",
+   "source": "Aachener Zeitung",
+   "published": "2027-01-01T05:06:47Z",
+   "url": "https://www.aachener-zeitung.de",
+   "nodes": [
+    "5g-mobilfunk",
+    "breitbandausbau"
+   ],
+   "zielgruppen": [
+    "kunden"
+   ]
+  },
+  {
+   "id": "telko-1dd666655b",
+   "title_de": "Vodafone meldet Ende von fast 500 Funklöchern",
+   "title_en": "Vodafone reports the end of almost 500 coverage gaps",
+   "text_de": "Vodafone meldet, dass fast 500 Funklöcher geschlossen wurden, wobei eine Zahl in der Berichterstattung Fragen aufwirft. Die Meldung betrifft den Abbau von Versorgungslücken im Mobilfunk.",
+   "text_en": "Vodafone reports that almost 500 coverage gaps have been closed, although one figure in the reporting raises questions. The news concerns the reduction of mobile coverage gaps.",
+   "kunden_de": "Ob sich der Empfang verbessert hat, zeigt sich vor allem am eigenen Standort.",
+   "kunden_en": "Whether reception has improved is best judged at one's own location.",
+   "mittler_de": "Angaben zur Netzabdeckung sollten im Beratungsgespräch nachvollziehbar eingeordnet werden.",
+   "mittler_en": "Coverage figures should be explained transparently in advice conversations.",
+   "marken_de": "Aussagen zum Abbau von Funklöchern prägen die Wahrnehmung der Netzqualität eines Anbieters.",
+   "marken_en": "Statements about closing coverage gaps shape how a provider's network quality is perceived.",
+   "source": "inside digital",
+   "published": "2026-12-29T12:28:00Z",
+   "url": "https://www.inside-digital.de",
+   "nodes": [
+    "vodafone-deutschland",
+    "5g-mobilfunk"
+   ],
+   "zielgruppen": [
+    "kunden",
+    "marken"
+   ]
+  },
+  {
+   "id": "telko-a0f4d8a693",
+   "title_de": "Redmi Note 17 5G erhält Sicherheitsupdates bis 2032",
+   "title_en": "Redmi Note 17 5G to receive security updates until 2032",
+   "text_de": "Das Redmi Note 17 5G soll Sicherheitsupdates bis 2032 erhalten, Android 20 ist als letzte Version vorgesehen. Lange Update-Zeiträume verlängern die nutzbare Lebensdauer von Smartphones.",
+   "text_en": "The Redmi Note 17 5G is set to receive security updates until 2032, with Android 20 planned as the last version. Long update periods extend the usable life of smartphones.",
+   "kunden_de": "Die Dauer der Sicherheitsupdates ist beim Gerätekauf ein relevantes Kriterium.",
+   "kunden_en": "The duration of security updates is a relevant criterion when buying a device.",
+   "mittler_de": "Update-Zeiträume spielen bei Bundles aus Gerät und Mobilfunktarif eine Rolle.",
+   "mittler_en": "Update periods matter for bundles combining a device and a mobile tariff.",
+   "marken_de": "Lange Update-Zusagen werden zu einem Unterscheidungsmerkmal bei Smartphones.",
+   "marken_en": "Long update commitments are becoming a distinguishing feature for smartphones.",
+   "source": "BornCity",
+   "published": "2026-12-31T21:49:08Z",
+   "url": "https://borncity.com",
+   "nodes": [
+    "5g-mobilfunk"
+   ],
+   "zielgruppen": [
+    "kunden"
+   ]
+  }
+ ]
+}
