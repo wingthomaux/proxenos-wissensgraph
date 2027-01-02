@@ -1,0 +1,109 @@
+{
+  "date": "2027-01-02",
+  "branche": "energie",
+  "eintraege": [
+    {
+      "id": "energie-b5fac68c8e",
+      "title_de": "Stromsteuer sinkt zum Jahreswechsel",
+      "title_en": "Electricity tax falls at the turn of the year",
+      "text_de": "Seit dem Jahreswechsel gilt die abgesenkte Stromsteuer auch für Privathaushalte und bisher nicht begünstigte Betriebe. Die Bundesregierung nennt das europäische Mindestniveau als neuen Maßstab.",
+      "text_en": "The reduced electricity tax now also applies to households and previously ineligible businesses. The federal government has set the rate at the European minimum.",
+      "kunden_de": "Die Steuer ist nur ein Bestandteil des gesamten Strompreises.",
+      "kunden_en": "Tax is only one part of the total electricity price.",
+      "mittler_de": "Die Weitergabe der Steuerentlastung ist ein eigener Punkt bei Tarifvergleichen.",
+      "mittler_en": "Pass-through of the tax reduction is a distinct factor in tariff comparisons.",
+      "marken_de": "Preisblätter und Abrechnungen müssen die neue Rechtslage abbilden.",
+      "marken_en": "Price sheets and billing must reflect the new rules.",
+      "source": "Bundesregierung",
+      "published": "2027-01-01",
+      "url": "https://www.bundesregierung.de/breg-de/suche/gesetzliche-neuregelungen-2027-2467604",
+      "nodes": [
+        "strompreis",
+        "grundversorgung-energie",
+        "bundesnetzagentur"
+      ],
+      "zielgruppen": [
+        "kunden",
+        "mittler",
+        "marken"
+      ]
+    },
+    {
+      "id": "energie-f3e13fb196",
+      "title_de": "EU beendet die Übergangsfrist für russisches Flüssiggas",
+      "title_en": "EU ends the transition period for Russian LNG",
+      "text_de": "Seit Jahresbeginn greift das EU-Importverbot grundsätzlich auch bei langfristigen Verträgen für russisches LNG. Für Pipelinegas gelten gesonderte spätere Fristen.",
+      "text_en": "From 1 January, the EU import ban generally also applies to long-term contracts for Russian LNG. Pipeline gas is subject to separate, later deadlines.",
+      "kunden_de": "Die Gasbeschaffung kann sich verändern; ein konkreter Tariftrend folgt daraus nicht automatisch.",
+      "kunden_en": "Gas procurement may change; a specific tariff trend does not automatically follow.",
+      "mittler_de": "Lieferketten und Beschaffungsrisiken sind vom Endkundenpreis zu unterscheiden.",
+      "mittler_en": "Supply chains and procurement risk should be distinguished from end-customer prices.",
+      "marken_de": "Versorger müssen die Herkunft und rechtliche Zulässigkeit ihrer Lieferverträge im Blick behalten.",
+      "marken_en": "Utilities need to monitor the origin and legal status of supply contracts.",
+      "source": "Le Monde",
+      "published": "2027-01-01",
+      "url": "https://www.lemonde.fr/en/economy/article/2027/01/01/eu-bans-russian-lng-posing-major-challenges-for-both-europe-and-russia_6814513_20.html",
+      "nodes": [
+        "gaspreis",
+        "portal-europa",
+        "energiewende-deutschland"
+      ],
+      "zielgruppen": [
+        "mittler",
+        "marken"
+      ]
+    },
+    {
+      "id": "energie-e403fea991",
+      "title_de": "EU verschärft Kältemittelregeln für bestimmte neue Wärmepumpen",
+      "title_en": "EU tightens refrigerant rules for certain new heat pumps",
+      "text_de": "Seit Jahresbeginn dürfen bestimmte neue Klimageräte und Split-Wärmepumpen bis 12 kW mit fluorierten Kältemitteln ab einem Treibhauspotenzial von 150 nicht mehr in Verkehr gebracht werden. Bereits bestehende Anlagen dürfen weiterlaufen.",
+      "text_en": "Since the start of the year, certain new air conditioners and split heat pumps up to 12 kW using fluorinated refrigerants with a global warming potential of 150 or more can no longer be placed on the market. Existing units may continue operating.",
+      "kunden_de": "Beim Neukauf ist die Kältemittelregel relevant; eine bestehende Anlage muss deshalb nicht ersetzt werden.",
+      "kunden_en": "The refrigerant rule matters for new purchases; it does not require existing equipment to be replaced.",
+      "mittler_de": "Produktkategorie und Kältemittel gehören in die technische Prüfung.",
+      "mittler_en": "Product category and refrigerant belong in technical due diligence.",
+      "marken_de": "Hersteller und Handel müssen die betroffenen Modelle vom übrigen Sortiment unterscheiden.",
+      "marken_en": "Manufacturers and distributors need to distinguish affected models from the rest of the portfolio.",
+      "source": "Bundesregierung",
+      "published": "2027-01-01",
+      "url": "https://www.bundesregierung.de/breg-de/suche/gesetzliche-neuregelungen-2027-2467604",
+      "nodes": [
+        "waermepumpe",
+        "energie-smarttech",
+        "energiewende-deutschland"
+      ],
+      "zielgruppen": [
+        "kunden",
+        "mittler",
+        "marken"
+      ]
+    },
+    {
+      "id": "energie-6d513185f3",
+      "title_de": "CO₂-Kosten für fossile Brennstoffe bleiben 2027 auf bisherigem Niveau",
+      "title_en": "Germany keeps fossil-fuel carbon costs at the previous level in 2027",
+      "text_de": "Laut Bundesregierung verhindert die Änderung des Brennstoffemissionshandelsrechts 2027 einen Anstieg der CO₂-bedingten Kosten für fossile Brennstoffe. Andere Preisbestandteile können sich weiterhin verändern.",
+      "text_en": "According to the German government, changes to fuel emissions trading rules prevent an increase in the carbon-related cost of fossil fuels in 2027. Other price components can still change.",
+      "kunden_de": "Der unveränderte CO₂-Preis garantiert keine gleichbleibende Heiz- oder Tankrechnung.",
+      "kunden_en": "An unchanged carbon price does not guarantee unchanged heating or fuel bills.",
+      "mittler_de": "Bei der Einordnung von Gaspreisen CO₂-Kosten und Beschaffung getrennt betrachten.",
+      "mittler_en": "Separate carbon costs and procurement when discussing gas prices.",
+      "marken_de": "Preisplanung sollte die einzelnen Kostenbestandteile separat ausweisen.",
+      "marken_en": "Price planning should distinguish individual cost components.",
+      "source": "Bundesregierung",
+      "published": "2027-01-01",
+      "url": "https://www.bundesregierung.de/breg-de/suche/gesetzliche-neuregelungen-2027-2467604",
+      "nodes": [
+        "gaspreis",
+        "energiewende-deutschland",
+        "country-deutschland"
+      ],
+      "zielgruppen": [
+        "kunden",
+        "mittler",
+        "marken"
+      ]
+    }
+  ]
+}

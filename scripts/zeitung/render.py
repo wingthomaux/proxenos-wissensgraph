@@ -162,6 +162,13 @@ def fmt_date(d, lang):
 def fmt_time(p, lang):
     if not p:
         return ""
+    # Some first-party announcements provide only a publication date.
+    # Do not present an invented midnight timestamp in those cases.
+    if len(p) == 10:
+        try:
+            return fmt_date(p, lang)
+        except ValueError:
+            return ""
     try:
         t = dt.datetime.fromisoformat(p.replace("Z", "+00:00"))
     except ValueError:

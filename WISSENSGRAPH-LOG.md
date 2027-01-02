@@ -2,6 +2,13 @@
 
 Fortschrittslog der täglichen Erweiterung des öffentlichen Wissensgraphs x.interaktivierung.net und der verknüpften Portale. Neueste Einträge oben.
 
+## 2027-01-02 – Tagesaktualisierung und Sprachparität
+
+- Drei neue Tagesausgaben: Energie, Telekommunikation und Versicherung mit jeweils vier selbst formulierten, quellenverlinkten Meldungen; sechs Übersichtsseiten, 18 Zielgruppenseiten und sechs neue Tagesarchive (DE/EN). Der Google-News-RSS-Abruf war nicht erreichbar (HTTP 503, weiterer Sammellauf ohne rechtzeitiges Ergebnis); daher einmaliger redaktioneller Ersatzlauf aus öffentlich datierten Quellen. Keine RSS-Kandidaten oder Veröffentlichungsuhrzeiten erfunden.
+- Sieben aktuelle Kontextmeldungen ergänzt, u. a. zur digitalen Brieftasche, Los 2 der EU-KI-Gigafactories, Stromsteuer und Pflege. Alle 52 vorherigen Archiveinträge und die Original-JSONs der Erstausgaben vom 1. Januar erhalten; Kontextarchiv jetzt 59 Einträge.
+- Der vorherige Quellstand enthielt zwölf nur auf DE vorhandene Personenknoten aus dem Frauen-Leseraum. Die fehlenden EN-Gegenstücke wurden anhand ihrer vorhandenen Beschreibungen ergänzt, mit unverändertem ID-, Quellen- und Prüfstand. Alle Knoten-IDs bleiben bestehen; mögliche historische Namensdubletten werden nicht zusammengeführt.
+- Date-only-Quellenangaben werden ohne erfundene Uhrzeit gerendert. Knotenseiten, Übersichten, Archive und Sitemap mit den vorhandenen Generatoren neu gebaut; 523 Knoten je Sprache, 1.090 Sitemap-URLs. Qualitätsprüfung und Suchtests bestanden. Neun bestehende Kontextmeldungen ohne Direktlink und 27 Knoten ohne Prüfdaten bleiben als historische Prüfhinweise erhalten.
+
 ## 2026-12-31 – Letzter Routinentag: Chefredaktionen, Sokrates, Systemdynamik, Lean & konkretere Ortsknoten
 
 Nachgeholt am 31.12.2026, da der geplante Morgenlauf wegen fehlendem Kontingent ausgefallen war.

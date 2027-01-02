@@ -1,0 +1,109 @@
+{
+  "date": "2027-01-02",
+  "branche": "versicherung",
+  "eintraege": [
+    {
+      "id": "versicherung-3c632df78a",
+      "title_de": "Pflegereform tritt mit gestaffelten Änderungen in Kraft",
+      "title_en": "Long-term care reform takes effect in stages",
+      "text_de": "Seit Jahresbeginn gilt das Pflegeneuordnungsgesetz in großen Teilen, darunter neue Regeln für Ersatzpflege und den Entlastungsbetrag. Weitere Maßnahmen folgen laut Bundesregierung erst in den kommenden Jahren.",
+      "text_en": "Most of the new long-term care reform took effect on 1 January, including changes to respite care and relief allowances. Further measures are scheduled for later years, according to the federal government.",
+      "kunden_de": "Für Ansprüche sind Pflegegrad und jeweiliger Beginn der Neuregelung maßgeblich.",
+      "kunden_en": "Eligibility depends on care grade and the effective date of each rule.",
+      "mittler_de": "Bei der Einordnung sind bereits geltende und später in Kraft tretende Regeln zu trennen.",
+      "mittler_en": "Distinguish rules already in force from those taking effect later.",
+      "marken_de": "Versicherungs- und Serviceinformationen müssen die Übergangsfristen berücksichtigen.",
+      "marken_en": "Insurance and service information needs to reflect transitional periods.",
+      "source": "Bundesregierung",
+      "published": "2027-01-01",
+      "url": "https://www.bundesregierung.de/breg-de/service/fragen-und-antworten/pflegeneuordnungsgesetz-2454862",
+      "nodes": [
+        "private-krankenversicherung",
+        "versicherungsvermittler",
+        "country-deutschland"
+      ],
+      "zielgruppen": [
+        "kunden",
+        "mittler",
+        "marken"
+      ]
+    },
+    {
+      "id": "versicherung-b13d54a2f6",
+      "title_de": "Beitragsgrenzen in der Sozialversicherung steigen",
+      "title_en": "Social insurance contribution ceilings rise",
+      "text_de": "Die monatliche Beitragsbemessungsgrenze der gesetzlichen Krankenversicherung liegt seit Januar bei 6.375 Euro statt 5.812,50 Euro. Auch die Grenzen der Rentenversicherung wurden angepasst.",
+      "text_en": "Since January, the monthly statutory health insurance contribution ceiling is €6,375 rather than €5,812.50. Pension insurance ceilings have also been adjusted.",
+      "kunden_de": "Die Mehrbelastung hängt unter anderem von Einkommen und Beitragssatz ab.",
+      "kunden_en": "Any additional contribution depends on income and the applicable rate.",
+      "mittler_de": "Beitragsbemessungsgrenze und Versicherungspflichtgrenze sind unterschiedliche Größen.",
+      "mittler_en": "The contribution ceiling and compulsory insurance threshold are distinct.",
+      "marken_de": "Tarif- und Beratungsunterlagen benötigen die aktuellen Sozialversicherungswerte.",
+      "marken_en": "Tariff and advisory materials need the current social insurance figures.",
+      "source": "Bundesregierung",
+      "published": "2027-01-01",
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/beitragsbemessungsgrenzen-2027-2454638",
+      "nodes": [
+        "private-krankenversicherung",
+        "versicherungsvermittler",
+        "country-deutschland"
+      ],
+      "zielgruppen": [
+        "kunden",
+        "mittler",
+        "marken"
+      ]
+    },
+    {
+      "id": "versicherung-3399c8748f",
+      "title_de": "Betriebsrentenreform erweitert Möglichkeiten für Beschäftigte",
+      "title_en": "Occupational pension reform expands options for employees",
+      "text_de": "Die Reform der betrieblichen Altersversorgung eröffnet seit Jahresbeginn zusätzliche Möglichkeiten beim Arbeitgeberwechsel und der steuerlichen Förderung für Beschäftigte mit geringem Einkommen. Sie richtet sich insbesondere auch an kleine und mittlere Unternehmen.",
+      "text_en": "The occupational pension reform expands options for changing employer and improves tax incentives for low-income employees from the start of the year. It also particularly addresses small and medium-sized businesses.",
+      "kunden_de": "Die konkrete Wirkung hängt vom jeweiligen Versorgungsmodell ab.",
+      "kunden_en": "The specific impact depends on the pension arrangement.",
+      "mittler_de": "Die neuen Förderregeln gehören in die Abstimmung mit Arbeitgeber und Versorgungsträger.",
+      "mittler_en": "The new funding rules belong in discussions with employers and pension providers.",
+      "marken_de": "Arbeitgeberangebote und Prozesse sollten auf die aktualisierten Rahmenbedingungen geprüft werden.",
+      "marken_en": "Employer offerings and processes should be reviewed against the updated framework.",
+      "source": "Bundesregierung",
+      "published": "2027-01-01",
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/betriebsrente-2381928",
+      "nodes": [
+        "betriebliche-altersversorgung",
+        "versicherungsvermittler",
+        "markt-und-mittelstand"
+      ],
+      "zielgruppen": [
+        "kunden",
+        "mittler",
+        "marken"
+      ]
+    },
+    {
+      "id": "versicherung-d9779775d8",
+      "title_de": "Howden meldet niedrigere Preise bei Rückversicherungserneuerungen",
+      "title_en": "Howden reports lower pricing at reinsurance renewals",
+      "text_de": "Der Erneuerungsbericht des Maklers Howden beziffert den Rückgang risikoadjustierter Preise für Sachkatastrophen-Rückversicherung weltweit auf rund 17 Prozent. Die Entwicklung ist je nach Sparte und Risiko unterschiedlich.",
+      "text_en": "Broker Howden’s renewal report estimates a roughly 17% global reduction in risk-adjusted property-catastrophe reinsurance pricing. Outcomes vary by class and risk.",
+      "kunden_de": "Niedrigere Rückversicherungspreise bedeuten nicht automatisch sinkende Beiträge für einzelne Policen.",
+      "kunden_en": "Lower reinsurance prices do not automatically mean lower individual policy premiums.",
+      "mittler_de": "Beim Kundengespräch zwischen Rückversicherungsmarkt und Erstversicherung unterscheiden.",
+      "mittler_en": "Distinguish the reinsurance market from primary insurance when advising clients.",
+      "marken_de": "Die Analyse ist eine Marktbeobachtung eines Maklers, keine allgemeine Preisgarantie.",
+      "marken_en": "The analysis is a broker’s market observation, not a universal pricing guarantee.",
+      "source": "Howden",
+      "published": "2026-12-31",
+      "url": "https://www.howdengroupholdings.com/reports/record-capital-drives-further-softening-at-1-january-2027",
+      "nodes": [
+        "munich-re",
+        "gdv",
+        "versicherungsvermittler"
+      ],
+      "zielgruppen": [
+        "mittler",
+        "marken"
+      ]
+    }
+  ]
+}

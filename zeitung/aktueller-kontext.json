@@ -1,5 +1,122 @@
 [
   {
+    "date": "2027-01-02",
+    "id": "redaktion-2027-01-02-digitale-brieftasche",
+    "title_de": "Deutschland startet digitale Brieftasche d-you",
+    "title_en": "Germany launches its d-you digital wallet",
+    "text_de": "Laut Bundesregierung ist die freiwillige App seit dem 2. Januar verfügbar. Sie soll digitale Identitätsnachweise etwa für Behördengänge und Onlinegeschäfte ermöglichen.",
+    "text_en": "According to the federal government, the voluntary app is available from 2 January and supports digital identity credentials for public and online services.",
+    "source": "Bundesregierung",
+    "published": "2027-01-02",
+    "url": "https://www.bundesregierung.de/breg-de/aktuelles/digitale-brieftasche-2431500",
+    "nodes": [
+      "country-deutschland",
+      "portal-europa"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2027-01-02",
+    "id": "redaktion-2027-01-02-ai-gigafactory-los-2",
+    "title_de": "EU-KI-Gigafactories: fünf Angebote nach Ablauf der Los-2-Frist",
+    "title_en": "EU AI gigafactories: five bids after Lot 2 deadline",
+    "text_de": "Ein EU-Kommissionssprecher bestätigte gegenüber Reuters fünf industrielle Angebote aus Deutschland, Italien, Spanien und Portugal. Die Namen aller Bieter sind nicht amtlich veröffentlicht; Los 1 bleibt bis 4. Februar offen.",
+    "text_en": "A European Commission spokesperson told Reuters that five industrial bids came from Germany, Italy, Spain and Portugal. A full official list of bidders has not been published; Lot 1 remains open until 4 February.",
+    "source": "Reuters / EuroHPC",
+    "published": "2026-12-30",
+    "url": "https://live.euronext.com/en/financial-news/domyn-leads-italys-bid-host-eu-ai-gigafactory",
+    "nodes": [
+      "portal-euaigf",
+      "topic-ai-sovereignty",
+      "topic-data-centers"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2027-01-02",
+    "id": "redaktion-2027-01-02-mindestlohn",
+    "title_de": "Mindestlohn und Minijob-Grenze steigen",
+    "title_en": "Minimum wage and mini-job earnings ceiling rise",
+    "text_de": "Der gesetzliche Mindestlohn stieg zum Jahresanfang auf 14,60 Euro je Stunde. Die monatliche Verdienstgrenze für Minijobs beträgt nun 633 Euro.",
+    "text_en": "Germany’s statutory minimum hourly wage rose to €14.60 at the start of the year. The monthly earnings ceiling for mini-jobs is now €633.",
+    "source": "Bundesregierung",
+    "published": "2027-01-01",
+    "url": "https://www.bundesregierung.de/breg-de/suche/gesetzliche-neuregelungen-2027-2467604",
+    "nodes": [
+      "markt-und-mittelstand",
+      "country-deutschland"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2027-01-02",
+    "id": "redaktion-2027-01-02-stromsteuer",
+    "title_de": "Stromsteuer sinkt zum Jahreswechsel",
+    "title_en": "Electricity tax falls at the turn of the year",
+    "text_de": "Seit dem Jahreswechsel gilt die abgesenkte Stromsteuer auch für Privathaushalte und bisher nicht begünstigte Betriebe. Die Bundesregierung nennt das europäische Mindestniveau als neuen Maßstab.",
+    "text_en": "The reduced electricity tax now also applies to households and previously ineligible businesses. The federal government has set the rate at the European minimum.",
+    "source": "Bundesregierung",
+    "published": "2027-01-01",
+    "url": "https://www.bundesregierung.de/breg-de/suche/gesetzliche-neuregelungen-2027-2467604",
+    "nodes": [
+      "strompreis",
+      "grundversorgung-energie",
+      "bundesnetzagentur"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2027-01-02",
+    "id": "redaktion-2027-01-02-lng",
+    "title_de": "EU beendet die Übergangsfrist für russisches Flüssiggas",
+    "title_en": "EU ends the transition period for Russian LNG",
+    "text_de": "Seit Jahresbeginn greift das EU-Importverbot grundsätzlich auch bei langfristigen Verträgen für russisches LNG. Für Pipelinegas gelten gesonderte spätere Fristen.",
+    "text_en": "From 1 January, the EU import ban generally also applies to long-term contracts for Russian LNG. Pipeline gas is subject to separate, later deadlines.",
+    "source": "Le Monde",
+    "published": "2027-01-01",
+    "url": "https://www.lemonde.fr/en/economy/article/2027/01/01/eu-bans-russian-lng-posing-major-challenges-for-both-europe-and-russia_6814513_20.html",
+    "nodes": [
+      "gaspreis",
+      "portal-europa",
+      "energiewende-deutschland"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2027-01-02",
+    "id": "redaktion-2027-01-02-pflege",
+    "title_de": "Pflegereform tritt mit gestaffelten Änderungen in Kraft",
+    "title_en": "Long-term care reform takes effect in stages",
+    "text_de": "Seit Jahresbeginn gilt das Pflegeneuordnungsgesetz in großen Teilen, darunter neue Regeln für Ersatzpflege und den Entlastungsbetrag. Weitere Maßnahmen folgen laut Bundesregierung erst in den kommenden Jahren.",
+    "text_en": "Most of the new long-term care reform took effect on 1 January, including changes to respite care and relief allowances. Further measures are scheduled for later years, according to the federal government.",
+    "source": "Bundesregierung",
+    "published": "2027-01-01",
+    "url": "https://www.bundesregierung.de/breg-de/service/fragen-und-antworten/pflegeneuordnungsgesetz-2454862",
+    "nodes": [
+      "private-krankenversicherung",
+      "versicherungsvermittler",
+      "country-deutschland"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
+    "date": "2027-01-02",
+    "id": "redaktion-2027-01-02-rueckversicherung",
+    "title_de": "Howden meldet niedrigere Preise bei Rückversicherungserneuerungen",
+    "title_en": "Howden reports lower pricing at reinsurance renewals",
+    "text_de": "Der Erneuerungsbericht des Maklers Howden beziffert den Rückgang risikoadjustierter Preise für Sachkatastrophen-Rückversicherung weltweit auf rund 17 Prozent. Die Entwicklung ist je nach Sparte und Risiko unterschiedlich.",
+    "text_en": "Broker Howden’s renewal report estimates a roughly 17% global reduction in risk-adjusted property-catastrophe reinsurance pricing. Outcomes vary by class and risk.",
+    "source": "Howden",
+    "published": "2026-12-31",
+    "url": "https://www.howdengroupholdings.com/reports/record-capital-drives-further-softening-at-1-january-2027",
+    "nodes": [
+      "munich-re",
+      "gdv",
+      "versicherungsvermittler"
+    ],
+    "rubrik": "Aktueller Kontext"
+  },
+  {
     "date": "2026-12-31",
     "id": "gnews-2026-12-31-dow-unter-50000",
     "title_de": "Dow Jones fällt unter 50.000 Punkte",

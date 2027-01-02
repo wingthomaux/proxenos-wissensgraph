@@ -8017,5 +8017,184 @@
       "toyota-prinzip",
       "bestaende-und-fluesse"
     ]
+  },
+  {
+    "id": "juan-s-guse",
+    "title": "Juan S. Guse",
+    "desc": "German writer and sociologist. His novels with S. Fischer include Lärm und Wälder, Miami Punk and Tausendmal so viel Geld wie jetzt. His research explores the sociology of work and organised evaluation of people.",
+    "url": "https://frauen.interaktivierung.net/profile/juan-s-guse/",
+    "tags": [
+      "Person",
+      "Literature",
+      "Sociology"
+    ],
+    "source_checked_at": "2027-01-01",
+    "source_review_url": "https://grokipedia.com/page/Juan_S_Guse",
+    "source_review_scope": "Checked: public role and basic information from the Frauen reading room."
+  },
+  {
+    "id": "joy-buolamwini",
+    "title": "Joy Buolamwini",
+    "desc": "Computer scientist and founder of the Algorithmic Justice League. Her research concerns algorithmic bias, particularly in facial recognition.",
+    "url": "https://frauen.interaktivierung.net/profile/joy-buolamwini/",
+    "tags": [
+      "Person",
+      "Women",
+      "AI",
+      "Science"
+    ],
+    "source_checked_at": "2027-01-01",
+    "source_review_url": "https://www.ajl.org/",
+    "source_review_scope": "Checked: public role and basic information from the Frauen reading room."
+  },
+  {
+    "id": "katalin-kariko",
+    "title": "Katalin Karikó",
+    "desc": "Biochemist awarded the 2023 Nobel Prize for discoveries in mRNA modification that enabled COVID-19 vaccines.",
+    "url": "https://frauen.interaktivierung.net/profile/katalin-kariko/",
+    "tags": [
+      "Person",
+      "Women",
+      "Science",
+      "Medicine"
+    ],
+    "source_checked_at": "2027-01-01",
+    "source_review_url": "https://www.nobelprize.org/",
+    "source_review_scope": "Checked: public role and basic information from the Frauen reading room."
+  },
+  {
+    "id": "lucas-chancel",
+    "title": "Lucas Chancel",
+    "desc": "Economist at Sciences Po Paris, working on inequality, energy and climate and supporting UN initiatives on measuring inequality.",
+    "url": "https://frauen.interaktivierung.net/profile/lucas-chancel/",
+    "tags": [
+      "Person",
+      "Men",
+      "Science",
+      "Climate"
+    ],
+    "source_checked_at": "2027-01-01",
+    "source_review_url": "https://www.sciencespo.fr/",
+    "source_review_scope": "Checked: public role and basic information from the Frauen reading room."
+  },
+  {
+    "id": "luis-von-ahn",
+    "title": "Luis von Ahn",
+    "desc": "Computer scientist and founder of Duolingo. Previously developed CAPTCHA and reCAPTCHA.",
+    "url": "https://frauen.interaktivierung.net/profile/luis-von-ahn/",
+    "tags": [
+      "Person",
+      "Men",
+      "Technology",
+      "Education"
+    ],
+    "source_checked_at": "2027-01-01",
+    "source_review_url": "https://www.duolingo.com/",
+    "source_review_scope": "Checked: public role and basic information from the Frauen reading room."
+  },
+  {
+    "id": "mary-robinson",
+    "title": "Mary Robinson",
+    "desc": "Former President of Ireland and UN High Commissioner for Human Rights. Founder of the Mary Robinson Foundation – Climate Justice.",
+    "url": "https://frauen.interaktivierung.net/profile/mary-robinson/",
+    "tags": [
+      "Person",
+      "Women",
+      "Politics",
+      "Climate"
+    ],
+    "source_checked_at": "2027-01-01",
+    "source_review_url": "https://www.mrfcj.org/",
+    "source_review_scope": "Checked: public role and basic information from the Frauen reading room."
+  },
+  {
+    "id": "benedict-cumberbatch",
+    "title": "Benedict Cumberbatch",
+    "desc": "British actor and public supporter of climate action and nature conservation.",
+    "url": "https://frauen.interaktivierung.net/profile/benedict-cumberbatch/",
+    "tags": [
+      "Person",
+      "Men",
+      "Culture",
+      "Climate"
+    ],
+    "source_checked_at": "2027-01-01",
+    "source_review_url": "https://frauen.interaktivierung.net/profile/benedict-cumberbatch/",
+    "source_review_scope": "Checked: public role and basic information from the Frauen reading room."
+  },
+  {
+    "id": "chris-lintott",
+    "title": "Chris Lintott",
+    "desc": "British astronomer, Zooniverse co-founder and BBC presenter. Connects research with citizen science.",
+    "url": "https://frauen.interaktivierung.net/profile/chris-lintott/",
+    "tags": [
+      "Person",
+      "Men",
+      "Science",
+      "Astronomy"
+    ],
+    "source_checked_at": "2027-01-01",
+    "source_review_url": "https://www.zooniverse.org/",
+    "source_review_scope": "Checked: public role and basic information from the Frauen reading room."
+  },
+  {
+    "id": "fiame-naomi-mataafa",
+    "title": "Fiame Naomi Mataʻafa",
+    "desc": "Former prime minister of Samoa and the first woman to hold that office; a prominent voice on the climate impacts facing island states.",
+    "url": "https://frauen.interaktivierung.net/profile/fiame-naomi-mataafa/",
+    "tags": [
+      "Person",
+      "Women",
+      "Politics",
+      "Climate"
+    ],
+    "source_checked_at": "2027-01-01",
+    "source_review_url": "https://frauen.interaktivierung.net/profile/fiame-naomi-mataafa/",
+    "source_review_scope": "Checked: public role and basic information from the Frauen reading room."
+  },
+  {
+    "id": "greg-jackson",
+    "title": "Greg Jackson",
+    "desc": "Founder and CEO of Octopus Energy, connecting energy supply with digital platforms and renewable generation.",
+    "url": "https://frauen.interaktivierung.net/profile/greg-jackson/",
+    "tags": [
+      "Person",
+      "Men",
+      "Energy",
+      "Company"
+    ],
+    "source_checked_at": "2027-01-01",
+    "source_review_url": "https://octopus.energy/",
+    "source_review_scope": "Checked: public role and basic information from the Frauen reading room."
+  },
+  {
+    "id": "robyn-tas",
+    "title": "Robyn Tas",
+    "desc": "General counsel specialising in data privacy, combining legal counsel with corporate privacy issues.",
+    "url": "https://frauen.interaktivierung.net/profile/robyn-tas/",
+    "tags": [
+      "Person",
+      "Women",
+      "Law",
+      "Data Privacy"
+    ],
+    "source_checked_at": "2027-01-01",
+    "source_review_url": "https://frauen.interaktivierung.net/profile/robyn-tas/",
+    "source_review_scope": "Checked: public role and basic information from the Frauen reading room."
+  },
+  {
+    "id": "tenzin-seldon",
+    "title": "Tenzin Seldon",
+    "desc": "Founder and managing partner of the Pulse Fund, investing in climate solutions with a focus on underrepresented regions.",
+    "url": "https://frauen.interaktivierung.net/profile/tenzin-seldon/",
+    "tags": [
+      "Person",
+      "Women",
+      "Climate",
+      "Finance"
+    ],
+    "source_checked_at": "2027-01-01",
+    "source_review_url": "https://frauen.interaktivierung.net/profile/tenzin-seldon/",
+    "source_review_scope": "Checked: public role and basic information from the Frauen reading room."
   }
 ]
