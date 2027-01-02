@@ -229,6 +229,10 @@ def shell(lang, title, description, canonical, alt_de, alt_en, body, noindex=Fal
 <style>
 {CSS}
 </style>
+<script>
+window.va = window.va || function () {{ (window.vaq = window.vaq || []).push(arguments); }};
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 <div class="banner"></div>
